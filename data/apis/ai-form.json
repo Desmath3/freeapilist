@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "ai-form",
+  "name": "AI Form API",
+  "provider": "AI Form API",
+  "description": "Create web forms and retrieve submissions in JSON or CSV.",
+  "terms": "The no-card plan allows three open forms and 100 responses a month. Each API key can make 30 requests a minute and 1,000 a day.",
+  "docs": "https://aiformapi.com/docs/quickstart",
+  "source": "https://aiformapi.com/pricing",
+  "endpoints": [
+    "POST /v1/forms"
+  ],
+  "tags": [
+    "forms",
+    "submissions",
+    "surveys",
+    "csv"
+  ],
+  "allowance": "100 responses per month"
+}

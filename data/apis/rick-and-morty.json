@@ -1,0 +1,24 @@
+{
+  "slug": "rick-and-morty",
+  "name": "Rick and Morty API",
+  "provider": "Axel Fuhrmann and Talita",
+  "category": "entertainment",
+  "description": "Explore the characters, locations and episodes of Rick and Morty.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public REST reads return up to 20 results per page. The show’s data and images belong to their respective owners, separate from the API’s open-source license.",
+  "docs": "https://rickandmortyapi.com/documentation",
+  "source": "https://rickandmortyapi.com/about",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/character",
+    "GET /api/episode"
+  ],
+  "tags": [
+    "cartoons",
+    "characters",
+    "episodes",
+    "animation"
+  ]
+}

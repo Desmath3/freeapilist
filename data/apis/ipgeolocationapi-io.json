@@ -1,0 +1,26 @@
+{
+  "slug": "ipgeolocationapi-io",
+  "name": "ipgeolocationapi.io",
+  "provider": "ipgeolocationapi.io",
+  "category": "geolocation",
+  "description": "Return country, city, time zone and currency for regional settings.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "terms": "The public geolocation tier allows 5,000 requests per day per client IP without signup or a key. The limit resets at midnight UTC. Commercial use is permitted.",
+  "docs": "https://ipgeolocationapi.io/docs",
+  "source": "https://ipgeolocationapi.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{ip}"
+  ],
+  "tags": [
+    "geolocation",
+    "city",
+    "country",
+    "currency"
+  ]
+}

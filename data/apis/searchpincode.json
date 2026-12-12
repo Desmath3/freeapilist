@@ -1,0 +1,23 @@
+{
+  "slug": "searchpincode",
+  "name": "SearchPinCode",
+  "provider": "SearchPinCode",
+  "category": "geolocation",
+  "description": "Match an Indian postal PIN code to its post offices, district and state.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No rate limit for standard use",
+  "terms": "The data is provided under CC BY 4.0. Include a visible, clickable SearchPinCode link in your footer, credits or about page.",
+  "docs": "https://searchpincode.in/api/",
+  "source": "https://searchpincode.in/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/pincode/{pin}"
+  ],
+  "tags": [
+    "india",
+    "pin codes",
+    "post offices"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "novafortix-dev",
+  "name": "NovaFortix Dev",
+  "provider": "NovaFortix",
+  "description": "Read static JSON examples for HTTP status codes and UUIDs.",
+  "terms": "The free static examples require no key and support cross-origin requests. Treat the example IDs as fixed test values. No request quota is stated.",
+  "docs": "https://public-dev-apis.surge.sh/",
+  "source": "https://public-dev-apis.surge.sh/",
+  "endpoints": [
+    "GET /api/v1/http-status.json",
+    "GET /api/v1/uuid.json"
+  ],
+  "tags": [
+    "mock json",
+    "http status",
+    "uuid",
+    "fixtures"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "babydata",
+  "name": "BabyData",
+  "provider": "BabyData",
+  "category": "health",
+  "description": "Estimate UK statutory maternity pay under the rules for the 2026–27 tax year.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free calculator",
+  "terms": "Free read-only calculator. Credit BabyData under CC BY 4.0 and check the tax year before reusing an estimate.",
+  "docs": "https://babydata.co.uk/api/",
+  "source": "https://babydata.co.uk/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/maternity-pay"
+  ],
+  "tags": [
+    "parental leave",
+    "maternity pay",
+    "uk"
+  ]
+}

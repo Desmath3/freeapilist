@@ -1,0 +1,26 @@
+{
+  "slug": "49-gallery-history",
+  "name": "49 Gallery Historical Data",
+  "provider": "49API",
+  "category": "open-data",
+  "description": "Browse historical lottery draw records and available series in a Chinese-language archive.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "The free JSON service requires no registration and limits requests by client IP. Check source rights before redistributing any media.",
+  "docs": "https://api.181649.com/docs",
+  "source": "https://api.181649.com/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/history",
+    "GET /api/v1/series"
+  ],
+  "tags": [
+    "history",
+    "lottery",
+    "archive"
+  ]
+}

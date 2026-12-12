@@ -1,0 +1,23 @@
+{
+  "slug": "parlay-scores",
+  "name": "Parlay API Scores",
+  "provider": "Parlay API",
+  "category": "sports",
+  "description": "Find final scores from recently completed games across sports.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 credits per month",
+  "terms": "The free key shares its credit balance across methods. Costs vary by operation. Use the scores route for recent games and check the plan’s historical lookback limit.",
+  "docs": "https://parlay-api.com/docs/curl-cookbook",
+  "source": "https://parlay-api.com/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/sports/{sport}/scores"
+  ],
+  "tags": [
+    "final scores",
+    "completed games",
+    "sports results"
+  ]
+}

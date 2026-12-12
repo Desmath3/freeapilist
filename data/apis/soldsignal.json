@@ -1,0 +1,24 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "soldsignal",
+  "name": "SoldSignal",
+  "provider": "SoldSignal",
+  "description": "Compare weekly resale and asking prices for sneakers, watches and consoles.",
+  "terms": "Free weekly JSON snapshots permit commercial reuse under CC BY 4.0. Credit and link to SoldSignal. Prices are estimates and distinguish asking prices from sales.",
+  "docs": "https://www.aiplannermail.com/free-resale-price-api/",
+  "source": "https://www.aiplannermail.com/free-resale-price-api/",
+  "endpoints": [
+    "GET /api/v1/items.json",
+    "GET /api/v1/items/{slug}.json"
+  ],
+  "tags": [
+    "resale",
+    "collectibles",
+    "pricing",
+    "electronics"
+  ]
+}

@@ -1,0 +1,85 @@
+---
+import Layout from "../layouts/Layout.astro"
+import { categories, topics } from "../lib/schema"
+import { Pin, Search, Braces, Globe, Landmark, Brain, Play, TrainFront } from "@lucide/astro"
+const icons = [Braces, Globe, Landmark, Brain, Play, TrainFront]
+const tints = ["#126dfe", "#00a879", "#c78500", "#7346ee", "#e4760e", "#029783"]
+---
+
+<Layout
+  title="All categories"
+  description="Browse free APIs by topic or name. Pin up to six categories to your own Quick access menu."
+>
+  <section id="categories">
+    <div class="flex justify-between items-start gap-3">
+      <div>
+        <h1>All categories</h1>
+        <p class="lede">Pin up to six categories to Quick access.</p>
+      </div>
+      <a href="/" class="btn done">
+        Done
+      </a>
+    </div>
+    <label class="searchbox">
+      <Search />
+      <input
+        id="search"
+        aria-label="Find a category"
+        type="search"
+        autocomplete="off"
+        placeholder="Find a category, like travel or payments"
+      />
+    </label>
+    <div class="segments" role="group" aria-label="Browse categories">
+      {["By topic", "A–Z", "Pinned"].map((label, i) => (
+        <button aria-pressed={i === 0 ? "true" : "false"} data-sort={i}>
+          {label}
+        </button>
+      ))}
+    </div>
+    <div class="groups">
+      {topics.map((topic, i) => {
+        const Icon = icons[i]
+        return (
+          <section class="topic">
+            <h2>
+              <span class="initial" style={{ "--tint": tints[i] }}>
+                <Icon size={28} />
+              </span>
+              {topic}
+            </h2>
+            {categories
+              .filter((c) => c.topic === topic)
+              .map((c) => (
+                <div
+                  class="category-row"
+                  data-category={c.slug}
+                  data-topic={topic}
+                  data-keywords={c.keywords}
+                >
+                  <a href={"/category/" + c.slug + "/"}>{c.name}</a>
+                  <button data-pin={c.slug} aria-label={"Pin " + c.name} aria-pressed="false">
+                    <Pin size={19} />
+                  </button>
+                </div>
+              ))}
+          </section>
+        )
+      })}
+    </div>
+    <div id="flat" hidden></div>
+    <p id="no-categories" class="empty" role="status" hidden>
+      No categories found.
+    </p>
+    <dialog id="replace" aria-labelledby="replace-title">
+      <h2 id="replace-title">Replace a shortcut</h2>
+      <p class="lede">
+        Pick a shortcut to remove to make room for <strong id="new-category"></strong>.
+      </p>
+      <div id="choices"></div>
+      <button id="cancel-pin" class="btn">
+        Cancel
+      </button>
+    </dialog>
+  </section>
+</Layout>

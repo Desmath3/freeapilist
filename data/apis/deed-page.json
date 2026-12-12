@@ -1,0 +1,24 @@
+{
+  "slug": "deed-page",
+  "name": "deed.page",
+  "provider": "deed.page",
+  "category": "cloud-storage",
+  "description": "Publish a static site or HTML preview and get a shareable web address.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "25 sites up to 25 MB each",
+  "terms": "The first request needs no signup. Free hosting includes 25 public sites of 25 MB each, 60 publishes per hour and 10 GB of monthly fair-use transfer. Single requests accept 4 MB. Use a manifest for larger sites and keep the returned management token.",
+  "docs": "https://deed.page/docs",
+  "source": "https://deed.page/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "PUT /v1/sites"
+  ],
+  "tags": [
+    "static hosting",
+    "html",
+    "web previews",
+    "file sharing"
+  ]
+}

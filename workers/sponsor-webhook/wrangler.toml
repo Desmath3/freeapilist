@@ -1,0 +1,36 @@
+name = "freeapilist-sponsors-sandbox"
+main = "index.ts"
+compatibility_date = "2026-07-01"
+workers_dev = true
+
+[vars]
+PAYPAL_ENV = "sandbox"
+PAYPAL_REFUND_API = "v2"
+CHECKOUT_ENABLED = "false"
+SITE_ORIGIN = "https://staging.freeapilist.dev"
+GITHUB_REPOSITORY = "freeapilist/freeapilist-sandbox"
+
+[[r2_buckets]]
+binding = "LEDGER"
+bucket_name = "freeapilist-sponsors-sandbox"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[env.live]
+name = "freeapilist-sponsors"
+workers_dev = true
+
+[env.live.vars]
+PAYPAL_ENV = "live"
+PAYPAL_REFUND_API = "v2"
+CHECKOUT_ENABLED = "false"
+SITE_ORIGIN = "https://freeapilist.dev"
+GITHUB_REPOSITORY = "freeapilist/freeapilist"
+
+[[env.live.r2_buckets]]
+binding = "LEDGER"
+bucket_name = "freeapilist-sponsors-live"
+
+[env.live.triggers]
+crons = ["*/15 * * * *"]

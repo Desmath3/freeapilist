@@ -1,0 +1,26 @@
+{
+  "slug": "get-started-with-web3",
+  "name": "Get Started with Web3",
+  "provider": "beihaili",
+  "category": "blockchain",
+  "description": "Browse English and Chinese Web3 lessons, glossary terms and learning paths.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public API provides free read-only access to lesson metadata and citations. Use the project's Vercel API host. The reference gives no fixed request quota.",
+  "docs": "https://github.com/beihaili/Get-Started-with-Web3/blob/main/docs/api.md",
+  "source": "https://github.com/beihaili/Get-Started-with-Web3/blob/main/docs/api.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/lessons",
+    "GET /api/v1/glossary",
+    "GET /api/v1/learning-path"
+  ],
+  "tags": [
+    "web3",
+    "education",
+    "glossary",
+    "lessons",
+    "chinese"
+  ]
+}

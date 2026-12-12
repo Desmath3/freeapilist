@@ -1,0 +1,27 @@
+{
+  "slug": "detect-language",
+  "name": "Detect Language",
+  "provider": "Detect Language",
+  "category": "ai",
+  "description": "Identify the language of a passage or analyze multiple texts in a batch.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free plan allows 1,000 requests daily with a separate 1 MB daily text limit. Supply a bearer API key and UTF-8 text. Single and batch detection are documented.",
+  "docs": "https://detectlanguage.com/documentation/v3",
+  "source": "https://detectlanguage.com/plans",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v3/detect",
+    "POST /v3/detect-batch"
+  ],
+  "tags": [
+    "language detection",
+    "multilingual",
+    "language identification",
+    "batch text"
+  ]
+}

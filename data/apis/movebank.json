@@ -1,0 +1,24 @@
+{
+  "slug": "movebank",
+  "name": "Movebank",
+  "provider": "Max Planck Institute of Animal Behavior",
+  "category": "animals",
+  "description": "Look up animal movement studies and download permitted tracking records.",
+  "auth": "account",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "One active request per IP",
+  "terms": "Use a free Movebank account for reliable access. Each study owner controls downloads, reuse and license acceptance. Some studies require permission. Run one request at a time per IP address.",
+  "docs": "https://github.com/movebank/movebank-api-doc/blob/master/movebank-api.md",
+  "source": "https://www.movebank.org/cms/movebank-content/why-use-movebank",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /movebank/service/direct-read"
+  ],
+  "tags": [
+    "wildlife",
+    "tracking",
+    "animal movement",
+    "migration"
+  ]
+}

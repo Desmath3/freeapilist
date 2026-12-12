@@ -1,0 +1,24 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "pinball-map",
+  "name": "Pinball Map",
+  "provider": "Pinball Map",
+  "description": "Explore pinball machine models and the regions covered by the map.",
+  "terms": "Free use requires an approved token kept on the server. Describe your use when applying, credit Pinball Map and avoid building a competing map or making bulk requests.",
+  "docs": "https://pinballmap.com/api/v1/docs",
+  "source": "https://blog.pinballmap.com/2026/07/16/api-tokens/",
+  "endpoints": [
+    "GET /api/v1/machines.json",
+    "GET /api/v1/regions.json"
+  ],
+  "tags": [
+    "pinball",
+    "regions",
+    "arcades",
+    "games"
+  ]
+}

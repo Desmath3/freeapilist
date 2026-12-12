@@ -1,0 +1,23 @@
+{
+  "slug": "kosis",
+  "name": "KOSIS OpenAPI",
+  "provider": "Statistics Korea",
+  "category": "government",
+  "description": "Browse Korean statistical tables and the topics used to organize them.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free registered access",
+  "terms": "Request an API key and credit the public data source. Traffic allowances depend on service policy. The statistical catalog and table data use separate operations.",
+  "docs": "https://kosis.kr/openapi/devGuide/devGuide_0101List.do",
+  "source": "https://www.data.go.kr/en/data/15059039/openapi.do",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /openapi/statisticsList.do"
+  ],
+  "tags": [
+    "South Korea",
+    "official statistics",
+    "KOSIS"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "watchmode",
+  "name": "Watchmode API",
+  "provider": "Watchmode",
+  "category": "entertainment",
+  "description": "Search films and TV series and find the streaming services that carry them.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "2,500 credits / month",
+  "terms": "The no-card Developer plan covers up to three countries for noncommercial use. Credit and link to Watchmode wherever its data appears. Costs vary by endpoint and draw from one monthly credit balance.",
+  "docs": "https://api.watchmode.com/docs",
+  "source": "https://api.watchmode.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search/",
+    "GET /v1/sources/"
+  ],
+  "tags": [
+    "streaming",
+    "movies",
+    "television"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "clipparse",
+  "name": "ClipParse",
+  "provider": "ClipParse",
+  "description": "Extract ingredients and cooking steps from short recipe videos and posts.",
+  "terms": "The free key includes 100 credits a month without a card. Caption or photo extractions cost one credit and spoken recipes cost four. Requests stop when credits run out.",
+  "docs": "https://docs.clipparse.com/",
+  "source": "https://docs.clipparse.com/",
+  "endpoints": [
+    "POST /v1/extract"
+  ],
+  "tags": [
+    "recipes",
+    "ingredients",
+    "videos",
+    "cooking"
+  ],
+  "allowance": "100 credits per month"
+}

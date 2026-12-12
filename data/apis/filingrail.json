@@ -1,0 +1,26 @@
+{
+  "slug": "filingrail",
+  "name": "Filingrail",
+  "provider": "Hudson Enterprises",
+  "category": "finance",
+  "description": "Retrieve normalized financial statements and recent US company filings.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "The free evaluation tier renews daily with 50 requests across all endpoints. Subscribe through RapidAPI without a card. The provider caps usage at the quota and charges no overages.",
+  "docs": "https://filingrail.hudsonenterprisesllc.com/",
+  "source": "https://filingrail.hudsonenterprisesllc.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/companies/{ticker}/financials",
+    "GET /v1/filings/recent"
+  ],
+  "tags": [
+    "edgar",
+    "sec filings",
+    "financial statements"
+  ]
+}

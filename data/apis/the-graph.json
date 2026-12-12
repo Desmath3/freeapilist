@@ -1,0 +1,26 @@
+{
+  "slug": "the-graph",
+  "name": "The Graph",
+  "provider": "The Graph Foundation",
+  "category": "blockchain",
+  "description": "Query indexed blockchain data and inspect the latest block for a subgraph.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100000,
+    "period": "month"
+  },
+  "terms": "A Subgraph Studio key includes 100,000 queries per month on the Foundation gateway. Additional paid queries require a Growth plan. Other gateway operators set their own prices.",
+  "docs": "https://thegraph.com/docs/en/subgraphs/providers/graph-foundation/overview/",
+  "source": "https://thegraph.com/studio-pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/subgraphs/id/{subgraphId}"
+  ],
+  "tags": [
+    "graphql",
+    "subgraphs",
+    "indexing",
+    "network metadata"
+  ]
+}

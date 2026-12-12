@@ -1,0 +1,24 @@
+{
+  "slug": "kavel",
+  "name": "Kavel",
+  "provider": "Kavel",
+  "category": "art-design",
+  "description": "Generate watermarked images from a text prompt or edit an existing image.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "30 credits / day per IP",
+  "terms": "The anonymous API uses a client ID header with 15 credits per ID and a 30-credit daily ceiling per IP. A new image costs five credits and an edit costs 15. Free output is watermarked at 1K.",
+  "docs": "https://kavel.readthedocs.io/en/latest/sdk/http/",
+  "source": "https://kavel.readthedocs.io/en/latest/limits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/ai/generate",
+    "GET /api/ai/anon-query"
+  ],
+  "tags": [
+    "text to image",
+    "image editing",
+    "generation"
+  ]
+}

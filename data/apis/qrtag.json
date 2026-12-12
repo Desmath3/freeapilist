@@ -1,0 +1,24 @@
+{
+  "slug": "qrtag",
+  "name": "QRtag API",
+  "provider": "QRtag.net",
+  "category": "development",
+  "description": "Embed a QR image that links to a web page or a specified URL.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 requests / 10 minutes / app",
+  "terms": "Free website use is capped at 1,000 requests per ten minutes per application. The service caches images for three days. Without a supplied URL, it uses the referring page when available.",
+  "docs": "https://www.qrtag.net/api/",
+  "source": "https://www.qrtag.net/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/qr.png",
+    "GET /api/qr.svg"
+  ],
+  "tags": [
+    "qr code",
+    "svg",
+    "link sharing"
+  ]
+}

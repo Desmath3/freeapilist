@@ -1,0 +1,24 @@
+{
+  "slug": "wikidata",
+  "name": "Wikidata Query Service",
+  "provider": "Wikimedia Foundation",
+  "category": "open-data",
+  "description": "Query relationships between people, places and works in Wikidata’s graph.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public SPARQL service supports read queries over CC0 structured data. Use a data dump for large exports and keep interactive queries focused.",
+  "docs": "https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service",
+  "source": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /sparql",
+    "POST /sparql"
+  ],
+  "tags": [
+    "knowledge graph",
+    "sparql",
+    "linked data",
+    "rdf"
+  ]
+}

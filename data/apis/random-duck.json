@@ -1,0 +1,25 @@
+{
+  "slug": "random-duck",
+  "name": "Random-d.uk",
+  "provider": "Random-d.uk",
+  "category": "animals",
+  "description": "Get a random duck photo or GIF as a link or as an image file.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Version 2 supports JPG and GIF filters. The public JSON response can include an attribution message. Check image rights before republication.",
+  "docs": "https://random-d.uk/api",
+  "source": "https://random-d.uk/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/random",
+    "GET /api/v2/randomimg",
+    "GET /api/v2/list"
+  ],
+  "tags": [
+    "ducks",
+    "photos",
+    "gif",
+    "random"
+  ]
+}

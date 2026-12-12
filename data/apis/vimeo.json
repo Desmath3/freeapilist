@@ -1,0 +1,22 @@
+{
+  "slug": "vimeo",
+  "name": "Vimeo API",
+  "provider": "Vimeo",
+  "category": "entertainment",
+  "description": "Read public video metadata, including titles, descriptions and durations, from Vimeo.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "API access is included on the Free plan. Register an application and supply an access token. Some account and video features require paid plans. Follow the limits returned by Vimeo.",
+  "docs": "https://developer.vimeo.com/api/reference/videos",
+  "source": "https://help.vimeo.com/hc/en-us/articles/12427702473105-API-technical-and-developer-prerequisites",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /videos/{video_id}"
+  ],
+  "tags": [
+    "video",
+    "metadata",
+    "vimeo"
+  ]
+}

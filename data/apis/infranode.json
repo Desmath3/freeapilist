@@ -1,0 +1,23 @@
+{
+  "slug": "infranode",
+  "name": "InfraNode",
+  "provider": "InfraNode",
+  "category": "open-data",
+  "description": "Look up weather and other city-level public data for German municipalities.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free city data",
+  "terms": "Observe the per-IP rate headers and preserve attribution for each source. Check the status field for missing data.",
+  "docs": "https://infranode.dev/",
+  "source": "https://infranode.dev/api/v1/cities/berlin/weather",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/cities/{city}/weather"
+  ],
+  "tags": [
+    "germany",
+    "cities",
+    "weather"
+  ]
+}

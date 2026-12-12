@@ -1,0 +1,24 @@
+{
+  "slug": "onedrive",
+  "name": "OneDrive via Microsoft Graph",
+  "provider": "Microsoft",
+  "category": "cloud-storage",
+  "description": "Read the contents of a OneDrive folder with the file owner’s permission.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5 GB shared Microsoft storage",
+  "terms": "A free personal Microsoft account includes 5 GB shared across OneDrive and other Microsoft services. Listing a folder uses delegated Files.Read permission. Microsoft Graph can throttle calls.",
+  "docs": "https://learn.microsoft.com/en-us/graph/api/driveitem-list-children?view=graph-rest-1.0",
+  "source": "https://support.microsoft.com/en-us/onedrive/microsoft-storage-faqs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1.0/me/drive/items/{item-id}/children"
+  ],
+  "tags": [
+    "microsoft graph",
+    "cloud storage",
+    "folder contents",
+    "file metadata"
+  ]
+}

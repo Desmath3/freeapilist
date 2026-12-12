@@ -1,0 +1,24 @@
+{
+  "slug": "airnow",
+  "name": "AirNow API",
+  "provider": "U.S. Environmental Protection Agency",
+  "category": "environment",
+  "description": "Get current air quality index readings and categories by reporting area.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Hourly limits vary by web service",
+  "terms": "AirNow offers public API accounts with hourly limits by web service. Cache repeated requests and use the file feeds for bulk data. Credit the reporting agency and label observations as preliminary.",
+  "docs": "https://docs.airnowapi.org/webservices",
+  "source": "https://docs.airnowapi.org/faq",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /aq/observation/zipCode/current/"
+  ],
+  "tags": [
+    "air quality",
+    "aqi",
+    "pollution",
+    "epa"
+  ]
+}

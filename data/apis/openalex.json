@@ -1,0 +1,27 @@
+{
+  "slug": "openalex",
+  "name": "OpenAlex",
+  "provider": "OurResearch",
+  "category": "science",
+  "description": "Explore research papers, authors and the institutions behind their work.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "Keyless queries share a daily budget per IP. A free verified key raises the daily budget to $1 and enables cursor paging. Some complex searches have lower rate limits. The data is CC0.",
+  "docs": "https://help.openalex.org/api/",
+  "source": "https://help.openalex.org/api/authentication/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /works",
+    "GET /authors"
+  ],
+  "tags": [
+    "citations",
+    "institutions",
+    "research papers",
+    "open access"
+  ]
+}

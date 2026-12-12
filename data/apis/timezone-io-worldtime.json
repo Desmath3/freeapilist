@@ -1,0 +1,25 @@
+{
+  "slug": "timezone-io-worldtime",
+  "name": "WorldTime by timezone.io",
+  "provider": "timezone.io",
+  "category": "development",
+  "description": "Look up a local clock, UTC offset and daylight saving status using a WorldTimeAPI-compatible response.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Use the worldtime.timezone.io host for these keyless endpoints. Requests share a per-IP allowance. Respect Retry-After when the server returns HTTP 429.",
+  "docs": "https://www.timezone.io/docs/worldtimeapi",
+  "source": "https://www.timezone.io/docs/worldtimeapi",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/timezone/{area}/{location}"
+  ],
+  "tags": [
+    "worldtimeapi",
+    "time zones",
+    "utc offsets"
+  ]
+}

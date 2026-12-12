@@ -1,0 +1,24 @@
+{
+  "slug": "cross-universe",
+  "name": "Cross Universe",
+  "provider": "Cross Universe",
+  "category": "games",
+  "description": "Look up Cross Universe trading card names and attributes in English or Japanese.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public card metadata",
+  "terms": "Pass the card ID and language as query parameters. The metadata service has no published fixed allowance. Confirm rights before redistributing text or artwork.",
+  "docs": "https://crossuniverse.psychpsyo.com/apiDocs.html",
+  "source": "https://crossuniverse.psychpsyo.com/apiDocs.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /cardInfo/"
+  ],
+  "tags": [
+    "trading cards",
+    "Japanese",
+    "English",
+    "card catalog"
+  ]
+}

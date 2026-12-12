@@ -1,0 +1,23 @@
+{
+  "slug": "veriapi",
+  "name": "VeriApi.Pro",
+  "provider": "VeriApi.Pro",
+  "category": "finance",
+  "description": "Look up Turkish lira rates for selected currencies and query other Turkish reference datasets.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "500 request units / day",
+  "terms": "The free key covers testing, personal projects, students and small sites. It includes 500 weighted units per day and 20 requests per minute. Credit VeriApi.Pro where you show the data. Commercial-scale use requires a paid plan.",
+  "docs": "https://veriapi.pro/dokumantasyon",
+  "source": "https://veriapi.pro/fiyatlar",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/doviz"
+  ],
+  "tags": [
+    "turkey",
+    "turkish lira",
+    "currency rates"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "entur",
+  "name": "Entur Journey Planner",
+  "provider": "Entur",
+  "category": "transport",
+  "description": "Plan trips across Norway and compare scheduled and live departure times.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Open data is available under Norway’s NLOD license. Send an ET-Client-Name header in company-application format. Entur may block unidentified clients.",
+  "docs": "https://developer.entur.org/pages-journeyplanner-journeyplanner/",
+  "source": "https://developer.entur.org/pages-intro-authentication/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /journey-planner/v3/graphql"
+  ],
+  "tags": [
+    "norway",
+    "graphql",
+    "journey planner",
+    "departures"
+  ]
+}

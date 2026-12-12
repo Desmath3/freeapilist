@@ -1,0 +1,26 @@
+{
+  "slug": "frankfurter",
+  "name": "Frankfurter",
+  "provider": "Frankfurter",
+  "category": "finance",
+  "description": "Compare current and historical exchange rates from central banks worldwide.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Blended reference rates are free for commercial use. Individual providers set terms for their own rates. Abuse controls apply, with no daily or monthly quota.",
+  "docs": "https://frankfurter.dev/",
+  "source": "https://frankfurter.dev/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/rates",
+    "GET /v2/rate/{base}/{quote}"
+  ],
+  "tags": [
+    "currency",
+    "foreign exchange",
+    "forex",
+    "central banks"
+  ],
+  "allowance": "No fixed quota",
+  "summary": "Current and historical exchange rates."
+}

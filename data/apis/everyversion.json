@@ -1,0 +1,23 @@
+{
+  "slug": "everyversion",
+  "name": "Everyversion",
+  "provider": "Everyversion",
+  "category": "open-data",
+  "description": "Compare application releases and supported operating systems using a public software catalog.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free catalog",
+  "terms": "The index is free without signup. Cache files, credit the sources and check each publisher’s licence before reuse.",
+  "docs": "https://everyversion.net/api/",
+  "source": "https://everyversion.net/api/v1/apps.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/apps.json"
+  ],
+  "tags": [
+    "versions",
+    "software",
+    "releases"
+  ]
+}

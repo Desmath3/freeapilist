@@ -1,0 +1,24 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "pangolinfo-amazon-data",
+  "name": "Pangolinfo Amazon Data",
+  "provider": "Pangolinfo",
+  "description": "Retrieve structured Amazon catalog details for a product code.",
+  "terms": "A no-card account gets 60 credits each month. Standard structured product pages cost one credit each. Check marketplace terms before reusing product data.",
+  "docs": "https://docs.pangolinfo.com/en-api-reference/amazonApi/product-detail",
+  "source": "https://www.pangolinfo.com/amazon-scraper-api/",
+  "endpoints": [
+    "POST /api/v1/scrape"
+  ],
+  "tags": [
+    "amazon",
+    "catalog",
+    "product details",
+    "asin"
+  ],
+  "allowance": "60 credits per month"
+}

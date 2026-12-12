@@ -1,0 +1,27 @@
+{
+  "slug": "election-org",
+  "name": "Election.org Data API",
+  "provider": "Election.org",
+  "category": "government",
+  "description": "Find election dates, dataset coverage, source links and citation metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 240,
+    "period": "minute"
+  },
+  "terms": "The public v1 beta supports anonymous reads at up to 240 requests per minute per network and endpoint family on each server. Cache responses and keep the source, coverage and citation details. Original publisher rights apply.",
+  "docs": "https://election.org/data/api",
+  "source": "https://election.org/data/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/datasets",
+    "GET /api/v1/elections"
+  ],
+  "tags": [
+    "election calendar",
+    "dataset catalog",
+    "coverage",
+    "civic data"
+  ]
+}

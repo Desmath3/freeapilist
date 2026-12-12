@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "slug": "podio",
+  "name": "Podio API",
+  "provider": "Progress",
+  "description": "Read workspace app definitions and integrate Podio project workflows.",
+  "terms": "Podio’s free account has no time limit. Most methods allow 1,000 requests per rolling hour per user and API key. Resource-intensive methods allow 250.",
+  "docs": "https://developers.podio.com/doc/applications/get-app-22349",
+  "source": "https://www.progress.com/podio/documentation/using-podio/account-billing-and-administration/pricing",
+  "endpoints": [
+    "GET /app/{app_id}"
+  ],
+  "tags": [
+    "workflow",
+    "apps",
+    "project management"
+  ]
+}

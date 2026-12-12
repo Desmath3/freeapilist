@@ -1,0 +1,24 @@
+{
+  "slug": "cta-gtfs",
+  "name": "CTA Transit Feeds",
+  "provider": "Chicago Transit Authority",
+  "category": "transport",
+  "description": "Get Chicago’s scheduled bus and rail services, including stops and upcoming service changes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public GTFS schedule",
+  "terms": "CTA provides the schedule without a key and recommends checking once daily for changes. Real-time GTFS access needs a free key. Follow CTA’s developer license and branding rules.",
+  "docs": "https://www.transitchicago.com/developers/gtfs/",
+  "source": "https://www.transitchicago.com/developers/gtfs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /downloads/sch_data/google_transit.zip"
+  ],
+  "tags": [
+    "chicago",
+    "rail",
+    "bus",
+    "gtfs"
+  ]
+}

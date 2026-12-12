@@ -1,0 +1,25 @@
+{
+  "slug": "openweather",
+  "name": "OpenWeather",
+  "provider": "OpenWeather",
+  "category": "weather",
+  "description": "Retrieve current weather conditions and short-range forecast data.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000000,
+    "period": "month"
+  },
+  "terms": "Choose Free for everyone for the Current Weather API. It also caps calls at 60 per minute and includes five-day forecasts. The separate One Call plan can bill for overages.",
+  "docs": "https://openweathermap.org/api/current",
+  "source": "https://openweathermap.org/price#free",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/2.5/weather"
+  ],
+  "tags": [
+    "current conditions",
+    "weather forecast",
+    "air temperature"
+  ]
+}

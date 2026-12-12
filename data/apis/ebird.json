@@ -1,0 +1,25 @@
+{
+  "slug": "ebird",
+  "name": "eBird",
+  "provider": "Cornell Lab of Ornithology",
+  "category": "animals",
+  "description": "Find recent bird observations and notable sightings for a region.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Request a personal API key for recent sightings and summaries. Noncommercial research and educational use is free. Follow eBird’s attribution rules and obtain permission for commercial use. Separate licenses apply to recordings and photos.",
+  "docs": "https://documenter.getpostman.com/view/664302/S1ENwy59?version=latest",
+  "source": "https://support.ebird.org/en/support/solutions/articles/48001078113-ebird-data-privacy-and-data-use",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/data/obs/{regionCode}/recent",
+    "GET /v2/data/obs/{regionCode}/recent/notable"
+  ],
+  "tags": [
+    "birdwatching",
+    "ornithology",
+    "wildlife",
+    "observations",
+    "bird sightings"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "wiktionary",
+  "name": "Wiktionary",
+  "provider": "Wikimedia Foundation",
+  "category": "dictionaries",
+  "description": "Search Wiktionary entries and read dictionary pages, etymologies and translations through MediaWiki.",
+  "auth": "header",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Up to 200 requests / minute for bots",
+  "terms": "Unauthenticated bots should send a descriptive User-Agent with contact details. Wikimedia lists 200 requests per minute for compliant bots and 10 for unidentified traffic. Attribute text under CC BY-SA 4.0 and check media separately.",
+  "docs": "https://www.mediawiki.org/wiki/API:Main_page",
+  "source": "https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /w/api.php"
+  ],
+  "tags": [
+    "etymology",
+    "dictionary",
+    "mediawiki",
+    "translations"
+  ]
+}

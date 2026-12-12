@@ -1,0 +1,24 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "krakenkeys",
+  "name": "KrakenKeys",
+  "provider": "KrakenKeys",
+  "description": "Compare Steam game offers and search stores by game title.",
+  "terms": "Free account keys are rate-limited. Preserve KrakenKeys’ redirect links. Terms restrict commercial use and prohibit competing price-comparison feeds.",
+  "docs": "https://krakenkeys.com/api-docs",
+  "source": "https://krakenkeys.com/terms",
+  "endpoints": [
+    "GET /api/v1/developer/games/search",
+    "GET /api/v1/developer/games/{igdb_id}"
+  ],
+  "tags": [
+    "steam",
+    "games",
+    "price comparison",
+    "deals"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "transmitly",
+  "name": "Transmitly",
+  "provider": "Transmitly",
+  "category": "email",
+  "description": "Manage transactional email templates and check your delivery allowance.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "6,000 accepted messages / month",
+  "terms": "Free accounts support three verified sending domains and up to 200 accepted messages a day, capped at 6,000 a month. The provider counts a message once, including delivery retries.",
+  "docs": "https://transmitly.io/docs/api-reference",
+  "source": "https://transmitly.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/usage",
+    "GET /v1/templates"
+  ],
+  "tags": [
+    "transactional email",
+    "usage",
+    "templates"
+  ]
+}

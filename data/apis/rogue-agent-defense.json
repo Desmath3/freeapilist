@@ -1,0 +1,26 @@
+{
+  "slug": "rogue-agent-defense",
+  "name": "Rogue-Agent Defense",
+  "provider": "GetIngeniousAI",
+  "category": "security",
+  "description": "Review activity from AI agents in your own workspace and monitor monthly usage.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free workspace counts successful API calls and requires no card. Advanced controls and larger allowances require upgrading.",
+  "docs": "https://rogue-defense.getingeniousai.com/openapi.json",
+  "source": "https://rogue-defense.getingeniousai.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/events",
+    "GET /api/v1/usage"
+  ],
+  "tags": [
+    "audit records",
+    "ai agents",
+    "workspace"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "luchtmeetnet",
+  "name": "Luchtmeetnet",
+  "provider": "Luchtmeetnet",
+  "category": "environment",
+  "description": "Read hourly pollutant measurements and station details in the Netherlands.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "5 minutes"
+  },
+  "terms": "The public API allows 100 requests per five minutes. Observations update hourly. RIVM provides separate annual downloads for large historical datasets.",
+  "docs": "https://api-docs.luchtmeetnet.nl/",
+  "source": "https://api-docs.luchtmeetnet.nl/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /open_api/components/{formula}",
+    "GET /open_api/stations",
+    "GET /open_api/measurements"
+  ],
+  "tags": [
+    "netherlands",
+    "air pollution",
+    "monitoring stations",
+    "rivm"
+  ]
+}

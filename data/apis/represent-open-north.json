@@ -1,0 +1,27 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "slug": "represent-open-north",
+  "name": "Represent by Open North",
+  "provider": "Open North",
+  "description": "Browse Canadian electoral districts and compare boundary sets.",
+  "terms": "Free public access covers 60 requests a minute and up to 86,400 a day. Contact the operator to arrange higher volume.",
+  "docs": "https://represent.opennorth.ca/api/",
+  "source": "https://represent.opennorth.ca/",
+  "endpoints": [
+    "GET /boundary-sets/",
+    "GET /boundaries/"
+  ],
+  "tags": [
+    "canada",
+    "elections",
+    "districts",
+    "boundaries"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "college-scorecard",
+  "name": "College Scorecard",
+  "provider": "US Department of Education",
+  "category": "open-data",
+  "description": "Find US colleges and compare reported enrollment, costs and student outcomes.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free registered access",
+  "terms": "Register for a free government API key. Check the reporting year and the release notes for suppressed or missing data.",
+  "docs": "https://collegescorecard.ed.gov/data/api-documentation/",
+  "source": "https://api.data.gov/signup/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /ed/collegescorecard/v1/schools"
+  ],
+  "tags": [
+    "education",
+    "colleges",
+    "united states"
+  ]
+}

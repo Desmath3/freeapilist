@@ -1,0 +1,26 @@
+{
+  "slug": "fred",
+  "name": "FRED",
+  "provider": "Federal Reserve Bank of St. Louis",
+  "category": "finance",
+  "description": "Track economic time series such as interest rates, inflation and employment.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Get a free FRED account and API key. Check each series for copyright restrictions and obtain permission for third-party data beyond personal use.",
+  "docs": "https://fred.stlouisfed.org/docs/api/fred/series_observations.html",
+  "source": "https://fred.stlouisfed.org/docs/api/fred/errors.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /fred/series/observations"
+  ],
+  "tags": [
+    "economic data",
+    "inflation",
+    "interest rates",
+    "employment"
+  ]
+}

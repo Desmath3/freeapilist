@@ -1,0 +1,24 @@
+{
+  "slug": "urlpipe",
+  "name": "URLpipe",
+  "provider": "URLpipe",
+  "category": "development",
+  "description": "Convert a public page you are allowed to process to Markdown, or read its title and metadata.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 credits / month",
+  "terms": "The free tier allows one user and one request at a time. Methods have different credit costs. Cache hits are free. Calls pause when the 1,000 monthly credits run out.",
+  "docs": "https://urlpipe.dev/docs",
+  "source": "https://urlpipe.dev/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /markdown",
+    "POST /meta"
+  ],
+  "tags": [
+    "markdown",
+    "metadata",
+    "web content"
+  ]
+}

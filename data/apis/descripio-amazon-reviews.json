@@ -1,0 +1,24 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "descripio-amazon-reviews",
+  "name": "Descripio Amazon Reviews",
+  "provider": "Descripio",
+  "description": "Retrieve cached product reviews for Amazon listings by product code.",
+  "terms": "Free keys can read cached reviews without spending the monthly allowance of 100 refreshes. Registration needs no card. Check rights before republishing review text.",
+  "docs": "https://docs.descripio.com/introduction",
+  "source": "https://descripio.com/en/blog/helium-10-review-insights-alternatives-tested",
+  "endpoints": [
+    "GET /api/v1/reviews"
+  ],
+  "tags": [
+    "amazon",
+    "reviews",
+    "asin",
+    "product feedback"
+  ],
+  "allowance": "Cached reads and 100 refreshes per month"
+}

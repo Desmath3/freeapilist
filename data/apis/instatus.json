@@ -1,0 +1,25 @@
+{
+  "slug": "instatus",
+  "name": "Instatus API",
+  "provider": "Instatus",
+  "category": "business",
+  "description": "Read service status pages and track incidents across monitored systems.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "15 monitors on Starter",
+  "terms": "The free Starter plan includes up to 15 monitors with checks every two minutes. New free API keys expire within 90 days and team owners can set a shorter lifetime. The API guide gives no fixed request quota.",
+  "docs": "https://instatus.com/help/api",
+  "source": "https://instatus.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/pages",
+    "GET /v1/{page_id}/incidents"
+  ],
+  "tags": [
+    "status pages",
+    "incidents",
+    "monitoring",
+    "uptime"
+  ]
+}

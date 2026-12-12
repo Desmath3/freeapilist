@@ -1,0 +1,24 @@
+{
+  "slug": "lightdrift",
+  "name": "Lightdrift",
+  "provider": "Lightdrift",
+  "category": "art-design",
+  "description": "Search openly licensed images and retrieve source and attribution details.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 search credits / month",
+  "terms": "The free plan includes 500 search credits each month. Text searches return up to 10 results per credit, with 30 requests per minute and 1,000 per day. Follow the license for each result.",
+  "docs": "https://docs.lightdrift.ai/quickstart",
+  "source": "https://lightdrift.ai/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/search"
+  ],
+  "tags": [
+    "image search",
+    "creative commons",
+    "licensing",
+    "attribution"
+  ]
+}

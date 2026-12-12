@@ -1,0 +1,27 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "slug": "meteo-france-observations",
+  "name": "Météo-France Observations",
+  "provider": "Météo-France",
+  "description": "Read the last 24 hours of weather observations from French stations.",
+  "terms": "Create a free account and subscribe to the observation API. It allows up to 100 calls per minute for stations in mainland and overseas France.",
+  "docs": "https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/853639294/API%2BCibl%2Be%2BDonn%2Bes%2Bd%2BObservation",
+  "source": "https://www.data.gouv.fr/dataservices/api-donnees-dobservation",
+  "endpoints": [
+    "GET /public/DPObs/v2/liste-stations",
+    "GET /public/DPObs/v2/station/infrahoraire-6m"
+  ],
+  "tags": [
+    "france",
+    "weather stations",
+    "synop",
+    "observations"
+  ]
+}

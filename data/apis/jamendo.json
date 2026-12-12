@@ -1,0 +1,25 @@
+{
+  "slug": "jamendo",
+  "name": "Jamendo",
+  "provider": "Jamendo",
+  "category": "music",
+  "description": "Find independent artists and their releases in the Jamendo catalog.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 35000,
+    "period": "month"
+  },
+  "terms": "Register a noncommercial app and send its client ID with catalog requests. Commercial apps need a separate agreement.",
+  "docs": "https://developer.jamendo.com/v3.0/artists",
+  "source": "https://developer.jamendo.com/v3.0",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3.0/artists/"
+  ],
+  "tags": [
+    "artists",
+    "independent music",
+    "albums"
+  ]
+}

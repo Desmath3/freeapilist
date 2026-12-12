@@ -1,0 +1,27 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 360,
+    "period": "day"
+  },
+  "slug": "met-office-weather-datahub",
+  "name": "Met Office Weather DataHub",
+  "provider": "Met Office",
+  "description": "Get hourly, three-hourly and daily forecasts for points worldwide.",
+  "terms": "The free Global Spot plan allows up to 360 calls per day. Use an API key and include the required “Powered by Met Office data” credit in your app.",
+  "docs": "https://github.com/MetOffice/weather_datahub_utilities/blob/main/site_specific_download/ss_download.py",
+  "source": "https://datahub.metoffice.gov.uk/pricing/site-specific",
+  "endpoints": [
+    "GET /sitespecific/v0/point/hourly",
+    "GET /sitespecific/v0/point/daily"
+  ],
+  "tags": [
+    "uk",
+    "met office",
+    "global spot",
+    "forecasts"
+  ]
+}

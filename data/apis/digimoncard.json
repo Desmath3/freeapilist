@@ -1,0 +1,26 @@
+{
+  "slug": "digimoncard",
+  "name": "DigimonCard.io",
+  "provider": "DigimonCard.io",
+  "category": "games",
+  "description": "Search Digimon trading cards by name, color, card number or expansion.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 15,
+    "period": "10 seconds"
+  },
+  "terms": "Limits apply per IP. Exceeding them triggers a one-hour block. Credit the provider where practical, avoid hotlinking images and obtain permission before mirroring or reselling the dataset.",
+  "docs": "https://digimoncard.io/api-documentation/",
+  "source": "https://digimoncard.io/api-documentation/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api-public/search",
+    "GET /api-public/getAllCards"
+  ],
+  "tags": [
+    "Digimon",
+    "trading cards",
+    "TCG"
+  ]
+}

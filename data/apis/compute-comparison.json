@@ -1,0 +1,24 @@
+{
+  "slug": "compute-comparison",
+  "name": "Compute Comparison",
+  "provider": "Compute Comparison",
+  "category": "development",
+  "description": "Compare GPU cloud prices and model inference rates across providers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "30 days of anonymous price history",
+  "terms": "Current listings and 30 days of price history are public. A free key unlocks older data. Check the source field for cached or fallback prices and keep the provider credit included with responses.",
+  "docs": "https://computecomparison.com/api-docs",
+  "source": "https://computecomparison.com/api/v1/prices/gpus",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/prices/gpus",
+    "GET /api/v1/prices/providers"
+  ],
+  "tags": [
+    "gpu",
+    "cloud pricing",
+    "inference"
+  ]
+}

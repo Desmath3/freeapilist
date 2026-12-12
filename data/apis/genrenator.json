@@ -1,0 +1,24 @@
+{
+  "slug": "genrenator",
+  "name": "Genrenator",
+  "provider": "Binary Jazz",
+  "category": "music",
+  "description": "Generate imaginary music genre names and stories about their origins.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public genre generator",
+  "terms": "Both public routes support an optional count for multiple results. The project gives no fixed request quota or commercial reuse policy.",
+  "docs": "https://binaryjazz.us/genrenator-api/",
+  "source": "https://binaryjazz.us/genrenator-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /wp-json/genrenator/v1/genre/",
+    "GET /wp-json/genrenator/v1/story/"
+  ],
+  "tags": [
+    "music genres",
+    "generator",
+    "fiction"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "tcgdex",
+  "name": "TCGdex",
+  "provider": "TCGdex",
+  "category": "games",
+  "description": "Search Pokémon trading cards and read card details in multiple languages.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free multilingual card catalog",
+  "terms": "Select the response language in the URL. The public REST examples require no key. The guide gives no fixed request allowance.",
+  "docs": "https://tcgdex.dev/rest/cards",
+  "source": "https://tcgdex.dev/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/{language}/cards"
+  ],
+  "tags": [
+    "pokemon",
+    "trading cards",
+    "multilingual"
+  ]
+}

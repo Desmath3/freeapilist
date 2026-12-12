@@ -1,0 +1,25 @@
+{
+  "slug": "lastscanned",
+  "name": "lastscanned",
+  "provider": "lastscanned",
+  "category": "transport",
+  "description": "Check the shipping status of a package through a single carrier-aware interface.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "day"
+  },
+  "terms": "The free key covers five daily lookups. Use only shipments you are authorized to track. Higher volume requires upgrading.",
+  "docs": "https://docs.lastscanned.com/",
+  "source": "https://docs.lastscanned.com/authentication",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/track/{tracking_number}"
+  ],
+  "tags": [
+    "shipping",
+    "parcels",
+    "carriers"
+  ]
+}

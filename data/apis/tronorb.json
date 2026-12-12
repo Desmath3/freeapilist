@@ -1,0 +1,27 @@
+{
+  "slug": "tronorb",
+  "name": "TronOrb",
+  "provider": "TronOrb",
+  "category": "cryptocurrency",
+  "description": "Explore TRON network activity, public market metrics and block height.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Public network data is capped at 120 requests per minute per IP and cached for about a minute. Display a visible credit link to TronOrb when using its data. Certain other routes have lower limits.",
+  "docs": "https://tronorb.com/developers/api",
+  "source": "https://tronorb.com/developers/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/network",
+    "GET /api/v1/usdt-networks"
+  ],
+  "tags": [
+    "TRON",
+    "TRX",
+    "block height",
+    "network metrics"
+  ]
+}

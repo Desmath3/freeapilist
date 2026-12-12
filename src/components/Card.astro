@@ -1,0 +1,71 @@
+---
+import { ArrowRight, KeyRound, LockKeyholeOpen } from "@lucide/astro"
+import Mark from "./Mark.astro"
+import Save from "./Save.astro"
+import { type API, authLabels, quotaText } from "../lib/schema"
+import { categoryFor } from "../lib/catalog"
+import { normalize } from "../lib/directory"
+interface Props {
+  api: API
+}
+const { api } = Astro.props
+const path = "/api/" + api.slug + "/"
+const index = normalize(
+  [
+    api.name,
+    api.provider,
+    api.summary,
+    api.description,
+    api.category,
+    ...api.tags,
+    ...api.endpoints,
+  ].join(" "),
+)
+---
+
+<article
+  data-api={api.slug}
+  data-search={index}
+  data-auth={api.auth}
+  data-use={api.commercial}
+  data-limit={api.quota?.limit}
+  data-period={api.quota?.period}
+  class="api-card card"
+>
+  <div class="card-head">
+    <a class="product" href={path}>
+      <Mark api={api} />
+      <div>
+        <h3>{api.name}</h3>
+        <span class="category">{categoryFor(api.category).name}</span>
+      </div>
+    </a>
+    <Save api={api} />
+  </div>
+  <p class="summary">{api.summary || api.description}</p>
+  <div class="facts">
+    <span class="allowance">
+      {api.quota ? (
+        <>
+          <strong>{api.quota.limit.toLocaleString("en-US")}</strong>{" "}
+          <span>/ {api.quota.period}</span>
+        </>
+      ) : (
+        <strong class="text-limit">{quotaText(api)}</strong>
+      )}
+    </span>
+    <span class:list={["auth", { keyless: api.auth === "none" }]}>
+      {api.auth === "none" ? <LockKeyholeOpen size={14} /> : <KeyRound size={14} />}
+      {authLabels[api.auth]}
+    </span>
+  </div>
+  <footer>
+    <label class="check">
+      <input type="checkbox" data-compare={api.slug} aria-label={"Compare " + api.name} />
+      Compare
+    </label>
+    <a class="link" href={path} aria-label={"Details for " + api.name}>
+      Details <ArrowRight size={16} />
+    </a>
+  </footer>
+</article>

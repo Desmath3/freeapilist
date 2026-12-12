@@ -1,0 +1,25 @@
+{
+  "slug": "bitfinex",
+  "name": "Bitfinex Public Ticker",
+  "provider": "Bitfinex",
+  "category": "cryptocurrency",
+  "description": "Read the latest market price, daily range and volume for a trading pair.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 90,
+    "period": "minute"
+  },
+  "terms": "The public ticker permits 90 requests per minute per IP without a key. Other REST methods have separate limits ranging from 10 to 90 requests per minute.",
+  "docs": "https://docs.bitfinex.com/reference/rest-public-ticker",
+  "source": "https://docs.bitfinex.com/reference/rest-public-ticker",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/ticker/{symbol}"
+  ],
+  "tags": [
+    "ticker",
+    "daily volume",
+    "crypto prices"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "shutterstock",
+  "name": "Shutterstock API",
+  "provider": "Shutterstock",
+  "category": "art-design",
+  "description": "Search a limited stock image library and read media details.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "A free API subscription supports search and metadata from the free library. Search result counts and per-minute rates are limited. Only the free collection offers unwatermarked images on this plan, subject to licensing.",
+  "docs": "https://api-reference.shutterstock.com/",
+  "source": "https://api-reference.shutterstock.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/images/search"
+  ],
+  "tags": [
+    "stock images",
+    "photos",
+    "media search",
+    "licensing"
+  ]
+}

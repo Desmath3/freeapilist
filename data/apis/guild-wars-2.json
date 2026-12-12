@@ -1,0 +1,27 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "second"
+  },
+  "slug": "guild-wars-2",
+  "name": "Guild Wars 2 API",
+  "provider": "ArenaNet",
+  "description": "Read Guild Wars 2 game data, build numbers and catalog entries.",
+  "terms": "Public resources need no key. The per-IP allowance refills at five calls per second with bursts up to 300. Account and guild data require authorization.",
+  "docs": "https://wiki.guildwars2.com/wiki/API%3AMain",
+  "source": "https://wiki.guildwars2.com/wiki/API%3ABest_practices",
+  "endpoints": [
+    "GET /v2/build",
+    "GET /v2/items"
+  ],
+  "tags": [
+    "guild wars",
+    "game data",
+    "mmorpg",
+    "items"
+  ]
+}

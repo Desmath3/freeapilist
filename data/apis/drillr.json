@@ -1,0 +1,23 @@
+{
+  "slug": "drillr",
+  "name": "drillr",
+  "provider": "drillr",
+  "category": "finance",
+  "description": "Resolve company tickers before requesting structured public filing data.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "20 credits / week",
+  "terms": "Free credits refill on Mondays at midnight UTC. Structured data calls cost 0.02 credits each. Filing searches cost more. All tools share the balance, and each key is limited to 100 requests per minute.",
+  "docs": "https://drillr.ai/docs/api/tickers",
+  "source": "https://drillr.ai/docs/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/tickers"
+  ],
+  "tags": [
+    "tickers",
+    "filings",
+    "company identifiers"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "alpha-vantage",
+  "name": "Alpha Vantage",
+  "provider": "Alpha Vantage",
+  "category": "finance",
+  "description": "Retrieve daily stock prices, trading volumes and currency time series.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "A free key covers compact daily stock history for personal use. Real-time and 15-minute delayed US stock data require paid access.",
+  "docs": "https://www.alphavantage.co/documentation/",
+  "source": "https://www.alphavantage.co/support/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /query"
+  ],
+  "tags": [
+    "stock prices",
+    "equities",
+    "forex",
+    "time series"
+  ]
+}

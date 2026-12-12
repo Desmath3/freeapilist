@@ -1,0 +1,26 @@
+{
+  "slug": "arxiv",
+  "name": "arXiv",
+  "provider": "arXiv",
+  "category": "books",
+  "description": "Search preprints and retrieve titles, abstracts and author names in an Atom feed.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1,
+    "period": "3 seconds"
+  },
+  "terms": "Free access permits one connection and one request every three seconds across all your machines. Descriptive metadata is CC0. Check each paper’s license for full text.",
+  "docs": "https://info.arxiv.org/help/api/user-manual.html",
+  "source": "https://info.arxiv.org/help/api/tou.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/query"
+  ],
+  "tags": [
+    "preprints",
+    "atom",
+    "research papers",
+    "abstracts"
+  ]
+}

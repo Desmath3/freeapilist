@@ -1,0 +1,23 @@
+{
+  "slug": "diagrams-so",
+  "name": "Diagrams.so",
+  "provider": "Diagrams.so",
+  "category": "development",
+  "description": "Generate architecture diagrams from written descriptions and export SVGs.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Unlimited diagrams and edits",
+  "terms": "Free accounts can generate and edit diagrams, including private ones. Exports carry a watermark and editable Draw.io XML requires a paid plan. A per-minute rate limit applies, but its value is unspecified.",
+  "docs": "https://diagrams.so/developers",
+  "source": "https://diagrams.so/developers/billing/plans-and-pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v2/diagrams"
+  ],
+  "tags": [
+    "architecture",
+    "diagrams",
+    "svg"
+  ]
+}

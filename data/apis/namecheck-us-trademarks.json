@@ -1,0 +1,22 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "namecheck-us-trademarks",
+  "name": "NameCheck",
+  "provider": "NameCheck",
+  "description": "Screen proposed brand names for potential US trademark conflicts.",
+  "terms": "The public trademark endpoint requires no key or signup. Keep calls modest. Results are preliminary and cannot establish that a name is safe to register.",
+  "docs": "https://getnamecheck.xyz/api/",
+  "source": "https://getnamecheck.xyz/api/",
+  "endpoints": [
+    "GET /api/tm-uspto"
+  ],
+  "tags": [
+    "trademarks",
+    "brand names",
+    "uspto"
+  ]
+}

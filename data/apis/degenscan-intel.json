@@ -1,0 +1,24 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "degenscan-intel",
+  "name": "Degenscan Intel",
+  "provider": "Degenscan Intel",
+  "description": "Check funding and spot data coverage for the Hyperliquid market archive.",
+  "terms": "The public stats route reports dataset coverage and refresh times without a key. Full carry data requires a paid plan after a separate seven-day trial.",
+  "docs": "https://intel.degenscan.io/docs/carry",
+  "source": "https://intel.degenscan.io/docs/carry",
+  "endpoints": [
+    "GET /v1/carry/stats"
+  ],
+  "tags": [
+    "market coverage",
+    "funding history",
+    "Hyperliquid",
+    "metadata"
+  ],
+  "allowance": "Public dataset statistics"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "12happy",
+  "name": "12happy",
+  "provider": "12happy",
+  "category": "development",
+  "description": "Read uptime monitoring regions and manage status information for your team.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 monitors and one API key",
+  "terms": "Free includes 50 monitors with five-minute checks, one hosted status page and one API key. The status page carries 12happy branding. Higher API limits are available on paid plans.",
+  "docs": "https://be.12hpy.com/docs",
+  "source": "https://www.12hpy.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/regions",
+    "GET /v1/organizations/{organization}/status-pages"
+  ],
+  "tags": [
+    "uptime",
+    "status pages",
+    "monitoring"
+  ]
+}

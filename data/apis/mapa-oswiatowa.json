@@ -1,0 +1,26 @@
+{
+  "slug": "mapa-oswiatowa",
+  "name": "Mapa Oświatowa",
+  "provider": "Mapa Oświatowa",
+  "category": "open-data",
+  "description": "Find schools and other educational institutions by Polish municipality.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Credit Mapa Oświatowa and comply with the source licences, including applicable ODbL conditions. The request cap applies per IP.",
+  "docs": "https://mapaoswiatowa.pl/dla-deweloperow",
+  "source": "https://api.mapaoswiatowa.pl/api/locations/search?q=Krakow",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/institutions",
+    "GET /api/locations/search"
+  ],
+  "tags": [
+    "poland",
+    "education",
+    "schools"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "naver-search",
+  "name": "NAVER Search API",
+  "provider": "NAVER",
+  "category": "social",
+  "description": "Search the NAVER index for Korean blog posts and web documents.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25000,
+    "period": "day"
+  },
+  "terms": "The open Search API has a shared limit of 25,000 calls per day. Register an application and send its client ID and secret in headers. Public blog searches do not require the reader to sign in.",
+  "docs": "https://developers.naver.com/docs/serviceapi/search/blog/blog.md",
+  "source": "https://developers.naver.com/products/intro/plan/plan.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search/blog.json",
+    "GET /v1/search/webkr.json"
+  ],
+  "tags": [
+    "naver",
+    "korean blogs",
+    "search",
+    "web documents"
+  ]
+}

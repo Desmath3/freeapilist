@@ -1,0 +1,25 @@
+{
+  "slug": "yieldterminal-pro",
+  "name": "YieldTerminal Pro Earnings API",
+  "provider": "YieldTerminal Pro",
+  "category": "finance",
+  "description": "Explore earnings reports and recent company filings by ticker.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "A free key covers recent filing days and full histories for ten sandbox companies. Noncommercial use requires attribution.",
+  "docs": "https://yieldterminalpro.com/earnings-api",
+  "source": "https://yieldterminalpro.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/apps/{app_id}/functions/data-api"
+  ],
+  "tags": [
+    "earnings",
+    "filings",
+    "equities"
+  ]
+}

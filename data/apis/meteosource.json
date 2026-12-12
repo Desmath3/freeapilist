@@ -1,0 +1,25 @@
+{
+  "slug": "meteosource",
+  "name": "Meteosource",
+  "provider": "Meteosource",
+  "category": "weather",
+  "description": "Get current conditions plus hourly and daily weather forecasts.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 400,
+    "period": "day"
+  },
+  "terms": "The no-card Free plan permits ten calls per minute for noncommercial projects. Credit Meteosource visibly and link back. The Standard trial is a separate offer.",
+  "docs": "https://www.meteosource.com/documentation",
+  "source": "https://www.meteosource.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/free/point"
+  ],
+  "tags": [
+    "weather forecast",
+    "current conditions",
+    "hourly weather"
+  ]
+}

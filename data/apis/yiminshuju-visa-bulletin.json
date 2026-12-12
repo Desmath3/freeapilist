@@ -1,0 +1,23 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "yiminshuju-visa-bulletin",
+  "name": "YiminShuju Visa Bulletin",
+  "provider": "YiminShuju",
+  "description": "Compare monthly US visa bulletin cutoff dates by category and region.",
+  "terms": "The public JSON export needs no key. Cite the original agency and transcription source. For historical work, the publisher recommends its monthly archive.",
+  "docs": "https://yiminshuju.com/cite/",
+  "source": "https://yiminshuju.com/cite/",
+  "endpoints": [
+    "GET /paiqi.json"
+  ],
+  "tags": [
+    "visa bulletin",
+    "immigration",
+    "united states",
+    "historical data"
+  ]
+}

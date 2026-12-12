@@ -1,0 +1,28 @@
+{
+  "slug": "currencybeacon",
+  "name": "CurrencyBeacon",
+  "provider": "CurrencyBeacon",
+  "category": "finance",
+  "description": "Convert between currencies or compare hourly exchange rates with historical values.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "Free accounts get hourly updates and 5,000 monthly requests shared across REST and MCP. The plan permits commercial use and requires no card.",
+  "docs": "https://currencybeacon.com/api-documentation",
+  "source": "https://currencybeacon.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/latest",
+    "GET /v1/historical",
+    "GET /v1/convert"
+  ],
+  "tags": [
+    "currencyscoop",
+    "exchange rates",
+    "currency conversion",
+    "historical forex"
+  ]
+}

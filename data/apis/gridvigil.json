@@ -1,0 +1,26 @@
+{
+  "slug": "gridvigil",
+  "name": "GridVigil",
+  "provider": "GridVigil",
+  "category": "environment",
+  "description": "Compare electricity demand and generating capacity across US grid regions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public reads with fair-use guidance",
+  "terms": "Public v1 reads need no subscription or key. GridVigil asks high-volume users to contact the operator. Responses are JSON even though the server labels them application/octet-stream.",
+  "docs": "https://gridvigil.com/developers/",
+  "source": "https://gridvigil.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/grids",
+    "GET /api/v1/grid/{grid_id}/status",
+    "GET /api/v1/grid/{grid_id}/history"
+  ],
+  "tags": [
+    "electricity",
+    "us grid",
+    "capacity",
+    "demand"
+  ]
+}

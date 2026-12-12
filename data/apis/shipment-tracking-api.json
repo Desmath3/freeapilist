@@ -1,0 +1,26 @@
+{
+  "slug": "shipment-tracking-api",
+  "name": "Shipment Tracking API",
+  "provider": "ShipmentTrackingAPI",
+  "category": "transport",
+  "description": "List supported carriers and check delivery status for authorized packages.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The free key covers 1,000 lookups per month, enforced per account and IP, with a 30-per-minute cap. The carrier list is anonymous and unmetered.",
+  "docs": "https://shipmenttrackingapi.com/docs",
+  "source": "https://api.shipmenttrackingapi.com/v1/carriers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/carriers",
+    "POST /v1/track"
+  ],
+  "tags": [
+    "shipping",
+    "carriers",
+    "delivery"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "freerpc",
+  "name": "FREERPC",
+  "provider": "Tatum",
+  "category": "blockchain",
+  "description": "Read the latest block height from public blockchain network gateways.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "minute"
+  },
+  "terms": "The free gateway allows five requests per minute without signup or a card. Send individual JSON-RPC requests. Batching requires a paid plan and free service is best effort.",
+  "docs": "https://freerpc.com/",
+  "source": "https://freerpc.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /"
+  ],
+  "tags": [
+    "rpc",
+    "network metadata",
+    "ethereum",
+    "block height"
+  ]
+}

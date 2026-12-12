@@ -1,0 +1,23 @@
+{
+  "slug": "botsarchive",
+  "name": "BotsArchive",
+  "provider": "BotsArchive",
+  "category": "open-data",
+  "description": "Look up a public bot’s catalog identifier by its username.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free bot lookup",
+  "terms": "The documented public bot lookup works without a key. No fixed allowance is published. Cache repeat queries.",
+  "docs": "https://botsarchive.com/docs.html",
+  "source": "https://botsarchive.com/docs.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /getBotID.php"
+  ],
+  "tags": [
+    "bots",
+    "directory",
+    "metadata"
+  ]
+}

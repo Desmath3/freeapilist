@@ -1,0 +1,26 @@
+{
+  "slug": "ek-litre",
+  "name": "ek litre",
+  "provider": "ek litre",
+  "category": "open-data",
+  "description": "Compare historical fuel prices in Pakistan and read the components of the latest pump price.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Credit ek litre and its OGRA and PSO sources. CC BY 4.0 covers the compilation. Source documents retain separate rights. The limit applies per IP.",
+  "docs": "https://eklitre.pk/data/",
+  "source": "https://eklitre.pk/v2/latest",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/prices",
+    "GET /v2/latest"
+  ],
+  "tags": [
+    "pakistan",
+    "fuel",
+    "price history"
+  ]
+}

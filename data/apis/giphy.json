@@ -1,0 +1,27 @@
+{
+  "slug": "giphy",
+  "name": "GIPHY API",
+  "provider": "GIPHY",
+  "category": "entertainment",
+  "description": "Search GIFs and stickers for use in messaging and media applications.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "hour"
+  },
+  "terms": "A free beta key allows 100 searches or API calls per hour. Display the required GIPHY attribution. Production access requires a separate review and may involve fees.",
+  "docs": "https://developers.giphy.com/docs/api/endpoint/search/",
+  "source": "https://developers.giphy.com/faq",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/gifs/search",
+    "GET /v1/stickers/search"
+  ],
+  "tags": [
+    "gifs",
+    "stickers",
+    "animation",
+    "search"
+  ]
+}

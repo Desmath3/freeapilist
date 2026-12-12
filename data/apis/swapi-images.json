@@ -1,0 +1,23 @@
+{
+  "slug": "swapi-images",
+  "name": "SWAPI Images API",
+  "provider": "Star Wars Gallery",
+  "category": "entertainment",
+  "description": "Match Star Wars IDs to a public index of available fan-gallery images.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "The JSON index is free without a key and uses SWAPI identifiers. The gallery asks visitors to limit use to noncommercial, educational and portfolio projects. Franchise rights remain with Lucasfilm.",
+  "docs": "https://starwarsgallery.netlify.app/swapi-image-api/",
+  "source": "https://starwarsgallery.netlify.app/swapi-image-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/images.json"
+  ],
+  "tags": [
+    "star wars",
+    "swapi",
+    "characters",
+    "image metadata"
+  ]
+}

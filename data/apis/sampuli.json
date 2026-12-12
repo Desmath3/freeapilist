@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "sampuli",
+  "name": "Sampuli",
+  "provider": "Sampuli",
+  "description": "List supported countries and test data formats for localizing forms.",
+  "terms": "Public reference endpoints need no key and support cross-origin requests. Synthetic examples are intended for QA and demos. No numeric rate cap is published.",
+  "docs": "https://sampuli.site/api",
+  "source": "https://sampuli.site/api",
+  "endpoints": [
+    "GET /api/v1/countries",
+    "GET /api/v1/{country}"
+  ],
+  "tags": [
+    "test fixtures",
+    "localization",
+    "qa",
+    "mock data"
+  ]
+}

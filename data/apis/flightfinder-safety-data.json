@@ -1,0 +1,25 @@
+{
+  "slug": "flightfinder-safety-data",
+  "name": "FlightFinder Aviation Safety Data",
+  "provider": "FlightFinder",
+  "category": "transport",
+  "description": "Explore the source registry and licensing information for public aviation safety reports.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free account key includes 1,000 daily requests with a 60-per-minute cap. Display the required attribution and follow the original agency’s licence. Commercial use has additional conditions.",
+  "docs": "https://himaxym.com/developers",
+  "source": "https://himaxym.com/api/v1/data/sources",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/data/sources"
+  ],
+  "tags": [
+    "aviation",
+    "sources",
+    "reporting"
+  ]
+}

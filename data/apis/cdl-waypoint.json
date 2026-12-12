@@ -1,0 +1,24 @@
+{
+  "slug": "cdl-waypoint",
+  "name": "CDL Waypoint",
+  "provider": "CDL Waypoint",
+  "category": "transport",
+  "description": "Browse US state licensing agency links for commercial drivers.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free state directory",
+  "terms": "Credit CDL Waypoint and link to the site under CC BY 4.0. Check dates and official agency sources for changes.",
+  "docs": "https://cdldotguide.com/developers/",
+  "source": "https://cdldotguide.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/states.json",
+    "GET /api/v1/states/{state}.json"
+  ],
+  "tags": [
+    "united states",
+    "drivers",
+    "transport agencies"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "stockdata",
+  "name": "StockData.org",
+  "provider": "StockData.org",
+  "category": "finance",
+  "description": "Look up stock prices, historical intraday data and financial headlines.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The free plan supports up to three symbols per stock price request and one symbol per intraday request. Intraday history covers one month. News requests return up to two articles each.",
+  "docs": "https://www.stockdata.org/documentation",
+  "source": "https://www.stockdata.org/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/data/quote"
+  ],
+  "tags": [
+    "stocks",
+    "intraday prices",
+    "market news"
+  ]
+}

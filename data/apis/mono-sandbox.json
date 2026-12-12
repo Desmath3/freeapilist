@@ -1,0 +1,24 @@
+{
+  "slug": "mono-sandbox",
+  "name": "Mono Sandbox",
+  "provider": "Mono",
+  "category": "finance",
+  "description": "Test financial integrations using a simulated directory of supported institutions.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free sandbox requests",
+  "terms": "Use a registered developer app and sandbox key for testing only. The listing covers test institution data. Live financial data requires separate business approval and billing.",
+  "docs": "https://docs.mono.co/docs/financial-data/partners-api-guide/sandbox-guide",
+  "source": "https://docs.mono.co/docs/sandbox",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/institutions"
+  ],
+  "tags": [
+    "testing",
+    "sandbox",
+    "financial institutions",
+    "banking"
+  ]
+}

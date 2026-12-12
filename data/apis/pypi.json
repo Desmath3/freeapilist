@@ -1,0 +1,24 @@
+{
+  "slug": "pypi",
+  "name": "PyPI JSON API",
+  "provider": "Python Software Foundation",
+  "category": "development",
+  "description": "Look up Python package metadata, release files and version details.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public JSON requests have no published edge rate limit. PyPI asks clients to identify themselves, respect ETags and spread large batches over time.",
+  "docs": "https://docs.pypi.org/api/json/",
+  "source": "https://docs.pypi.org/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /pypi/{project}/json",
+    "GET /pypi/{project}/{version}/json"
+  ],
+  "tags": [
+    "python",
+    "packages",
+    "releases",
+    "pip"
+  ]
+}

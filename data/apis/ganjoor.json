@@ -1,0 +1,24 @@
+{
+  "slug": "ganjoor",
+  "name": "Ganjoor",
+  "provider": "Ganjoor",
+  "category": "books",
+  "description": "Find Persian poets, their biographical details and links to their works in Ganjoor.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public poet directory",
+  "terms": "The poet index works without a key. The API reference gives no numeric allowance for this lookup. Check individual works and recordings for reuse rights.",
+  "docs": "https://api.ganjoor.net/",
+  "source": "https://api.ganjoor.net/swagger/v1/swagger.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/ganjoor/poets"
+  ],
+  "tags": [
+    "persian",
+    "poetry",
+    "farsi",
+    "poets"
+  ]
+}

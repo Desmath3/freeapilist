@@ -1,0 +1,26 @@
+{
+  "slug": "jokeapi",
+  "name": "JokeAPI",
+  "provider": "Sv443",
+  "category": "entertainment",
+  "description": "Find jokes by language, category and format with filters for sensitive material.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Public use is limited to 120 requests per minute per client. Use safe mode and review results before displaying jokes to a general audience.",
+  "docs": "https://v2.jokeapi.dev/",
+  "source": "https://v2.jokeapi.dev/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /joke/{category}",
+    "GET /categories"
+  ],
+  "tags": [
+    "jokes",
+    "humor",
+    "languages"
+  ]
+}

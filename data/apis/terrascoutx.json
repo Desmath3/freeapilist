@@ -1,0 +1,25 @@
+{
+  "slug": "terrascoutx",
+  "name": "TerraScoutX",
+  "provider": "TerraScoutX",
+  "category": "open-data",
+  "description": "Find US counties and cities covered by the property data service.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2000,
+    "period": "month"
+  },
+  "terms": "Each key has a recurring allowance with no card or trial expiry. Check the coverage list before using jurisdiction-specific records.",
+  "docs": "https://terrascoutx.com/developers/",
+  "source": "https://terrascoutx.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/coverage"
+  ],
+  "tags": [
+    "property",
+    "coverage",
+    "counties"
+  ]
+}

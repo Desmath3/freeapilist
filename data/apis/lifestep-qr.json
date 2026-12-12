@@ -1,0 +1,22 @@
+{
+  "slug": "lifestep-qr",
+  "name": "LifeStep QR Code API",
+  "provider": "LifeStep",
+  "category": "development",
+  "description": "Render static PNG or SVG QR images from plain text or links.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public QR image reads require no key. The OpenAPI description covers sizing and output formats without giving a fixed numerical allowance or a commercial license.",
+  "docs": "https://qr.lifestep.io/docs",
+  "source": "https://qr.lifestep.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /qr"
+  ],
+  "tags": [
+    "qr code",
+    "svg",
+    "png"
+  ]
+}

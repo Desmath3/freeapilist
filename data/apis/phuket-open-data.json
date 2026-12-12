@@ -1,0 +1,24 @@
+{
+  "slug": "phuket-open-data",
+  "name": "Phuket Open Data",
+  "provider": "Kvartiry-Phuket",
+  "category": "open-data",
+  "description": "Discover local travel guides, beach conditions and historical weather datasets for Phuket.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public files",
+  "terms": "Follow the attribution and licence information in each response. Rights differ by dataset and source.",
+  "docs": "https://kvartiry-phuket.com/otkrytye-dannye/",
+  "source": "https://kvartiry-phuket.com/api/v1/index.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/index.json",
+    "GET /api/v1/observed-weather.json"
+  ],
+  "tags": [
+    "phuket",
+    "thailand",
+    "travel"
+  ]
+}

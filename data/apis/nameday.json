@@ -1,0 +1,24 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "nameday",
+  "name": "International Nameday API",
+  "provider": "Abalin",
+  "description": "Find the names celebrated on a calendar date across different countries.",
+  "terms": "The free public API accepts a day and month without a key. Today’s lookup defaults to UTC unless you give a time zone. The reference does not specify a numeric quota.",
+  "docs": "https://nameday.abalin.net/docs/api",
+  "source": "https://nameday.abalin.net/",
+  "endpoints": [
+    "GET /api/V2/date",
+    "GET /api/V2/today/{timezone}"
+  ],
+  "tags": [
+    "name days",
+    "namedays",
+    "observances",
+    "countries"
+  ]
+}

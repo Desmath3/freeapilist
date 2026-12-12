@@ -1,0 +1,26 @@
+{
+  "slug": "marginpad",
+  "name": "MarginPad",
+  "provider": "MarginPad",
+  "category": "cryptocurrency",
+  "description": "Read current cryptocurrency prices across supported markets in JSON.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Keyless requests are capped per IP. A free key raises the limit to 120 requests per minute. For commercial use, keep the data informational, cache responses and avoid presenting it as advice.",
+  "docs": "https://marginpad.io/free-crypto-api/",
+  "source": "https://marginpad.io/free-crypto-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/price",
+    "GET /api/v1/prices"
+  ],
+  "tags": [
+    "cryptocurrency prices",
+    "market data",
+    "quotes"
+  ]
+}

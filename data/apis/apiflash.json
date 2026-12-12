@@ -1,0 +1,23 @@
+{
+  "slug": "apiflash",
+  "name": "ApiFlash",
+  "provider": "ApiFlash",
+  "category": "development",
+  "description": "Create website previews in PNG, JPEG or WebP for desktop and mobile layouts.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 screenshots / month",
+  "terms": "The free plan includes full-page and mobile screenshots. The separate burst limit is 20 requests per second. An API key is required and a payment card is optional.",
+  "docs": "https://apiflash.com/documentation",
+  "source": "https://apiflash.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/urltoimage"
+  ],
+  "tags": [
+    "screenshots",
+    "website previews",
+    "PNG"
+  ]
+}

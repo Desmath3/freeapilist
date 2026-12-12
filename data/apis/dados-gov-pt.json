@@ -1,0 +1,23 @@
+{
+  "slug": "dados-gov-pt",
+  "name": "Dados.gov.pt",
+  "provider": "Government of Portugal",
+  "category": "government",
+  "description": "Browse datasets published by Portuguese government organizations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog metadata",
+  "terms": "Use the paginated read API. Check the resource format and publisher license on each dataset. Private resources and publishing use separate permissions.",
+  "docs": "https://dados.gov.pt/en/recursos/desenvolvimento/referencia-api",
+  "source": "https://dados.gov.pt/api/1/datasets/?page_size=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/1/datasets/"
+  ],
+  "tags": [
+    "Portugal",
+    "government data",
+    "catalog"
+  ]
+}

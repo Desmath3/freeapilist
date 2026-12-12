@@ -1,0 +1,25 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "prijsprofeet",
+  "name": "PrijsProfeet",
+  "provider": "PrijsProfeet",
+  "description": "Search Dutch supermarkets for products, prices and special offers.",
+  "terms": "Each view showing data needs a source link. Public lists allow 30 calls per minute per IP and searches allow 120. Database mirroring and raw resale are prohibited.",
+  "docs": "https://www.prijsprofeet.nl/api",
+  "source": "https://www.prijsprofeet.nl/api-voorwaarden",
+  "endpoints": [
+    "GET /api/v1/categories",
+    "GET /api/v1/search"
+  ],
+  "tags": [
+    "netherlands",
+    "groceries",
+    "prices",
+    "supermarkets"
+  ],
+  "allowance": "30–120 requests per minute per IP"
+}

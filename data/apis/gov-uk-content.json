@@ -1,0 +1,26 @@
+{
+  "slug": "gov-uk-content",
+  "name": "GOV.UK Content API",
+  "provider": "Government Digital Service",
+  "category": "open-data",
+  "description": "Retrieve the text and metadata of a live UK government page by its path.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "Public access covers live pages on www.gov.uk. The limit applies per client. The Open Government Licence covers content unless a page states otherwise.",
+  "docs": "https://content-api.publishing.service.gov.uk/get-started.html",
+  "source": "https://content-api.publishing.service.gov.uk/reference.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/content/{path}"
+  ],
+  "tags": [
+    "united kingdom",
+    "government",
+    "guidance",
+    "publishing"
+  ]
+}

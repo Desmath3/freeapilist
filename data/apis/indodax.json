@@ -1,0 +1,28 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 180,
+    "period": "minute"
+  },
+  "slug": "indodax",
+  "name": "Indodax Public API",
+  "provider": "Indodax",
+  "description": "Read Indonesian crypto market pairs, ticker summaries and price increments.",
+  "terms": "The public REST methods need no account or key. The provider limits public reads to 180 requests per minute. Private account operations are separate.",
+  "docs": "https://github.com/btcid/indodax-official-api-docs/blob/master/Public-RestAPI.md",
+  "source": "https://github.com/btcid/indodax-official-api-docs/blob/master/Public-RestAPI.md",
+  "endpoints": [
+    "GET /api/pairs",
+    "GET /api/summaries",
+    "GET /api/ticker/{pair_id}"
+  ],
+  "tags": [
+    "Indonesia",
+    "IDR",
+    "tickers",
+    "market data"
+  ]
+}

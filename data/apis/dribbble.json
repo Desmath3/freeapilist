@@ -1,0 +1,27 @@
+{
+  "slug": "dribbble",
+  "name": "Dribbble",
+  "provider": "Dribbble",
+  "category": "art-design",
+  "description": "Read a designer’s published shots and retrieve individual project details.",
+  "auth": "oauth",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1440,
+    "period": "day"
+  },
+  "terms": "Register an app and obtain OAuth consent. Each authenticated user has 1,440 requests per day and 60 per minute. Dribbble prohibits competing services and storing its data.",
+  "docs": "https://developer.dribbble.com/v2/",
+  "source": "https://developer.dribbble.com/terms/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/user/shots",
+    "GET /v2/shots/{id}"
+  ],
+  "tags": [
+    "design portfolio",
+    "shots",
+    "illustration",
+    "graphic design"
+  ]
+}

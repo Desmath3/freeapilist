@@ -1,0 +1,26 @@
+{
+  "slug": "ai-stupid-level",
+  "name": "AI Stupid Level Data API",
+  "provider": "AI Stupid Level",
+  "category": "ai",
+  "description": "Track benchmark scores and changes in language model performance.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "terms": "The free development key permits 10 requests a day at one per minute. It defaults to the 24-hour view and excludes the latest run. Cite the source and check redistribution terms before publishing scores.",
+  "docs": "https://aistupidlevel.info/api-docs",
+  "source": "https://aistupidlevel.info/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/models"
+  ],
+  "tags": [
+    "benchmarks",
+    "model performance",
+    "drift",
+    "llm"
+  ]
+}

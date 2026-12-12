@@ -1,0 +1,27 @@
+{
+  "slug": "geoplateforme-geocodage",
+  "name": "Géoplateforme Geocoding",
+  "provider": "IGN France",
+  "category": "geolocation",
+  "description": "Find French addresses and place names or convert coordinates to the nearest location.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "second"
+  },
+  "terms": "The limit applies per IP address. Use the data.geopf.fr service in place of the retired BAN endpoint. Check the license of each source dataset and follow the service’s retry guidance.",
+  "docs": "https://geoservices.ign.fr/documentation/services/services-geoplateforme/geocodage",
+  "source": "https://adresse.data.gouv.fr/outils/api-doc/adresse",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /geocodage/search",
+    "GET /geocodage/reverse"
+  ],
+  "tags": [
+    "France",
+    "addresses",
+    "BAN",
+    "reverse geocoding"
+  ]
+}

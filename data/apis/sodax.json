@@ -1,0 +1,23 @@
+{
+  "slug": "sodax",
+  "name": "SODAX Market Data",
+  "provider": "SODAX",
+  "category": "cryptocurrency",
+  "description": "List supported price feeds, quote currencies and chart intervals.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public price feed catalog",
+  "terms": "The oracle market catalog is available without authentication. SODAX publishes no fixed request limit for this read operation. Other services have separate partner key requirements.",
+  "docs": "https://docs.sodax.com/developers/http-api",
+  "source": "https://api.sodax.com/v1/be/docs-json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/be/oracle/markets"
+  ],
+  "tags": [
+    "price feeds",
+    "oracle",
+    "chart intervals"
+  ]
+}

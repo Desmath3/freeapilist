@@ -1,0 +1,23 @@
+{
+  "slug": "suprsend",
+  "name": "SuprSend",
+  "provider": "SuprSend",
+  "category": "development",
+  "description": "List notification templates and their versions in a SuprSend workspace.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10,000 notifications / month",
+  "terms": "A free workspace includes 10,000 notifications per month and retains branding in the in-app feed. The 30-day sandbox includes additional features. Delivery vendors may charge separately.",
+  "docs": "https://docs.suprsend.com/reference/get-template-list",
+  "source": "https://www.suprsend.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/template/"
+  ],
+  "tags": [
+    "notifications",
+    "message templates",
+    "workflows"
+  ]
+}

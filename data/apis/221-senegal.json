@@ -1,0 +1,25 @@
+{
+  "slug": "221-senegal",
+  "name": "221",
+  "provider": "OrvLabs",
+  "category": "open-data",
+  "description": "Browse Senegal’s administrative regions, departments and communes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Anonymous requests share an IP allowance that resets at midnight GMT. A free key raises the daily limit to 1,000 calls.",
+  "docs": "https://221.orvlabs.com/documentation/api/geographie/",
+  "source": "https://221.orvlabs.com/documentation",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/geographie"
+  ],
+  "tags": [
+    "senegal",
+    "geography",
+    "communes"
+  ]
+}

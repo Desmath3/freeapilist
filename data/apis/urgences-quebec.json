@@ -1,0 +1,24 @@
+{
+  "slug": "urgences-quebec",
+  "name": "Urgences Québec",
+  "provider": "Urgences Québec",
+  "category": "health",
+  "description": "Read aggregate emergency department occupancy at hospitals in Québec.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "No published request cap",
+  "terms": "The service refreshes provincial figures every 15 minutes. Check the reporting timestamp. Occupancy data is for statistical use.",
+  "docs": "https://sante.handled.tools/api",
+  "source": "https://sante.handled.tools/api/now",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/now",
+    "GET /api/facilities"
+  ],
+  "tags": [
+    "quebec",
+    "hospitals",
+    "occupancy"
+  ]
+}

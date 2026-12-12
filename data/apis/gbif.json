@@ -1,0 +1,24 @@
+{
+  "slug": "gbif",
+  "name": "GBIF",
+  "provider": "Global Biodiversity Information Facility",
+  "category": "science",
+  "description": "Find where and when observers recorded a species in the wild.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public occurrence searches need no account. Rate limits vary with server load. Use the download service for large requests and check the license on each dataset.",
+  "docs": "https://techdocs.gbif.org/en/openapi/",
+  "source": "https://techdocs.gbif.org/en/openapi/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/occurrence/search"
+  ],
+  "tags": [
+    "biodiversity",
+    "species",
+    "wildlife",
+    "observations"
+  ],
+  "allowance": "Variable rate limit"
+}

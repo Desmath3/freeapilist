@@ -1,0 +1,23 @@
+{
+  "slug": "smklog-quotes",
+  "name": "SMKlog Quote API",
+  "provider": "SMKlog",
+  "category": "transport",
+  "description": "Compare parcel shipping quotes from a US origin across supported carriers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free rate quotes",
+  "terms": "Rate estimates are free without a key. Buying shipping labels or completing checkout incurs separate charges.",
+  "docs": "https://smklog.com/openapi.json",
+  "source": "https://smklog.com/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /quote"
+  ],
+  "tags": [
+    "shipping",
+    "parcels",
+    "quotes"
+  ]
+}

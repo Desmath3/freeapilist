@@ -1,0 +1,24 @@
+{
+  "slug": "tfl",
+  "name": "TfL Unified API",
+  "provider": "Transport for London",
+  "category": "transport",
+  "description": "Find London bus and Tube lines and check which services run on each route.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "TfL offers free transport data and recommends registration. For a subscription, pass the key as app_key. Follow its transport data terms when publishing travel information.",
+  "docs": "https://api-portal.tfl.gov.uk/",
+  "source": "https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /Line/Meta/Modes",
+    "GET /Line/Mode/{modes}"
+  ],
+  "tags": [
+    "london",
+    "underground",
+    "bus",
+    "tube"
+  ]
+}

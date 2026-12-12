@@ -1,0 +1,26 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "slug": "jooble",
+  "name": "Jooble",
+  "provider": "Jooble",
+  "description": "Search for vacancies by keyword, location and employment type.",
+  "terms": "The free tier permits 100 searches per day per country-specific key. The allowance resets at midnight UTC. Access to another country requires its own key.",
+  "docs": "https://help.jooble.org/en/support/solutions/articles/60001448238-rest-api-documentation",
+  "source": "https://help.jooble.org/en/support/solutions/articles/60001448238-rest-api-documentation",
+  "endpoints": [
+    "POST /api/{key}"
+  ],
+  "tags": [
+    "job search",
+    "vacancies",
+    "locations",
+    "recruitment"
+  ]
+}

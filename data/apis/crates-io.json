@@ -1,0 +1,25 @@
+{
+  "slug": "crates-io",
+  "name": "crates.io",
+  "provider": "Rust Project",
+  "category": "development",
+  "description": "Look up Rust crates, their published versions and package metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "terms": "Identify your application in the User-Agent header and keep requests to one per second. Use the sparse registry index or a database dump for bulk access. Individual crate licenses vary.",
+  "docs": "https://crates.io/api/openapi.json",
+  "source": "https://crates.io/data-access",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/crates/{crate}"
+  ],
+  "tags": [
+    "rust",
+    "cargo",
+    "packages"
+  ]
+}

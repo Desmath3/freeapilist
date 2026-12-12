@@ -1,0 +1,23 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "7timer",
+  "name": "7Timer!",
+  "provider": "7Timer!",
+  "description": "Get cloud cover, wind and atmospheric seeing forecasts for stargazing.",
+  "terms": "No key is needed for JSON or XML forecasts. Use and redistribution are free for noncommercial projects. The operator asks developers to notify them of use.",
+  "docs": "https://www.7timer.info/doc.php",
+  "source": "https://www.7timer.info/doc.php",
+  "endpoints": [
+    "GET /bin/api.pl"
+  ],
+  "tags": [
+    "astronomy",
+    "seeing",
+    "cloud cover",
+    "forecast"
+  ]
+}

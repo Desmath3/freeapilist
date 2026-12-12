@@ -1,0 +1,25 @@
+{
+  "slug": "wealthnow",
+  "name": "Wealthnow API",
+  "provider": "Wealthnow",
+  "category": "finance",
+  "description": "Retrieve company profiles, financial statements and public filings.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "The free plan shares 10,000 credits per month across market data, fundamentals and public filings. A company profile costs one credit. Requests stop at the cap.",
+  "docs": "https://app.wealthnow.io/docs/reference/fundamentals-company-full",
+  "source": "https://app.wealthnow.io/docs/pricing-and-credits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v3/fundamentals/company_full/{ticker}"
+  ],
+  "tags": [
+    "stocks",
+    "fundamentals",
+    "filings"
+  ]
+}

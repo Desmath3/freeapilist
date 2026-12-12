@@ -1,0 +1,24 @@
+{
+  "slug": "ai-economics-tools",
+  "name": "AI Economics Tools",
+  "provider": "Michał Piszczek",
+  "category": "ai",
+  "description": "Estimate language model costs from token prices and usage assumptions.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The calculators return JSON without a key or signup. Attribute results under CC BY 4.0 using the supplied citation. A fixed request limit is unspecified.",
+  "docs": "https://piszczek.pl/tools/api",
+  "source": "https://piszczek.pl/tools",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /tools/api",
+    "GET /tools/api/token-cost"
+  ],
+  "tags": [
+    "token costs",
+    "llm",
+    "calculators",
+    "pricing"
+  ]
+}

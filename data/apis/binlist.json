@@ -1,0 +1,25 @@
+{
+  "slug": "binlist",
+  "name": "Binlist",
+  "provider": "Binlist",
+  "category": "finance",
+  "description": "Identify an issuing bank and network from a card’s issuer prefix.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "hour"
+  },
+  "terms": "Only use a six- to eight-digit issuer prefix. Never send a full card number. The public endpoint has a burst allowance of five. Treat issuer details as estimates.",
+  "docs": "https://binlist.net/",
+  "source": "https://binlist.net/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{bin}"
+  ],
+  "tags": [
+    "issuer identification",
+    "bank codes",
+    "card network"
+  ]
+}

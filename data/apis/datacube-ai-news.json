@@ -1,0 +1,22 @@
+{
+  "slug": "datacube-ai-news",
+  "name": "DataCube AI News",
+  "provider": "DataCube AI",
+  "category": "news",
+  "description": "List available daily and weekly editions of a multilingual AI news feed.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Public endpoints are free without a key. Use the service fairly and contact DataCube AI for heavy commercial use. No fixed quota is stated.",
+  "docs": "https://www.datacubeai.space/en/tools/ai-news-api",
+  "source": "https://www.datacubeai.space/en/tools/ai-news-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/weeks"
+  ],
+  "tags": [
+    "artificial intelligence",
+    "technology",
+    "weekly editions"
+  ]
+}

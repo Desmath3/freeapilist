@@ -1,0 +1,26 @@
+{
+  "slug": "requesty",
+  "name": "Requesty",
+  "provider": "Requesty",
+  "category": "ai",
+  "description": "Route chat requests across supported models with caching and fallbacks.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "day"
+  },
+  "terms": "The free plan includes 200 requests per day on models in the free catalog. It requires no payment card and includes routing, caching and fallbacks. Paid models have separate charges.",
+  "docs": "https://docs.requesty.ai/",
+  "source": "https://www.requesty.ai/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/chat/completions"
+  ],
+  "tags": [
+    "llm",
+    "chat",
+    "model routing",
+    "caching"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "newsapi",
+  "name": "NewsAPI",
+  "provider": "NewsAPI",
+  "category": "news",
+  "description": "Find publishers that supply top headlines by category and country.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Use a developer key for local development and testing only. Staging and production require paid access. Articles have a 24-hour delay and one month of history.",
+  "docs": "https://newsapi.org/docs/endpoints/sources",
+  "source": "https://newsapi.org/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/top-headlines/sources"
+  ],
+  "tags": [
+    "publishers",
+    "news sources",
+    "headlines"
+  ]
+}

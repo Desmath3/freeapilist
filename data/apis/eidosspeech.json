@@ -1,0 +1,26 @@
+{
+  "slug": "eidosspeech",
+  "name": "eidosSpeech",
+  "provider": "eidosStack",
+  "category": "ai",
+  "description": "Synthesize spoken audio from text using a multilingual voice catalog.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "day"
+  },
+  "terms": "A registered free account includes 30 requests daily, up to three per minute and 1,000 characters per API call. No card is required. Review the underlying voice provider’s terms before commercial use.",
+  "docs": "https://eidosspeech.xyz/api-docs",
+  "source": "https://eidosspeech.xyz/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/tts"
+  ],
+  "tags": [
+    "text to speech",
+    "speech synthesis",
+    "voices",
+    "multilingual"
+  ]
+}

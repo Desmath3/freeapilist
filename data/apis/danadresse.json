@@ -1,0 +1,26 @@
+{
+  "slug": "danadresse",
+  "name": "Danadresse",
+  "provider": "Danadresse",
+  "category": "geolocation",
+  "description": "Load Danish municipality and postcode lists for address forms.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2000,
+    "period": "month"
+  },
+  "terms": "The free account stops accepting requests at the monthly cap and resets on the first of the month. It requires no credit card. MCP calls have a separate allowance.",
+  "docs": "https://danadresse.dk/en/guides/postnumre-og-kommuner",
+  "source": "https://danadresse.dk/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /kommuner",
+    "GET /postnumre"
+  ],
+  "tags": [
+    "Denmark",
+    "postcodes",
+    "municipalities"
+  ]
+}

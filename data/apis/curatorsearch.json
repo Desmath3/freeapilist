@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "curatorsearch",
+  "name": "CuratorSearch",
+  "provider": "CuratorSearch",
+  "description": "Find museum and curatorial jobs and compare advertised salaries.",
+  "terms": "The public search returns up to 20 linked jobs per call. Link to roles and leave their descriptions on the source site. The pay and hiring datasets require CC BY credit.",
+  "docs": "https://curatorsearch.com/developers",
+  "source": "https://curatorsearch.com/developers",
+  "endpoints": [
+    "GET /api/jobs",
+    "GET /data/curatorial-salaries.json"
+  ],
+  "tags": [
+    "museums",
+    "curators",
+    "arts",
+    "salaries"
+  ]
+}

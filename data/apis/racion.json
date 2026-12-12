@@ -1,0 +1,27 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "hour"
+  },
+  "slug": "racion",
+  "name": "Racion",
+  "provider": "Racion",
+  "description": "Browse recipes, ingredient lists and grocery prices in Russian.",
+  "terms": "Public reads allow 50 requests per hour and 300 per day without a key. Modifying recipes or plans requires additional access.",
+  "docs": "https://racion.app/developers",
+  "source": "https://racion.app/developers",
+  "endpoints": [
+    "GET /api/recipes",
+    "GET /api/ingredients"
+  ],
+  "tags": [
+    "recipes",
+    "ingredients",
+    "groceries",
+    "russian"
+  ]
+}

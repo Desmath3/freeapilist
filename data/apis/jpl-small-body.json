@@ -1,0 +1,23 @@
+{
+  "slug": "jpl-small-body",
+  "name": "JPL Small-Body Close Approaches",
+  "provider": "NASA Jet Propulsion Laboratory",
+  "category": "science",
+  "description": "Find when asteroids and comets pass near Earth and how close they come.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Send automated requests one at a time with your app name, version and contact in User-Agent. Cache results. JPL prohibits embedding the API in a website.",
+  "docs": "https://ssd-api.jpl.nasa.gov/doc/cad.html",
+  "source": "https://ssd-api.jpl.nasa.gov/doc/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /cad.api"
+  ],
+  "tags": [
+    "astronomy",
+    "asteroids",
+    "comets",
+    "space"
+  ]
+}

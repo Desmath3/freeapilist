@@ -1,0 +1,23 @@
+{
+  "slug": "discgolfapi",
+  "name": "DiscGolfAPI",
+  "provider": "DiscGolfAPI",
+  "category": "sports",
+  "description": "Browse disc golf course directories by country, region and course type.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public course metadata needs no API key. Display visible credit to DiscGolfAPI beside the data and follow source-specific notices. No fixed quota is stated.",
+  "docs": "https://discgolfapi.com/docs/",
+  "source": "https://discgolfapi.com/use-our-data/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/courses",
+    "GET /v1/courses/{id}"
+  ],
+  "tags": [
+    "disc golf",
+    "courses",
+    "directories"
+  ]
+}

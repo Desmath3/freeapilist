@@ -1,0 +1,25 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "invoicein",
+  "name": "InvoiceIn",
+  "provider": "Peculiar Systems",
+  "description": "Parse and validate electronic invoices and export their line items as CSV.",
+  "allowance": "5 invoices per day",
+  "terms": "Without a key, each IP can process five invoices per day. Files containing several invoices consume one credit per invoice. The welcome credits on a new key do not renew.",
+  "docs": "https://invoicein.peculiar.systems/",
+  "source": "https://invoicein.peculiar.systems/",
+  "endpoints": [
+    "POST /v1/invoice",
+    "GET /v1/formats"
+  ],
+  "tags": [
+    "e-invoicing",
+    "validation",
+    "accounting",
+    "CSV"
+  ]
+}

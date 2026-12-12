@@ -1,0 +1,24 @@
+{
+  "slug": "acesapi",
+  "name": "AcesAPI",
+  "provider": "AcesAPI",
+  "category": "sports",
+  "description": "Find tennis tournaments, dates, court surfaces and completed draws.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "500 credits per month",
+  "terms": "A tournament list costs one credit and a draw costs two. Limit calls to 60 a minute, or ten below 100 credits. Commercial apps may not resell the raw feed.",
+  "docs": "https://acesapi.com/docs",
+  "source": "https://acesapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/list_tournaments",
+    "POST /v1/get_tournament"
+  ],
+  "tags": [
+    "tennis",
+    "tournaments",
+    "draws"
+  ]
+}

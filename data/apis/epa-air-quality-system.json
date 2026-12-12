@@ -1,0 +1,26 @@
+{
+  "slug": "epa-air-quality-system",
+  "name": "EPA Air Quality System",
+  "provider": "US Environmental Protection Agency",
+  "category": "government",
+  "description": "Browse US air monitoring reference codes and air quality statistics.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "The public AQS API requires a verified email and key. Send one query at a time, pause five seconds between them and make at most 10 per minute. EPA identifies its ambient monitoring data as public domain.",
+  "docs": "https://aqs.epa.gov/aqsweb/documents/data_api.html",
+  "source": "https://aqs.epa.gov/aqsweb/documents/data_api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/api/list/states"
+  ],
+  "tags": [
+    "air quality",
+    "environment",
+    "monitoring",
+    "fips"
+  ]
+}

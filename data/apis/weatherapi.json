@@ -1,0 +1,28 @@
+{
+  "slug": "weatherapi",
+  "name": "WeatherAPI",
+  "provider": "WeatherAPI.com",
+  "category": "weather",
+  "description": "Look up current conditions and three-day forecasts by city or coordinates.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 100000,
+    "period": "month"
+  },
+  "terms": "The free plan includes one day of history and limited alerts and air quality data. All keys on an account share a limit of 10 calls per second.",
+  "docs": "https://www.weatherapi.com/docs/",
+  "source": "https://www.weatherapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/current.json",
+    "GET /v1/forecast.json"
+  ],
+  "tags": [
+    "forecast",
+    "current conditions",
+    "air quality",
+    "alerts"
+  ],
+  "summary": "Current weather and 3-day forecasts."
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "trifecta-fear-gauge",
+  "name": "Fear Gauge by Trifecta Signals",
+  "provider": "Trifecta Signals",
+  "category": "finance",
+  "description": "Read a daily measure of US market sentiment in a public JSON feed.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Daily public feed",
+  "terms": "The feed is free without a key and updates after each US market close. Display the visible credit “Fear Gauge by Trifecta Signals” linked to the provider’s gauge page. The MIT license applies only to sample code.",
+  "docs": "https://github.com/trifectasignals/fear-gauge-feed",
+  "source": "https://github.com/trifectasignals/fear-gauge-feed",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /fear-gauge.json"
+  ],
+  "tags": [
+    "market sentiment",
+    "us markets",
+    "daily indicators"
+  ]
+}

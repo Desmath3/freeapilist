@@ -1,0 +1,25 @@
+{
+  "slug": "disban",
+  "name": "Disban",
+  "provider": "Disban",
+  "category": "email",
+  "description": "Classify email domains as webmail, aliases or disposable providers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "day"
+  },
+  "terms": "The free beta permits 10 keyless checks per hour and 30 per day on each network. A free key raises the allowance to 2,000 checks per month. Provider limits may change during the beta.",
+  "docs": "https://disban.io/docs",
+  "source": "https://disban.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/check/{domain}"
+  ],
+  "tags": [
+    "email providers",
+    "signup forms",
+    "classification"
+  ]
+}

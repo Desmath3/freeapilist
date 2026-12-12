@@ -1,0 +1,25 @@
+{
+  "slug": "marketaux",
+  "name": "Marketaux",
+  "provider": "Marketaux",
+  "category": "news",
+  "description": "Search financial news metadata by industry, company or language.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "A free token covers up to three articles per news request with full metadata. The pricing grid lists no entity allowance for the market statistics endpoint.",
+  "docs": "https://www.marketaux.com/documentation",
+  "source": "https://www.marketaux.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/news/all"
+  ],
+  "tags": [
+    "market news",
+    "companies",
+    "headlines"
+  ]
+}

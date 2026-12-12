@@ -1,0 +1,24 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "openverse",
+  "name": "Openverse",
+  "provider": "Openverse",
+  "description": "Find openly licensed images and audio for creative projects.",
+  "terms": "Anonymous searches are free with lower rate and pagination limits. Bulk scraping is prohibited. Check the license and attribution requirements for each item.",
+  "docs": "https://api.openverse.org/v1/",
+  "source": "https://api.openverse.org/v1/",
+  "endpoints": [
+    "GET /v1/images/",
+    "GET /v1/rate_limit/"
+  ],
+  "tags": [
+    "creative commons",
+    "image search",
+    "audio",
+    "public domain"
+  ]
+}

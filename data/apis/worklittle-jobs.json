@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "worklittle-jobs",
+  "name": "Worklittle Jobs",
+  "provider": "Worklittle",
+  "description": "Search vacancies and filter job results by company, salary and location.",
+  "terms": "Personal keys include 5,000 search results and 10,000 job detail requests per month, with 60 calls per minute. Applications and document services have separate pricing.",
+  "docs": "https://docs.worklittle.com/jobs/api/search-jobs",
+  "source": "https://docs.worklittle.com/jobs/resources/rate-limits",
+  "endpoints": [
+    "GET /jobs",
+    "GET /jobs/{id}"
+  ],
+  "tags": [
+    "job search",
+    "vacancies",
+    "salary"
+  ],
+  "allowance": "5,000 job search results per month"
+}

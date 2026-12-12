@@ -1,0 +1,25 @@
+{
+  "slug": "buku-indonesia",
+  "name": "Buku Indonesia",
+  "provider": "khrlanamm",
+  "category": "books",
+  "description": "Find Indonesian book records by ISBN and browse titles written by the same author.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free static JSON files",
+  "terms": "The project releases its catalog data under CC0. No key is needed for hosted JSON files. Use the downloadable archive for a complete copy of the catalog.",
+  "docs": "https://github.com/khrlanamm/buku-indonesia",
+  "source": "https://khrlanamm.github.io/buku-indonesia/api/v1/authors/tere-liye.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /buku-indonesia/api/v1/isbn/{isbn}.json",
+    "GET /buku-indonesia/api/v1/authors/{slug}.json"
+  ],
+  "tags": [
+    "indonesia",
+    "isbn",
+    "authors",
+    "publishers"
+  ]
+}

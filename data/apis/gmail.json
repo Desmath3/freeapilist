@@ -1,0 +1,25 @@
+{
+  "slug": "gmail",
+  "name": "Gmail API",
+  "provider": "Google",
+  "category": "business",
+  "description": "List messages, organize labels and manage authorized Gmail mailboxes.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "6,000 units / user / minute",
+  "terms": "The default Standard tier has no API charges. The published per-minute limits are 1,200,000 quota units per project and 6,000 per user in that project. Costs vary by method. Public apps using sensitive or restricted scopes need verification.",
+  "docs": "https://developers.google.com/workspace/gmail/api/guides",
+  "source": "https://developers.google.com/workspace/gmail/api/guides/quotas",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /gmail/v1/users/{userId}/labels",
+    "GET /gmail/v1/users/{userId}/messages"
+  ],
+  "tags": [
+    "email",
+    "inbox",
+    "labels",
+    "google workspace"
+  ]
+}

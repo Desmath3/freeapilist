@@ -1,0 +1,25 @@
+{
+  "slug": "digitransit-routing",
+  "name": "Digitransit Routing API",
+  "provider": "Digitransit",
+  "category": "transport",
+  "description": "Plan trips across Finland and query public transport routes and timetables with GraphQL.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free registered access",
+  "terms": "Registration and use are free. Subscribe to a product for a key and follow its rate limits. Credit Digitransit and the underlying data sources, including any additional map licenses.",
+  "docs": "https://www.digitransit.fi/en/developers/apis/1-routing-api/",
+  "source": "https://www.digitransit.fi/en/developers/apis/7-terms-of-use",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /routing/v2/finland/gtfs/v1",
+    "POST /routing/v2/hsl/gtfs/v1"
+  ],
+  "tags": [
+    "finland",
+    "routing",
+    "graphql",
+    "transit"
+  ]
+}

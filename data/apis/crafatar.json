@@ -1,0 +1,25 @@
+{
+  "slug": "crafatar",
+  "name": "Crafatar",
+  "provider": "Crafatar",
+  "category": "games",
+  "description": "Render Minecraft character avatars and skins as PNG images.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public avatar rendering",
+  "terms": "Supply a valid Minecraft UUID. Respect the image cache duration. Credit is encouraged. Check artwork rights before republishing player skins.",
+  "docs": "https://crafatar.com/",
+  "source": "https://crafatar.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /avatars/{uuid}",
+    "GET /skins/{uuid}"
+  ],
+  "tags": [
+    "Minecraft",
+    "avatars",
+    "skins",
+    "PNG"
+  ]
+}

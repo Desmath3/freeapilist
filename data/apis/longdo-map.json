@@ -1,0 +1,26 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 100000,
+    "period": "month"
+  },
+  "slug": "longdo-map",
+  "name": "Longdo Map",
+  "provider": "Metamedia Technology",
+  "description": "Search for places and suggest place names on maps of Thailand.",
+  "terms": "Consumer-facing services, including paid apps, can share 100,000 web-service calls a month at up to 60 per minute. Follow Longdo’s map display requirements.",
+  "docs": "https://api.longdo.com/map/doc/demo/advance/03-search.en.php",
+  "source": "https://map.longdo.com/api/terms/",
+  "endpoints": [
+    "GET /mapsearch/json/suggest"
+  ],
+  "tags": [
+    "thailand",
+    "place search",
+    "maps",
+    "autocomplete"
+  ]
+}

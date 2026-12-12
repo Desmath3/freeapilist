@@ -1,0 +1,25 @@
+{
+  "slug": "random-lexicon",
+  "name": "Random Lexicon",
+  "provider": "Random Lexicon",
+  "category": "dictionaries",
+  "description": "Fetch random words and definitions or look up a particular word and its parts of speech.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Browser requests need no key. The reference does not specify a numerical quota. Use the supported language and content filters for your audience.",
+  "docs": "https://randomlexicon.com/api-reference",
+  "source": "https://randomlexicon.com/api-quick-start",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/random-word",
+    "GET /api/random-definition",
+    "GET /api/words/{word}",
+    "GET /api/filters"
+  ],
+  "tags": [
+    "vocabulary",
+    "dictionary",
+    "random words"
+  ]
+}

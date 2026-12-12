@@ -1,0 +1,23 @@
+{
+  "slug": "socrata-open-data",
+  "name": "Socrata Open Data API",
+  "provider": "Tyler Technologies",
+  "category": "open-data",
+  "description": "Read public datasets from participating cities and agencies using a common query format.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public queries",
+  "terms": "Simple anonymous requests share a throttled pool by IP. A registered app token provides separate limits. Dataset licences vary by publisher.",
+  "docs": "https://dev.socrata.com/",
+  "source": "https://dev.socrata.com/docs/app-tokens",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /resource/{dataset-id}.json"
+  ],
+  "tags": [
+    "soda",
+    "municipal",
+    "datasets"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "stoic-quote",
+  "name": "Stoicism Quote",
+  "provider": "Stoicism Quote",
+  "description": "Fetch a random quotation from a collection of Stoic philosophy.",
+  "terms": "The public route requires no parameters or credentials. The project does not publish a fixed request limit or separate rights for individual translations.",
+  "docs": "https://github.com/tlcheah2/stoic-quote-lambda-public-api",
+  "source": "https://github.com/tlcheah2/stoic-quote-lambda-public-api",
+  "endpoints": [
+    "GET /stoic-quote"
+  ],
+  "tags": [
+    "stoicism",
+    "philosophy",
+    "quotes"
+  ]
+}

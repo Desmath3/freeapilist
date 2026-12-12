@@ -1,0 +1,25 @@
+{
+  "slug": "auckland-transport",
+  "name": "Auckland Transport GTFS",
+  "provider": "Auckland Transport",
+  "category": "transport",
+  "description": "Query Auckland bus, train and ferry routes from the active transit schedule.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 35000,
+    "period": "week"
+  },
+  "terms": "Register for free and subscribe to the GTFS product for an API key. The weekly allowance also has a ceiling of 600 requests per minute.",
+  "docs": "https://dev-portal.at.govt.nz/GTFS-API",
+  "source": "https://dev-portal.at.govt.nz/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /gtfs/v3/routes"
+  ],
+  "tags": [
+    "auckland",
+    "new zealand",
+    "gtfs"
+  ]
+}

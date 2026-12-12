@@ -1,0 +1,27 @@
+{
+  "slug": "open-science-framework",
+  "name": "Open Science Framework",
+  "provider": "Center for Open Science",
+  "category": "science",
+  "description": "Explore public research project metadata, institutions and subjects.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "hour"
+  },
+  "terms": "Anonymous reads share an hourly limit. OSF stopped accepting new projects in November 2026 and plans to retain public reads when projects become read-only.",
+  "docs": "https://developer.osf.io/",
+  "source": "https://developer.osf.io/swagger.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/subjects/",
+    "GET /v2/institutions/",
+    "GET /v2/nodes/"
+  ],
+  "tags": [
+    "research projects",
+    "academic institutions",
+    "open science"
+  ]
+}

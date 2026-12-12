@@ -1,0 +1,24 @@
+{
+  "category": "open-data",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "epo-open-patent-services",
+  "name": "EPO Open Patent Services",
+  "provider": "European Patent Office",
+  "description": "Find published patent records and bibliographic data from the EPO.",
+  "terms": "Register an application for OAuth access. The free plan covers 4 GB a week under the EPO fair use rules. Higher volumes require a paid subscription.",
+  "docs": "https://developers.epo.org/",
+  "source": "https://www.epo.org/en/searching-for-patents/data/web-services/ops",
+  "endpoints": [
+    "GET /rest-services/published-data/publication/epodoc/{publication}/biblio"
+  ],
+  "tags": [
+    "patents",
+    "inventions",
+    "bibliography",
+    "europe"
+  ],
+  "allowance": "4 GB per week"
+}

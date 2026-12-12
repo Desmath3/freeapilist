@@ -1,0 +1,25 @@
+{
+  "slug": "urantia-papers",
+  "name": "Urantia Papers",
+  "provider": "urantia.dev",
+  "category": "books",
+  "description": "Search The Urantia Book by phrase and retrieve individual paragraphs in English or Spanish.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public text search",
+  "terms": "Public queries require no key. The project lists no fixed rate limit. Check the rights to the specific language edition before redistributing a translation.",
+  "docs": "https://urantia.dev/",
+  "source": "https://api.urantia.dev/search?q=thought%20adjuster",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search",
+    "GET /paragraphs/{id}"
+  ],
+  "tags": [
+    "urantia book",
+    "full text search",
+    "paragraphs",
+    "translations"
+  ]
+}

@@ -1,0 +1,10 @@
+/api/v1/*
+  X-Robots-Tag: noindex, follow
+
+/sponsor/return/*
+  Referrer-Policy: no-referrer
+  X-Robots-Tag: noindex, follow
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

@@ -1,0 +1,27 @@
+{
+  "slug": "dolarkac",
+  "name": "DolarKaç",
+  "provider": "DolarKaç",
+  "category": "finance",
+  "description": "Read Turkish lira exchange rates and gold prices, with freshness indicators for delayed quotes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Stay within 60 requests per minute per IP. Display a visible, clickable DolarKaç credit beside the data. Check the stale flag and respect Retry-After on throttled or unavailable responses.",
+  "docs": "https://dolarkac.com/gelistirici-api",
+  "source": "https://dolarkac.com/api/v1/prices",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/prices",
+    "GET /api/v1/prices/{code}"
+  ],
+  "tags": [
+    "turkey",
+    "turkish lira",
+    "gold prices",
+    "try"
+  ]
+}

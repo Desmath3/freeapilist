@@ -1,0 +1,24 @@
+{
+  "slug": "cubeyay",
+  "name": "Cubeyay Cube Solver",
+  "provider": "Cubeyay",
+  "category": "games",
+  "description": "Solve a scrambled 3×3 puzzle cube and get the solution as a sequence of moves.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free for normal use",
+  "terms": "No account or API key is required. The provider does not specify a request cap for ordinary use. Send a scramble or the 54 facelets in the documented order.",
+  "docs": "https://cubeyay.com/cube-solver-api/",
+  "source": "https://cubeyay.com/cube-solver-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/solve",
+    "POST /api/solve"
+  ],
+  "tags": [
+    "puzzles",
+    "cube solver",
+    "algorithms"
+  ]
+}

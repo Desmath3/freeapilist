@@ -1,0 +1,24 @@
+{
+  "slug": "azure-devops-status",
+  "name": "Azure DevOps Status",
+  "provider": "Microsoft",
+  "category": "continuous-integration",
+  "description": "Check whether an Azure DevOps outage affects pipelines, repositories or a specific region.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public service status",
+  "terms": "The public status route works without Azure credentials. Specify the API version from the reference. No fixed rate limit is published for this lookup.",
+  "docs": "https://learn.microsoft.com/en-us/rest/api/azure/devops/status/health/get?view=azure-devops-rest-7.1",
+  "source": "https://learn.microsoft.com/en-us/azure/devops/user-guide/service-status-info",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /_apis/status/health"
+  ],
+  "tags": [
+    "azure pipelines",
+    "devops",
+    "service status",
+    "outages"
+  ]
+}

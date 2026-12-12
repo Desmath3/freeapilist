@@ -1,0 +1,26 @@
+{
+  "slug": "blockfrost",
+  "name": "Blockfrost Cardano API",
+  "provider": "Blockfrost",
+  "category": "cryptocurrency",
+  "description": "Retrieve the latest Cardano block and inspect network activity.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50000,
+    "period": "day"
+  },
+  "terms": "The free plan includes 50,000 requests a day without a card. The sustained IP rate is ten requests per second with a separate burst allowance. Each network requires its own project_id header.",
+  "docs": "https://docs.blockfrost.io/",
+  "source": "https://blog.blockfrost.io/blockfrost-supports-midnight/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v0/blocks/latest"
+  ],
+  "tags": [
+    "cardano",
+    "network data",
+    "block height",
+    "ada"
+  ]
+}

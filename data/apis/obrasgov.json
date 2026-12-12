@@ -1,0 +1,23 @@
+{
+  "slug": "obrasgov",
+  "name": "Obrasgov.br Open Data",
+  "provider": "Brazilian Federal Government",
+  "category": "government",
+  "description": "Browse infrastructure projects funded by Brazil’s federal government.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The Brazilian government provides public, automated access to its infrastructure project catalog. The current API returns paginated project lists without a documented credential requirement or fixed numerical quota.",
+  "docs": "https://api-publica.obrasgov.gestao.gov.br/obras/docs",
+  "source": "https://api-publica.obrasgov.gestao.gov.br/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /obras/projeto-investimento"
+  ],
+  "tags": [
+    "brazil",
+    "public works",
+    "infrastructure",
+    "open data"
+  ]
+}

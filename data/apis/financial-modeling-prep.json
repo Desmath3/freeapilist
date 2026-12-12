@@ -1,0 +1,26 @@
+{
+  "slug": "financial-modeling-prep",
+  "name": "Financial Modeling Prep",
+  "provider": "Financial Modeling Prep",
+  "category": "finance",
+  "description": "Look up US company profiles, financial statements and end-of-day data.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 250,
+    "period": "day"
+  },
+  "terms": "The free Basic plan provides 250 calls daily for personal use. Coverage depends on the endpoint and exchange. Displaying or redistributing the data requires a separate license.",
+  "docs": "https://site.financialmodelingprep.com/developer/docs",
+  "source": "https://site.financialmodelingprep.com/developer/docs/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /stable/profile",
+    "GET /stable/profile-cik"
+  ],
+  "tags": [
+    "stocks",
+    "company profiles",
+    "financial statements"
+  ]
+}

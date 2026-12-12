@@ -1,0 +1,25 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "isdayoff",
+  "name": "isDayOff",
+  "provider": "isDayOff",
+  "description": "Check workdays, days off and shortened shifts for a date or range.",
+  "terms": "Query dates without a key. Choose a country by its two-letter code and opt in to shortened-day or holiday flags. Results use numeric codes. The documentation gives no fixed request quota.",
+  "docs": "https://www.isdayoff.ru/docs/",
+  "source": "https://www.isdayoff.ru/docs/",
+  "endpoints": [
+    "GET /{YYYYMMDD}",
+    "GET /today",
+    "GET /api/getdata"
+  ],
+  "tags": [
+    "working days",
+    "Russia",
+    "business calendar",
+    "holidays"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "fraudcoins",
+  "name": "FraudCoins",
+  "provider": "FraudCoins",
+  "description": "Explore dated crypto supply concentration scores and their history.",
+  "terms": "Open JSON files require no key or registration. The provider publishes no rate limit. Commercial reuse is permitted under CC BY 4.0 with credit and a link to the source.",
+  "docs": "https://fraudcoins.com/data/",
+  "source": "https://fraudcoins.com/data/",
+  "endpoints": [
+    "GET /dataset/v1/index.json",
+    "GET /scores.json",
+    "GET /history.json"
+  ],
+  "tags": [
+    "token supply",
+    "concentration",
+    "crypto data",
+    "historical scores"
+  ]
+}

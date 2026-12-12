@@ -1,0 +1,23 @@
+{
+  "slug": "septa-alerts",
+  "name": "SEPTA Alerts",
+  "provider": "SEPTA",
+  "category": "transport",
+  "description": "Check Philadelphia bus and trolley routes for service alerts and detour notices.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public alert feed",
+  "terms": "The public route alert list is available without a key. Cache results and check the agency’s service notices for current conditions.",
+  "docs": "https://api.septa.org/",
+  "source": "https://api.septa.org/api/Alerts/index.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/Alerts/index.php"
+  ],
+  "tags": [
+    "philadelphia",
+    "alerts",
+    "transit"
+  ]
+}

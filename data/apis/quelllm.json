@@ -1,0 +1,26 @@
+{
+  "slug": "quelllm",
+  "name": "QuelLLM",
+  "provider": "QuelLLM.fr",
+  "category": "ai",
+  "description": "Compare local language models by memory needs, licenses and benchmarks.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The keyless JSON catalog covers models, GPU specifications and rankings. Credit QuelLLM.fr under CC BY 4.0. The provider does not specify a fixed request allowance.",
+  "docs": "https://quelllm.fr/api/",
+  "source": "https://quelllm.fr/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/index.json",
+    "GET /api/models.json",
+    "GET /api/gpus.json"
+  ],
+  "tags": [
+    "local models",
+    "llm",
+    "gpu",
+    "benchmark",
+    "vram"
+  ]
+}

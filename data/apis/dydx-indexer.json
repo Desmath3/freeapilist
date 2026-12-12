@@ -1,0 +1,23 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "dydx-indexer",
+  "name": "dYdX Indexer",
+  "provider": "dYdX",
+  "description": "Look up perpetual market symbols, prices and market configuration.",
+  "terms": "The public Indexer serves market data without an account. Select one market by ticker or request a list. Limits can vary by indexer host. Private node methods are separate.",
+  "docs": "https://docs.dydx.xyz/indexer-client/http/markets/get_perpetual_markets",
+  "source": "https://docs.dydx.xyz/interaction/endpoints",
+  "endpoints": [
+    "GET /v4/perpetualMarkets"
+  ],
+  "tags": [
+    "perpetual markets",
+    "market metadata",
+    "dYdX",
+    "indexer"
+  ]
+}

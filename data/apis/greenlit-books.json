@@ -1,0 +1,26 @@
+{
+  "slug": "greenlit-books",
+  "name": "Greenlit Books",
+  "provider": "Greenlit Books",
+  "category": "books",
+  "description": "Browse technical books by audience, series, reading order and the questions each title answers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog and series",
+  "terms": "The catalog is available without a key. Chapter previews and full books have different access terms. Include credit and a link when quoting a sample chapter.",
+  "docs": "https://greenlitbooks.com/developers",
+  "source": "https://greenlitbooks.com/api/v1/series",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/books",
+    "GET /api/v1/series",
+    "GET /api/v1/concepts"
+  ],
+  "tags": [
+    "technical books",
+    "reading order",
+    "chapters",
+    "series"
+  ]
+}

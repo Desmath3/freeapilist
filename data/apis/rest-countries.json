@@ -1,0 +1,27 @@
+{
+  "slug": "rest-countries",
+  "name": "REST Countries",
+  "provider": "REST Countries",
+  "category": "geolocation",
+  "description": "Find country names, codes, currencies and flags by country property.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "All APIs on an account share the free quota. It resets on the monthly signup anniversary. Continued excess use after a grace period freezes access until the reset or an upgrade.",
+  "docs": "https://restcountries.com/docs/countries",
+  "source": "https://restcountries.com/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /countries/v5/codes.alpha_2/{code}",
+    "GET /countries/v5/names.common/{name}"
+  ],
+  "tags": [
+    "countries",
+    "currencies",
+    "iso codes",
+    "flags"
+  ]
+}

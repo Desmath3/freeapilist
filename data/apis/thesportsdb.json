@@ -1,0 +1,26 @@
+{
+  "slug": "thesportsdb",
+  "name": "TheSportsDB",
+  "provider": "TheSportsDB",
+  "category": "sports",
+  "description": "Test sports fixtures and completed league results with public sample access.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Use the shared public v1 key for development and testing. Result counts vary by endpoint. Commercial use and app store publication need the appropriate paid plan.",
+  "docs": "https://www.thesportsdb.com/API.php",
+  "source": "https://api.thesportsdb.com/docs_terms_of_use.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/json/{key}/eventspastleague.php",
+    "GET /api/v1/json/{key}/eventsnextleague.php"
+  ],
+  "tags": [
+    "fixtures",
+    "leagues",
+    "sports results"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "opensubtitles",
+  "name": "OpenSubtitles API",
+  "provider": "OpenSubtitles",
+  "category": "entertainment",
+  "description": "Search subtitle metadata by title, episode and language.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "second"
+  },
+  "terms": "The free API tier allows five requests per second per IP. Register an application and include its API key and a descriptive User-Agent. File downloads have separate allowances.",
+  "docs": "https://opensubtitles.stoplight.io/docs/opensubtitles-api",
+  "source": "https://blog.opensubtitles.com/opensubtitles/how-to-build-a-movie-subtitle-finder-cli-with-python-and-the-opensubtitles-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/subtitles"
+  ],
+  "tags": [
+    "subtitles",
+    "localization",
+    "movies",
+    "languages"
+  ]
+}

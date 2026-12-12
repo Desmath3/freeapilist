@@ -1,0 +1,27 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "minute"
+  },
+  "slug": "coinremitter-rates",
+  "name": "Coinremitter Rates",
+  "provider": "Coinremitter",
+  "description": "Convert fiat and crypto values and list supported coins and networks.",
+  "terms": "The conversion and supported-currency routes need no key. They share 50 requests per minute per IP and user agent. Rate data is cached for a minute. Wallet operations use separate credentials.",
+  "docs": "https://api.coinremitter.com/docs",
+  "source": "https://api.coinremitter.com/docs",
+  "endpoints": [
+    "POST /v1/rate/fiat-to-crypto",
+    "POST /v1/rate/crypto-to-fiat",
+    "POST /v1/rate/supported-currency"
+  ],
+  "tags": [
+    "conversion rates",
+    "fiat",
+    "currency metadata"
+  ]
+}

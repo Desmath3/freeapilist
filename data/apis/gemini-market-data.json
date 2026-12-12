@@ -1,0 +1,27 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "slug": "gemini-market-data",
+  "name": "Gemini Market Data",
+  "provider": "Gemini",
+  "description": "List Gemini trading pairs and read price summaries for individual symbols.",
+  "terms": "Public market reads require no key. The limit is 120 requests per minute and Gemini recommends one per second. Use is limited by the market data agreement, including restrictions on redistribution.",
+  "docs": "https://developer.gemini.com/rest/market-data",
+  "source": "https://www.gemini.com/legal/api-agreement",
+  "endpoints": [
+    "GET /v1/symbols",
+    "GET /v1/symbols/details/{symbol}",
+    "GET /v2/ticker/{symbol}"
+  ],
+  "tags": [
+    "market prices",
+    "tickers",
+    "trading pairs"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "valr",
+  "name": "VALR Public API",
+  "provider": "VALR",
+  "category": "cryptocurrency",
+  "description": "See exchange-wide market summaries or narrow results to a currency pair.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "The public routes allow 10 calls per minute without authentication. The provider lists higher limits for separately authenticated requests. No trading or account access is included here.",
+  "docs": "https://docs.valr.com/",
+  "source": "https://docs.valr.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/public/marketsummary",
+    "GET /v1/public/{currencyPair}/marketsummary"
+  ],
+  "tags": [
+    "exchange markets",
+    "currency pairs",
+    "South Africa"
+  ]
+}

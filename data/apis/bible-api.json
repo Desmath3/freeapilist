@@ -1,0 +1,25 @@
+{
+  "slug": "bible-api",
+  "name": "Bible-API.com",
+  "provider": "Tim Morgan",
+  "category": "books",
+  "description": "Look up a verse or a range of Bible passages using a human-readable reference.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "15 requests / 30 seconds",
+  "terms": "The hobby service allows 15 requests per IP every 30 seconds. Use it for individual passages. Obtain full editions from the open-bibles project and check each translation’s rights.",
+  "docs": "https://bible-api.com/",
+  "source": "https://bible-api.com/john+3:16",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{reference}",
+    "GET /data/{translation}/{book}/{chapter}"
+  ],
+  "tags": [
+    "bible",
+    "verses",
+    "passage lookup",
+    "translations"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "census-data",
+  "name": "Census Data API",
+  "provider": "US Census Bureau",
+  "category": "government",
+  "description": "Find aggregate population and housing statistics from US Census surveys.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free key for data queries",
+  "terms": "A free key is required for data queries. Requests may include up to 50 variables. Dataset paths specify the release year and survey.",
+  "docs": "https://api.census.gov/data/2024/acs/acs5/examples.html",
+  "source": "https://www.census.gov/data/developers/guidance/api-user-guide.API_Key.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/2024/acs/acs5"
+  ],
+  "tags": [
+    "census",
+    "population",
+    "american community survey"
+  ]
+}

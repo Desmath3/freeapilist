@@ -1,0 +1,22 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "personality-fyi",
+  "name": "Personality.fyi",
+  "provider": "Personality.fyi",
+  "description": "Browse reference descriptions for the 16 personality types.",
+  "terms": "The public JSON data is CC0 and requires no key. Credit is optional. The provider asks callers to avoid sustained high traffic.",
+  "docs": "https://personality.fyi/api/",
+  "source": "https://personality.fyi/api/",
+  "endpoints": [
+    "GET /api/v1/types"
+  ],
+  "tags": [
+    "personality types",
+    "mbti",
+    "reference data"
+  ]
+}

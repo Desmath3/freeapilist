@@ -1,0 +1,25 @@
+{
+  "slug": "coinlobster",
+  "name": "CoinLobster Public API",
+  "provider": "CoinLobster",
+  "category": "cryptocurrency",
+  "description": "Read aggregate trading volumes and unusual market flows by coin or network.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Public feeds with IP limits",
+  "terms": "Public summaries require no account or key. IP rate limits apply, and some coin-level amounts are hidden. Commercial product rights are documented for paid plans. Raw data resale is excluded.",
+  "docs": "https://coinlobster.com/developers",
+  "source": "https://coinlobster.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/public/defi-summary",
+    "GET /api/public/whale-radar"
+  ],
+  "tags": [
+    "market activity",
+    "network volume",
+    "tvl",
+    "aggregate data"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "slug": "clickup",
+  "name": "ClickUp API",
+  "provider": "ClickUp",
+  "description": "Retrieve tasks, custom fields and project details from ClickUp workspaces.",
+  "terms": "Free Forever needs no card and allows 100 requests per minute per token. Personal tokens and OAuth apps share the same rate policy.",
+  "docs": "https://developer.clickup.com/reference/gettask",
+  "source": "https://developer.clickup.com/docs/rate-limits",
+  "endpoints": [
+    "GET /api/v2/task/{task_id}"
+  ],
+  "tags": [
+    "tasks",
+    "project management",
+    "workspace"
+  ]
+}

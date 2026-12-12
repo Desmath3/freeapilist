@@ -1,0 +1,26 @@
+{
+  "slug": "qrlanza",
+  "name": "QRlanza API",
+  "provider": "QRlanza",
+  "category": "development",
+  "description": "Create static SVG and PNG QR codes for URLs and arbitrary text.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "day"
+  },
+  "terms": "The free API allows 20 requests per IP per day, with a burst limit of five per minute. REST and MCP share the allowance. Daily quotas reset at midnight UTC.",
+  "docs": "https://qrlanza.com/free-qr-code-api",
+  "source": "https://qrlanza.com/free-qr-code-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/free/qr"
+  ],
+  "tags": [
+    "qr code",
+    "static images",
+    "svg",
+    "png"
+  ]
+}

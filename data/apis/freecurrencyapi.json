@@ -1,0 +1,25 @@
+{
+  "slug": "freecurrencyapi",
+  "name": "Freecurrencyapi",
+  "provider": "Freecurrencyapi",
+  "category": "finance",
+  "description": "Look up the latest exchange rates for a base currency and an optional list of target currencies.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Personal projects get 1,000 requests per month and ten requests per minute. The API returns HTTP 429 when either limit is reached. Commercial projects require a paid plan.",
+  "docs": "https://freecurrencyapi.com/docs/latest",
+  "source": "https://freecurrencyapi.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/latest"
+  ],
+  "tags": [
+    "foreign exchange",
+    "currency converter",
+    "daily rates"
+  ]
+}

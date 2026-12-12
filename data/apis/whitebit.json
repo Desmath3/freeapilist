@@ -1,0 +1,25 @@
+{
+  "slug": "whitebit",
+  "name": "WhiteBIT Market Data",
+  "provider": "WhiteBIT",
+  "category": "cryptocurrency",
+  "description": "Browse WhiteBIT spot and futures markets and their listed trading pairs.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2000,
+    "period": "10 seconds"
+  },
+  "terms": "The market information route allows 2,000 requests per 10 seconds per IP. This endpoint has its own limit and is available without registration. Other public routes use separate caps.",
+  "docs": "https://docs.whitebit.com/api-reference/market-data/market-info",
+  "source": "https://docs.whitebit.com/api-reference/rate-limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v4/public/markets"
+  ],
+  "tags": [
+    "market listings",
+    "trading pairs",
+    "spot markets"
+  ]
+}

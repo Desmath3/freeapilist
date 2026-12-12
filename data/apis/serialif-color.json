@@ -1,0 +1,23 @@
+{
+  "slug": "serialif-color",
+  "name": "Serialif Color",
+  "provider": "Serialif",
+  "category": "art-design",
+  "description": "Convert hex, RGB, HSL and named colors and inspect related shades and color values.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Color lookups work without a key. The documentation does not specify a numerical request allowance. Cache conversions that you reuse.",
+  "docs": "https://color.serialif.com/",
+  "source": "https://color.serialif.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{color}"
+  ],
+  "tags": [
+    "palette",
+    "hex",
+    "rgb",
+    "color conversion"
+  ]
+}

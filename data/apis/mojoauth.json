@@ -1,0 +1,24 @@
+{
+  "slug": "mojoauth",
+  "name": "MojoAuth",
+  "provider": "MojoAuth",
+  "category": "authentication",
+  "description": "Offer passwordless sign-in with hosted login pages and email links.",
+  "auth": "account",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "25,000 monthly active users",
+  "terms": "The free account covers core passwordless features for up to 25,000 monthly active users. It includes hosted pages, email links and selected social logins. No card is required.",
+  "docs": "https://mojoauth.com/docs/applications/oidc-applications/",
+  "source": "https://mojoauth.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /.well-known/openid-configuration"
+  ],
+  "tags": [
+    "passwordless",
+    "identity",
+    "openid connect",
+    "hosted login"
+  ]
+}

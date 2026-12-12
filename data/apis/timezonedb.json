@@ -1,0 +1,26 @@
+{
+  "slug": "timezonedb",
+  "name": "TimeZoneDB",
+  "provider": "TimeZoneDB",
+  "category": "geolocation",
+  "description": "Find a location’s time zone, UTC offset and daylight saving status.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "terms": "The free API is for personal, noncommercial projects. It has no total query cap, but requests faster than once per second are blocked.",
+  "docs": "https://timezonedb.com/references/get-time-zone",
+  "source": "https://timezonedb.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2.1/get-time-zone"
+  ],
+  "tags": [
+    "time zone",
+    "daylight saving",
+    "utc offset",
+    "coordinates"
+  ]
+}

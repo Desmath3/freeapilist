@@ -1,0 +1,27 @@
+{
+  "slug": "3dtexel",
+  "name": "3DTexel",
+  "provider": "3DTexel",
+  "category": "art-design",
+  "description": "Search 3D materials, textures and lighting assets by type and license.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Read-only searches share 120 requests per minute per IP. Check each asset’s license and price. Downloads require an account and key even for CC0 files, and generation uses credits.",
+  "docs": "https://3dtexel.com/developers/",
+  "source": "https://3dtexel.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /wp-json/3dtexel/v1/public/search",
+    "GET /wp-json/3dtexel/v1/public/types"
+  ],
+  "tags": [
+    "textures",
+    "3d assets",
+    "pbr",
+    "hdri"
+  ]
+}

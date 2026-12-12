@@ -1,0 +1,28 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "slug": "tradingcalendars",
+  "name": "TradingCalendars",
+  "provider": "TradingCalendars.com",
+  "description": "Check exchange holidays, market hours and business days across currencies.",
+  "terms": "Verify your email to get ten calls each day across all calendar types. The quota resets at midnight UTC. Internal business use and individual results are permitted. Redistributing calendars requires a separate license.",
+  "docs": "https://tradingcalendars.com/documentation",
+  "source": "https://tradingcalendars.com/pricing",
+  "endpoints": [
+    "GET /v1/holidays",
+    "GET /v1/is-business-day",
+    "GET /v1/market-status"
+  ],
+  "tags": [
+    "exchanges",
+    "settlement dates",
+    "forex",
+    "bank holidays"
+  ]
+}

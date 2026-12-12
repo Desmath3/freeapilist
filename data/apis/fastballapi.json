@@ -1,0 +1,24 @@
+{
+  "slug": "fastballapi",
+  "name": "FastballAPI",
+  "provider": "FastballAPI",
+  "category": "sports",
+  "description": "Review Major League Baseball team standings and completed game totals.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "500 credits per month",
+  "terms": "A team list costs one credit and standings cost two. The free balance tops up monthly. Commercial display of derived values is permitted without raw feed resale.",
+  "docs": "https://fastballapi.com/docs",
+  "source": "https://fastballapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/list_teams",
+    "POST /v1/get_standings"
+  ],
+  "tags": [
+    "baseball",
+    "MLB",
+    "standings"
+  ]
+}

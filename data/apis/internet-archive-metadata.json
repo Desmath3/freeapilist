@@ -1,0 +1,23 @@
+{
+  "slug": "internet-archive-metadata",
+  "name": "Internet Archive Metadata",
+  "provider": "Internet Archive",
+  "category": "open-data",
+  "description": "Look up the description, files and collections attached to an archive item.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public metadata",
+  "terms": "Public metadata is available without login. Rights and access to files vary by item.",
+  "docs": "https://archive.org/developers/md-read.html",
+  "source": "https://archive.org/metadata/etree",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /metadata/{identifier}"
+  ],
+  "tags": [
+    "archives",
+    "files",
+    "collections"
+  ]
+}

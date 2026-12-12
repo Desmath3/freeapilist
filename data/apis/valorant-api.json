@@ -1,0 +1,24 @@
+{
+  "slug": "valorant-api",
+  "name": "Valorant-API",
+  "provider": "Valorant-API",
+  "category": "games",
+  "description": "Browse localized VALORANT agents, maps and game artwork.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public game metadata",
+  "terms": "The unofficial project offers localized data in 18 languages. No fixed request cap is listed. Riot Games retains rights to its game assets.",
+  "docs": "https://valorant-api.com/",
+  "source": "https://valorant-api.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/agents",
+    "GET /v1/maps"
+  ],
+  "tags": [
+    "valorant",
+    "agents",
+    "maps"
+  ]
+}

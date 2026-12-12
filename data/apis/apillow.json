@@ -1,0 +1,23 @@
+{
+  "slug": "apillow",
+  "name": "APIllow",
+  "provider": "APIllow",
+  "category": "open-data",
+  "description": "Look up US real estate listings by city or postal code.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 properties / month",
+  "terms": "A free key covers 50 properties each month, with up to five returned per call. Review data rights before displaying listings.",
+  "docs": "https://apillow.co/docs.html",
+  "source": "https://apillow.co/docs.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/properties"
+  ],
+  "tags": [
+    "properties",
+    "real estate",
+    "housing"
+  ]
+}

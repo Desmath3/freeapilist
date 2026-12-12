@@ -1,0 +1,25 @@
+{
+  "slug": "qelka",
+  "name": "Qelka",
+  "provider": "Qelka",
+  "category": "data-validation",
+  "description": "Check EU VAT registrations and look up Legal Entity Identifiers for business onboarding.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 credits / month",
+  "terms": "The free plan includes 100 shared credits each month with no card. VAT checks and LEI lookups each cost one credit. Other operations can consume more. Cached responses can still count.",
+  "docs": "https://qelka.com/docs",
+  "source": "https://qelka.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/vat",
+    "POST /v1/lei"
+  ],
+  "tags": [
+    "vat",
+    "lei",
+    "company records",
+    "business verification"
+  ]
+}

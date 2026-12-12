@@ -1,0 +1,24 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "openrouteservice",
+  "name": "openrouteservice",
+  "provider": "HeiGIT",
+  "description": "Calculate walking, cycling, driving and wheelchair routes.",
+  "terms": "A free HeiGIT account includes a Standard key. Request limits vary by service. Check your dashboard for daily allowances and follow the map attribution rules.",
+  "docs": "https://playground.heigit.org/",
+  "source": "https://api.heigit.org/",
+  "endpoints": [
+    "GET /openrouteservice/v2/directions/{profile}",
+    "POST /openrouteservice/v2/directions/{profile}/json"
+  ],
+  "tags": [
+    "routing",
+    "directions",
+    "cycling",
+    "accessibility"
+  ]
+}

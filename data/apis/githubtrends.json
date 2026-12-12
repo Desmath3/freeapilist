@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "githubtrends",
+  "name": "GithubTrends",
+  "provider": "GithubTrends",
+  "description": "Explore trending GitHub projects and track weekly changes in star counts.",
+  "terms": "The public JSON feed refreshes daily without a key. Star counts refresh weekly. The provider appreciates attribution but makes it optional.",
+  "docs": "https://githubtrends.app/api/",
+  "source": "https://githubtrends.app/api/",
+  "endpoints": [
+    "GET /api/v1/repos.json"
+  ],
+  "tags": [
+    "github",
+    "repositories",
+    "stars",
+    "trending"
+  ]
+}

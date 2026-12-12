@@ -1,0 +1,25 @@
+{
+  "slug": "stockfit",
+  "name": "StockFit",
+  "provider": "StockFit",
+  "category": "finance",
+  "description": "Read income statements and source references from US company filings.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 300,
+    "period": "day"
+  },
+  "terms": "A free personal key allows 300 requests per day and 50 per minute. The free plan covers one year of history. Commercial rights and longer histories require a paid plan.",
+  "docs": "https://api.stockfit.io/docs/",
+  "source": "https://developer.stockfit.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/api/financials/income-statement"
+  ],
+  "tags": [
+    "income statements",
+    "sec filings",
+    "company data"
+  ]
+}

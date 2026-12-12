@@ -1,0 +1,23 @@
+{
+  "slug": "refuge-restrooms",
+  "name": "REFUGE Restrooms",
+  "provider": "REFUGE Restrooms",
+  "category": "transport",
+  "description": "Browse a community directory of accessible and gender-inclusive public restrooms.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free directory",
+  "terms": "The keyless public API provides community submissions. Verify accessibility details and opening hours locally before relying on a listing.",
+  "docs": "https://www.refugerestrooms.org/api/docs/",
+  "source": "https://www.refugerestrooms.org/api/v1/restrooms.json?page=1&per_page=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/restrooms.json"
+  ],
+  "tags": [
+    "accessibility",
+    "restrooms",
+    "public facilities"
+  ]
+}

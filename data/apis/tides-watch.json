@@ -1,0 +1,25 @@
+{
+  "slug": "tides-watch",
+  "name": "tides.watch",
+  "provider": "tides.watch",
+  "category": "weather",
+  "description": "Find predicted tides with the source station and data credits attached.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Free keys are for testing and personal projects. Display the returned source credits and state that estimates are unsuitable for navigation or safety decisions.",
+  "docs": "https://tides.watch/api/",
+  "source": "https://tides.watch/api/terms/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/tides"
+  ],
+  "tags": [
+    "tide predictions",
+    "coastal data",
+    "tide stations"
+  ]
+}

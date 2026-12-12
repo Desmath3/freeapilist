@@ -1,0 +1,25 @@
+{
+  "slug": "sthan-us-geocoding",
+  "name": "USA Geocoding",
+  "provider": "sthan.io",
+  "category": "geolocation",
+  "description": "Match US map coordinates to the nearest place label or street address.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3000,
+    "period": "month"
+  },
+  "terms": "The free plan combines forward and reverse geocoding, with a daily maximum of 100 requests. No payment card is required. Some reverse matches identify only a road.",
+  "docs": "https://sthan.io/products/reverse-geocoding-usa",
+  "source": "https://sthan.io/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /Geocoding/USA/Reverse/{latitude}/{longitude}"
+  ],
+  "tags": [
+    "united states",
+    "reverse geocoding",
+    "map labels"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "tmdb",
+  "name": "TMDB API",
+  "provider": "The Movie Database",
+  "category": "entertainment",
+  "description": "Search movies by title and retrieve release dates, ratings and artwork.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "The developer API is free for noncommercial projects. Include an approved logo and the required disclaimer in your About or Credits section. Commercial use needs a separate license.",
+  "docs": "https://developer.themoviedb.org/reference/search-movie",
+  "source": "https://developer.themoviedb.org/docs/faq",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /3/search/movie"
+  ],
+  "tags": [
+    "movies",
+    "film",
+    "television",
+    "posters"
+  ]
+}

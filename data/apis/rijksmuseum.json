@@ -1,0 +1,26 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "rijksmuseum",
+  "name": "Rijksmuseum Search API",
+  "provider": "Rijksmuseum",
+  "description": "Find museum object identifiers by maker, material, date or catalog number.",
+  "summary": "Search the Rijksmuseum collection.",
+  "allowance": "100 results per page",
+  "terms": "Keyless search returns up to 100 object identifiers per page. Follow the next link for more results. Public-domain and CC0 items permit commercial reuse. Check the rights notice for each record and image.",
+  "docs": "https://data.rijksmuseum.nl/docs/search",
+  "source": "https://data.rijksmuseum.nl/policy/",
+  "endpoints": [
+    "GET /search/collection"
+  ],
+  "tags": [
+    "museum",
+    "paintings",
+    "art history",
+    "linked data",
+    "collections"
+  ]
+}

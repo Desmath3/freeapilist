@@ -1,0 +1,24 @@
+{
+  "slug": "act-open-data",
+  "name": "ACT Open Data Catalog",
+  "provider": "ACT Government",
+  "category": "government",
+  "description": "Discover datasets published by the Australian Capital Territory and find their source pages.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog search",
+  "terms": "Filter Socrata’s Discovery API to the www.data.act.gov.au domain. Access to the catalog does not guarantee that individual data feeds are current or freely licensed.",
+  "docs": "https://dev.socrata.com/consumers/getting-started.html",
+  "source": "https://api.us.socrata.com/api/catalog/v1?domains=www.data.act.gov.au&limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/catalog/v1"
+  ],
+  "tags": [
+    "Australia",
+    "Canberra",
+    "open data",
+    "dataset search"
+  ]
+}

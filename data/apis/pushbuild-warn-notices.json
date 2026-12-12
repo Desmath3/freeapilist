@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "pushbuild-warn-notices",
+  "name": "WARN Layoff Notices",
+  "provider": "Pushbuild",
+  "description": "Find public US layoff and workplace closure notices by state.",
+  "terms": "Pushbuild includes $1 a month across its APIs. At $0.80 per 1,000 notices, this covers 1,250 records if used here alone. Empty searches incur no charge.",
+  "docs": "https://pushbuild.com/apis/warn-layoff-notices.html",
+  "source": "https://pushbuild.com/apis/",
+  "endpoints": [
+    "POST /warn-layoff-notices/run"
+  ],
+  "tags": [
+    "layoffs",
+    "warn act",
+    "labor market",
+    "united states"
+  ],
+  "allowance": "$1 monthly credit shared across APIs"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "placebear",
+  "name": "Placebear",
+  "provider": "Placebear",
+  "category": "animals",
+  "description": "Generate bear photo placeholders in color or grayscale at a chosen size.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public requests take a width and height in pixels. Use the /g/ path for grayscale. Check image rights before reusing photographs outside a mockup.",
+  "docs": "https://placebear.com/",
+  "source": "https://placebear.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{width}/{height}",
+    "GET /g/{width}/{height}"
+  ],
+  "tags": [
+    "bears",
+    "placeholders",
+    "photos",
+    "design"
+  ]
+}

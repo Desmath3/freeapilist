@@ -1,0 +1,23 @@
+{
+  "slug": "tidytools",
+  "name": "TidyTools",
+  "provider": "TidyTools",
+  "category": "development",
+  "description": "Turn an authorized public HTML page or PDF into Markdown with source metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "About 10 requests / minute per IP",
+  "terms": "The free converter returns up to 100,000 characters and caches results for a few minutes. It does not run page JavaScript. The per-IP rate is approximate.",
+  "docs": "https://tools.yukai.uk/free/url-to-markdown",
+  "source": "https://tools.yukai.uk/llms.txt",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /md/{url}"
+  ],
+  "tags": [
+    "markdown",
+    "pdf",
+    "text conversion"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "sheetdb",
+  "name": "SheetDB",
+  "provider": "SheetDB",
+  "category": "development",
+  "description": "Read and search rows from Google Sheets through REST endpoints configured by the sheet owner.",
+  "auth": "account",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The free account supports two spreadsheet APIs and 500 requests per month in total. Configure read permissions and authentication before sharing a sheet endpoint.",
+  "docs": "https://docs.sheetdb.io/",
+  "source": "https://sheetdb.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/{id}",
+    "GET /api/v1/{id}/search"
+  ],
+  "tags": [
+    "google sheets",
+    "sheetsu",
+    "spreadsheets"
+  ]
+}

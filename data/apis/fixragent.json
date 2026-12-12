@@ -1,0 +1,26 @@
+{
+  "slug": "fixragent",
+  "name": "fixRAgent Triage",
+  "provider": "fixRAgent",
+  "category": "ai",
+  "description": "Classify visible maintenance issues and suggest the trade to contact.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 60,
+    "period": "day"
+  },
+  "terms": "The free demo key allows 60 requests per UTC day, with 20 requests per IP each hour and a shared daily budget. Images are capped at 3 MB. Keep the supplied urgency and hazard text when displaying results.",
+  "docs": "https://fixragent.com/docs",
+  "source": "https://fixragent.com/api-terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/triage"
+  ],
+  "tags": [
+    "building maintenance",
+    "image classification",
+    "property",
+    "triage"
+  ]
+}

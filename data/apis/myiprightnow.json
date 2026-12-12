@@ -1,0 +1,22 @@
+{
+  "slug": "myiprightnow",
+  "name": "My IP Right Now",
+  "provider": "My IP Right Now",
+  "category": "development",
+  "description": "Read the calling connection’s public IP address from a JSON response.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The provider documents an open JSON endpoint with browser access and no key. Responses carry a no-store directive. The website does not publish a fixed usage ceiling.",
+  "docs": "https://myiprightnow.com/",
+  "source": "https://myiprightnow.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/ip"
+  ],
+  "tags": [
+    "public ip",
+    "network diagnostics",
+    "json"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 240,
+    "period": "minute"
+  },
+  "slug": "cryptokeyhole",
+  "name": "CryptoKeyhole",
+  "provider": "CryptoKeyhole",
+  "description": "Read historical crypto charts and sentiment scores in JSON or CSV.",
+  "terms": "Personal use of free charts needs no key. The limit is 240 requests per minute per IP. Credit CryptoKeyhole and link to the source chart. Commercial use of derived series needs a separate plan.",
+  "docs": "https://cryptokeyhole.com/data-access/",
+  "source": "https://cryptokeyhole.com/data-access/",
+  "endpoints": [
+    "GET /api/v1/series",
+    "GET /api/v1/fear-and-greed"
+  ],
+  "tags": [
+    "historical data",
+    "sentiment",
+    "Bitcoin",
+    "CSV"
+  ]
+}

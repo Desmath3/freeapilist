@@ -1,0 +1,24 @@
+{
+  "slug": "govdata-de",
+  "name": "GovData Metadata Catalog",
+  "provider": "GovData",
+  "category": "government",
+  "description": "Search metadata from Germany’s federal, state and local open data publishers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public DCAT catalog",
+  "terms": "The service supports RDF, Turtle and JSON-LD output. Keep queries narrow because responses can be large. Usage rights depend on the original publisher.",
+  "docs": "https://www.govdata.de/suche/daten/govdata-metadatenkatalog",
+  "source": "https://ckan.govdata.de/api/3/action/dcat_catalog_search?q=kindergarten&format=jsonld&rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/dcat_catalog_search"
+  ],
+  "tags": [
+    "Germany",
+    "DCAT",
+    "metadata",
+    "linked data"
+  ]
+}

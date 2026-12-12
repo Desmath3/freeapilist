@@ -1,0 +1,26 @@
+{
+  "slug": "trustydata",
+  "name": "TrustyData",
+  "provider": "TrustyData",
+  "category": "geolocation",
+  "description": "Find French municipalities and autocomplete locality names for forms.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20000,
+    "period": "month"
+  },
+  "terms": "The Discovery tier includes locality search and address suggestions. At the cap, requests return HTTP 429 until the next month, without overage charges.",
+  "docs": "https://trustydata.fr/docs/communes.html",
+  "source": "https://trustydata.fr/docs/plans.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /services/v1/locality/autocomplete",
+    "GET /services/v1/locality/search"
+  ],
+  "tags": [
+    "france",
+    "municipalities",
+    "autocomplete"
+  ]
+}

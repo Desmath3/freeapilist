@@ -1,0 +1,25 @@
+{
+  "slug": "sensor-community",
+  "name": "Sensor.Community",
+  "provider": "Sensor.Community",
+  "category": "environment",
+  "description": "Read recent air-quality, temperature and humidity measurements from community sensors.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public five-minute readings",
+  "terms": "Use the published JSON feeds for reporting and cache results for at least five minutes. Excessive requests can be blocked. Confirm the applicable license before redistributing sensor data.",
+  "docs": "https://github.com/opendata-stuttgart/meta/wiki/EN-APIs",
+  "source": "https://github.com/opendata-stuttgart/meta/wiki/EN-APIs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /static/v2/data.json",
+    "GET /static/v2/data.1h.json",
+    "GET /static/v2/data.24h.json"
+  ],
+  "tags": [
+    "air quality",
+    "particulate matter",
+    "humidity"
+  ]
+}

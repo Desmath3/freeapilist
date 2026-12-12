@@ -1,0 +1,24 @@
+{
+  "slug": "sldx",
+  "name": "SLDX",
+  "provider": "SLDX",
+  "category": "finance",
+  "description": "Read Brazilian equity prices and company fundamentals from B3 markets.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "300 credits / rolling 30 days",
+  "terms": "The free plan covers Brazilian shares, indices and currency data, and cryptocurrency modules. It includes 300 credits per rolling 30 days without a payment card. Different requests can have different credit costs.",
+  "docs": "https://api.sldx.com.br/docs/",
+  "source": "https://api.sldx.com.br/llms.txt",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /stock-price/{symbol}",
+    "GET /stock-fundamentals/{symbol}"
+  ],
+  "tags": [
+    "brazil",
+    "b3",
+    "equities"
+  ]
+}

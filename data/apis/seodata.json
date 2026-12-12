@@ -1,0 +1,25 @@
+{
+  "slug": "seodata",
+  "name": "seodata.dev",
+  "provider": "seodata.dev",
+  "category": "development",
+  "description": "Find keyword search volume, estimated cost per click and competition by country.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "day"
+  },
+  "terms": "The anonymous quota is 20 lookups per day. A free account raises it to 50 per day with a 500 per month ceiling. The API returns HTTP 429 until the limit resets.",
+  "docs": "https://www.seodata.dev/llms.txt",
+  "source": "https://www.seodata.dev/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/keyword"
+  ],
+  "tags": [
+    "keywords",
+    "search volume",
+    "seo"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "liftradar",
+  "name": "LiftRadar",
+  "provider": "LiftRadar",
+  "category": "sports",
+  "description": "Check ski resort opening status, lift availability and snow reports.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Credit LiftRadar and the sources named in each report. Verify resort and third-party terms before commercial reuse. Public JSON files require no signup.",
+  "docs": "https://liftradar.eu/api",
+  "source": "https://liftradar.eu/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /json/index.json",
+    "GET /json/{country}/{id}.json"
+  ],
+  "tags": [
+    "skiing",
+    "lifts",
+    "snow conditions"
+  ]
+}

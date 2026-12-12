@@ -1,0 +1,27 @@
+{
+  "slug": "statistics-canada",
+  "name": "Statistics Canada Web Data Service",
+  "provider": "Statistics Canada",
+  "category": "open-data",
+  "description": "Find Canadian statistical tables and inspect their dimensions and footnotes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "second"
+  },
+  "terms": "Public table queries share a server limit of 50 requests per second, with a cap of 25 per IP. The lightweight inventory omits dimensions and footnotes.",
+  "docs": "https://www.statcan.gc.ca/en/developers/wds",
+  "source": "https://www.statcan.gc.ca/en/developers/wds/user-guide",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /t1/wds/rest/getAllCubesList",
+    "GET /t1/wds/rest/getAllCubesListLite"
+  ],
+  "tags": [
+    "canada",
+    "statistics",
+    "datasets",
+    "tables"
+  ]
+}

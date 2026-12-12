@@ -1,0 +1,26 @@
+{
+  "slug": "sthan-us-address-parser",
+  "name": "USA Address Parser",
+  "provider": "sthan.io",
+  "category": "data-validation",
+  "description": "Split a US mailing address into street, unit, city, state and postal code fields.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3000,
+    "period": "month"
+  },
+  "terms": "The free parser key permits 3,000 requests per month and at most 100 per day. No card is required. Address verification has its own plan.",
+  "docs": "https://sthan.io/products/address-parser-usa",
+  "source": "https://sthan.io/pricing/united-states",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/address-parser/usa/speculative/{address}"
+  ],
+  "tags": [
+    "address parsing",
+    "postal codes",
+    "address components",
+    "united states"
+  ]
+}

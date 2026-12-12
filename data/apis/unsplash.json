@@ -1,0 +1,27 @@
+{
+  "slug": "unsplash",
+  "name": "Unsplash API",
+  "provider": "Unsplash",
+  "category": "art-design",
+  "description": "Search a photography catalog and retrieve random photos for an application.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "hour"
+  },
+  "terms": "Demo applications can make 50 JSON requests an hour. Production access requires approval. Use the supplied image URLs, credit the photographer and Unsplash, and follow download tracking guidelines.",
+  "docs": "https://unsplash.com/documentation",
+  "source": "https://unsplash.com/documentation",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search/photos",
+    "GET /photos/random"
+  ],
+  "tags": [
+    "stock photos",
+    "creative projects",
+    "photography",
+    "image search"
+  ]
+}

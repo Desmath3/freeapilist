@@ -1,0 +1,24 @@
+{
+  "slug": "owen-wilson-wow",
+  "name": "Owen Wilson Wow API",
+  "provider": "amamenko",
+  "category": "entertainment",
+  "description": "List the films and directors associated with Owen Wilson’s “wow” lines.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The maintainer offers free JSON lookups without a key. No request cap is published. The project’s source license does not establish rights to film clips.",
+  "docs": "https://github.com/amamenko/owen-wilson-wow-api",
+  "source": "https://github.com/amamenko/owen-wilson-wow-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /wows/movies",
+    "GET /wows/directors"
+  ],
+  "tags": [
+    "owen wilson",
+    "movies",
+    "directors",
+    "filmography"
+  ]
+}

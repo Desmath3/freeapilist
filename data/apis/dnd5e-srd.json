@@ -1,0 +1,24 @@
+{
+  "slug": "dnd5e-srd",
+  "name": "D&D 5e SRD API",
+  "provider": "5e-bits",
+  "category": "games",
+  "description": "Browse character classes and other rules from the Dungeons & Dragons System Reference Document.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open reference rules",
+  "terms": "Use versioned routes to select a rules edition. Follow the attribution and license requirements of the applicable reference document. This service covers reference material only.",
+  "docs": "https://docs.dnd5eapi.co/introduction",
+  "source": "https://www.dnd5eapi.co/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/2014/classes"
+  ],
+  "tags": [
+    "role playing",
+    "tabletop",
+    "SRD",
+    "game rules"
+  ]
+}

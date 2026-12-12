@@ -1,0 +1,18 @@
+---
+import { Bookmark } from "@lucide/astro"
+import type { API } from "../lib/schema"
+interface Props {
+  api: API
+}
+const { api } = Astro.props
+---
+
+<button
+  class="icon-button save"
+  data-save={api.slug}
+  aria-label={"Save " + api.name}
+  title="Save API"
+  aria-pressed="false"
+>
+  <Bookmark size={20} />
+</button>

@@ -1,0 +1,23 @@
+{
+  "slug": "contentful-images",
+  "name": "Contentful Images API",
+  "provider": "Contentful",
+  "category": "development",
+  "description": "Resize, crop and reformat published Contentful images through their URLs.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 GB of asset bandwidth / month",
+  "terms": "Public images use their published asset URLs. Hosting your own images requires a Contentful account. The Free plan shares 50 GB of monthly bandwidth across assets and does not allow extra consumption.",
+  "docs": "https://www.contentful.com/developers/docs/references/images-api/",
+  "source": "https://www.contentful.com/help/admin/usage/usage-limit/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{space_id}/{asset_id}/{asset_token}/{file_name}"
+  ],
+  "tags": [
+    "images",
+    "cdn",
+    "resizing"
+  ]
+}

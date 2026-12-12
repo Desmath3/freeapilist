@@ -1,0 +1,23 @@
+{
+  "slug": "railworks",
+  "name": "Railworks",
+  "provider": "Railworks",
+  "category": "transport",
+  "description": "Look up Irish rail station names, codes and aliases in a community index of engineering works.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The read-only v2 station index needs no key. Cache responses and check disruption notices with Iarnród Éireann before travel.",
+  "docs": "https://railworks.paddez.com/docs",
+  "source": "https://railworks.paddez.com/v2/stations",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/stations",
+    "GET /v2/stations/{code}"
+  ],
+  "tags": [
+    "ireland",
+    "rail",
+    "stations"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "favicons-page",
+  "name": "favicons.page",
+  "provider": "Peleda",
+  "category": "art-design",
+  "description": "Fetch a site icon as a color SVG or a monochrome mask for themed interfaces.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public SVG lookups",
+  "terms": "The public service accepts domains without an API key. The project does not specify a numeric hosted quota. Check the original logo or catalog license before reuse. A self-hosted option is available.",
+  "docs": "https://github.com/peleda-app/favicons/blob/main/docs/api/overview.md",
+  "source": "https://github.com/peleda-app/favicons",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /color/{domain}",
+    "GET /mono/{domain}",
+    "GET /catalogs.json"
+  ],
+  "tags": [
+    "favicon",
+    "svg",
+    "website logo",
+    "monochrome"
+  ]
+}

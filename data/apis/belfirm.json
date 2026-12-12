@@ -1,0 +1,25 @@
+{
+  "slug": "belfirm",
+  "name": "Belfirm",
+  "provider": "Belfirm",
+  "category": "business",
+  "description": "Look up Belgian company registrations, annual accounts and VAT details.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Free accounts get 100 company lookups a month and can follow one company. Each company returned by the API, a list or an export counts separately. The quota stops without overage charges. The API rate limit is two requests per second.",
+  "docs": "https://belfirm.be/en/docs/",
+  "source": "https://belfirm.be/en/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/enterprise/{number}",
+    "GET /v1/search"
+  ],
+  "tags": [
+    "belgium",
+    "company registry",
+    "annual accounts",
+    "vat"
+  ],
+  "allowance": "100 company lookups / month"
+}

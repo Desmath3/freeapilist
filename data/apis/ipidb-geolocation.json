@@ -1,0 +1,26 @@
+{
+  "slug": "ipidb-geolocation",
+  "name": "IPIDB Geolocation",
+  "provider": "IPIDB",
+  "category": "geolocation",
+  "description": "Estimate a country, city, postal area and location accuracy radius.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free key includes 1,000 geographic lookups each day at one request per second, without a payment card. The free tier covers testing and personal use. Give visible credit with a link to IPIDB.",
+  "docs": "https://ipidb.com/docs/",
+  "source": "https://ipidb.com/faq/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/ip/{ip}"
+  ],
+  "tags": [
+    "geolocation",
+    "city",
+    "postal area",
+    "accuracy radius"
+  ]
+}

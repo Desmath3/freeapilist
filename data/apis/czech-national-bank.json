@@ -1,0 +1,24 @@
+{
+  "slug": "czech-national-bank",
+  "name": "Czech National Bank",
+  "provider": "Czech National Bank",
+  "category": "finance",
+  "description": "Get the official Czech koruna exchange-rate table for a publication date.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public daily rate table",
+  "terms": "No key is required to read the daily rates. The bank publishes once per working day. Cache the table and avoid repeated downloads. A numeric request limit was not confirmed.",
+  "docs": "https://api.cnb.cz/cnbapi/swagger-ui.html",
+  "source": "https://api.cnb.cz/cnbapi/exrates/daily?lang=EN",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /cnbapi/exrates/daily"
+  ],
+  "tags": [
+    "czech koruna",
+    "czk",
+    "central banks",
+    "exchange rates"
+  ]
+}

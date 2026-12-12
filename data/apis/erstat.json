@@ -1,0 +1,24 @@
+{
+  "slug": "erstat",
+  "name": "ERstat",
+  "provider": "ERstat",
+  "category": "health",
+  "description": "Follow Canadian emergency department closures and see which facilities the service covers.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free closures and coverage",
+  "terms": "Attribute ERstat and use the free key only for noncommercial work. Wait times require separate approval. Commercial use requires a paid licence.",
+  "docs": "https://erstat.ca/developers",
+  "source": "https://erstat.ca/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/closures",
+    "GET /api/v1/coverage"
+  ],
+  "tags": [
+    "canada",
+    "hospitals",
+    "closures"
+  ]
+}

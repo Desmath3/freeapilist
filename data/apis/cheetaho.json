@@ -1,0 +1,23 @@
+{
+  "slug": "cheetaho",
+  "name": "CheetahO",
+  "provider": "CheetahO",
+  "category": "art-design",
+  "description": "Reduce image file sizes with configurable compression quality.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 images / month",
+  "terms": "Free accounts can optimize 500 images monthly without a card. Optimization stops when the quota runs out and resumes at the next monthly renewal unless extra capacity is purchased.",
+  "docs": "https://cheetaho.com/docs/getting-started/",
+  "source": "https://cheetaho.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v2/media/optimization"
+  ],
+  "tags": [
+    "image optimization",
+    "compression",
+    "quality"
+  ]
+}

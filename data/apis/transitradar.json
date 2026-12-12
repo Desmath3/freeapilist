@@ -1,0 +1,25 @@
+{
+  "slug": "transitradar",
+  "name": "TransitRadar",
+  "provider": "TransitRadar",
+  "category": "transport",
+  "description": "Look up British railway stations and the availability of lifts for step-free access.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Shared IP limit",
+  "terms": "Anonymous requests share a limit by IP. An optional free key gives a separate allowance. Follow the attribution rules for Network Rail, National Rail and Bus Open Data.",
+  "docs": "https://transitradar.co.uk/scalar/",
+  "source": "https://transitradar.co.uk/get-key",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/stations/{code}",
+    "GET /api/v1/stations/{code}/lifts"
+  ],
+  "tags": [
+    "rail",
+    "stations",
+    "accessibility",
+    "uk"
+  ]
+}

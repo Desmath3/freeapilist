@@ -1,0 +1,25 @@
+{
+  "slug": "astroletra",
+  "name": "Astroletra Sky API",
+  "provider": "Astroletra",
+  "category": "science",
+  "description": "Find daily lunar phases and apparent planetary motion by time zone.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Choose a date within seven days of today in the requested time zone. Credit Astroletra visibly with a link under CC BY 4.0. Honor Retry-After on rate limits.",
+  "docs": "https://astroletra.com/datos/api/",
+  "source": "https://astroletra.com/datos/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/cielo"
+  ],
+  "tags": [
+    "moon phases",
+    "astronomy",
+    "time zones"
+  ]
+}

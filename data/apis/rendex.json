@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "rendex",
+  "name": "Rendex",
+  "provider": "Rendex",
+  "description": "Render Markdown or HTML reports as images and PDF documents.",
+  "terms": "The no-card plan includes 100 renders each month. Images and PDFs use the same rendering endpoint. Supply template data with the request if needed.",
+  "docs": "https://rendex.dev/",
+  "source": "https://rendex.dev/",
+  "endpoints": [
+    "POST /v1/screenshot"
+  ],
+  "tags": [
+    "html",
+    "markdown",
+    "pdf",
+    "images"
+  ],
+  "allowance": "100 renders per month"
+}

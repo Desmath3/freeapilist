@@ -1,0 +1,26 @@
+{
+  "slug": "noozra",
+  "name": "Noozra",
+  "provider": "Noozra",
+  "category": "news",
+  "description": "Search categorized news across technology, business and other topics.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Send the free key as a bearer token. The free tier is for personal, noncommercial use. Commercial projects and access to the extended archive require Pro.",
+  "docs": "https://noozra.com/api/tech-news-api",
+  "source": "https://noozra.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/search",
+    "GET /api/categories"
+  ],
+  "tags": [
+    "technology news",
+    "news search",
+    "categories"
+  ]
+}

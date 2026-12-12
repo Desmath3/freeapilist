@@ -1,0 +1,23 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "account",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "onemap-singapore",
+  "name": "OneMap Singapore",
+  "provider": "Singapore Land Authority",
+  "description": "Search Singapore addresses, postal codes and place names.",
+  "terms": "Search requires a registered account and access token. The free service permits commercial use subject to Singapore’s Open Data Licence and API-specific conditions.",
+  "docs": "https://www.onemap.gov.sg/apidocs/search",
+  "source": "https://www.onemap.gov.sg/legal/apitermsofservice.html",
+  "endpoints": [
+    "GET /api/common/elastic/search"
+  ],
+  "tags": [
+    "singapore",
+    "geocoding",
+    "postcodes",
+    "places"
+  ]
+}

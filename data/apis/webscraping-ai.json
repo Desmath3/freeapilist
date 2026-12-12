@@ -1,0 +1,23 @@
+{
+  "slug": "webscraping-ai",
+  "name": "WebScraping.AI",
+  "provider": "WebScraping.AI",
+  "category": "development",
+  "description": "Turn selected fields from authorized public product pages into structured JSON.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "2,000 credits / month",
+  "terms": "A free account includes 2,000 credits per month and two concurrent requests with no card required. Processing options affect the number of credits spent per call.",
+  "docs": "https://webscraping.ai/",
+  "source": "https://webscraping.ai/integrations/mcp-server",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /ai/fields"
+  ],
+  "tags": [
+    "structured data",
+    "product metadata",
+    "document processing"
+  ]
+}

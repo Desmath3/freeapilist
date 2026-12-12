@@ -1,0 +1,25 @@
+{
+  "slug": "geojs",
+  "name": "GeoJS",
+  "provider": "GeoJS",
+  "category": "geolocation",
+  "description": "Find the approximate coordinates and country of an IP address over HTTPS.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public HTTPS lookups support IPv4 and IPv6 without an API key. GeoJS lists no fixed rate limit and may throttle excessive requests.",
+  "docs": "https://www.geojs.io/docs/v1/endpoints/geo/",
+  "source": "https://www.geojs.io/docs/general/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/ip/geo.json",
+    "GET /v1/ip/geo/{ip}.json"
+  ],
+  "tags": [
+    "geoip",
+    "ip address",
+    "ipv6",
+    "coordinates"
+  ],
+  "allowance": "No fixed quota"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "smtpfast",
+  "name": "SMTPfast",
+  "provider": "SMTPfast",
+  "category": "email",
+  "description": "Manage reusable email templates and track monthly delivery usage.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "Free accounts include a single sending domain, 100 emails per hour and 3,000 emails per month. Content is retained for 30 days. The API rate limit is separate from the sending allowance.",
+  "docs": "https://smtpfa.st/docs/templates",
+  "source": "https://smtpfa.st/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/templates",
+    "GET /api/v1/usage"
+  ],
+  "tags": [
+    "templates",
+    "smtp",
+    "usage"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "lorem-picsum",
+  "name": "Lorem Picsum",
+  "provider": "Lorem Picsum",
+  "category": "art-design",
+  "description": "Use random or repeatable placeholder photographs in page mockups.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public service provides keyless placeholders and a paginated photo catalog. A seed keeps the selected photo consistent. A fixed call quota is unspecified. Check photo rights separately.",
+  "docs": "https://picsum.photos/",
+  "source": "https://picsum.photos/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/list",
+    "GET /seed/{seed}/{width}/{height}",
+    "GET /id/{id}/info"
+  ],
+  "tags": [
+    "placeholders",
+    "mockups",
+    "photography",
+    "layout"
+  ]
+}

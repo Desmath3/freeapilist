@@ -1,0 +1,23 @@
+{
+  "slug": "telegraph",
+  "name": "Telegraph API",
+  "provider": "Telegram",
+  "category": "social",
+  "description": "Read public Telegraph page metadata and optionally include the article body.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public page method accepts a page path and requires no token. It returns metadata by default. A fixed read quota is unspecified. Managing pages requires separate authorization.",
+  "docs": "https://telegra.ph/api#getPage",
+  "source": "https://telegra.ph/api#getPage",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /getPage/{path}"
+  ],
+  "tags": [
+    "telegraph",
+    "publishing",
+    "page metadata",
+    "articles"
+  ]
+}

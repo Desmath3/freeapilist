@@ -1,0 +1,23 @@
+{
+  "slug": "holiday-api",
+  "name": "Holiday API",
+  "provider": "Holiday API",
+  "category": "calendar",
+  "description": "Test holiday integrations using national holidays from the previous year.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Previous year only",
+  "terms": "The free key covers the previous calendar year for development and testing. Keep cached data for at most 24 hours. Current or future dates and commercial use are paid features.",
+  "docs": "https://holidayapi.com/docs",
+  "source": "https://holidayapi.com/faq",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/holidays"
+  ],
+  "tags": [
+    "historical holidays",
+    "national holidays",
+    "calendar testing"
+  ]
+}

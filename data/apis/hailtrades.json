@@ -1,0 +1,28 @@
+{
+  "slug": "hailtrades",
+  "name": "Hailtrades API",
+  "provider": "Hailtrades",
+  "category": "business",
+  "description": "Find plumbers across Canada and electricians in the Greater Toronto Area.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 240,
+    "period": "minute"
+  },
+  "terms": "Anonymous clients can make 240 requests per minute per IP. Provider and fee records are available under CC BY 4.0 with credit and a link to Hailtrades. Electrical listings cover the Toronto area. Plumbing coverage extends to other Canadian locations.",
+  "docs": "https://hailtrades.com/for-agents",
+  "source": "https://hailtrades.com/for-agents",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/help",
+    "GET /api/v1/providers/search"
+  ],
+  "tags": [
+    "canada",
+    "plumbers",
+    "electricians",
+    "local services",
+    "toronto"
+  ]
+}

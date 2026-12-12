@@ -1,0 +1,25 @@
+{
+  "slug": "viacep",
+  "name": "ViaCEP",
+  "provider": "ViaCEP",
+  "category": "geolocation",
+  "description": "Match Brazilian CEP postal codes to localities and IBGE codes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free individual CEP queries",
+  "terms": "Supply an eight-digit CEP and select JSON or XML. Bulk validation of local databases can lead to an indefinite block.",
+  "docs": "https://viacep.com.br/",
+  "source": "https://viacep.com.br/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /ws/{cep}/json/",
+    "GET /ws/{cep}/xml/"
+  ],
+  "tags": [
+    "brazil",
+    "cep",
+    "ibge",
+    "postal codes"
+  ]
+}

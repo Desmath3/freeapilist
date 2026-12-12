@@ -1,0 +1,24 @@
+{
+  "slug": "morvs",
+  "name": "MORVS Public API",
+  "provider": "MORVS",
+  "category": "government",
+  "description": "Browse US regulatory data topics, coverage dates and catalog counts.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public catalog metadata is available without a key. Each source retains its own reuse terms. The provider publishes no single request allowance for these catalog routes. Optional paid exports are separate.",
+  "docs": "https://api.morvs.ai/openapi.json",
+  "source": "https://morvs.ai/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/topics",
+    "GET /coverage"
+  ],
+  "tags": [
+    "public data",
+    "catalog",
+    "coverage",
+    "metadata"
+  ]
+}

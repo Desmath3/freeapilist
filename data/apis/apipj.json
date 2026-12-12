@@ -1,0 +1,23 @@
+{
+  "slug": "apipj",
+  "name": "apipj",
+  "provider": "apipj",
+  "category": "government",
+  "description": "Check the release month and size of Brazil’s company registry dataset.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free dataset status",
+  "terms": "The dataset status route is public and does not consume account credits. Record lookups follow separate authentication and quota rules.",
+  "docs": "https://apipj.com.br/docs",
+  "source": "https://apipj.com.br/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/status"
+  ],
+  "tags": [
+    "brazil",
+    "company registry",
+    "dataset updates"
+  ]
+}

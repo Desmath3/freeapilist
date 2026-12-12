@@ -1,0 +1,23 @@
+{
+  "slug": "country-is",
+  "name": "Country.is",
+  "provider": "Line of Flight",
+  "category": "geolocation",
+  "description": "Return an approximate country code for an IP address.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public instance",
+  "terms": "The project runs a shared hosted service without a key and also supports self-hosting. There is no stated fixed request allowance. Use only addresses you have permission to process.",
+  "docs": "https://github.com/lineofflight/country",
+  "source": "https://github.com/lineofflight/country",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{ip}"
+  ],
+  "tags": [
+    "country codes",
+    "IP geolocation",
+    "localization"
+  ]
+}

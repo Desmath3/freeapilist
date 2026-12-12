@@ -1,0 +1,23 @@
+{
+  "slug": "agent-data-hub",
+  "name": "Agent Data Hub",
+  "provider": "Agent Data Hub",
+  "category": "open-data",
+  "description": "Ask for public economic indicators and compare sources, reporting periods and update dates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free read-only queries",
+  "terms": "No account or API key is required. Preserve the source and licence supplied with each result.",
+  "docs": "https://api.agentdatahub.de/docs",
+  "source": "https://api.agentdatahub.de/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/ask"
+  ],
+  "tags": [
+    "statistics",
+    "inflation",
+    "economics"
+  ]
+}

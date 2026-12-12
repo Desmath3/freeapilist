@@ -1,0 +1,26 @@
+{
+  "slug": "tradedatahub",
+  "name": "TradeDataHub",
+  "provider": "TradeDataHub",
+  "category": "business",
+  "description": "Explore US contractor dataset coverage by state, city and trade.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free dataset discovery",
+  "terms": "Coverage, dataset counts, masked previews and prices are free without an account. Full contractor records require a purchase or a metered plan. No fixed discovery limit is published.",
+  "docs": "https://www.tradedatahub.net/developers/",
+  "source": "https://www.tradedatahub.net/api-plans/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/coverage",
+    "GET /api/v1/states",
+    "GET /api/v1/trades"
+  ],
+  "tags": [
+    "contractors",
+    "US states",
+    "dataset pricing",
+    "trade coverage"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "most-expensive-watches",
+  "name": "MostExpensiveWatches",
+  "provider": "MostExpensiveWatches",
+  "category": "open-data",
+  "description": "Search watch listings by brand or model and discover the available market data fields.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public search",
+  "terms": "The public search responds without a key. Verify prices at the source and check reuse rights before redistributing images or descriptions.",
+  "docs": "https://mostexpensivewatches.net/api",
+  "source": "https://mostexpensivewatches.net/api/listings/search?brand=Rolex&limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/listings/search",
+    "GET /api/fields.json"
+  ],
+  "tags": [
+    "watches",
+    "market data",
+    "listings"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "coincap",
+  "name": "CoinCap API",
+  "provider": "CoinCap",
+  "category": "cryptocurrency",
+  "description": "Look up cryptocurrency prices by asset symbol using CoinCap’s v3 API.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "minute"
+  },
+  "terms": "The no-card free tier includes 500 credits a month and five calls per minute. A request costs one base credit plus one for every 2,500 additional bytes. Live WebSocket access requires a higher tier.",
+  "docs": "https://pro.coincap.io/api-docs/",
+  "source": "https://pro.coincap.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/price/bysymbol/{symbol}"
+  ],
+  "tags": [
+    "crypto prices",
+    "market data",
+    "coin symbols"
+  ]
+}

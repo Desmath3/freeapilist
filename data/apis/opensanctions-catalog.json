@@ -1,0 +1,23 @@
+{
+  "slug": "opensanctions-catalog",
+  "name": "OpenSanctions",
+  "provider": "OpenSanctions",
+  "category": "open-data",
+  "description": "Review the sources and dataset coverage of the OpenSanctions catalog.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Approved public-interest projects",
+  "terms": "Free keys require approval for public-interest journalism, advocacy or academic research. Commercial access requires a licence.",
+  "docs": "https://www.opensanctions.org/docs/api/",
+  "source": "https://api.opensanctions.org/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /catalog"
+  ],
+  "tags": [
+    "source catalog",
+    "public interest",
+    "metadata"
+  ]
+}

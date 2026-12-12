@@ -1,0 +1,24 @@
+{
+  "slug": "google-drive",
+  "name": "Google Drive API",
+  "provider": "Google",
+  "category": "cloud-storage",
+  "description": "Find files and folders by name, type or location in a user’s Google Drive.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1 million quota units / minute per project",
+  "terms": "The Standard Tier is free. Projects receive 1,000,000 units per minute, with 325,000 per user per project. A file list costs 100 units. These are weighted units. The optional Scaled Tier has separate billing rules.",
+  "docs": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/list",
+  "source": "https://developers.google.com/workspace/drive/api/guides/quotas",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /drive/v3/files"
+  ],
+  "tags": [
+    "google workspace",
+    "cloud files",
+    "folder search",
+    "file metadata"
+  ]
+}

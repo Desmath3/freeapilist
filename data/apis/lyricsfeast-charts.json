@@ -1,0 +1,23 @@
+{
+  "slug": "lyricsfeast-charts",
+  "name": "LyricsFeast Charts",
+  "provider": "LyricsFeast",
+  "category": "music",
+  "description": "Browse trending song titles and regional music chart rankings.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Link to LyricsFeast and retain its page links. Credit Apple Music and link to each song on Apple-sourced charts. The feeds refresh hourly.",
+  "docs": "https://lyricsfeast.com/charts-api.html",
+  "source": "https://lyricsfeast.com/charts-api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /charts-api/v1/trending.json",
+    "GET /charts-api/v1/index.json"
+  ],
+  "tags": [
+    "charts",
+    "trending songs",
+    "regional rankings"
+  ]
+}

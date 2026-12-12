@@ -1,0 +1,24 @@
+{
+  "slug": "contix-tools",
+  "name": "Contix Public Tools",
+  "provider": "Contix",
+  "category": "finance",
+  "description": "Calculate Spanish VAT and withholding amounts from a sample invoice subtotal.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public tax calculators",
+  "terms": "The public calculation tools are available without registration or an API key. The full invoicing integration requires a paid subscription after its trial.",
+  "docs": "https://contix.es/api/",
+  "source": "https://contix.es/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/herramientas/iva"
+  ],
+  "tags": [
+    "VAT",
+    "Spain",
+    "tax calculator",
+    "withholding"
+  ]
+}

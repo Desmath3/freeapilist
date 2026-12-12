@@ -1,0 +1,23 @@
+{
+  "slug": "toolforte",
+  "name": "ToolForte",
+  "provider": "ToolForte",
+  "category": "development",
+  "description": "Format JSON and use developer utilities from the same account and credit balance.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 credits / month",
+  "terms": "Free accounts receive 100 credits each month. Standard utility calls cost one credit. AI generation and rendering use more. Additional credits are optional purchases.",
+  "docs": "https://toolforte.com/developers",
+  "source": "https://toolforte.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/tools/json-formatter"
+  ],
+  "tags": [
+    "json formatter",
+    "utilities",
+    "formatting"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "postal-pin-code-india",
+  "name": "Postal PIN Code",
+  "provider": "Postal PIN Code",
+  "category": "geolocation",
+  "description": "Find Indian post offices by branch name or postal PIN and retrieve district and state data.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No published request cap",
+  "terms": "The provider permits commercial and noncommercial use without a fixed request limit. Cache common queries.",
+  "docs": "https://www.postalpincode.in/Api-Details",
+  "source": "https://api.postalpincode.in/postoffice/Delhi",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /postoffice/{name}",
+    "GET /pincode/{pin}"
+  ],
+  "tags": [
+    "india",
+    "pin code",
+    "post offices"
+  ]
+}

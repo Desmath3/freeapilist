@@ -1,0 +1,26 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "latlng",
+  "name": "LatLng",
+  "provider": "LatLng",
+  "description": "Geocode addresses, reverse coordinates and search nearby places.",
+  "terms": "New free accounts get 500 forward geocodes, 100 reverse geocodes, 100 place searches and 50 static maps per day. Calls stop at each limit.",
+  "docs": "https://www.latlng.work/docs",
+  "source": "https://www.latlng.work/docs",
+  "endpoints": [
+    "GET /api",
+    "GET /reverse",
+    "GET /v1/places/search"
+  ],
+  "tags": [
+    "geocoding",
+    "places",
+    "maps",
+    "coordinates"
+  ],
+  "allowance": "50–500 requests per feature per day"
+}

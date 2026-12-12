@@ -1,0 +1,25 @@
+{
+  "slug": "tilla",
+  "name": "TILLA",
+  "provider": "TillaCrypto",
+  "category": "finance",
+  "description": "Explore available datasets across equities, currencies and macro indicators.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "day"
+  },
+  "terms": "A free key covers the full data catalog with up to 30 days of history. Access is limited to 100 requests per minute and 10,000 per day. Licensing and downloads vary by tier.",
+  "docs": "https://tillacrypto.com/llms.txt",
+  "source": "https://tillacrypto.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/inventory"
+  ],
+  "tags": [
+    "market data",
+    "time series",
+    "macro indicators"
+  ]
+}

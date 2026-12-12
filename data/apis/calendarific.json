@@ -1,0 +1,26 @@
+{
+  "slug": "calendarific",
+  "name": "Calendarific",
+  "provider": "Calendarific",
+  "category": "calendar",
+  "description": "Find national and regional holidays by country, year and observance type.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The free plan requires attribution and limits past and future coverage. Failed requests count toward the monthly quota. Excess requests return 429 until the quota resets.",
+  "docs": "https://calendarific.com/api-documentation",
+  "source": "https://calendarific.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/holidays",
+    "GET /api/v2/countries"
+  ],
+  "tags": [
+    "national holidays",
+    "observances",
+    "country codes"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "covid19-india-archive",
+  "name": "COVID19 India Archive",
+  "provider": "COVID19India",
+  "category": "health",
+  "description": "Read archived COVID-19 totals by Indian state and district from the volunteer reporting project.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free historical snapshots",
+  "terms": "Use the free version 4 files for historical analysis. Original reporting ended in 2021 and older routes are deprecated.",
+  "docs": "https://data.covid19india.org/",
+  "source": "https://data.covid19india.org/v4/min/data.min.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v4/min/data.min.json"
+  ],
+  "tags": [
+    "covid-19",
+    "india",
+    "historical"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "imagga",
+  "name": "Imagga Image Tagging",
+  "provider": "Imagga",
+  "category": "ai",
+  "description": "Generate descriptive tags and categories for a collection of images.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free subscription includes 100 requests each month without a payment card. Tagging V2, categorization, cropping and color extraction are among the included tools. Authenticate with an API key and secret.",
+  "docs": "https://demo.imagga.com/tagging-v2",
+  "source": "https://imagga.com/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/tags"
+  ],
+  "tags": [
+    "image tagging",
+    "categorization",
+    "image labels",
+    "computer vision"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "touchline-wire",
+  "name": "Touchline Wire",
+  "provider": "Touchline Wire",
+  "category": "sports",
+  "description": "Find football fixture schedules and filter upcoming matches by club.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Free keyless use covers personal, hobby, academic and open-source projects. Include a visible link to Touchline Wire. No fixed request quota is published.",
+  "docs": "https://touchlinewire.com/docs",
+  "source": "https://touchlinewire.com/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/fixtures"
+  ],
+  "tags": [
+    "football",
+    "clubs",
+    "fixtures"
+  ]
+}

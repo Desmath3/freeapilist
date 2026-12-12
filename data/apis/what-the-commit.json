@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "what-the-commit",
+  "name": "What The Commit",
+  "provider": "What The Commit",
+  "description": "Fetch a random humorous commit message as a plain-text test fixture.",
+  "terms": "The plain-text route needs no key. Messages can contain profanity, so review them before display. No fixed request quota is stated.",
+  "docs": "https://github.com/ngerakines/commitment",
+  "source": "https://whatthecommit.com/index.txt",
+  "endpoints": [
+    "GET /index.txt"
+  ],
+  "tags": [
+    "git",
+    "commit messages",
+    "humor",
+    "test text"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "noaa-co-ops",
+  "name": "NOAA CO-OPS",
+  "provider": "NOAA",
+  "category": "weather",
+  "description": "Find observed water levels, currents and tide predictions at coastal stations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public API throttles heavy traffic. Space out calls. Each request covers up to four days of one-minute observations, a month at six-minute intervals or a year hourly.",
+  "docs": "https://api.tidesandcurrents.noaa.gov/api/prod/",
+  "source": "https://tidesandcurrents.noaa.gov/web_services_info.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/prod/datagetter"
+  ],
+  "tags": [
+    "tide gauges",
+    "water levels",
+    "currents"
+  ]
+}

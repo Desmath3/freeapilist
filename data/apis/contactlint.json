@@ -1,0 +1,25 @@
+{
+  "slug": "contactlint",
+  "name": "ContactLint",
+  "provider": "ContactLint",
+  "category": "email",
+  "description": "Catch email typos and suggest corrections in signup and contact forms.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "A free key includes 250 checks each month across email and phone validation. The rate limit applies per key. Email checks cover syntax and provider signals without contacting the mailbox. Extra credits are prepaid.",
+  "docs": "https://contactlint.com/docs",
+  "source": "https://contactlint.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/email/validate"
+  ],
+  "tags": [
+    "forms",
+    "typos",
+    "input validation"
+  ]
+}

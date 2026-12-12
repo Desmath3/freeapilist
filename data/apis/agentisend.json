@@ -1,0 +1,24 @@
+{
+  "slug": "agentisend",
+  "name": "AgentiSend",
+  "provider": "AgentiSend",
+  "category": "email",
+  "description": "Manage transactional email templates and monitor your app’s sending quota.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5,000 emails / month",
+  "terms": "Free accounts can send up to 170 emails a day and 5,000 a month across three verified domains. History is kept for seven days. No card is needed and sending pauses at the free limit.",
+  "docs": "https://agentisend.com/docs",
+  "source": "https://agentisend.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /usage",
+    "GET /templates"
+  ],
+  "tags": [
+    "transactional email",
+    "templates",
+    "usage"
+  ]
+}

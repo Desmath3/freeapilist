@@ -1,0 +1,26 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "slug": "digikey-product-information",
+  "name": "DigiKey Product Information",
+  "provider": "DigiKey",
+  "description": "Look up electronic component specifications and distributor availability.",
+  "terms": "DigiKey offers free product data with a registered application and OAuth. Standard limits are 1,000 requests per day and 120 per minute.",
+  "docs": "https://developer.digikey.com/documentation",
+  "source": "https://www.digikey.com/en/resources/api-solutions",
+  "endpoints": [
+    "GET /products/v4/search/{productNumber}/productdetails"
+  ],
+  "tags": [
+    "components",
+    "electronics",
+    "parts",
+    "inventory"
+  ]
+}

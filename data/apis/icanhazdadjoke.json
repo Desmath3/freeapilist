@@ -1,0 +1,24 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "icanhazdadjoke",
+  "name": "icanhazdadjoke",
+  "provider": "icanhazdadjoke",
+  "description": "Search a collection of dad jokes or fetch a random joke in JSON.",
+  "terms": "The service is public and needs no key. Send a descriptive User-Agent with contact information and request JSON explicitly. No fixed quota is stated.",
+  "docs": "https://icanhazdadjoke.com/api",
+  "source": "https://icanhazdadjoke.com/api",
+  "endpoints": [
+    "GET /",
+    "GET /search",
+    "GET /j/{id}"
+  ],
+  "tags": [
+    "jokes",
+    "humor",
+    "comedy"
+  ]
+}

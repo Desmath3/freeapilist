@@ -1,0 +1,24 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "invovate",
+  "name": "Invovate",
+  "provider": "Invovate",
+  "description": "Generate PDF and UBL invoices or calculate invoice totals as JSON.",
+  "allowance": "100 documents per month",
+  "terms": "A free key covers 100 documents a month, including up to 50 PDFs. Hourly and weekly limits also apply. Anonymous requests can calculate JSON totals only.",
+  "docs": "https://invovate.com/api",
+  "source": "https://invovate.com/pricing",
+  "endpoints": [
+    "POST /api/generate-invoice"
+  ],
+  "tags": [
+    "invoice generator",
+    "PDF",
+    "UBL",
+    "tax"
+  ]
+}

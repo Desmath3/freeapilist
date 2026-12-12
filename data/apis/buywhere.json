@@ -1,0 +1,22 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "buywhere",
+  "name": "BuyWhere",
+  "provider": "BuyWhere",
+  "description": "Search retail products by keyword and compare prices across merchants.",
+  "terms": "The key and integration pages offer 10,000 requests a day during beta, without a card. The provider’s older guide quotes a lower limit. Check your active allowance.",
+  "docs": "https://buywhere.ai/integrate",
+  "source": "https://buywhere.ai/api-keys",
+  "endpoints": [
+    "GET /v1/products/search"
+  ],
+  "tags": [
+    "product search",
+    "retail prices",
+    "comparison shopping"
+  ]
+}

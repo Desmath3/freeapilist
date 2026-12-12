@@ -1,0 +1,23 @@
+{
+  "slug": "t21",
+  "name": "T21",
+  "provider": "T21",
+  "category": "finance",
+  "description": "Read Mongolian macroeconomic tables from the National Statistics Office.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public statistics tables",
+  "terms": "The national statistics endpoint requires no credentials. The wider securities catalog needs developer access and has separate history limits. No fixed request quota was published for these tables.",
+  "docs": "https://t21.one/en/developers/",
+  "source": "https://t21.one/en/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/macro/statistics"
+  ],
+  "tags": [
+    "mongolia",
+    "economic statistics",
+    "macroeconomics"
+  ]
+}

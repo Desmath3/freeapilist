@@ -1,0 +1,27 @@
+{
+  "slug": "transitland",
+  "name": "Transitland",
+  "provider": "Interline",
+  "category": "transport",
+  "description": "Search public transit routes, stops and GTFS feeds across operators.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "The free Explorer plan includes 5,000 REST requests monthly for noncommercial use. Researchers and hobbyists can apply for a larger free allowance.",
+  "docs": "https://www.transit.land/documentation/rest-api/",
+  "source": "https://www.transit.land/plans-pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/rest/routes",
+    "GET /api/v2/rest/feeds"
+  ],
+  "tags": [
+    "gtfs",
+    "transit feeds",
+    "routes",
+    "schedules"
+  ]
+}

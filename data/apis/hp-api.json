@@ -1,0 +1,25 @@
+{
+  "slug": "hp-api",
+  "name": "HP-API",
+  "provider": "KostaSav",
+  "category": "entertainment",
+  "description": "Find Harry Potter characters by Hogwarts house or school role.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The maintainer offers keyless access to character information on Render. The project lists no fixed request quota and does not grant commercial rights to the franchise.",
+  "docs": "https://hp-api.onrender.com/",
+  "source": "https://hp-api.onrender.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/characters",
+    "GET /api/characters/house/{house}",
+    "GET /api/character/{id}"
+  ],
+  "tags": [
+    "harry potter",
+    "hogwarts",
+    "fantasy",
+    "characters"
+  ]
+}

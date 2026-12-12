@@ -1,0 +1,25 @@
+{
+  "slug": "virustotal",
+  "name": "VirusTotal Public API",
+  "provider": "VirusTotal",
+  "category": "security",
+  "description": "Read an existing safety report by file hash without uploading a file.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "The Public API limits each key to four requests per minute and 500 per day. Commercial products and business workflows are excluded.",
+  "docs": "https://docs.virustotal.com/reference/file-info",
+  "source": "https://docs.virustotal.com/docs/public-vs-premium-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v3/files/{id}"
+  ],
+  "tags": [
+    "file reputation",
+    "file hash",
+    "security reports"
+  ]
+}

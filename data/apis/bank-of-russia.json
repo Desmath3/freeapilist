@@ -1,0 +1,25 @@
+{
+  "slug": "bank-of-russia",
+  "name": "Bank of Russia Exchange Rates",
+  "provider": "Bank of Russia",
+  "category": "finance",
+  "description": "Read daily ruble reference rates or retrieve the historical series for one currency.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public XML data",
+  "terms": "The published XML queries need no key. No fixed request limit is stated. Use each currency’s nominal quantity and the document’s declared character encoding when parsing the response.",
+  "docs": "https://www.cbr.ru/development/SXML/",
+  "source": "https://www.cbr.ru/scripts/XML_daily.asp",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /scripts/XML_daily.asp",
+    "GET /scripts/XML_dynamic.asp"
+  ],
+  "tags": [
+    "ruble",
+    "central bank",
+    "xml",
+    "official rates"
+  ]
+}

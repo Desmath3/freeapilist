@@ -1,0 +1,25 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "parcel-gps",
+  "name": "Parcel GPS",
+  "provider": "Parcel GPS",
+  "description": "Retrieve cadastral parcel boundaries and map coordinates across Europe.",
+  "terms": "Free keys include 25 units each month with no card or expiry. Costs vary by operation and searches with no match are free. Check the relevant registry’s reuse terms.",
+  "docs": "https://www.parcelgps.com/en/developers",
+  "source": "https://www.parcelgps.com/en/developers",
+  "endpoints": [
+    "GET /v1/parcels/{reference}",
+    "POST /v1/search/coordinates"
+  ],
+  "tags": [
+    "cadastre",
+    "europe",
+    "maps",
+    "parcels"
+  ],
+  "allowance": "25 units per month"
+}

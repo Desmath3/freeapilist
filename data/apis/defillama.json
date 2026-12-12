@@ -1,0 +1,25 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "defillama",
+  "name": "DefiLlama",
+  "provider": "DefiLlama",
+  "description": "Check protocol and chain totals for value locked in decentralized finance.",
+  "terms": "Use the public hosts without a key for protocol data, chain totals and token prices. The paid API uses a separate host. The public endpoint list does not give a guaranteed request quota.",
+  "docs": "https://api-docs.defillama.com/",
+  "source": "https://api-docs.defillama.com/llms-free.txt",
+  "endpoints": [
+    "GET /tvl/{protocol}",
+    "GET /v2/chains",
+    "GET /prices/current/{coins}"
+  ],
+  "tags": [
+    "DeFi",
+    "TVL",
+    "token prices",
+    "protocols"
+  ]
+}

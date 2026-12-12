@@ -1,0 +1,23 @@
+{
+  "slug": "slftool",
+  "name": "SLF Tool",
+  "provider": "SLF Tool",
+  "category": "games",
+  "description": "Find German word game answers by starting letter and category.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public JSON word lists",
+  "terms": "The static file contains cities, countries, rivers and other Stadt Land Fluss categories. The project gives no fixed quota or clear commercial reuse terms.",
+  "docs": "https://github.com/slftool/slftool.github.io/blob/master/API.md",
+  "source": "https://github.com/slftool/slftool.github.io",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data.json"
+  ],
+  "tags": [
+    "stadt land fluss",
+    "german",
+    "word games"
+  ]
+}

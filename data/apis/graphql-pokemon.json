@@ -1,0 +1,23 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "graphql-pokemon",
+  "name": "GraphQL Pokémon",
+  "provider": "Favware",
+  "description": "Query Pokémon species, game items, abilities and type matchups.",
+  "terms": "The hosted GraphQL endpoint accepts public game-data queries without a key. The project gives no fixed quota or commercial rights to game assets.",
+  "docs": "https://github.com/favware/graphql-pokemon",
+  "source": "https://github.com/favware/graphql-pokemon",
+  "endpoints": [
+    "POST /v8"
+  ],
+  "tags": [
+    "pokemon",
+    "pokedex",
+    "graphql",
+    "game data"
+  ]
+}

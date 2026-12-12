@@ -1,0 +1,27 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "slug": "cleverutils",
+  "name": "CleverUtils",
+  "provider": "CleverUtils",
+  "description": "Convert documents, images and media files in single jobs or batches.",
+  "terms": "Keyless requests share a daily limit of 1,000 per IP, an hourly limit of 150 and a one-second cooldown. AI tools have smaller quotas. Results expire after two hours.",
+  "docs": "https://cleverutils.com/api",
+  "source": "https://cleverutils.com/api",
+  "endpoints": [
+    "POST /api/v1/convert",
+    "GET /api/v1/jobs/{job_id}"
+  ],
+  "tags": [
+    "conversion",
+    "batch",
+    "pdf",
+    "media"
+  ]
+}

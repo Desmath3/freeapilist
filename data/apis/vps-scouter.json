@@ -1,0 +1,25 @@
+{
+  "slug": "vps-scouter",
+  "name": "VPS Scouter",
+  "provider": "VPS Scouter",
+  "category": "development",
+  "description": "Compare hosting plans by published prices, memory and storage capacity.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The rate ceiling applies per IP address. Credit VPS Scouter with a link when using the catalog under CC BY 4.0. Commercial reuse is permitted.",
+  "docs": "https://vpsscouter.com/developers",
+  "source": "https://vpsscouter.com/data",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/plans"
+  ],
+  "tags": [
+    "hosting prices",
+    "virtual servers",
+    "cloud costs"
+  ]
+}

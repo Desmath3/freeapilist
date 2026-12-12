@@ -1,0 +1,27 @@
+{
+  "slug": "pexels",
+  "name": "Pexels",
+  "provider": "Pexels",
+  "category": "art-design",
+  "description": "Search free stock photos and videos for websites and creative projects.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20000,
+    "period": "month"
+  },
+  "terms": "Default free access allows 20,000 requests per month and 200 per hour. Display a prominent link to Pexels and credit creators when possible. The content license and API restrictions apply.",
+  "docs": "https://www.pexels.com/api/documentation/",
+  "source": "https://www.pexels.com/api/documentation/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search",
+    "GET /videos/search"
+  ],
+  "tags": [
+    "photography",
+    "stock photos",
+    "videos",
+    "search"
+  ]
+}

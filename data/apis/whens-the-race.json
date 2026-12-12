@@ -1,0 +1,23 @@
+{
+  "slug": "whens-the-race",
+  "name": "When’s the Race",
+  "provider": "When’s the Race",
+  "category": "sports",
+  "description": "Read the 2026 Formula One calendar with UTC session times and results.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public JSON feed covers the 2026 season. Credit and link to When’s the Race, F1DB and sportstimes/f1. Ordinary CDN usage protections apply.",
+  "docs": "https://whenstherace.com/f1-schedule-json/",
+  "source": "https://whenstherace.com/f1-schedule-json/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /schedule.json",
+    "GET /feed.json"
+  ],
+  "tags": [
+    "Formula One",
+    "motorsport",
+    "race calendar"
+  ]
+}

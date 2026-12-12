@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "homebrew-formulae",
+  "name": "Homebrew Formulae",
+  "provider": "Homebrew",
+  "description": "Find macOS and Linux package versions, dependencies and cask details.",
+  "terms": "Homebrew publishes individual formula and cask records as public JSON without a key. The API guide gives no fixed request quota.",
+  "docs": "https://formulae.brew.sh/docs/api/",
+  "source": "https://formulae.brew.sh/docs/api/",
+  "endpoints": [
+    "GET /api/formula/{formula}.json",
+    "GET /api/cask/{cask}.json"
+  ],
+  "tags": [
+    "homebrew",
+    "packages",
+    "macos",
+    "linux"
+  ]
+}

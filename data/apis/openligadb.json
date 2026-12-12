@@ -1,0 +1,22 @@
+{
+  "slug": "openligadb",
+  "name": "OpenLigaDB",
+  "provider": "OpenLigaDB",
+  "category": "sports",
+  "description": "Read community-maintained match results by league, season and round.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Credit OpenLigaDB under ODbL 1.0. Commercial applications are permitted. Share publicly used adapted databases on the same terms. No fixed quota is stated.",
+  "docs": "https://www.openligadb.de/",
+  "source": "https://www.openligadb.de/lizenz",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /getmatchdata/{league}/{season}/{round}"
+  ],
+  "tags": [
+    "German football",
+    "soccer",
+    "fixtures"
+  ]
+}

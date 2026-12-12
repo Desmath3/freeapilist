@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "hour"
+  },
+  "slug": "clockify",
+  "name": "Clockify API",
+  "provider": "Clockify",
+  "description": "Read projects and time-tracking data from a Clockify workspace.",
+  "terms": "Free workspaces allow 30 API key requests per hour across the workspace. They also support up to three webhooks. Trial rates differ.",
+  "docs": "https://docs.clockify.me/",
+  "source": "https://docs.clockify.me/",
+  "endpoints": [
+    "GET /api/v1/workspaces/{workspaceId}/projects"
+  ],
+  "tags": [
+    "time tracking",
+    "projects",
+    "timesheets"
+  ]
+}

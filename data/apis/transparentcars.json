@@ -1,0 +1,23 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "transparentcars",
+  "name": "TransparentCars",
+  "provider": "TransparentCars",
+  "description": "Browse Portuguese car makes and models and compare used-car asking prices.",
+  "terms": "Public reads need no key. Place a visible, crawlable link to TransparentCars beside public results. The valuation route allows about 20 requests a minute per IP.",
+  "docs": "https://transparent.pt/en/api",
+  "source": "https://transparent.pt/en/api",
+  "endpoints": [
+    "GET /api/public/car_refs",
+    "GET /api/public/valuation"
+  ],
+  "tags": [
+    "portugal",
+    "used cars",
+    "vehicle prices"
+  ]
+}

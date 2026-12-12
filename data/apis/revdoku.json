@@ -1,0 +1,24 @@
+{
+  "slug": "revdoku",
+  "name": "Revdoku",
+  "provider": "Revdoku",
+  "category": "cloud-storage",
+  "description": "Read documentation projects and check publishing status for a connected documentation site.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "200 credits / month",
+  "terms": "One documentation site and one API key are included without a card. The plan renews 200 credits each month. The extra 300 credits are issued once. Costs vary by action and insufficient credits stop the action.",
+  "docs": "https://docs.revdoku.com/api.md",
+  "source": "https://revdoku.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/status",
+    "GET /v1/projects"
+  ],
+  "tags": [
+    "documentation hosting",
+    "developer portal",
+    "docs automation"
+  ]
+}

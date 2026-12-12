@@ -1,0 +1,22 @@
+{
+  "slug": "final-space",
+  "name": "Final Space API",
+  "provider": "Final Space API",
+  "category": "entertainment",
+  "description": "Look up Final Space characters and their species in a public JSON catalog.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public API serves JSON over HTTPS using keyless GET requests. The BSD license covers the code. Rights to material from the series remain with its owners.",
+  "docs": "https://www.finalspaceapi.com/docs/",
+  "source": "https://finalspaceapi.com/api/v0/character",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v0/character"
+  ],
+  "tags": [
+    "animation",
+    "science fiction",
+    "characters"
+  ]
+}

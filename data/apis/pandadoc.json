@@ -1,0 +1,23 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "pandadoc",
+  "name": "PandaDoc API",
+  "provider": "PandaDoc",
+  "description": "Generate documents from templates and track electronic signatures.",
+  "terms": "Free accounts include production access without a card and up to five templates. PandaDoc lists 60 sends a year, described as five a month on its pricing page.",
+  "docs": "https://developers.pandadoc.com/reference/list-documents",
+  "source": "https://www.pandadoc.com/blog/pandadoc-free-plan-api/",
+  "endpoints": [
+    "GET /public/v1/documents"
+  ],
+  "tags": [
+    "documents",
+    "templates",
+    "electronic signatures"
+  ],
+  "allowance": "60 document sends per year"
+}

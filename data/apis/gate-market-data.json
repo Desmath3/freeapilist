@@ -1,0 +1,28 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "10 seconds"
+  },
+  "slug": "gate-market-data",
+  "name": "Gate Market Data",
+  "provider": "Gate",
+  "description": "Get public spot tickers, trading pairs and order book snapshots.",
+  "terms": "Read public spot data without an API key. Each endpoint allows 200 requests per ten seconds per IP. Account and order operations require separate authorization.",
+  "docs": "https://www.gate.com/docs/developers/apiv4/en/",
+  "source": "https://www.gate.com/docs/developers/apiv4/en/",
+  "endpoints": [
+    "GET /api/v4/spot/tickers",
+    "GET /api/v4/spot/currency_pairs",
+    "GET /api/v4/spot/order_book"
+  ],
+  "tags": [
+    "Gate.io",
+    "spot prices",
+    "tickers",
+    "order book"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "temsor",
+  "name": "Temsor",
+  "provider": "Temsor",
+  "category": "data-validation",
+  "description": "Check the structure and checksum of an international bank account number before accepting it in a form.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 credits / month",
+  "terms": "A free key includes 500 monthly credits and one request per second. Cached hits are free. Uncached calls use the free balance first, followed by any prepaid credits. A format check cannot confirm account ownership.",
+  "docs": "https://api.temsor.com/docs",
+  "source": "https://api.temsor.com/fiyat?lang=en",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/iban/validate"
+  ],
+  "tags": [
+    "iban format",
+    "checksum",
+    "form validation"
+  ]
+}

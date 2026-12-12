@@ -1,0 +1,28 @@
+{
+  "slug": "company-enrichment",
+  "name": "Company Enrichment",
+  "provider": "Data and APIs",
+  "category": "business",
+  "description": "Search company records by domain, industry, stock exchange or country.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The free account shares 500 tokens a month across services. Each company query uses one token. The cap stops usage without overages, and signup needs no card.",
+  "docs": "https://dataandapis.com/apis/companies",
+  "source": "https://dataandapis.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/companies",
+    "GET /v1/companies/domain/{domain}",
+    "GET /v1/companies/industries"
+  ],
+  "tags": [
+    "company search",
+    "business data",
+    "company domain",
+    "industry"
+  ]
+}

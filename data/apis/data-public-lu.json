@@ -1,0 +1,23 @@
+{
+  "slug": "data-public-lu",
+  "name": "Luxembourg Open Data",
+  "provider": "Government of Luxembourg",
+  "category": "government",
+  "description": "Discover public datasets, organizations and downloadable resources in Luxembourg.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog pages",
+  "terms": "Page through the public results and use the resource metadata to find the correct publisher and license. Contributions and private data require separate access.",
+  "docs": "https://data.public.lu/fr/pages/api-tutorial",
+  "source": "https://data.public.lu/api/1/datasets/?page_size=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/1/datasets/"
+  ],
+  "tags": [
+    "Luxembourg",
+    "open data",
+    "datasets"
+  ]
+}

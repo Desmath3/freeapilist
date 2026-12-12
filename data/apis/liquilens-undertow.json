@@ -1,0 +1,23 @@
+{
+  "slug": "liquilens-undertow",
+  "name": "Undertow",
+  "provider": "LiquiLens",
+  "category": "finance",
+  "description": "Read a cross-market snapshot of liquidity and market conditions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public market summary",
+  "terms": "The summary route is free. The service lists 200 anonymous tool calls per day and prices detailed reports separately.",
+  "docs": "https://liquilens-undertow.com/developers/",
+  "source": "https://liquilens-undertow.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /undertow/x402/summary"
+  ],
+  "tags": [
+    "liquidity",
+    "market data",
+    "digital assets"
+  ]
+}

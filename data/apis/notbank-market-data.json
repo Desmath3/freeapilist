@@ -1,0 +1,25 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "notbank-market-data",
+  "name": "Notbank Market Data",
+  "provider": "Notbank",
+  "description": "Look up market pairs and read 24-hour price and volume summaries.",
+  "terms": "The instruments, summary and ticker methods have public permissions. They use HTTP POST for read-only queries. The provider does not give a fixed quota for these public methods.",
+  "docs": "https://docs.notbank.com/",
+  "source": "https://docs.notbank.com/",
+  "endpoints": [
+    "POST /AP/GetInstruments",
+    "POST /AP/Summary",
+    "POST /AP/Ticker"
+  ],
+  "tags": [
+    "CryptoMarket",
+    "CryptoMKT",
+    "tickers",
+    "market pairs"
+  ]
+}

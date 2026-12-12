@@ -1,0 +1,25 @@
+{
+  "slug": "islamhouse",
+  "name": "IslamHouse API",
+  "provider": "IslamHouse",
+  "category": "books",
+  "description": "Browse translated books and educational material by category and language.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public key",
+  "terms": "The developer reference supplies a free public key without signup. Responses are JSON and each page contains at most 50 items. Check reuse permissions on individual publications.",
+  "docs": "https://developers.islamhouse.com/",
+  "source": "https://documenter.getpostman.com/view/7929737/TzkyMfPc",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/{key}/categories/showall/{flang}/json",
+    "GET /v3/{key}/main/get-item/{id}/{flang}/json"
+  ],
+  "tags": [
+    "books",
+    "publications",
+    "translations",
+    "islam"
+  ]
+}

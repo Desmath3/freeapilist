@@ -1,0 +1,23 @@
+{
+  "slug": "place-dog",
+  "name": "Place.dog",
+  "provider": "Place.dog",
+  "category": "animals",
+  "description": "Fill a website mockup with a dog photo sized to fit the layout.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Pass the width and height in the public URL. No fixed quota is published. Check the image format before processing because the response header can be inaccurate.",
+  "docs": "https://place.dog/",
+  "source": "https://place.dog/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{width}/{height}"
+  ],
+  "tags": [
+    "dogs",
+    "placeholders",
+    "images",
+    "mockups"
+  ]
+}

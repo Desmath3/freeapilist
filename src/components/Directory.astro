@@ -1,0 +1,196 @@
+---
+import {
+  BadgeCheck,
+  CodeXml,
+  Layers,
+  Search,
+  SlidersHorizontal,
+  LayoutGrid,
+  List,
+  ChevronDown,
+  Command,
+} from "@lucide/astro"
+import Circuit from "./Circuit.astro"
+import Featured from "./Featured.astro"
+import Link from "./Link.astro"
+import { repo } from "../lib/catalog"
+import Card from "./Card.astro"
+import { type API, periods, authLabels } from "../lib/schema"
+interface Props {
+  items: API[]
+  mode?: "home" | "category" | "saved"
+}
+const { items, mode = "home" } = Astro.props
+const unlisted = mode === "category" && items.length === 0
+---
+
+<section id="directory" data-mode={mode}>
+  <section class:list={["search-area", { hero: mode === "home" }]} aria-label="Search and filters">
+    {mode === "home" && (
+      <>
+        <Circuit />
+        <h1>
+          Find a free <span>API</span>
+        </h1>
+        <p class="intro">Compare free limits, authentication, and commercial use.</p>
+      </>
+    )}
+    <label class="searchbox">
+      <Search class="ico" size={23} />
+      <input
+        id="search"
+        type="search"
+        placeholder="Search APIs, endpoints or providers"
+        aria-label="Search APIs, endpoints or providers"
+        autocomplete="off"
+        maxlength="160"
+      />
+      <kbd>
+        <Command size={14} /> K
+      </kbd>
+    </label>
+    <div class="filters">
+      <label class="filter-btn check">
+        <input id="no-key" type="checkbox" />
+        No API key
+      </label>
+      <label class="filter-btn check">
+        <input id="commercial" type="checkbox" />
+        Commercial use
+      </label>
+      <details class="filter-menu">
+        <summary class="filter-btn">
+          <span id="limit-label">Min. calls</span>
+          <ChevronDown size={15} />
+        </summary>
+        <form class="popover" id="min-form">
+          <label>
+            Minimum free requests
+            <input
+              type="number"
+              min="1"
+              max="999999999999"
+              step="1"
+              placeholder="1000"
+              id="minimum"
+              required
+            />
+          </label>
+          <label>
+            Per
+            <select id="period">
+              {periods.map((p) => (
+                <option value={p} selected={p === "month"}>
+                  {p}
+                </option>
+              ))}
+            </select>
+          </label>
+          <small>Matches the published time period exactly. Other limits may apply.</small>
+          <div class="flex items-center justify-between gap-3">
+            <button class="link" type="button" id="remove-limit">
+              Clear
+            </button>
+            <button class="btn primary">Apply</button>
+          </div>
+        </form>
+      </details>
+      <details class="filter-menu">
+        <summary class="filter-btn">
+          <SlidersHorizontal size={16} />
+          More filters
+        </summary>
+        <div class="popover">
+          <label>
+            Authentication
+            <select id="authentication">
+              <option value="">Any authentication</option>
+              {Object.entries(authLabels).map(([k, v]) => (
+                <option value={k}>{v}</option>
+              ))}
+            </select>
+          </label>
+          <label class="check">
+            <input type="checkbox" id="known" />
+            Published request limit
+          </label>
+          <small>
+            Only plans with one comparable call limit. No API key includes services that require an
+            identifying header.
+          </small>
+          <button id="done-filters" class="btn primary">
+            Done
+          </button>
+        </div>
+      </details>
+    </div>
+    {mode === "home" && (
+      <div class="stats">
+        <span>
+          <BadgeCheck class="ico" size={16} />
+          {items.length} reviewed APIs
+        </span>
+        <a href="/categories/">
+          <Layers class="ico" size={15} />
+          {new Set(items.map((item) => item.category)).size} categories
+        </a>
+        <Link href={repo + "/blob/main/LICENSE"} aria-label="Open source under the MIT license">
+          <CodeXml class="ico" size={16} />
+          Open source <span class="mit">MIT</span>
+        </Link>
+      </div>
+    )}
+  </section>
+  {mode === "home" && <Featured />}
+  <slot name="promotion" />
+  <div class="toolbar">
+    <div class="result-title">
+      <h2 id="result-title" aria-live="polite">
+        {mode === "home" ? "Explore APIs" : items.length + " APIs"}
+      </h2>
+      <button id="reset" class="link" hidden>
+        Clear filters
+      </button>
+    </div>
+    <div class="tools view-tools">
+      <label class="sort">
+        <select id="sort" aria-label="Sort APIs">
+          <option value="reviewed">Recently reviewed</option>
+          <option value="az">Name A–Z</option>
+          <option value="za">Name Z–A</option>
+        </select>
+        <ChevronDown size={16} />
+      </label>
+      <div class="switch">
+        <button data-view="grid" aria-label="Grid view" aria-pressed="true">
+          <LayoutGrid size={18} />
+        </button>
+        <button data-view="list" aria-label="List view" aria-pressed="false">
+          <List size={18} />
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="cards" id="results" hidden={mode === "saved"}>
+    {items.map((api) => (
+      <Card api={api} />
+    ))}
+  </div>
+  <div class="empty" id="empty" hidden={!unlisted}>
+    <h2>{unlisted ? "No listings yet" : "No matches"}</h2>
+    <p>
+      {unlisted
+        ? "Know a free API in this category? Suggest it for review."
+        : "Try another search or adjust the filters."}
+    </p>
+    <a class="btn" href={unlisted ? "/submit/" : "/"}>
+      {unlisted ? "Suggest a free API" : "Explore all APIs"}
+    </a>
+  </div>
+  <div class="load load-area">
+    <button id="more" class="btn" hidden>
+      Show more APIs <ChevronDown size={17} />
+    </button>
+    <small id="progress"></small>
+  </div>
+</section>

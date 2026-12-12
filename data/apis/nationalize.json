@@ -1,0 +1,23 @@
+{
+  "slug": "nationalize",
+  "name": "Nationalize.io",
+  "provider": "Demografix",
+  "category": "development",
+  "description": "Explore name distributions and ranked country probabilities.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 names / month",
+  "terms": "Free accounts include 1,000 names a month without a card. Each name in a batch counts separately. Requests beyond the limit return HTTP 429 without overage fees. Probabilities cannot establish anyone’s nationality.",
+  "docs": "https://nationalize.io/documentation/api/reference",
+  "source": "https://nationalize.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "name statistics",
+    "country probabilities",
+    "demographics"
+  ]
+}

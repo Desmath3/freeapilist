@@ -1,0 +1,23 @@
+{
+  "slug": "grenoble-mobilites",
+  "name": "M réso Open Data",
+  "provider": "Mobilités M",
+  "category": "transport",
+  "description": "List transit routes around Grenoble with route identifiers, names and transport modes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public route catalog",
+  "terms": "The public route catalog returns JSON without a key. Review the local reuse terms and cache results before making repeated requests.",
+  "docs": "https://data.mobilites-m.fr/",
+  "source": "https://data.mobilites-m.fr/api/routers/default/index/routes",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/routers/default/index/routes"
+  ],
+  "tags": [
+    "grenoble",
+    "france",
+    "routes"
+  ]
+}

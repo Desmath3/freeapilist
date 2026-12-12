@@ -1,0 +1,26 @@
+{
+  "slug": "solana-json-rpc",
+  "name": "Solana JSON-RPC",
+  "provider": "Solana",
+  "category": "cryptocurrency",
+  "description": "Read the Solana node version and public blockchain network metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "10 seconds"
+  },
+  "terms": "Public RPC endpoints are shared and intended for development. Each IP gets 100 requests per 10 seconds, with at most 40 for one method. Use the read-only getVersion method for node information. Limits may change.",
+  "docs": "https://solana.com/developers/docs/rpc/http/getversion",
+  "source": "https://solana.com/developers/docs/references/clusters",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /"
+  ],
+  "tags": [
+    "Solana",
+    "JSON-RPC",
+    "node version",
+    "network data"
+  ]
+}

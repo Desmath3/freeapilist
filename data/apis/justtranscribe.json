@@ -1,0 +1,25 @@
+{
+  "slug": "justtranscribe",
+  "name": "JustTranscribe",
+  "provider": "JustTranscribe",
+  "category": "ai",
+  "description": "Convert recordings into timestamped transcripts and subtitle files.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "2 transcripts / 24 hours",
+  "terms": "A free account can start two transcripts every 24 hours. Only the first 60 minutes of each recording are included. The API marks longer files as partial.",
+  "docs": "https://justtranscribe.ai/developers",
+  "source": "https://justtranscribe.ai/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/transcripts",
+    "GET /api/v1/transcripts/{id}"
+  ],
+  "tags": [
+    "speech to text",
+    "transcription",
+    "subtitles",
+    "timestamps"
+  ]
+}

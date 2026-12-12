@@ -1,0 +1,25 @@
+{
+  "slug": "wattfigure",
+  "name": "WattFigure",
+  "provider": "WattFigure",
+  "category": "environment",
+  "description": "Compare US residential electricity prices and estimate operating costs for household appliances.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Up to 25 rows per list response",
+  "terms": "Free list requests return up to 25 rows at a time. Full dataset access requires a key. The provider appreciates attribution. The figures are modeled estimates based on public data.",
+  "docs": "https://api.wattfigure.com/",
+  "source": "https://api.wattfigure.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/rates",
+    "GET /v1/rates/{state}",
+    "GET /v1/appliances"
+  ],
+  "tags": [
+    "electricity prices",
+    "appliances",
+    "united states"
+  ]
+}

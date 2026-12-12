@@ -1,0 +1,26 @@
+{
+  "slug": "anime-news-network",
+  "name": "Anime News Network Encyclopedia",
+  "provider": "Anime News Network",
+  "category": "anime",
+  "description": "Retrieve XML records for anime and manga titles from the ANN encyclopedia.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "terms": "Send up to 50 titles per request and one request per second per IP address. Credit Anime News Network and link to the relevant encyclopedia entry wherever its details appear.",
+  "docs": "https://www.animenewsnetwork.com/encyclopedia/api.php",
+  "source": "https://www.animenewsnetwork.com/encyclopedia/api.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /encyclopedia/api.xml"
+  ],
+  "tags": [
+    "ann",
+    "manga",
+    "encyclopedia",
+    "xml"
+  ]
+}

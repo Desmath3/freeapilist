@@ -1,0 +1,26 @@
+{
+  "slug": "openf1",
+  "name": "OpenF1",
+  "provider": "OpenF1",
+  "category": "sports",
+  "description": "Explore Formula One race weekends and archived sessions since 2023.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Historical data is free without a key, with a burst limit of three requests per second. Use it for education, research and noncommercial fan projects. Live access is separate.",
+  "docs": "https://openf1.org/docs/",
+  "source": "https://openf1.org/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/meetings",
+    "GET /v1/sessions"
+  ],
+  "tags": [
+    "Formula One",
+    "motorsport",
+    "session history"
+  ]
+}

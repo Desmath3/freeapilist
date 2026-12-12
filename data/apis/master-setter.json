@@ -1,0 +1,26 @@
+{
+  "slug": "master-setter",
+  "name": "Master Setter",
+  "provider": "Master Setter",
+  "category": "games",
+  "description": "Browse English Pokémon trading card sets and individual card records.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 250,
+    "period": "month"
+  },
+  "terms": "Free keys include 250 requests per month for personal use, with no card required. Only English cards and sets are included. Images, non-English data and commercial use require an upgrade.",
+  "docs": "https://api.master-setter.com/",
+  "source": "https://api.master-setter.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/sets",
+    "GET /v1/cards"
+  ],
+  "tags": [
+    "pokemon",
+    "trading cards",
+    "card sets"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "bybit",
+  "name": "Bybit Public Market Data",
+  "provider": "Bybit",
+  "category": "cryptocurrency",
+  "description": "Read current spot prices and 24-hour market statistics by symbol.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 600,
+    "period": "5 seconds"
+  },
+  "terms": "The public V5 ticker accepts a market category and optional symbol without a key. The default HTTP limit is 600 requests per five seconds per IP across the service. Regional availability can vary.",
+  "docs": "https://bybit-exchange.github.io/docs/v5/market/tickers",
+  "source": "https://bybit-exchange.github.io/docs/v5/rate-limit",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v5/market/tickers"
+  ],
+  "tags": [
+    "crypto prices",
+    "spot markets",
+    "ticker",
+    "daily volume"
+  ]
+}

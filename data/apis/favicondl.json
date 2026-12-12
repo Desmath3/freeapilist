@@ -1,0 +1,24 @@
+{
+  "slug": "favicondl",
+  "name": "FaviconDL",
+  "provider": "FaviconDL",
+  "category": "art-design",
+  "description": "Look up a site’s favicon, its original dimensions and available image formats.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free anonymous lookups",
+  "terms": "Cache hits are unmetered. For anonymous uncached requests, the docs list 20 per minute and pricing lists 60. Both pages offer 300 uncached requests per minute with a free developer key.",
+  "docs": "https://favicondl.com/documentation.html",
+  "source": "https://favicondl.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/extract"
+  ],
+  "tags": [
+    "favicon",
+    "site icon",
+    "website branding",
+    "png"
+  ]
+}

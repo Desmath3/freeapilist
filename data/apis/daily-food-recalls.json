@@ -1,0 +1,24 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "daily-food-recalls",
+  "name": "Daily Food Recalls",
+  "provider": "Daily Food Recalls",
+  "description": "Read a combined daily feed of U.S. food recalls from the FDA and USDA.",
+  "terms": "The current feed is free for commercial use with visible CC BY 4.0 attribution. No key is needed. Check each original agency notice before acting on a recall.",
+  "docs": "https://dailyfoodrecalls.com/api/",
+  "source": "https://dailyfoodrecalls.com/api/",
+  "endpoints": [
+    "GET /api/recalls-latest.json",
+    "GET /api/recalls.json"
+  ],
+  "tags": [
+    "recalls",
+    "food safety",
+    "fda",
+    "usda"
+  ]
+}

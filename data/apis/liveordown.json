@@ -1,0 +1,24 @@
+{
+  "slug": "liveordown",
+  "name": "LiveOrDown",
+  "provider": "LiveOrDown",
+  "category": "development",
+  "description": "Check current outages and regional availability across public online services.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public status feeds",
+  "terms": "The public status feeds are free without a key and require a visible link to LiveOrDown near the displayed data. Responses are cached for 60 seconds. Private lists require a paid plan.",
+  "docs": "https://liveordown.com/developers",
+  "source": "https://liveordown.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/status.json",
+    "GET /v1/status/{service}.json"
+  ],
+  "tags": [
+    "uptime",
+    "outages",
+    "public status"
+  ]
+}

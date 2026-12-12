@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "restful-api-dev",
+  "name": "restful-api.dev",
+  "provider": "restful-api.dev",
+  "description": "Practice REST requests using a built-in collection of sample devices.",
+  "terms": "Public sample objects are free without a key. Authenticated collections provide separate controls for saved data. The public guide gives no fixed read quota.",
+  "docs": "https://restful-api.dev/",
+  "source": "https://restful-api.dev/",
+  "endpoints": [
+    "GET /objects",
+    "GET /objects/{id}"
+  ],
+  "tags": [
+    "rest",
+    "mock data",
+    "devices",
+    "testing"
+  ]
+}

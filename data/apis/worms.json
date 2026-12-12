@@ -1,0 +1,22 @@
+{
+  "slug": "worms",
+  "name": "World Register of Marine Species",
+  "provider": "WoRMS Editorial Board",
+  "category": "science",
+  "description": "Match marine species names to accepted taxonomic records and identifiers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public taxonomic lookups need no key. Cite WoRMS and follow individual credit notices. Images have separate terms and the service lists no fixed request quota.",
+  "docs": "https://www.marinespecies.org/rest/",
+  "source": "https://www.marinespecies.org/about.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /rest/AphiaRecordsByName/{ScientificName}"
+  ],
+  "tags": [
+    "taxonomy",
+    "marine species",
+    "scientific names"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "lordicon",
+  "name": "Lordicon API",
+  "provider": "Lordicon",
+  "description": "Search animated and static icons by family, style and keyword.",
+  "summary": "Animated and static icon search.",
+  "allowance": "Free icon library",
+  "terms": "Register a free project and send its bearer token. Credit Lordicon, link to the library and follow its download tracking rules. The response headers show the current request limits. Premium icons require API PRO.",
+  "docs": "https://lordicon.com/docs/api/documentation",
+  "source": "https://lordicon.com/api-license",
+  "endpoints": [
+    "GET /v1/variants",
+    "GET /v1/icons"
+  ],
+  "tags": [
+    "icons",
+    "animation",
+    "illustration",
+    "design assets"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "postlake",
+  "name": "PostLake",
+  "provider": "PostLake",
+  "category": "social",
+  "description": "Check the publication and approval status of a scheduled social post.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "20 credits / month",
+  "terms": "The free plan renews with 20 credits each month and requires no payment card. Costs depend on the operation and destination. Posting to X requires a paid plan or purchased credits.",
+  "docs": "https://docs.postlake.dev/publishing",
+  "source": "https://docs.postlake.dev/faq",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/posts/{id}"
+  ],
+  "tags": [
+    "publishing",
+    "scheduling",
+    "post status",
+    "approvals"
+  ]
+}

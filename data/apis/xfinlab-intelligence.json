@@ -1,0 +1,24 @@
+{
+  "slug": "xfinlab-intelligence",
+  "name": "XFINLAB Intelligence API",
+  "provider": "XFINLAB",
+  "category": "finance",
+  "description": "Find market events and sentiment scores for listed companies.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "200 weighted calls per day",
+  "terms": "The free early access tier covers events and sentiment for evaluation and prototypes. Usage is weighted by route. Check paid plans for production access.",
+  "docs": "https://www.xfinlab.com/intelligence-api.html",
+  "source": "https://www.xfinlab.com/intelligence-api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/intelligence/v1/sentiment",
+    "GET /api/intelligence/v1/events"
+  ],
+  "tags": [
+    "sentiment",
+    "market events",
+    "stocks"
+  ]
+}

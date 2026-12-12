@@ -1,0 +1,27 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "slug": "nominatim",
+  "name": "Nominatim",
+  "provider": "OpenStreetMap Foundation",
+  "description": "Search OpenStreetMap places or resolve coordinates to place names.",
+  "terms": "Read the usage policy first. Limit the app to one call per second, identify it and credit OpenStreetMap. No autocomplete, resale, systematic queries or personal data.",
+  "docs": "https://nominatim.org/release-docs/latest/api/Overview/",
+  "source": "https://operations.osmfoundation.org/policies/nominatim/",
+  "endpoints": [
+    "GET /search",
+    "GET /reverse"
+  ],
+  "tags": [
+    "openstreetmap",
+    "geocoding",
+    "places",
+    "coordinates"
+  ]
+}

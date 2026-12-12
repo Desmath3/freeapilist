@@ -1,0 +1,25 @@
+{
+  "slug": "api-football",
+  "name": "API-Football",
+  "provider": "API-Sports",
+  "category": "sports",
+  "description": "Browse football fixtures and results across leagues and competitions.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The free plan covers every competition with limited seasons. The limit resets at midnight UTC and unused requests expire. Keep within ten requests a minute.",
+  "docs": "https://www.api-football.com/documentation-v3",
+  "source": "https://www.api-football.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /fixtures"
+  ],
+  "tags": [
+    "soccer",
+    "fixtures",
+    "leagues"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "airport-miles",
+  "name": "Airport Miles",
+  "provider": "Airport Miles",
+  "category": "transport",
+  "description": "Find airport codes, cities and route distances in a downloadable airport directory.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free airport data",
+  "terms": "The static files are free and need no key. Preserve the source attribution and share-alike obligations attached to individual fields.",
+  "docs": "https://airportmiles.com/api",
+  "source": "https://airportmiles.com/api/v1/index.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/index.json",
+    "GET /api/v1/airports/{iata}.json"
+  ],
+  "tags": [
+    "airports",
+    "distance",
+    "iata"
+  ]
+}

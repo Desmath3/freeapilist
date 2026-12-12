@@ -1,0 +1,25 @@
+{
+  "slug": "gita-telugu",
+  "name": "Bhagavad Gita Telugu",
+  "provider": "Naveen Namani",
+  "category": "books",
+  "description": "Fetch Telugu verses from the Bhagavad Gita by chapter and verse or by serial number.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public verse lookups",
+  "terms": "Use the language code tel for Telugu. The public reads require no key. No fixed quota or redistribution license is specified in the API reference.",
+  "docs": "https://gita-api.vercel.app/docs",
+  "source": "https://gita-api.vercel.app/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{language}/verse/{chapter_no}/{verse_no}",
+    "GET /{language}/verse/{verse_no_serial}"
+  ],
+  "tags": [
+    "telugu",
+    "bhagavad gita",
+    "scripture",
+    "verses"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "day"
+  },
+  "slug": "monday",
+  "name": "monday.com API",
+  "provider": "monday.com",
+  "description": "Query boards and items in a monday.com workspace with GraphQL.",
+  "terms": "The Free plan includes 200 daily calls per account, resetting at midnight UTC. Personal tokens also share a complexity limit of one million points per minute.",
+  "docs": "https://developer.monday.com/api-reference/docs/getting-started",
+  "source": "https://developer.monday.com/api-reference/docs/rate-limits",
+  "endpoints": [
+    "POST /v2"
+  ],
+  "tags": [
+    "boards",
+    "graphql",
+    "tasks",
+    "automation"
+  ]
+}

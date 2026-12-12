@@ -1,0 +1,23 @@
+{
+  "slug": "opper",
+  "name": "Opper Gateway",
+  "provider": "Opper",
+  "category": "ai",
+  "description": "Use a compatible chat API to access models from different providers.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "A new API key can call the free model selection without a payment card. Premium models require billing. The free plan does not specify one fixed request quota across models.",
+  "docs": "https://docs.opper.ai/build/gateway/drop-in-sdks",
+  "source": "https://opper.ai/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v3/compat/chat/completions"
+  ],
+  "tags": [
+    "model gateway",
+    "chat",
+    "llm",
+    "inference"
+  ]
+}

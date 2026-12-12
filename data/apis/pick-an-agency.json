@@ -1,0 +1,25 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "pick-an-agency",
+  "name": "Pick an Agency",
+  "provider": "Pick an Agency",
+  "description": "Find marketing agencies by location, service, industry and client rating.",
+  "terms": "Search without a key and request up to 25 results per call. Credit Pick an Agency with a link when showing data publicly. Cache responses and keep traffic well below a few requests per second.",
+  "docs": "https://www.pickanagency.com/developers",
+  "source": "https://www.pickanagency.com/developers",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/agencies/{slug}",
+    "GET /api/v1/match"
+  ],
+  "tags": [
+    "marketing",
+    "agency directory",
+    "SEO",
+    "ratings"
+  ]
+}

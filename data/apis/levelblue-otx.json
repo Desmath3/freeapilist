@@ -1,0 +1,23 @@
+{
+  "slug": "levelblue-otx",
+  "name": "Open Threat Exchange",
+  "provider": "LevelBlue",
+  "category": "security",
+  "description": "Read community security advisories from the publishers you follow on AlienVault OTX.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free for non-commercial use",
+  "terms": "A free OTX account gives non-commercial users access to subscribed advisories. The license limits redistribution. No fixed request allowance was confirmed.",
+  "docs": "https://otx.alienvault.com/api",
+  "source": "https://www.levelblue.com/legal/otx-eula-terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/pulses/subscribed"
+  ],
+  "tags": [
+    "alienvault",
+    "security advisories",
+    "community alerts"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "ball-ranks",
+  "name": "Ball Ranks",
+  "provider": "Ball Ranks",
+  "category": "sports",
+  "description": "Browse weekly and season fantasy rankings for football and basketball.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "Anonymous Model Zero reads share a daily cap per IP and a 60-per-minute traffic ceiling. Free accounts get 80 daily across REST and MCP. Model One requires Premium.",
+  "docs": "https://ballranks.com/developers",
+  "source": "https://ballranks.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/rankings/season",
+    "GET /api/v1/rankings/weekly"
+  ],
+  "tags": [
+    "fantasy sports",
+    "basketball",
+    "football"
+  ]
+}

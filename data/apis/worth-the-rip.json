@@ -1,0 +1,24 @@
+{
+  "slug": "worth-the-rip",
+  "name": "Worth the Rip",
+  "provider": "Worth the Rip",
+  "category": "games",
+  "description": "Compare trading card sets using published singles and sealed product prices.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free snapshots every two hours",
+  "terms": "Poll at most once every two hours. Link back to Worth the Rip when displaying data publicly. Third-party sources retain rights to their prices.",
+  "docs": "https://worththerip.com/api/",
+  "source": "https://worththerip.com/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /sealed-prices.json",
+    "GET /cards/{setKey}.json"
+  ],
+  "tags": [
+    "trading cards",
+    "collectibles",
+    "sets"
+  ]
+}

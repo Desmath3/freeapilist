@@ -1,0 +1,27 @@
+{
+  "slug": "wolne-lektury",
+  "name": "Wolne Lektury",
+  "provider": "Fundacja Wolne Lektury",
+  "category": "books",
+  "description": "Find Polish library titles, authors and audiobooks by literary period, genre and theme.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public library metadata",
+  "terms": "Read library records without a key. No fixed request quota was confirmed. Review the license of each edition, recording and illustration before using it in another product.",
+  "docs": "https://wolnelektury.pl/api/",
+  "source": "https://wolnelektury.pl/api/books/pan-tadeusz/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/books/",
+    "GET /api/books/{slug}/",
+    "GET /api/authors/",
+    "GET /api/audiobooks/"
+  ],
+  "tags": [
+    "polish literature",
+    "ebooks",
+    "audiobooks",
+    "authors"
+  ]
+}

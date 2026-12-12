@@ -1,0 +1,25 @@
+{
+  "slug": "rescuegroups",
+  "name": "RescueGroups Adoptable Pet Data",
+  "provider": "RescueGroups.org",
+  "category": "animals",
+  "description": "Find adoptable pets and the shelters or rescue groups caring for them.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Request a free key and keep it on the server. Credit each organization and link its website when available. Paid apps are permitted, but reselling data and competing management platforms are prohibited. Excess traffic can trigger throttling.",
+  "docs": "https://api.rescuegroups.org/v5/public/docs",
+  "source": "https://rescuegroups.org/services/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v5/public/animals/",
+    "GET /v5/public/animals/{id}",
+    "GET /v5/public/animals/species/"
+  ],
+  "tags": [
+    "adoption",
+    "shelters",
+    "dogs",
+    "cats"
+  ]
+}

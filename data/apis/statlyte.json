@@ -1,0 +1,27 @@
+{
+  "slug": "statlyte",
+  "name": "Statlyte",
+  "provider": "Statlyte",
+  "category": "ai",
+  "description": "Check current AI model prices, context windows and provider identifiers.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Open endpoints allow 1,000 requests daily without a key. Current list prices are free. The full archive, higher limits and redistribution rights have separate terms. Resale of a competing raw feed is prohibited.",
+  "docs": "https://statlyte.com/api",
+  "source": "https://statlyte.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/models",
+    "GET /api/v1/models/{provider}/{model}"
+  ],
+  "tags": [
+    "token prices",
+    "llm",
+    "pricing",
+    "model catalog"
+  ]
+}

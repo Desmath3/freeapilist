@@ -1,0 +1,25 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "leadgen-romania",
+  "name": "Leadgen Romania",
+  "provider": "Leadgen",
+  "description": "Look up Romanian companies by tax ID, name or website and check VAT status.",
+  "allowance": "5 lookups per day",
+  "terms": "Each IP gets five keyless REST lookups daily. A free key allows 50 daily lookups shared with MCP. Batch rows count individually. Keep the attribution supplied with the company data.",
+  "docs": "https://leadgen-api.adrianhomelab.com/en/docs",
+  "source": "https://leadgen-api.adrianhomelab.com/en/limits",
+  "endpoints": [
+    "GET /lookup_business",
+    "GET /find_company_by_domain"
+  ],
+  "tags": [
+    "Romania",
+    "company registry",
+    "VAT",
+    "ONRC"
+  ]
+}

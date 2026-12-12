@@ -1,0 +1,24 @@
+{
+  "slug": "security-startups",
+  "name": "Security Startups",
+  "provider": "Security Startups",
+  "category": "open-data",
+  "description": "Search a directory of companies by business category and funding stage.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free company data",
+  "terms": "Credit Security Startups with a link under CC BY 4.0. The counts describe the directory’s coverage.",
+  "docs": "https://securitystartups.com/for-agents",
+  "source": "https://securitystartups.com/api/v1/search?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/startups.json"
+  ],
+  "tags": [
+    "companies",
+    "startups",
+    "funding"
+  ]
+}

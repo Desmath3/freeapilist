@@ -1,0 +1,25 @@
+{
+  "slug": "gemini",
+  "name": "Gemini API",
+  "provider": "Google",
+  "category": "ai",
+  "description": "Generate text or analyze images and documents with Gemini models.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The free tier covers input and output tokens on selected models. Request and token limits vary by model and project. Google may use free-tier content to improve its products.",
+  "docs": "https://aistudio.google.com/api-reference/generate-content",
+  "source": "https://aistudio.google.com/docs/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1beta/models/{model}:generateContent",
+    "POST /v1beta/models/{model}:streamGenerateContent"
+  ],
+  "tags": [
+    "multimodal",
+    "llm",
+    "text generation",
+    "vision"
+  ],
+  "allowance": "Model-specific limits"
+}

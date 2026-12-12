@@ -1,0 +1,23 @@
+{
+  "slug": "serpkite",
+  "name": "SerpKite",
+  "provider": "SerpKite",
+  "category": "development",
+  "description": "Fetch structured search results and inspect titles, descriptions and result links.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 credits / month",
+  "terms": "Verified accounts receive 1,000 credits on the first of each month after signup. A basic query costs one credit. The limit is five requests per second across keys. Only one free account is allowed per person.",
+  "docs": "https://serpkite.com/docs/endpoints/search",
+  "source": "https://serpkite.com/docs/credits-and-billing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/search"
+  ],
+  "tags": [
+    "web search",
+    "serp",
+    "results"
+  ]
+}

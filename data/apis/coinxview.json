@@ -1,0 +1,28 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "slug": "coinxview",
+  "name": "CoinXview",
+  "provider": "CoinXview",
+  "description": "Look up aggregated coin prices, trading volume and global market totals.",
+  "terms": "Use the API without registration. Each IP can make 60 requests per minute. Show a linked CoinXview credit wherever data appears. Resale of the raw feed as another API is prohibited.",
+  "docs": "https://coinxview.com/free-crypto-api",
+  "source": "https://coinxview.com/free-crypto-api",
+  "endpoints": [
+    "GET /api/v1/coins",
+    "GET /api/v1/coins/{symbol}",
+    "GET /api/v1/global"
+  ],
+  "tags": [
+    "crypto prices",
+    "market data",
+    "volume",
+    "exchanges"
+  ]
+}

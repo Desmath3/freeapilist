@@ -1,0 +1,24 @@
+{
+  "slug": "university-of-oslo",
+  "name": "University of Oslo Open Data",
+  "provider": "University of Oslo",
+  "category": "open-data",
+  "description": "Browse university courses and discover offerings by semester.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free university data",
+  "terms": "The university releases its public REST data under the Norwegian Licence for Open Government Data. Preserve the required source credit.",
+  "docs": "https://data.uio.no/",
+  "source": "https://data.uio.no/studies/v1/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /studies/v1/courses",
+    "GET /studies/v1/semester/{semester}/courses"
+  ],
+  "tags": [
+    "education",
+    "norway",
+    "courses"
+  ]
+}

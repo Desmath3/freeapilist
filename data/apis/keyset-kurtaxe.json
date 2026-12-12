@@ -1,0 +1,24 @@
+{
+  "slug": "keyset-kurtaxe",
+  "name": "Kurtaxe API",
+  "provider": "Keyset",
+  "category": "government",
+  "description": "Look up local German visitor taxes, effective dates and source bylaws.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public JSON datasets require no key or registration. CC BY 4.0 allows commercial use with credit to Keyset and keyset.cloud/kurtaxe. The publisher sets no fixed request quota.",
+  "docs": "https://keyset.cloud/kurtaxe/api/",
+  "source": "https://keyset.cloud/kurtaxe/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /kurtaxe/v1/orte.json",
+    "GET /kurtaxe/v1/aenderungen.json"
+  ],
+  "tags": [
+    "germany",
+    "tourism",
+    "visitor tax",
+    "municipalities"
+  ]
+}

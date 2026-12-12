@@ -1,0 +1,23 @@
+{
+  "slug": "entur-geocoder",
+  "name": "Entur Geocoder",
+  "provider": "Entur",
+  "category": "transport",
+  "description": "Autocomplete Norwegian transit stops and place names for a journey planner.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public geocoder",
+  "terms": "Include an ET-Client-Name header identifying your application. No secret key is needed. Observe Entur’s rate limits and credit data sources under the applicable open licenses.",
+  "docs": "https://developer.entur.org/",
+  "source": "https://developer.entur.org/pages-intro-authentication/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /geocoder/v1/autocomplete"
+  ],
+  "tags": [
+    "norway",
+    "stops",
+    "autocomplete"
+  ]
+}

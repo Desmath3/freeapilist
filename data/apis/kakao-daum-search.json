@@ -1,0 +1,27 @@
+{
+  "slug": "kakao-daum-search",
+  "name": "Kakao Daum Search",
+  "provider": "Kakao",
+  "category": "social",
+  "description": "Search Korean blog posts and cafe articles through the Daum index.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30000,
+    "period": "day"
+  },
+  "terms": "Blog search has a free daily limit of 30,000 calls. Daum Search also has a shared 50,000-call daily limit and covered Kakao APIs share a monthly allowance of 3 million requests. A REST API key is required.",
+  "docs": "https://developers.kakao.com/docs/en/daum-search/dev-guide",
+  "source": "https://developers.kakao.com/docs/en/getting-started/quota",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/search/blog",
+    "GET /v2/search/cafe"
+  ],
+  "tags": [
+    "korean blogs",
+    "daum",
+    "blog search",
+    "cafe articles"
+  ]
+}

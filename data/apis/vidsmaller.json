@@ -1,0 +1,26 @@
+{
+  "slug": "vidsmaller",
+  "name": "VidSmaller",
+  "provider": "VidSmaller",
+  "category": "entertainment",
+  "description": "Compare upload limits across platforms and estimate target video sizes without uploading media.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 600,
+    "period": "hour"
+  },
+  "terms": "The platform list and size estimates share a free limit of 600 requests per hour per IP. Neither requires a key. Actual compression jobs use a separate credit balance.",
+  "docs": "https://vidsmaller.com/api-docs",
+  "source": "https://vidsmaller.com/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/platforms",
+    "GET /api/v1/estimate"
+  ],
+  "tags": [
+    "compression",
+    "video",
+    "size limits"
+  ]
+}

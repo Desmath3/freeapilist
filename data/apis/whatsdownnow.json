@@ -1,0 +1,24 @@
+{
+  "slug": "whatsdownnow",
+  "name": "WhatsDownNow",
+  "provider": "WhatsDownNow",
+  "category": "development",
+  "description": "Read service status and recent incidents for a published list of software dependencies.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public status reads require no key. Responses may be cached for 60 seconds. Providers are checked roughly every 14 minutes, so faster polling can return the same observation.",
+  "docs": "https://whatsdownnow.com/developers",
+  "source": "https://whatsdownnow.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/services",
+    "GET /api/v1/status",
+    "GET /api/v1/incidents/{slug}"
+  ],
+  "tags": [
+    "status",
+    "outages",
+    "service availability"
+  ]
+}

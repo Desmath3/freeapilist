@@ -1,0 +1,24 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "zenquotes",
+  "name": "ZenQuotes",
+  "provider": "ZenQuotes",
+  "description": "Display a daily quotation or fetch a collection of inspirational quotes.",
+  "terms": "Free access allows five calls every 30 seconds. Responses use an hourly cache. Link to ZenQuotes when displaying quotes. Browser CORS access requires a key or registered IP.",
+  "docs": "https://zenquotes.io/",
+  "source": "https://zenquotes.io/",
+  "endpoints": [
+    "GET /api/today",
+    "GET /api/quotes"
+  ],
+  "tags": [
+    "daily quote",
+    "inspiration",
+    "motivation"
+  ],
+  "allowance": "5 requests per 30 seconds"
+}

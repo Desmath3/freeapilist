@@ -1,0 +1,27 @@
+{
+  "slug": "fooddata-central",
+  "name": "FoodData Central",
+  "provider": "U.S. Department of Agriculture",
+  "category": "science",
+  "description": "Look up nutrients in common ingredients and branded foods by name or ID.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "Register for a data.gov key. The default hourly allowance applies per IP. Food data is in the public domain under CC0, and USDA appreciates credit.",
+  "docs": "https://fdc.nal.usda.gov/api-guide/",
+  "source": "https://fdc.nal.usda.gov/api-guide/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /fdc/v1/food/{fdcId}",
+    "GET /fdc/v1/foods/search"
+  ],
+  "tags": [
+    "nutrition",
+    "food",
+    "ingredients",
+    "usda"
+  ]
+}

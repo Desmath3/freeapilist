@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "todoist",
+  "name": "Todoist API",
+  "provider": "Todoist",
+  "description": "Manage tasks and personal projects from your own app or scripts.",
+  "terms": "The free Beginner plan includes five personal projects. Use a personal token for your own account or OAuth to connect other users.",
+  "docs": "https://developer.todoist.com/",
+  "source": "https://www.todoist.com/pricing",
+  "endpoints": [
+    "POST /api/v1/tasks"
+  ],
+  "tags": [
+    "tasks",
+    "projects",
+    "to-do",
+    "planning"
+  ],
+  "allowance": "5 personal projects"
+}

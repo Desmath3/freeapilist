@@ -1,0 +1,26 @@
+{
+  "slug": "openquran",
+  "name": "OpenQuran AI Search",
+  "provider": "OpenQuran.app",
+  "category": "books",
+  "description": "Find Quran references from a plain-language question and see a short explanation for each match.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "The free search allows ten requests per IP every 60 seconds. Queries must be 2 to 300 characters. The provider requests a link back. Verify generated explanations against the cited text.",
+  "docs": "https://openquran.app/en/developers",
+  "source": "https://openquran.app/en/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/ai-search"
+  ],
+  "tags": [
+    "quran",
+    "semantic search",
+    "verses",
+    "religion"
+  ]
+}

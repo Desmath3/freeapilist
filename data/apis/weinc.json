@@ -1,0 +1,26 @@
+{
+  "slug": "weinc",
+  "name": "WeInc",
+  "provider": "WeInc",
+  "category": "development",
+  "description": "List sites in a website builder workspace and retrieve preview links for existing projects.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "terms": "Free accounts can create a key for their own workspace. The REST limit is 100 requests per minute per credential. Website generation, hosting and publishing have separate plan limits.",
+  "docs": "https://my.we.inc/docs/api/reference",
+  "source": "https://my.we.inc/docs/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/projects",
+    "GET /api/v1/projects/{id}/preview"
+  ],
+  "tags": [
+    "website builder",
+    "website previews",
+    "project management"
+  ]
+}

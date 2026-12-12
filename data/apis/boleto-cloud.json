@@ -1,0 +1,24 @@
+{
+  "slug": "boleto-cloud",
+  "name": "Boleto Cloud",
+  "provider": "Boleto Cloud",
+  "category": "finance",
+  "description": "Integrate Brazilian payment slips with an invoicing application.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Unlimited boleto issuance",
+  "terms": "The free plan includes API access and unlimited issuance. Use sandbox credentials for testing. Live registration requires a supported bank arrangement and bank fees may apply. Some automated file exchanges are paid.",
+  "docs": "https://developers.boleto.cloud/v1/boletos/criar/",
+  "source": "https://boleto.cloud/planos-precos/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/boletos"
+  ],
+  "tags": [
+    "boleto",
+    "Brazil",
+    "payment slips",
+    "invoicing"
+  ]
+}

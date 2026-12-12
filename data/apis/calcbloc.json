@@ -1,0 +1,26 @@
+{
+  "slug": "calcbloc",
+  "name": "CalcBloc",
+  "provider": "CalcBloc",
+  "category": "finance",
+  "description": "Look up annual tax tables and compare take-home pay calculation inputs by country.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "day"
+  },
+  "terms": "Anonymous access allows 20 calls per minute per IP. A free key raises the limits to 5,000 per day and 60 per minute. Days reset at midnight UTC. Display the required link and credit the sources for tax tables.",
+  "docs": "https://calcbloc.com/developers",
+  "source": "https://calcbloc.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/tax-tables/{country}/{year}"
+  ],
+  "tags": [
+    "salary",
+    "tax tables",
+    "payroll",
+    "income tax"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "kitsu",
+  "name": "Kitsu",
+  "provider": "Kitsu",
+  "category": "anime",
+  "description": "Search anime and manga records and request selected title fields as JSON.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog lookups",
+  "terms": "Use kitsu.app for public catalog reads without a key. Private account data requires OAuth. The API reference lists no fixed request quota or explicit commercial reuse terms for catalog data.",
+  "docs": "https://hummingbird-me.github.io/api-docs/",
+  "source": "https://github.com/hummingbird-me/api-docs/blob/master/apiary.apib",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/edge/anime",
+    "GET /api/edge/anime/{id}"
+  ],
+  "tags": [
+    "anime titles",
+    "manga",
+    "search",
+    "json api"
+  ]
+}

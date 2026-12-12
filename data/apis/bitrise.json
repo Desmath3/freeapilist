@@ -1,0 +1,24 @@
+{
+  "slug": "bitrise",
+  "name": "Bitrise",
+  "provider": "Bitrise",
+  "category": "continuous-integration",
+  "description": "List the builds of a mobile app and filter results by branch, workflow or status.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 build minutes / month",
+  "terms": "Hobby requires card verification. It includes 500 Linux or macOS build minutes each month, one private app and unlimited public apps. Leave pay-as-you-go disabled to avoid additional charges. The API uses an access token.",
+  "docs": "https://docs.bitrise.io/en/bitrise-ci/api/managing-an-app-s-builds",
+  "source": "https://www.bitrise.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v0.1/apps/{app-slug}/builds"
+  ],
+  "tags": [
+    "mobile ci",
+    "build history",
+    "ios",
+    "android"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "open-exchange-rates",
+  "name": "Open Exchange Rates",
+  "provider": "Open Exchange Rates",
+  "category": "finance",
+  "description": "Get hourly currency rates or a daily historical snapshot with the US dollar as the base.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The free App ID includes 1,000 requests per month and hourly updates. Use USD as the base. The provider directs commercial and ad-supported apps to paid accounts.",
+  "docs": "https://docs.openexchangerates.org/reference/latest-json",
+  "source": "https://openexchangerates.org/signup/free",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/latest.json",
+    "GET /api/historical/{date}.json"
+  ],
+  "tags": [
+    "foreign exchange",
+    "usd",
+    "historical rates"
+  ]
+}

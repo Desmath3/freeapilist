@@ -1,0 +1,25 @@
+{
+  "slug": "colormind",
+  "name": "Colormind",
+  "provider": "Colormind",
+  "category": "art-design",
+  "description": "Generate five-color palettes or fill in the missing colors around a chosen shade.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Personal and noncommercial use",
+  "terms": "Personal and noncommercial projects can use the API for free. Contact the provider for commercial use. The examples use HTTP. Model updates can briefly interrupt access each day, and no numeric call limit is listed.",
+  "docs": "https://colormind.io/api-access/",
+  "source": "https://colormind.io/api-access/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/",
+    "GET /list/"
+  ],
+  "tags": [
+    "color palette",
+    "rgb",
+    "color suggestions",
+    "design"
+  ]
+}

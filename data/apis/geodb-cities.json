@@ -1,0 +1,26 @@
+{
+  "slug": "geodb-cities",
+  "name": "GeoDB Cities",
+  "provider": "Wirefree Thought",
+  "category": "geolocation",
+  "description": "Browse populated places and filter cities by region or population.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 86400,
+    "period": "day"
+  },
+  "terms": "The public free instance permits 86,400 requests per day with one request per second per IP. Its city coverage is limited to larger places, with monthly data updates. The guide lists an HTTP endpoint for this instance.",
+  "docs": "https://geodb-cities-api.wirefreethought.com/docs/guides/getting-started/test-drive",
+  "source": "https://geodb-cities-api.wirefreethought.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/geo/places"
+  ],
+  "tags": [
+    "city search",
+    "countries",
+    "population",
+    "regions"
+  ]
+}

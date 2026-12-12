@@ -1,0 +1,25 @@
+{
+  "slug": "contratero",
+  "name": "Contratero",
+  "provider": "Contratero",
+  "category": "government",
+  "description": "Explore aggregate figures from Spain’s public procurement platform.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The free beta requires a verified email address and allows two concurrent requests per account. Cite the source and update date. Bulk replication, resale and competing services are prohibited.",
+  "docs": "https://contratero.es/openapi.json",
+  "source": "https://contratero.es/legal/terminos#api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/contracts/stats"
+  ],
+  "tags": [
+    "spain",
+    "public contracts",
+    "procurement"
+  ]
+}

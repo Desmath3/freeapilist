@@ -1,0 +1,25 @@
+{
+  "slug": "clipcloud",
+  "name": "ClipCloud",
+  "provider": "ClipCloud",
+  "category": "ai",
+  "description": "Generate styled illustrations from prompts and browse available styles.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "25 images / day",
+  "terms": "Each key receives 25 free images per day across 35 styles. The free image balance resets daily and is separate from paid credits.",
+  "docs": "https://clipcloud.cliplabs.top/docs/",
+  "source": "https://clipcloud.cliplabs.top/docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/creation",
+    "GET /api/styles"
+  ],
+  "tags": [
+    "image generation",
+    "illustration",
+    "styles",
+    "text to image"
+  ]
+}

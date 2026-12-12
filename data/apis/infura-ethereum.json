@@ -1,0 +1,24 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "infura-ethereum",
+  "name": "Infura Ethereum",
+  "provider": "Infura",
+  "description": "Read Ethereum block numbers and query chain data over JSON-RPC.",
+  "terms": "The free plan includes one API key and 3 million credits per day. Methods use different amounts. Requests stop when credits run out and resume at midnight UTC. The throughput cap is 500 credits per second.",
+  "docs": "https://docs.infura.io/get-started/infura/",
+  "source": "https://docs.infura.io/get-started/pricing/",
+  "endpoints": [
+    "POST /v3/{apiKey}"
+  ],
+  "tags": [
+    "Ethereum",
+    "JSON-RPC",
+    "blockchain nodes",
+    "block heights"
+  ],
+  "allowance": "3 million credits per day"
+}

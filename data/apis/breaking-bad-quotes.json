@@ -1,0 +1,24 @@
+{
+  "slug": "breaking-bad-quotes",
+  "name": "Breaking Bad Quotes API",
+  "provider": "Shevabam",
+  "category": "entertainment",
+  "description": "Look up random Breaking Bad quotes with the speaking character’s name.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The project offers free single and multiple quote requests without a key. It publishes no fixed request allowance or grant of commercial rights to dialogue.",
+  "docs": "https://github.com/shevabam/breaking-bad-quotes",
+  "source": "https://breakingbadquotes.xyz/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/quotes",
+    "GET /v1/quotes/{count}"
+  ],
+  "tags": [
+    "breaking bad",
+    "television",
+    "dialogue",
+    "quotes"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "ratp-open-data",
+  "name": "RATP Open Data",
+  "provider": "RATP",
+  "category": "transport",
+  "description": "Search the public Paris transit dataset directory and read metadata about available resources.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog",
+  "terms": "Anonymous access covers the dataset catalog. Check the license on each resource. Separate services for journey planning can require registration.",
+  "docs": "https://data.ratp.fr/",
+  "source": "https://data.ratp.fr/api/explore/v2.1/catalog/datasets?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/explore/v2.1/catalog/datasets"
+  ],
+  "tags": [
+    "paris",
+    "france",
+    "transit",
+    "datasets"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "fake-store-api",
+  "name": "Fake Store API",
+  "provider": "Fake Store API",
+  "description": "Use a sample product catalog to prototype storefronts and shopping apps.",
+  "terms": "Free sample products and categories are available without a key. Data is intended for demonstrations, learning and tests. No fixed quota is stated.",
+  "docs": "https://fakestoreapi.com/",
+  "source": "https://fakestoreapi.com/",
+  "endpoints": [
+    "GET /products",
+    "GET /products/categories"
+  ],
+  "tags": [
+    "ecommerce",
+    "mock products",
+    "shopping",
+    "test data"
+  ]
+}

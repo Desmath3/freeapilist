@@ -1,0 +1,25 @@
+{
+  "slug": "compressgif",
+  "name": "CompressGIF",
+  "provider": "CompressGIF",
+  "category": "art-design",
+  "description": "Reduce animated GIF file sizes using a quality or target size setting.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 credits / month",
+  "terms": "The API gives 500 credits per UTC month after verified Gmail sign-in and a security check. Free inputs are capped at 5 MB with 10 new jobs per minute. Target mode costs two credits and other modes cost one. A shared budget can pause free jobs.",
+  "docs": "https://compressgif.net/docs",
+  "source": "https://compressgif.net/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/compressions",
+    "GET /api/v1/usage"
+  ],
+  "tags": [
+    "gif",
+    "compression",
+    "file size",
+    "animation"
+  ]
+}

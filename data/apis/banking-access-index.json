@@ -1,0 +1,25 @@
+{
+  "slug": "banking-access-index",
+  "name": "Banking Access Index",
+  "provider": "Global Solo",
+  "category": "finance",
+  "description": "Compare published banking eligibility requirements for non-resident US business founders.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Open JSON and CSV downloads",
+  "terms": "Credit Global Solo under CC BY 4.0, keep the license link and note changes. Use the verification dates to check whether a provider’s requirements are still current.",
+  "docs": "https://www.globalsolo.global/data/banking-access-index",
+  "source": "https://www.globalsolo.global/data/banking-access-index",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/banking-access-index.json",
+    "GET /data/banking-access-index.csv"
+  ],
+  "tags": [
+    "bank eligibility",
+    "founders",
+    "business accounts",
+    "open data"
+  ]
+}

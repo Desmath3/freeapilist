@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "minute"
+  },
+  "slug": "teamsort",
+  "name": "TeamSort",
+  "provider": "TeamSort",
+  "description": "Draft ranked-choice polls from a prompt and a list of options.",
+  "terms": "No key is needed. Each IP can make 20 requests per minute, with 3,000 generations shared globally per UTC day. Free polls allow 10 voters over 24 hours.",
+  "docs": "https://teamsort.world/developers",
+  "source": "https://teamsort.world/developers",
+  "endpoints": [
+    "POST /api/v1/polls"
+  ],
+  "tags": [
+    "polls",
+    "team decisions",
+    "ranking"
+  ]
+}

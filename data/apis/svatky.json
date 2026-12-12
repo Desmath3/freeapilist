@@ -1,0 +1,25 @@
+{
+  "slug": "svatky",
+  "name": "Svátky",
+  "provider": "Svátky API",
+  "category": "calendar",
+  "description": "Look up Czech and Slovak name days by date in JSON, XML or plain text.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The calendar accepts dates in DDMM format and supports Czech and Slovak results. The public documentation gives no fixed request quota or commercial reuse terms.",
+  "docs": "https://svatky.adresa.info/",
+  "source": "https://svatky.adresa.info/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /json",
+    "GET /xml",
+    "GET /txt"
+  ],
+  "tags": [
+    "Czech",
+    "Slovak",
+    "name days",
+    "calendar"
+  ]
+}

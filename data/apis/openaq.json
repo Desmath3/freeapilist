@@ -1,0 +1,27 @@
+{
+  "slug": "openaq",
+  "name": "OpenAQ",
+  "provider": "OpenAQ",
+  "category": "weather",
+  "description": "Find air monitoring stations and check recent pollutant measurements.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2000,
+    "period": "hour"
+  },
+  "terms": "The free API key also permits up to 60 requests per minute. Credit the original data sources and check their individual licenses before reusing measurements.",
+  "docs": "https://docs.openaq.org/resources/locations",
+  "source": "https://docs.openaq.org/using-the-api/rate-limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/locations/{id}",
+    "GET /v3/locations/{id}/latest"
+  ],
+  "tags": [
+    "air quality",
+    "pollution",
+    "pm2.5",
+    "sensors"
+  ]
+}

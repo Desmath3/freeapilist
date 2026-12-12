@@ -1,0 +1,26 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "slug": "convert-online",
+  "name": "Convert.Online",
+  "provider": "Convert.Online",
+  "description": "Create and check file conversion jobs with a REST API.",
+  "terms": "Free accounts receive a monthly input-size allowance. The guide gives no fixed number of GB. Each key allows 60 requests per minute. New jobs stop when the allowance runs out.",
+  "docs": "https://convert.online/api-docs",
+  "source": "https://convert.online/api-docs",
+  "endpoints": [
+    "POST /v1/process/jobs",
+    "GET /v1/process/jobs/{jobId}"
+  ],
+  "tags": [
+    "file conversion",
+    "documents",
+    "jobs"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "cartes-io",
+  "name": "Cartes.io",
+  "provider": "M Media",
+  "category": "geolocation",
+  "description": "Browse public community maps and their categories.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public map directory",
+  "terms": "Request JSON with the Accept header. Public listing routes require no key. Editing a map or its markers requires separate authorization. Check permission before reusing contributed data.",
+  "docs": "https://github.com/M-Media-Group/Cartes.io/wiki/API",
+  "source": "https://github.com/M-Media-Group/Cartes.io/wiki/API",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/maps",
+    "GET /api/categories"
+  ],
+  "tags": [
+    "maps",
+    "categories",
+    "community"
+  ]
+}

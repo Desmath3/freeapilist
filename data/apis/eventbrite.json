@@ -1,0 +1,26 @@
+{
+  "slug": "eventbrite",
+  "name": "Eventbrite",
+  "provider": "Eventbrite",
+  "category": "events",
+  "description": "Read available event categories and retrieve details for events your app can access.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2000,
+    "period": "hour"
+  },
+  "terms": "Register an app and use an authorized OAuth token. Access depends on the event and organization. Free API access does not waive ticketing fees or confer access to the full event catalog.",
+  "docs": "https://www.eventbrite.com/platform/new/api",
+  "source": "https://www.eventbrite.com/platform/api-keys",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/categories/",
+    "GET /v3/events/{event_id}/"
+  ],
+  "tags": [
+    "concerts",
+    "event listings",
+    "organizers"
+  ]
+}

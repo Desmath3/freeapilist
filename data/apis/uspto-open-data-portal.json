@@ -1,0 +1,23 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "uspto-open-data-portal",
+  "name": "USPTO Open Data Portal",
+  "provider": "US Patent and Trademark Office",
+  "description": "Look up US patent applications and their public file records.",
+  "terms": "The USPTO provides patent data at no cost. Register a USPTO.gov account and obtain an API key. Limits vary by endpoint and request type.",
+  "docs": "https://data.uspto.gov/apis/getting-started",
+  "source": "https://www.uspto.gov/short-url-list",
+  "endpoints": [
+    "GET /api/v1/patent/applications/{applicationNumberText}"
+  ],
+  "tags": [
+    "uspto",
+    "patent applications",
+    "inventions",
+    "us patents"
+  ]
+}

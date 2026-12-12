@@ -1,0 +1,22 @@
+{
+  "slug": "wttr-in",
+  "name": "wttr.in",
+  "provider": "wttr.in",
+  "category": "weather",
+  "description": "Get compact text forecasts or JSON weather reports for a named place.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Use an explicit city name and select the j1 format for JSON. No API key is needed. The project does not promise a fixed quota and upstream limits can affect responses.",
+  "docs": "https://github.com/chubin/wttr.in",
+  "source": "https://wttr.in/:help",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{city}"
+  ],
+  "tags": [
+    "terminal weather",
+    "forecast",
+    "JSON"
+  ]
+}

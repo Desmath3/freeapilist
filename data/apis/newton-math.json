@@ -1,0 +1,23 @@
+{
+  "slug": "newton-math",
+  "name": "Newton",
+  "provider": "Newton API",
+  "category": "science",
+  "description": "Factor polynomial expressions and explore symbolic calculus operations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Use the public v2 service on newton.vercel.app with a URL-encoded expression. The project publishes no fixed quota or service guarantee.",
+  "docs": "https://newton.vercel.app/",
+  "source": "https://github.com/aunyks/newton-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/factor/{expression}",
+    "GET /api/v2/derive/{expression}"
+  ],
+  "tags": [
+    "symbolic mathematics",
+    "algebra",
+    "calculus"
+  ]
+}

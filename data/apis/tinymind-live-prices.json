@@ -1,0 +1,23 @@
+{
+  "slug": "tinymind-live-prices",
+  "name": "TinyMind Live Prices",
+  "provider": "TinyMind",
+  "category": "cryptocurrency",
+  "description": "Read a cached snapshot of selected cryptocurrency prices in US dollars.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "No stated rate cap",
+  "terms": "The public price feed needs no key. The provider advertises no rate limits and returns cached data. Reuse recent results to avoid unnecessary polling.",
+  "docs": "https://tinymind.eu/api/",
+  "source": "https://tinymind.eu/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/live-prices"
+  ],
+  "tags": [
+    "currency prices",
+    "market data",
+    "usd"
+  ]
+}

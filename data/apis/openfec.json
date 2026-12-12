@@ -1,0 +1,27 @@
+{
+  "slug": "openfec",
+  "name": "OpenFEC",
+  "provider": "US Federal Election Commission",
+  "category": "government",
+  "description": "Read US federal election dates and public campaign calendar entries.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "A public developer key allows up to 1,000 calls per hour and 100 results per page. The listing covers election and calendar dates. The FEC places additional restrictions on reuse of contributor information.",
+  "docs": "https://api.open.fec.gov/developers/",
+  "source": "https://api.open.fec.gov/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/election-dates/",
+    "GET /v1/calendar-dates/"
+  ],
+  "tags": [
+    "election dates",
+    "federal calendar",
+    "united states",
+    "civic data"
+  ]
+}

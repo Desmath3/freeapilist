@@ -1,0 +1,25 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 400,
+    "period": "day"
+  },
+  "slug": "hg-weather",
+  "name": "HG Weather",
+  "provider": "HG Brasil",
+  "description": "Read current conditions and two-day weather forecasts for Brazilian cities.",
+  "terms": "The free plan covers five cities and up to 400 calls per day. A key is required. HG Brasil limits data to the user’s own benefit and prohibits resale.",
+  "docs": "https://hgbrasil.com/docs/weather/",
+  "source": "https://hgbrasil.com/pricing/",
+  "endpoints": [
+    "GET /weather"
+  ],
+  "tags": [
+    "brazil",
+    "forecasts",
+    "temperature"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "qrdx",
+  "name": "QRdx Image API",
+  "provider": "QRdx",
+  "category": "development",
+  "description": "Render styled QR images for websites, print layouts and design tools.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "minute"
+  },
+  "terms": "Free image rendering allows 300 requests per minute per IP without a key and uses no daily REST quota. Cache identical requests. The hosted image URL supports SVG, EPS and common raster formats.",
+  "docs": "https://qrdx.dev/docs/developers/image-api",
+  "source": "https://qrdx.dev/docs/developers/image-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/qr"
+  ],
+  "tags": [
+    "qr image",
+    "vector",
+    "eps",
+    "png",
+    "svg"
+  ]
+}

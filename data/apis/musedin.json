@@ -1,0 +1,23 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "musedin",
+  "name": "MusedIn",
+  "provider": "MusedIn",
+  "description": "Browse open roles and narrow results by required skill or status.",
+  "terms": "Public job listings need no key. The guide gives no fixed read quota for this route. Applying to roles and publishing them are separate authenticated actions.",
+  "docs": "https://musedin.com/docs",
+  "source": "https://musedin.com/docs",
+  "endpoints": [
+    "GET /api/roles",
+    "GET /api/role/{slug}"
+  ],
+  "tags": [
+    "skills",
+    "job listings",
+    "roles"
+  ]
+}

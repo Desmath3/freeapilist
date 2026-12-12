@@ -1,0 +1,24 @@
+{
+  "slug": "xkcd",
+  "name": "xkcd",
+  "provider": "Randall Munroe",
+  "category": "games",
+  "description": "Get titles, publication dates and image links for current or past xkcd comics.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free comic metadata",
+  "terms": "Access current or numbered comics through public JSON files. Credit xkcd and follow the CC BY-NC 2.5 license when reusing the drawings.",
+  "docs": "https://xkcd.com/json.html",
+  "source": "https://xkcd.com/license.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /info.0.json",
+    "GET /{number}/info.0.json"
+  ],
+  "tags": [
+    "comics",
+    "webcomics",
+    "transcripts"
+  ]
+}

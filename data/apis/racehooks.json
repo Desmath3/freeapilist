@@ -1,0 +1,23 @@
+{
+  "slug": "racehooks",
+  "name": "RaceHooks",
+  "provider": "RaceHooks",
+  "category": "sports",
+  "description": "Browse historical Formula One seasons, race calendars and results.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The historical REST archive is free without a key. Results are paginated with up to 100 records per page. Live delivery and analytics have separate plans.",
+  "docs": "https://racehooks.io/docs/historical",
+  "source": "https://racehooks.io/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/historical/seasons",
+    "GET /v1/historical/{season}/races"
+  ],
+  "tags": [
+    "Formula One",
+    "race calendar",
+    "historical results"
+  ]
+}

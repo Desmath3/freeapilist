@@ -1,0 +1,23 @@
+{
+  "slug": "nasa-eonet",
+  "name": "NASA EONET",
+  "provider": "NASA Earth Observatory",
+  "category": "science",
+  "description": "Browse natural event categories and sources from NASA’s Earth Observatory.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Read the public v3 index without a key. The event metadata is for visualization and general information. Source coverage varies and no fixed quota is stated.",
+  "docs": "https://eonet.gsfc.nasa.gov/docs/v3",
+  "source": "https://api.nasa.gov/assets/json/apis.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v3/categories",
+    "GET /api/v3/sources"
+  ],
+  "tags": [
+    "earth observation",
+    "natural events",
+    "NASA"
+  ]
+}

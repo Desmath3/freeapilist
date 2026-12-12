@@ -1,0 +1,28 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "slug": "tiny-plates",
+  "name": "Tiny Plates",
+  "provider": "Tiny Plates",
+  "description": "Search recipes by meaning and fetch instructions and ingredient lists.",
+  "terms": "The free key allows 50 calls per UTC day and 300 over any seven days. Errors count. The API returns 429 at the limit. No card is required.",
+  "docs": "https://www.tinyplates.dev/docs",
+  "source": "https://www.tinyplates.dev/pricing",
+  "endpoints": [
+    "GET /popular",
+    "GET /recipes/{id}",
+    "GET /search"
+  ],
+  "tags": [
+    "recipes",
+    "ingredients",
+    "cooking",
+    "semantic search"
+  ]
+}

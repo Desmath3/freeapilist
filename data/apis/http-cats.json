@@ -1,0 +1,26 @@
+{
+  "slug": "http-cats",
+  "name": "HTTP Cats",
+  "provider": "HTTP Cats",
+  "category": "animals",
+  "description": "Display a cat photo for an HTTP status or fetch its explanation as JSON.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public routes need no key. Use the numeric code for a JPEG or add .json for the status name and description. No fixed request quota is published. Check photo rights separately.",
+  "docs": "https://http.cat/",
+  "source": "https://http.cat/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{statusCode}",
+    "GET /{statusCode}.jpg",
+    "GET /{statusCode}.json"
+  ],
+  "tags": [
+    "cats",
+    "http status codes",
+    "error pages",
+    "jpeg",
+    "json"
+  ]
+}

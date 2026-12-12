@@ -1,0 +1,22 @@
+{
+  "slug": "finance-clearly",
+  "name": "Finance Clearly Tax Rates",
+  "provider": "Finance Clearly",
+  "category": "finance",
+  "description": "Read current UK and US tax rates from a single public JSON file.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public file requires no key and has no stated request cap. CC BY 4.0 permits commercial use with attribution. Link to Finance Clearly and cache a copy because uptime is not guaranteed.",
+  "docs": "https://financeclearly.com/tax-rates-api/",
+  "source": "https://financeclearly.com/tax-rates-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/uk-tax-rates.json"
+  ],
+  "tags": [
+    "tax rates",
+    "united kingdom",
+    "united states"
+  ]
+}

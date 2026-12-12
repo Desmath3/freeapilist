@@ -1,0 +1,25 @@
+{
+  "slug": "0x",
+  "name": "0x API",
+  "provider": "0x",
+  "category": "cryptocurrency",
+  "description": "List the blockchain networks supported by the 0x EVM API.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "second"
+  },
+  "terms": "A free Standard account provides an API key and allows five requests per second. This listing covers the read-only network list. Separate transaction fees apply to selected trades.",
+  "docs": "https://docs.0x.org/api-reference/evm-ap-is/swap/chains",
+  "source": "https://0x.org/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /swap/chains"
+  ],
+  "tags": [
+    "network metadata",
+    "evm",
+    "supported chains"
+  ]
+}

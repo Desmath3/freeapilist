@@ -1,0 +1,23 @@
+{
+  "slug": "modelpartfinder",
+  "name": "ModelPartFinder Error Codes",
+  "provider": "ModelPartFinder",
+  "category": "open-data",
+  "description": "Find published appliance error descriptions by brand and code.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free lightweight lookups",
+  "terms": "Lightweight use is free without signup. Contact the operator before bulk or commercial redistribution.",
+  "docs": "https://modelpartfinder.com/docs/api",
+  "source": "https://modelpartfinder.com/docs/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/error-code/{brand}/{code}"
+  ],
+  "tags": [
+    "appliances",
+    "lookup",
+    "reference"
+  ]
+}

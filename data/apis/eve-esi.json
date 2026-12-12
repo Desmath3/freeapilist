@@ -1,0 +1,23 @@
+{
+  "slug": "eve-esi",
+  "name": "EVE Online ESI",
+  "provider": "CCP Games",
+  "category": "games",
+  "description": "Read the EVE Online server version, startup time and current player count.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public server status",
+  "terms": "The status route needs no login. Other operations can require EVE SSO. Honor the cache headers and rate-limit groups, which can differ across endpoints.",
+  "docs": "https://developers.eveonline.com/docs/services/esi/overview/",
+  "source": "https://developers.eveonline.com/docs/services/esi/overview/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /latest/status/"
+  ],
+  "tags": [
+    "EVE Online",
+    "server status",
+    "player counts"
+  ]
+}

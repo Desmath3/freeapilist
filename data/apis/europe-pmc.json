@@ -1,0 +1,22 @@
+{
+  "slug": "europe-pmc",
+  "name": "Europe PMC",
+  "provider": "EMBL-EBI",
+  "category": "science",
+  "description": "Search scholarly publication titles, identifiers and citation metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public bibliographic search does not require a key. Rights vary by publication and metadata access does not grant reuse rights to article text.",
+  "docs": "https://europepmc.org/RestfulWebService",
+  "source": "https://www.ebi.ac.uk/training/online/courses/embl-ebi-programmatically/europe-pmc-programmatically/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /europepmc/webservices/rest/search"
+  ],
+  "tags": [
+    "bibliography",
+    "journal articles",
+    "citations"
+  ]
+}

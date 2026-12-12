@@ -1,0 +1,24 @@
+{
+  "slug": "google-earth-engine",
+  "name": "Google Earth Engine",
+  "provider": "Google",
+  "category": "geolocation",
+  "description": "Browse geospatial assets and analyze satellite imagery in the cloud.",
+  "auth": "oauth",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "150 EECU-hours / month",
+  "terms": "Verified noncommercial projects receive 150 EECU-hours per month on the Community tier. Compute concurrency drops after that amount. Unused hours expire at month end. Register a Cloud project and use the appropriate OAuth scope.",
+  "docs": "https://developers.google.com/earth-engine/reference/rest/v1/projects.assets/listAssets",
+  "source": "https://developers.google.com/earth-engine/guides/noncommercial_tiers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/projects/{project}/assets/{asset}:listAssets"
+  ],
+  "tags": [
+    "satellite imagery",
+    "earth observation",
+    "geospatial",
+    "remote sensing"
+  ]
+}

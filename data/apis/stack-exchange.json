@@ -1,0 +1,26 @@
+{
+  "slug": "stack-exchange",
+  "name": "Stack Exchange API",
+  "provider": "Stack Exchange",
+  "category": "development",
+  "description": "Browse questions by tag across Stack Overflow and other community sites.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "second"
+  },
+  "terms": "Set the site parameter, for example to stackoverflow. Anonymous reads share an IP quota and stop at page 25. Stay at or below 30 requests per second per IP and respect backoff instructions.",
+  "docs": "https://api.stackexchange.com/docs",
+  "source": "https://api.stackexchange.com/docs/throttle",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /2.3/questions"
+  ],
+  "tags": [
+    "stack overflow",
+    "questions",
+    "answers",
+    "tags"
+  ]
+}

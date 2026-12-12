@@ -1,0 +1,25 @@
+{
+  "slug": "lineup-atlas",
+  "name": "Lineup Atlas",
+  "provider": "Lineup Atlas",
+  "category": "events",
+  "description": "Browse upcoming parties, venues and artist lineups for a city guide.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "60–120 requests / minute by route",
+  "terms": "The limit varies by route and IP. Cache for an hour. Credit Lineup Atlas with a nearby link to the city or event. Do not resell the raw data or change event dates, venues or prices.",
+  "docs": "https://lineupatlas.com/en/data-partners",
+  "source": "https://lineupatlas.com/en/data-partners",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/events",
+    "GET /api/v1/events/{id}",
+    "GET /api/v1/artists"
+  ],
+  "tags": [
+    "nightlife",
+    "concerts",
+    "djs"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "dictionaries",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "random-words-api",
+  "name": "Random Words API",
+  "provider": "Random Words API",
+  "description": "Get random English words with definitions and pronunciation hints.",
+  "terms": "The hosted word endpoint is free and needs no key. Language-specific paths are available. The project does not publish a fixed usage quota.",
+  "docs": "https://github.com/mcnaveen/Random-Words-API",
+  "source": "https://github.com/mcnaveen/Random-Words-API",
+  "endpoints": [
+    "GET /word",
+    "GET /word/spanish"
+  ],
+  "tags": [
+    "words",
+    "vocabulary",
+    "pronunciation",
+    "test data"
+  ]
+}

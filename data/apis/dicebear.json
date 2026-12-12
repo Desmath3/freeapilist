@@ -1,0 +1,25 @@
+{
+  "slug": "dicebear",
+  "name": "DiceBear HTTP API",
+  "provider": "DiceBear",
+  "category": "development",
+  "description": "Generate repeatable profile avatars from a seed and a chosen art style.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "The hosted API is free for noncommercial use. It allows 50 SVG requests per second or 10 for raster formats. Each art style has its own license.",
+  "docs": "https://www.dicebear.com/integrations/http-api/",
+  "source": "https://www.dicebear.com/integrations/http-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /11.x/pixel-art/svg",
+    "GET /11.x/bottts/png"
+  ],
+  "tags": [
+    "avatars",
+    "svg",
+    "profile pictures",
+    "placeholders"
+  ],
+  "allowance": "50 SVGs / second"
+}

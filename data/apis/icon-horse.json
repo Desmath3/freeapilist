@@ -1,0 +1,25 @@
+{
+  "slug": "icon-horse",
+  "name": "Icon Horse",
+  "provider": "Icon Horse",
+  "category": "art-design",
+  "description": "Resolve domains and product names to logos and favicons in several formats.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 icons / month",
+  "terms": "Hobby includes up to 1,000 icons per month without an account. A missing site icon can return a generic fallback. Owners keep trademark and logo rights, and the service grants no separate license.",
+  "docs": "https://icon.horse/docs.html",
+  "source": "https://icon.horse/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /icon/{domain}",
+    "GET /name/{product}"
+  ],
+  "tags": [
+    "website icons",
+    "logos",
+    "favicons",
+    "branding"
+  ]
+}

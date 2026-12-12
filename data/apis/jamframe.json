@@ -1,0 +1,27 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "jamframe",
+  "name": "JamFrame API",
+  "provider": "JamFrame",
+  "description": "Render reusable designs as images, PDF pages and short videos.",
+  "summary": "Turn templates into images, PDFs and video.",
+  "terms": "The free workspace includes 100 render credits per month without a card. One credit covers an image, a PDF page or a second of video. Videos are capped at 30 seconds. The separate 50 AI credits are issued only once. API traffic is limited to 100 requests per minute.",
+  "docs": "https://jamframe.com/docs/api/",
+  "source": "https://jamframe.com/pricing/",
+  "endpoints": [
+    "GET /v1/designs",
+    "POST /v1/render"
+  ],
+  "tags": [
+    "templates",
+    "image generation",
+    "video",
+    "pdf",
+    "automation"
+  ],
+  "allowance": "100 render credits / month"
+}

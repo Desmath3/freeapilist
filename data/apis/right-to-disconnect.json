@@ -1,0 +1,24 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "right-to-disconnect",
+  "name": "Right to Disconnect",
+  "provider": "Right to Disconnect",
+  "description": "Compare right-to-disconnect employment laws across EU member states.",
+  "terms": "Public JSON needs no key and currently has no stated rate limit. Commercial use is permitted. Credit is appreciated. Check current legal sources before relying on summaries.",
+  "docs": "https://righttodisconnect.jdries.nl/api/",
+  "source": "https://righttodisconnect.jdries.nl/api/",
+  "endpoints": [
+    "GET /api/countries.json",
+    "GET /api/{country-slug}.json"
+  ],
+  "tags": [
+    "employment",
+    "labor law",
+    "european union",
+    "workplace"
+  ]
+}

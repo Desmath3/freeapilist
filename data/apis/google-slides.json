@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "google-slides",
+  "name": "Google Slides API",
+  "provider": "Google",
+  "description": "Read presentation pages and edit slide decks in Google Workspace.",
+  "terms": "The API is free. Each user per project gets 600 standard reads, 60 thumbnail reads and 60 writes per minute. Project limits are 3,000, 300 and 600 respectively.",
+  "docs": "https://developers.google.com/workspace/slides/api/reference/rest",
+  "source": "https://developers.google.com/workspace/slides/api/limits",
+  "endpoints": [
+    "GET /v1/presentations/{presentationId}",
+    "GET /v1/presentations/{presentationId}/pages/{pageObjectId}"
+  ],
+  "tags": [
+    "presentations",
+    "workspace",
+    "slides"
+  ],
+  "allowance": "600 standard reads per minute per user"
+}

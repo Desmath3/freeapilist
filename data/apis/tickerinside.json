@@ -1,0 +1,26 @@
+{
+  "slug": "tickerinside",
+  "name": "TickerInside",
+  "provider": "TickerInside",
+  "category": "finance",
+  "description": "Read US ETF holdings and see which funds report owning a given stock.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 30000,
+    "period": "day"
+  },
+  "terms": "The CC BY 4.0 data requires attribution. Display the supplied citation and dates with the figures, and link back to the relevant TickerInside page where possible. The daily cap applies per caller.",
+  "docs": "https://tickerinside.com/api/",
+  "source": "https://tickerinside.com/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/fund/{ticker}.json",
+    "GET /api/v1/sec/{ticker}.json"
+  ],
+  "tags": [
+    "etf holdings",
+    "funds",
+    "equities"
+  ]
+}

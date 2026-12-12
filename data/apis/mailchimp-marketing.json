@@ -1,0 +1,25 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "mailchimp-marketing",
+  "name": "Mailchimp Marketing API",
+  "provider": "Mailchimp",
+  "description": "Connect an app to Mailchimp audiences and retrieve email campaign details.",
+  "allowance": "500 email sends per month",
+  "terms": "The free Marketing plan includes one audience, 250 contacts and up to 500 sends per month, capped at 250 per day. The account owner can create an API key. Transactional Email is a separate product.",
+  "docs": "https://mailchimp.com/developer/marketing/api/campaigns/list",
+  "source": "https://mailchimp.com/help/about-mailchimp-pricing-plans/",
+  "endpoints": [
+    "GET /3.0/campaigns",
+    "GET /3.0/lists/{list_id}"
+  ],
+  "tags": [
+    "email marketing",
+    "campaigns",
+    "audience",
+    "newsletters"
+  ]
+}

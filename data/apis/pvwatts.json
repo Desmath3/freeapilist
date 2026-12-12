@@ -1,0 +1,25 @@
+{
+  "slug": "pvwatts",
+  "name": "PVWatts",
+  "provider": "National Laboratory of the Rockies",
+  "category": "environment",
+  "description": "Estimate monthly and annual energy output for a proposed grid-connected solar installation.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "The registered key has a rolling 1,000-request hourly budget across the developer network. Exceeding it temporarily blocks requests. The public demo key has a much smaller allowance.",
+  "docs": "https://developer.nlr.gov/docs/solar/pvwatts/v8/",
+  "source": "https://developer.nlr.gov/docs/rate-limits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/pvwatts/v8.json"
+  ],
+  "tags": [
+    "solar power",
+    "photovoltaics",
+    "nrel"
+  ]
+}

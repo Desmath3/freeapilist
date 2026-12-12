@@ -1,0 +1,22 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "hipster-ipsum",
+  "name": "Hipster Ipsum",
+  "provider": "Hipster Ipsum",
+  "description": "Generate placeholder sentences and paragraphs for sample page layouts.",
+  "terms": "The public JSON API needs no key. Choose hipster-only text or mix it with Latin. There is no technical support, and abusive traffic may be blocked.",
+  "docs": "https://hipsum.co/the-api/",
+  "source": "https://hipsum.co/the-api/",
+  "endpoints": [
+    "GET /api/"
+  ],
+  "tags": [
+    "placeholder",
+    "lorem ipsum",
+    "mock data"
+  ]
+}

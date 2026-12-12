@@ -1,0 +1,23 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "pagedpdf",
+  "name": "PagedPDF",
+  "provider": "PagedPDF",
+  "description": "Render HTML as printable PDF files without a watermark.",
+  "terms": "A free key includes 50 PDFs each month without a card. The service emails a one-time key link. Free output has no watermark or demo label.",
+  "docs": "https://pagedpdf.com/docs/",
+  "source": "https://pagedpdf.com/docs/",
+  "endpoints": [
+    "POST /v1/pdf"
+  ],
+  "tags": [
+    "html",
+    "pdf",
+    "printing"
+  ],
+  "allowance": "50 PDFs per month"
+}

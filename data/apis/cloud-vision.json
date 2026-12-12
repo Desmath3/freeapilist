@@ -1,0 +1,24 @@
+{
+  "slug": "cloud-vision",
+  "name": "Cloud Vision API",
+  "provider": "Google Cloud",
+  "category": "ai",
+  "description": "Detect text, objects and labels in individual images or batches.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Enable billing first. Each month the first 1,000 units of each eligible feature are free. Applying two features to one image uses a unit of each. Overage is billed automatically.",
+  "docs": "https://docs.cloud.google.com/vision/docs/request",
+  "source": "https://cloud.google.com/vision/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/images:annotate"
+  ],
+  "tags": [
+    "computer vision",
+    "ocr",
+    "object detection",
+    "image labels"
+  ],
+  "allowance": "1,000 units / feature / month"
+}

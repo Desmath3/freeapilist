@@ -1,0 +1,25 @@
+{
+  "slug": "gridhub",
+  "name": "GridHub",
+  "provider": "GridHub",
+  "category": "environment",
+  "description": "Retrieve current and historical electricity data for regional power grids.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "Free keys include 500 requests per day across endpoints without a payment card. Keyless access is limited to truncated samples. Respect each underlying data provider’s license and attribution terms when sharing results.",
+  "docs": "https://grid-hub.app/developers/",
+  "source": "https://grid-hub.app/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/latest/{zone}"
+  ],
+  "tags": [
+    "power grids",
+    "electricity",
+    "regional markets"
+  ]
+}

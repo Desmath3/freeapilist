@@ -1,0 +1,23 @@
+{
+  "slug": "blazephoenix",
+  "name": "BlazePhoenix Integration API",
+  "provider": "BlazePhoenix",
+  "category": "cryptocurrency",
+  "description": "Check supported networks and software versions in a public deployment registry.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public registry and network manifest require no key or account and support browser access. The reference gives no fixed request ceiling. This entry covers metadata reads only.",
+  "docs": "https://blazephoenix.xyz/api",
+  "source": "https://blazephoenix.xyz/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/deployments",
+    "GET /api/manifest"
+  ],
+  "tags": [
+    "network registry",
+    "deployment metadata",
+    "versions"
+  ]
+}

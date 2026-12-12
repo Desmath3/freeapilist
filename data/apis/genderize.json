@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "genderize",
+  "name": "Genderize.io",
+  "provider": "Genderize.io",
+  "description": "Get a gender estimate and its probability from first-name statistics.",
+  "terms": "A free key covers 1,000 names a month without a card. Batches can include up to 100 names. Predictions describe population patterns and cannot establish individual identity.",
+  "docs": "https://genderize.io/features/api",
+  "source": "https://genderize.io/pricing",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "names",
+    "statistics",
+    "probability"
+  ],
+  "allowance": "1,000 names per month"
+}

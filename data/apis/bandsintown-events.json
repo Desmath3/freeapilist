@@ -1,0 +1,23 @@
+{
+  "slug": "bandsintown-events",
+  "name": "Bandsintown Events API",
+  "provider": "Bandsintown",
+  "category": "music",
+  "description": "Show an artist’s upcoming tour dates on their website or app.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free for an artist’s own shows",
+  "terms": "A manager can request a key from Bandsintown for Artists. Each key covers one artist unless Bandsintown approves a wider use.",
+  "docs": "https://help.artists.bandsintown.com/en/articles/9186477-api-documentation",
+  "source": "https://www.artist.bandsintown.com/tutorials/widget-tutorial",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /artists/{artist_name}/events/"
+  ],
+  "tags": [
+    "concerts",
+    "tour dates",
+    "events"
+  ]
+}

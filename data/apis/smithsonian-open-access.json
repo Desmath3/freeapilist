@@ -1,0 +1,28 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "smithsonian-open-access",
+  "name": "Smithsonian Open Access API",
+  "provider": "Smithsonian Institution",
+  "description": "Search Smithsonian museum collections and look up object metadata by ID.",
+  "summary": "Smithsonian collection records and media.",
+  "allowance": "Shared api.data.gov limits",
+  "terms": "Register for a free api.data.gov key. Its default 1,000 hourly requests are shared across services and individual limits may vary. Commercial reuse is allowed for CC0 assets. Check the rights of other media separately.",
+  "docs": "https://edan.si.edu/openaccess/apidocs/",
+  "source": "https://www.si.edu/openaccess/devtools",
+  "endpoints": [
+    "GET /openaccess/api/v1.0/search",
+    "GET /openaccess/api/v1.0/content/{id}",
+    "GET /openaccess/api/v1.0/stats"
+  ],
+  "tags": [
+    "museums",
+    "open access",
+    "collections",
+    "art",
+    "cc0"
+  ]
+}

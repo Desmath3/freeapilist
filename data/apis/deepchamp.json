@@ -1,0 +1,22 @@
+{
+  "slug": "deepchamp",
+  "name": "DeepChamp for Agents",
+  "provider": "DeepChamp",
+  "category": "sports",
+  "description": "List today’s sports fixtures with scheduled starts and game status.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The daily schedule is free without a key or account and uses Eastern time. The guide does not specify a fixed free request limit. Other tools may be metered.",
+  "docs": "https://deepchampai.com/docs/agents",
+  "source": "https://deepchampai.com/docs/agents",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/agent/v1/slate/today"
+  ],
+  "tags": [
+    "fixtures",
+    "game schedule",
+    "sports calendar"
+  ]
+}

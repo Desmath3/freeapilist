@@ -1,0 +1,26 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 2000,
+    "period": "day"
+  },
+  "slug": "foreca",
+  "name": "Foreca Weather API",
+  "provider": "Foreca",
+  "description": "Get worldwide point forecasts, local weather observations and air quality.",
+  "terms": "Freemium includes 2,000 calls per day and 10 per second for noncommercial projects. No card required. Foreca deletes the account and key after 30 days of inactivity.",
+  "docs": "https://developer.foreca.com/docs/point-forecasts",
+  "source": "https://business.foreca.com/weather-api/free-weather-api",
+  "endpoints": [
+    "GET /api/v1/current/{location}",
+    "GET /api/v1/forecast/daily/{location}"
+  ],
+  "tags": [
+    "air quality",
+    "point forecast",
+    "weather stations"
+  ]
+}

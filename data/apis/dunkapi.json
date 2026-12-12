@@ -1,0 +1,24 @@
+{
+  "slug": "dunkapi",
+  "name": "DunkAPI",
+  "provider": "DunkAPI",
+  "category": "sports",
+  "description": "Explore NBA team directories and standings compiled from final scores.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "500 credits per month",
+  "terms": "A team list costs one credit and standings cost two. The balance renews monthly after verification. Commercial apps may display derived data without reselling the feed.",
+  "docs": "https://dunkapi.com/docs",
+  "source": "https://dunkapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/list_teams",
+    "POST /v1/get_standings"
+  ],
+  "tags": [
+    "basketball",
+    "NBA",
+    "league standings"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "useless-facts",
+  "name": "Random Useless Facts",
+  "provider": "Useless Facts",
+  "category": "entertainment",
+  "description": "Fetch a random trivia fact or the fact of the day in English or German.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The v2 service requires no API key. No numeric allowance was published. Cache the daily fact and keep the supplied source URL with the text.",
+  "docs": "https://uselessfacts.jsph.pl/",
+  "source": "https://uselessfacts.jsph.pl/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/facts/random",
+    "GET /api/v2/facts/today"
+  ],
+  "tags": [
+    "trivia",
+    "facts",
+    "daily content"
+  ]
+}

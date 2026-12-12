@@ -1,0 +1,24 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "ipma",
+  "name": "IPMA Open Data",
+  "provider": "Instituto Português do Mar e da Atmosfera",
+  "description": "Read Portuguese forecasts for cities, coastal waters and UV exposure.",
+  "terms": "Public JSON files need no key. Free use is limited to noncommercial purposes. Cite IPMA as the source whenever you use the data.",
+  "docs": "https://api.ipma.pt/",
+  "source": "https://api.ipma.pt/",
+  "endpoints": [
+    "GET /open-data/forecast/meteorology/cities/daily/hp-daily-forecast-day{idDay}.json",
+    "GET /open-data/forecast/meteorology/uv/uv.json"
+  ],
+  "tags": [
+    "portugal",
+    "uv index",
+    "forecast",
+    "oceanography"
+  ]
+}

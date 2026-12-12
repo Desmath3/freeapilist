@@ -1,0 +1,26 @@
+{
+  "slug": "pandascore",
+  "name": "PandaScore Fixtures",
+  "provider": "PandaScore",
+  "category": "games",
+  "description": "Track esports schedules, upcoming matches and final results.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "Free accounts include the Fixtures Only plan with 1,000 requests per hour and no card required. The plan covers schedules and results. Betting-related products require separate arrangements.",
+  "docs": "https://developers.pandascore.co/reference/get_matches_upcoming",
+  "source": "https://www.pandascore.co/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /matches/upcoming"
+  ],
+  "tags": [
+    "esports",
+    "fixtures",
+    "matches",
+    "schedules"
+  ]
+}

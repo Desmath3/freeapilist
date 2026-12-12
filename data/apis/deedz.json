@@ -1,0 +1,26 @@
+{
+  "slug": "deedz",
+  "name": "Deedz",
+  "provider": "Deedz",
+  "category": "business",
+  "description": "Autocomplete French company names and retrieve SIREN, SIRET and VAT identifiers.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "Free accounts get 500 daily calls for a server key and a separate 500 for a browser key. The browser key only works on registered domains. No payment card is required.",
+  "docs": "https://www.deedz.fr/developpeurs",
+  "source": "https://www.deedz.fr/developpeurs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/suggestions"
+  ],
+  "tags": [
+    "french companies",
+    "siren",
+    "siret",
+    "vat"
+  ]
+}

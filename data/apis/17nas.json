@@ -1,0 +1,25 @@
+{
+  "slug": "17nas",
+  "name": "17NAS IP API",
+  "provider": "17NAS",
+  "category": "geolocation",
+  "description": "Test country and region lookup for IPv4 and IPv6 addresses.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Free keys are limited to individual development and testing. Public websites, apps and client deployments require a commercial plan. The separate public demonstration has no reserved quota.",
+  "docs": "https://17nas.com/ip-api.php",
+  "source": "https://17nas.com/ip-api.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/ip"
+  ],
+  "tags": [
+    "IP geolocation",
+    "country codes",
+    "testing"
+  ]
+}

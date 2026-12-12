@@ -1,0 +1,33 @@
+---
+import Layout from "../layouts/Layout.astro"
+import { apis, categoryFor } from "../lib/catalog"
+import { reviewDate } from "../lib/schema"
+import { ArrowRight } from "@lucide/astro"
+const dates = [...new Set(apis.map((a) => a.reviewed))]
+---
+
+<Layout
+  title="What’s new"
+  description="Browse recently reviewed APIs and their latest free plans and access requirements."
+  breadcrumbs={[{ name: "What’s new" }]}
+>
+  <h1>What’s new</h1>
+  <p class="lede">Recent reviews of free plans and access requirements.</p>
+  {dates.map((date) => (
+    <section class="timeline">
+      <h2 class="section-title">{reviewDate(date)}</h2>
+      {apis
+        .filter((a) => a.reviewed === date)
+        .map((api) => (
+          <a href={"/api/" + api.slug + "/"}>
+            <div>
+              <strong>{api.name}</strong>
+              <small>{categoryFor(api.category).name}</small>
+            </div>
+            <span>{api.description}</span>
+            <ArrowRight size={18} />
+          </a>
+        ))}
+    </section>
+  ))}
+</Layout>

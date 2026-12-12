@@ -1,0 +1,25 @@
+{
+  "slug": "soilpoint",
+  "name": "SoilPoint",
+  "provider": "SoilPoint",
+  "category": "environment",
+  "description": "Look up USDA soil survey properties and the dominant soil series for a US coordinate.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Keyless clients get 1,000 requests per day and 60 per minute per IP. Coverage is limited to the United States. Observe Retry-After when throttled.",
+  "docs": "https://soilpoint.dev/docs",
+  "source": "https://soilpoint.dev/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/soil"
+  ],
+  "tags": [
+    "soil survey",
+    "usda",
+    "soil series"
+  ]
+}

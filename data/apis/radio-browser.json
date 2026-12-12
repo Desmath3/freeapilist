@@ -1,0 +1,23 @@
+{
+  "slug": "radio-browser",
+  "name": "Radio Browser",
+  "provider": "Radio Browser",
+  "category": "music",
+  "description": "Browse internet radio directory metadata by country and station tag.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Use a descriptive User-Agent with your app name and version. The public directory accepts commercial clients and gives no fixed quota.",
+  "docs": "https://api.radio-browser.info/",
+  "source": "https://api.radio-browser.info/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /json/tags",
+    "GET /json/countries"
+  ],
+  "tags": [
+    "internet radio",
+    "countries",
+    "station tags"
+  ]
+}

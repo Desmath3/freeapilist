@@ -1,0 +1,26 @@
+{
+  "slug": "xoomar",
+  "name": "XOOMAR Markets API",
+  "provider": "XOOMAR",
+  "category": "finance",
+  "description": "Explore funding rates and short interest across financial markets.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "Anonymous limits apply per IP. A free key raises the rate to 30 requests per minute. Credit XOOMAR and limit use to personal, academic or internal projects.",
+  "docs": "https://xoomar.com/developers",
+  "source": "https://xoomar.com/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/markets/funding-rates",
+    "GET /api/markets/short-interest"
+  ],
+  "tags": [
+    "funding rates",
+    "short interest",
+    "market data"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 20,
+    "period": "month"
+  },
+  "slug": "kweather",
+  "name": "Kweather",
+  "provider": "Kweather",
+  "description": "Get current weather for Korean cities, districts and neighborhoods.",
+  "terms": "Registered developers can test each product with 20 calls per month without a subscription. Further access requires a paid plan.",
+  "docs": "https://api.kweather.co.kr/docs/kw-current",
+  "source": "https://api.kweather.co.kr/guides/weather-api-first-call",
+  "endpoints": [
+    "GET /kw-current/{code}",
+    "GET /kw-current"
+  ],
+  "tags": [
+    "korea",
+    "weather observations",
+    "current conditions"
+  ]
+}

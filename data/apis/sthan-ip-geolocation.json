@@ -1,0 +1,25 @@
+{
+  "slug": "sthan-ip-geolocation",
+  "name": "IP Geolocation",
+  "provider": "sthan.io",
+  "category": "geolocation",
+  "description": "Use approximate regional and time zone information to localize an app.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50000,
+    "period": "month"
+  },
+  "terms": "The free plan allows 5,000 requests per day and 2,000 per minute. Each request covers one IP address. Only process addresses you have permission to use.",
+  "docs": "https://sthan.io/docs",
+  "source": "https://sthan.io/pricing/global?tab=IpGeolocation",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /IpGeolocation/{ip}"
+  ],
+  "tags": [
+    "localization",
+    "ip geolocation",
+    "time zones"
+  ]
+}

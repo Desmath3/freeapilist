@@ -1,0 +1,24 @@
+{
+  "slug": "denver-rtd-alerts",
+  "name": "RTD Service Alerts",
+  "provider": "Regional Transportation District",
+  "category": "transport",
+  "description": "Read Denver transit disruption notices and stop closures in a GTFS Realtime feed.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public service alerts",
+  "terms": "RTD offers a public alerts feed without a key. Downloading it accepts RTD’s license. Observe the redistribution rules and avoid using RTD branding.",
+  "docs": "https://www.rtd-denver.com/open-records/open-spatial-information/real-time-feeds",
+  "source": "https://www.rtd-denver.com/open-records/open-spatial-information/gtfs-realtime-license-agreement",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /files/gtfs-rt/rtd/Alerts.pb"
+  ],
+  "tags": [
+    "denver",
+    "transit",
+    "alerts",
+    "gtfs"
+  ]
+}

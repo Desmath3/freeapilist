@@ -1,0 +1,25 @@
+{
+  "slug": "voxell-forge",
+  "name": "Voxell Forge",
+  "provider": "Voxell",
+  "category": "ai",
+  "description": "Create text embeddings and retrieve answers with source citations.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 cited answers / month",
+  "terms": "The free Turbo plan includes 50 cited answers per month and 1 GB of vector storage. Requests pause when a limit is reached. Inactive collections are cleared after 90 days.",
+  "docs": "https://voxell.ai/docs/",
+  "source": "https://voxell.ai/free-plan/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/embed",
+    "POST /v1/answers/{corpus}/query"
+  ],
+  "tags": [
+    "embeddings",
+    "semantic search",
+    "retrieval",
+    "citations"
+  ]
+}

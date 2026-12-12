@@ -1,0 +1,23 @@
+{
+  "slug": "metro-lisboa-status",
+  "name": "Metro Lisboa Line Status",
+  "provider": "Metropolitano de Lisboa",
+  "category": "transport",
+  "description": "Check the published service status of Lisbon’s four metro lines.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free line status",
+  "terms": "The public line-status feed needs no key. Confirm operational updates with the operator. Check separate terms before redistributing the response.",
+  "docs": "https://www.metrolisboa.pt/dados-abertos/",
+  "source": "https://app.metrolisboa.pt/status/getLinhas.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /status/getLinhas.php"
+  ],
+  "tags": [
+    "portugal",
+    "lisbon",
+    "metro"
+  ]
+}

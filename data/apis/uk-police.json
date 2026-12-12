@@ -1,0 +1,26 @@
+{
+  "slug": "uk-police",
+  "name": "UK Police Data",
+  "provider": "data.police.uk",
+  "category": "open-data",
+  "description": "Look up UK police forces and explore crime and outcome records by area.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 15,
+    "period": "second"
+  },
+  "terms": "Public data is available under the Open Government Licence. Keep the average below 15 requests per second. Short bursts can reach 30 in one second.",
+  "docs": "https://data.police.uk/docs/",
+  "source": "https://data.police.uk/docs/api-call-limits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/forces"
+  ],
+  "tags": [
+    "united kingdom",
+    "crime",
+    "policing",
+    "justice"
+  ]
+}

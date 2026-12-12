@@ -1,0 +1,26 @@
+{
+  "slug": "orion-nigeria-paye",
+  "name": "Nigeria PAYE",
+  "provider": "Orion Soft Limited",
+  "category": "finance",
+  "description": "Estimate Nigerian payroll deductions and take-home pay from gross salary.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The public payroll calculator is free without a key and allows 60 requests per minute. It models monthly amounts in naira using the Nigeria Tax Act 2025.",
+  "docs": "https://www.orionsoftlimited.com/developers",
+  "source": "https://www.orionsoftlimited.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/public/paye"
+  ],
+  "tags": [
+    "nigeria",
+    "payroll",
+    "paye",
+    "tax calculator"
+  ]
+}

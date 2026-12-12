@@ -1,0 +1,27 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100000,
+    "period": "day"
+  },
+  "slug": "kakao-maps",
+  "name": "Kakao Maps",
+  "provider": "Kakao",
+  "description": "Convert Korean addresses to coordinates and find regional codes.",
+  "terms": "Only the first app with Maps enabled per developer account gets the free quota. Each listed method allows 100,000 calls a day, subject to the shared monthly cap.",
+  "docs": "https://developers.kakao.com/docs/en/local/dev-guide",
+  "source": "https://developers.kakao.com/docs/en/getting-started/quota",
+  "endpoints": [
+    "GET /v2/local/search/address.json",
+    "GET /v2/local/geo/coord2regioncode.json"
+  ],
+  "tags": [
+    "korea",
+    "geocoding",
+    "addresses",
+    "regions"
+  ]
+}

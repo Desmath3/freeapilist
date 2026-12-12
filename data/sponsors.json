@@ -1,0 +1,11 @@
+{
+  "placements": [
+    {
+      "key": "house-proweblook",
+      "tier": "featured",
+      "slug": "proweblook-geoip",
+      "starts": "2026-12-11",
+      "house": true
+    }
+  ]
+}

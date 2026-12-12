@@ -1,0 +1,24 @@
+{
+  "slug": "open-scholarships",
+  "name": "Open Scholarships",
+  "provider": "Open Scholarships",
+  "category": "open-data",
+  "description": "Find scholarships by field, location, study level or application deadline.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free directory",
+  "terms": "Credit Open Scholarships under CC BY 4.0. The directory starts with Nevada. Verify deadlines with the award provider.",
+  "docs": "https://scholarships.grudged.io/",
+  "source": "https://scholarships.grudged.io/scholarships.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /scholarships.json",
+    "GET /api/scholarships"
+  ],
+  "tags": [
+    "education",
+    "scholarships",
+    "student aid"
+  ]
+}

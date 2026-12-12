@@ -1,0 +1,24 @@
+{
+  "slug": "bordeaux-metropole",
+  "name": "Bordeaux Métropole Open Data",
+  "provider": "Bordeaux Métropole",
+  "category": "transport",
+  "description": "Search Bordeaux’s metropolitan dataset catalog for public transport, cycling and parking resources.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog",
+  "terms": "Public dataset metadata is available without a key. Check each dataset’s license and update frequency before reusing its records.",
+  "docs": "https://opendata.bordeaux-metropole.fr/explore/",
+  "source": "https://opendata.bordeaux-metropole.fr/api/explore/v2.1/catalog/datasets?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/explore/v2.1/catalog/datasets"
+  ],
+  "tags": [
+    "france",
+    "bordeaux",
+    "transport",
+    "open data"
+  ]
+}

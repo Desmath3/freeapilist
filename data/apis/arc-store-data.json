@@ -1,0 +1,23 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "arc-store-data",
+  "name": "ARC Store Data",
+  "provider": "ARC",
+  "description": "Explore how online stores describe products and support AI shopping agents.",
+  "terms": "ARC publishes static JSON under CC BY 4.0. Cite ARC and the snapshot date. Coverage is weighted toward Shopify stores. Older archives may include separate ODbL data.",
+  "docs": "https://www.arcreport.ai/data",
+  "source": "https://www.arcreport.ai/data/schema-map.json",
+  "endpoints": [
+    "GET /data/schema-map.json"
+  ],
+  "tags": [
+    "commerce",
+    "store data",
+    "structured data",
+    "shopping agents"
+  ]
+}

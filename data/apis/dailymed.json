@@ -1,0 +1,23 @@
+{
+  "slug": "dailymed",
+  "name": "DailyMed",
+  "provider": "US National Library of Medicine",
+  "category": "health",
+  "description": "Browse US medication label titles and revision metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free label catalog",
+  "terms": "Check the label publication date and status when citing a record. Review rights on included material before redistributing it.",
+  "docs": "https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm",
+  "source": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?pagesize=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /dailymed/services/v2/spls.json"
+  ],
+  "tags": [
+    "labels",
+    "metadata",
+    "united states"
+  ]
+}

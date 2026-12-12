@@ -1,0 +1,25 @@
+{
+  "slug": "spotwatts",
+  "name": "Spotwatts",
+  "provider": "Spotwatts",
+  "category": "environment",
+  "description": "Fetch day-ahead electricity prices for Nordic and Baltic bidding zones in local currencies.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "10 seconds"
+  },
+  "terms": "The limit is 60 requests per ten seconds per IP. Commercial use is permitted. Wherever prices appear publicly, provide a visible source link to Spotwatts using its attribution guidance.",
+  "docs": "https://spotwatts.com/en/api",
+  "source": "https://spotwatts.com/api/v1/se3/today.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/{zone}/today.json"
+  ],
+  "tags": [
+    "nordics",
+    "baltics",
+    "spot prices"
+  ]
+}

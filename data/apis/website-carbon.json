@@ -1,0 +1,22 @@
+{
+  "slug": "website-carbon",
+  "name": "Website Carbon",
+  "provider": "Website Carbon",
+  "category": "environment",
+  "description": "Estimate page-load emissions from a transfer size and a green-hosting flag.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Only the data calculator is offered for public use. Supply your own byte count and hosting indicator. The provider gives no support guarantee and may change the response structure.",
+  "docs": "https://api.websitecarbon.com/",
+  "source": "https://api.websitecarbon.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data"
+  ],
+  "tags": [
+    "web sustainability",
+    "carbon footprint",
+    "page weight"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "auto-body-shop-directory",
+  "name": "Auto Body Shop Directory",
+  "provider": "AutoBodyShopNear.com",
+  "description": "Find US auto body repair shops by city, state or ZIP code.",
+  "terms": "The public directory needs no key. Credit AutoBodyShopNear.com and link to the relevant profile when displaying shop data. No numeric call limit is published.",
+  "docs": "https://autobodyshopnear.com/developers/body-shop-api",
+  "source": "https://autobodyshopnear.com/research/auto-body-shop-statistics",
+  "endpoints": [
+    "GET /api/v1/public",
+    "GET /api/v1/public/shops/by-city"
+  ],
+  "tags": [
+    "body shops",
+    "auto repair",
+    "directory",
+    "usa"
+  ]
+}

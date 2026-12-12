@@ -1,0 +1,25 @@
+{
+  "slug": "agent-nexus",
+  "name": "Agent Nexus",
+  "provider": "Agent Nexus",
+  "category": "development",
+  "description": "Find APIs by capability and compare their availability and requirements.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The anonymous catalog allows 100 requests per IP each day. An optional free key increases the allowance to 1,000 requests a day. Individual providers set their own access terms.",
+  "docs": "https://agentnexus.app/llms.txt",
+  "source": "https://agentnexus.app/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/public/discover"
+  ],
+  "tags": [
+    "API directory",
+    "developer tools",
+    "integrations"
+  ]
+}

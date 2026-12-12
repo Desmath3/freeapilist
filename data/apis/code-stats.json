@@ -1,0 +1,23 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "code-stats",
+  "name": "Code::Stats",
+  "provider": "Code::Stats",
+  "description": "Track coding activity by language using editor-generated experience points.",
+  "terms": "Public profile reads require no key. Sending activity from your own editor requires a machine token. The service gives no uptime guarantee and prohibits excessive traffic.",
+  "docs": "https://codestats.net/api-docs",
+  "source": "https://codestats.net/signup",
+  "endpoints": [
+    "GET /api/users/{username}"
+  ],
+  "tags": [
+    "coding",
+    "activity",
+    "editor",
+    "statistics"
+  ]
+}

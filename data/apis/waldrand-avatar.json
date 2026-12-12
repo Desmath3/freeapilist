@@ -1,0 +1,27 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "slug": "waldrand-avatar",
+  "name": "Waldrand Avatar",
+  "provider": "Waldrand",
+  "description": "Generate consistent SVG or PNG identicons for mock interfaces.",
+  "terms": "No account is needed. New renders count toward 60 requests per minute per IP. Reusing a non-sensitive seed yields the same image.",
+  "docs": "https://avatar.waldrand.dev/",
+  "source": "https://avatar.waldrand.dev/",
+  "endpoints": [
+    "GET /{seed}.svg",
+    "GET /{seed}.png"
+  ],
+  "tags": [
+    "identicon",
+    "avatar",
+    "svg",
+    "placeholder"
+  ]
+}

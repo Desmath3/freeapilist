@@ -1,0 +1,25 @@
+{
+  "slug": "bdapis",
+  "name": "BD APIs",
+  "provider": "BD APIs",
+  "category": "geolocation",
+  "description": "Browse administrative divisions and districts in Bangladesh using English and Bangla names.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public administrative data",
+  "terms": "Use the v1.2 routes. The provider has deprecated v1.0 and v1.1. Cache the short division list and allow for intermittent availability.",
+  "docs": "https://bdapis.com/",
+  "source": "https://bdapis.com/api/v1.2/divisions",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1.2/divisions",
+    "GET /api/v1.2/division/{division}"
+  ],
+  "tags": [
+    "Bangladesh",
+    "districts",
+    "divisions",
+    "Bangla"
+  ]
+}

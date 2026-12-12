@@ -1,0 +1,26 @@
+{
+  "slug": "omdb",
+  "name": "OMDb API",
+  "provider": "Open Movie Database",
+  "category": "entertainment",
+  "description": "Search film and television titles, release years and IMDb identifiers.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "A free API key covers 1,000 requests a day. Credit the source and follow the noncommercial content license. The separate poster service requires patron access.",
+  "docs": "https://www.omdbapi.com/",
+  "source": "https://www.omdbapi.com/apikey.aspx",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "movies",
+    "television",
+    "imdb",
+    "metadata"
+  ]
+}

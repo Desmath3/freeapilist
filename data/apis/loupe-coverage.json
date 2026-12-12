@@ -1,0 +1,23 @@
+{
+  "slug": "loupe-coverage",
+  "name": "Loupe Coverage API",
+  "provider": "Loupe",
+  "category": "government",
+  "description": "Check the coverage of Loupe’s collection of published US court opinions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Loupe’s coverage endpoint is free and requires no account or API key. It describes the available legal corpus. Coverage can be incomplete, and the guide does not give a fixed quota for this metadata route.",
+  "docs": "https://loupe.legal/data",
+  "source": "https://loupe.legal/data",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/coverage"
+  ],
+  "tags": [
+    "courts",
+    "legal data",
+    "coverage",
+    "metadata"
+  ]
+}

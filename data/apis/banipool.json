@@ -1,0 +1,23 @@
+{
+  "slug": "banipool",
+  "name": "BaniPool Public API",
+  "provider": "BaniPool",
+  "category": "cryptocurrency",
+  "description": "List supported blockchain networks and inspect public network metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public reads with IP limits",
+  "terms": "The chain list is available without a login or key. Anonymous reads have IP-based limits. Follow Retry-After on HTTP 429 and use ETags to avoid reloading unchanged data.",
+  "docs": "https://banipool.com/docs/api",
+  "source": "https://banipool.com/docs/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/chains"
+  ],
+  "tags": [
+    "chain list",
+    "network metadata",
+    "defi"
+  ]
+}

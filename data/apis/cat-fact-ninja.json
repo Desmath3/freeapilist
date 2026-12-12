@@ -1,0 +1,25 @@
+{
+  "slug": "cat-fact-ninja",
+  "name": "Cat Fact Ninja",
+  "provider": "catfact.ninja",
+  "category": "animals",
+  "description": "Fetch a random cat fact or page through facts and cat breeds.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public fact and breed endpoints work without an account. Use the length filter to fit a fact into a widget. The provider does not specify a recurring request quota or commercial reuse terms in its API reference.",
+  "docs": "https://catfact.ninja/",
+  "source": "https://catfact.ninja/docs?api-docs.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /fact",
+    "GET /facts",
+    "GET /breeds"
+  ],
+  "tags": [
+    "cats",
+    "trivia",
+    "facts",
+    "breeds"
+  ]
+}

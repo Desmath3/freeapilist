@@ -1,0 +1,23 @@
+{
+  "slug": "readme-typing-svg",
+  "name": "Readme Typing SVG",
+  "provider": "DenverCoder1",
+  "category": "development",
+  "description": "Render animated typing text as an SVG for a README or project page.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The project documents a public keyless SVG URL with text and styling options. A fixed usage limit for the shared service is unspecified. The repository also offers self-hosting instructions.",
+  "docs": "https://github.com/DenverCoder1/readme-typing-svg",
+  "source": "https://github.com/DenverCoder1/readme-typing-svg",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "readme",
+    "svg",
+    "typing animation",
+    "github"
+  ]
+}

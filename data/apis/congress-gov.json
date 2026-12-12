@@ -1,0 +1,27 @@
+{
+  "slug": "congress-gov",
+  "name": "Congress.gov",
+  "provider": "Library of Congress",
+  "category": "open-data",
+  "description": "Track US congressional bills, amendments, sponsors and legislative actions.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5000,
+    "period": "hour"
+  },
+  "terms": "Register for a public API key to retrieve legislative records in JSON or XML. Responses default to 20 results and support up to 250 per page.",
+  "docs": "https://github.com/LibraryOfCongress/api.congress.gov/blob/main/Documentation/BillEndpoint.md",
+  "source": "https://github.com/LibraryOfCongress/api.congress.gov",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/bill/{congress}/{billType}",
+    "GET /v3/bill/{congress}/{billType}/{billNumber}/actions"
+  ],
+  "tags": [
+    "legislation",
+    "congress",
+    "bills",
+    "united states"
+  ]
+}

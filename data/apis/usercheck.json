@@ -1,0 +1,25 @@
+{
+  "slug": "usercheck",
+  "name": "UserCheck",
+  "provider": "UserCheck",
+  "category": "email",
+  "description": "Recognize disposable email providers using the domain of a signup address.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "terms": "The free plan includes 1,000 credits per month without a payment card. A standard domain classification uses one credit. Extra features can have separate credit costs.",
+  "docs": "https://www.usercheck.com/docs/api/domain-endpoint",
+  "source": "https://www.usercheck.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /domain/{domain}"
+  ],
+  "tags": [
+    "mailcheck",
+    "email providers",
+    "signup forms"
+  ]
+}

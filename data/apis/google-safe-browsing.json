@@ -1,0 +1,23 @@
+{
+  "slug": "google-safe-browsing",
+  "name": "Google Safe Browsing",
+  "provider": "Google",
+  "category": "security",
+  "description": "Warn users about links that match Google’s lists of unsafe web pages.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free for non-commercial use",
+  "terms": "Enable the API in a Google project and check its assigned quota. Revenue-generating uses are excluded. Follow Google’s rules for attribution and warning text.",
+  "docs": "https://developers.google.com/safe-browsing/reference/rest/v5/urls/search",
+  "source": "https://developers.google.com/safe-browsing/reference/Appropriate.Usage",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v5/urls:search"
+  ],
+  "tags": [
+    "browser safety",
+    "phishing prevention",
+    "unsafe urls"
+  ]
+}

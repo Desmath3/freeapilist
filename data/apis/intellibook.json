@@ -1,0 +1,28 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "slug": "intellibook",
+  "name": "Intellibook AI",
+  "provider": "Intellibook AI",
+  "description": "Find service businesses and check available appointment slots by date.",
+  "terms": "Public searches, service lists and availability checks need no key. Each IP can make 100 requests per minute. Enterprise administration and private workspace tools require separate authorization.",
+  "docs": "https://www.intellibookai.com/docs",
+  "source": "https://www.intellibookai.com/docs",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/services/{businessId}",
+    "GET /api/v1/slots/{businessId}"
+  ],
+  "tags": [
+    "appointments",
+    "availability",
+    "booking",
+    "scheduling"
+  ]
+}

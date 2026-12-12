@@ -1,0 +1,23 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "slug": "doc-cheap",
+  "name": "doc.cheap",
+  "provider": "doc.cheap",
+  "description": "Extract structured fields from passports and identity cards with OCR.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 recognized documents per month",
+  "terms": "Email-verified accounts get 100 recognized documents per month without a card. Usage stops without prepaid credits. Review field retention before handling identity data.",
+  "docs": "https://doc.cheap/docs",
+  "source": "https://doc.cheap/pricing",
+  "endpoints": [
+    "POST /v1/scans"
+  ],
+  "tags": [
+    "ocr",
+    "documents",
+    "identification"
+  ]
+}

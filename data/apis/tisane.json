@@ -1,0 +1,26 @@
+{
+  "slug": "tisane",
+  "name": "Tisane",
+  "provider": "Tisane Labs",
+  "category": "ai",
+  "description": "Analyze language, topics and sentiment in multilingual text.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50000,
+    "period": "month"
+  },
+  "terms": "The Community plan includes 50,000 requests a month without a card and permits 10 requests per minute. It excludes browser cross-origin support, customization and technical support.",
+  "docs": "https://docs.tisane.ai/quickstart/quickstart",
+  "source": "https://tisane.ai/subscription-plans",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /parse"
+  ],
+  "tags": [
+    "language analysis",
+    "sentiment",
+    "topics",
+    "nlp"
+  ]
+}

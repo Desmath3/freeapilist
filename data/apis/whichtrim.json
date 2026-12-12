@@ -1,0 +1,23 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "whichtrim",
+  "name": "WhichTrim",
+  "provider": "WhichTrim",
+  "description": "Browse vehicle model years, safety grades and recall counts.",
+  "terms": "The static index and model files are public without a key. Include attribution and avoid bulk redistribution. The separate REST API has tiered access.",
+  "docs": "https://whichtrim.com/developers/",
+  "source": "https://whichtrim.com/developers/",
+  "endpoints": [
+    "GET /data/index.json",
+    "GET /data/v/{id}.json"
+  ],
+  "tags": [
+    "recalls",
+    "safety grades",
+    "model years"
+  ]
+}

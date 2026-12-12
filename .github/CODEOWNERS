@@ -1,0 +1,20 @@
+# Add an independent reviewer with write access before enabling paid checkout.
+/.github/                  @freeapilist
+/data/sponsors.json        @freeapilist
+/scripts/sponsor-*         @freeapilist
+/scripts/paypal-*          @freeapilist
+/scripts/test-sponsor-*    @freeapilist
+/src/lib/sponsor*          @freeapilist
+/src/pages/sponsor/        @freeapilist
+/src/pages/api/v1/sponsorships.json.ts @freeapilist
+/src/components/*Sponsor*  @freeapilist
+/src/components/Featured.astro @freeapilist
+/src/components/Promotion.astro @freeapilist
+/workers/                  @freeapilist
+/tests/automation*         @freeapilist
+/tests/sponsor*            @freeapilist
+/tests/paypal-*            @freeapilist
+/tests/checkout*           @freeapilist
+/tests/worker*             @freeapilist
+/package.json              @freeapilist
+/package-lock.json         @freeapilist

@@ -1,0 +1,24 @@
+{
+  "slug": "nuget",
+  "name": "NuGet Server API",
+  "provider": "Microsoft",
+  "category": "development",
+  "description": "Discover NuGet resources and list the available versions of .NET packages.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public NuGet.org service index and package version lists work without a key. Discover resource URLs from the service index. Throttling can vary by operation, and no fixed quota is listed for index reads.",
+  "docs": "https://learn.microsoft.com/en-us/nuget/api/overview",
+  "source": "https://learn.microsoft.com/en-us/nuget/api/rate-limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/index.json",
+    "GET /v3-flatcontainer/{id}/index.json"
+  ],
+  "tags": [
+    "dotnet",
+    "packages",
+    "versions",
+    "registry"
+  ]
+}

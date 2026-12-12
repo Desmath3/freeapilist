@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "job-opportunities",
+  "name": "Job Opportunities API",
+  "provider": "Job Opportunities API",
+  "description": "Search European job listings and track closures and withdrawals.",
+  "terms": "Explore includes 1,000 records each month with no card or expiry. A key is required for job rows. Keep the credit line. Bulk export needs a paid plan.",
+  "docs": "https://jobopportunitiesapi.org/docs/quickstart",
+  "source": "https://jobopportunitiesapi.org/pricing",
+  "endpoints": [
+    "GET /v1/jobs"
+  ],
+  "tags": [
+    "europe",
+    "vacancies",
+    "job search",
+    "hiring"
+  ],
+  "allowance": "1,000 records per month"
+}

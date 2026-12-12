@@ -1,0 +1,26 @@
+{
+  "slug": "collegecalcai",
+  "name": "CollegeCalcAI",
+  "provider": "CollegeCalcAI",
+  "category": "open-data",
+  "description": "Find US colleges by state and institution type and read published admissions statistics.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 240,
+    "period": "hour"
+  },
+  "terms": "Credit CollegeCalcAI using the returned link. The standard hourly limit applies per caller. Admissions probabilities are estimates.",
+  "docs": "https://collegecalcai.com/developers",
+  "source": "https://collegecalcai.com/api/v1/colleges?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/colleges",
+    "GET /api/v1/colleges/{school}"
+  ],
+  "tags": [
+    "universities",
+    "admissions",
+    "education"
+  ]
+}

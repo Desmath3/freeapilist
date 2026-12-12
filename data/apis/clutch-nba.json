@@ -1,0 +1,22 @@
+{
+  "slug": "clutch-nba",
+  "name": "Clutch NBA Data",
+  "provider": "Clutch",
+  "category": "sports",
+  "description": "Compare completed NBA game results with archived win probabilities.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "A public JSON file covers games with a recorded estimate this season. The provider rebuilds it four times daily. Credit Clutch and link back under CC BY 4.0.",
+  "docs": "https://clutchledger.com/data/",
+  "source": "https://clutchledger.com/data/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/games.json"
+  ],
+  "tags": [
+    "basketball",
+    "NBA",
+    "historical results"
+  ]
+}

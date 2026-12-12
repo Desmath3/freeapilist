@@ -1,0 +1,24 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "fun-translations",
+  "name": "Fun Translations",
+  "provider": "Fun Translations",
+  "description": "Translate text into character voices and fictional speech styles.",
+  "terms": "The public API offers a limited number of daily translations. The guide documents bearer keys and lists commercial use on paid plans. It gives no fixed free quota.",
+  "docs": "https://funtranslations.com/api",
+  "source": "https://funtranslations.com/api/yodish",
+  "endpoints": [
+    "POST /translate/yodish",
+    "POST /translate/npc-speak"
+  ],
+  "tags": [
+    "translation",
+    "language",
+    "characters",
+    "humor"
+  ]
+}

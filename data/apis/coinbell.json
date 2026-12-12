@@ -1,0 +1,26 @@
+{
+  "slug": "coinbell",
+  "name": "Coinbell API",
+  "provider": "Coinbell",
+  "category": "cryptocurrency",
+  "description": "Read prices, market capitalization and recent volume for leading coins.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Free keys allow 1,000 requests a day, resetting at midnight UTC. MCP calls count toward the same allowance. Link to coinbell.org near displayed data. Raw resale and API copies are prohibited.",
+  "docs": "https://coinbell.org/developers",
+  "source": "https://coinbell.org/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/markets",
+    "GET /v1/coins/{id}"
+  ],
+  "tags": [
+    "crypto prices",
+    "volume",
+    "market capitalization"
+  ]
+}

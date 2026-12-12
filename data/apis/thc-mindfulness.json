@@ -1,0 +1,23 @@
+{
+  "slug": "thc-mindfulness",
+  "name": "Open Mindfulness Resources",
+  "provider": "The Holistic Care",
+  "category": "health",
+  "description": "Browse categories of mindfulness and wellbeing resources.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "About 60 requests / minute",
+  "terms": "The provider throttles each IP at approximately 60 requests a minute. Free access does not include redistribution or commercial content rights.",
+  "docs": "https://api.theholisticcare.com/docs",
+  "source": "https://api.theholisticcare.com/v1/categories",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/categories"
+  ],
+  "tags": [
+    "mindfulness",
+    "wellbeing",
+    "resources"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "vettedhome",
+  "name": "VettedHome",
+  "provider": "VettedHome",
+  "category": "open-data",
+  "description": "Find UK home improvement and energy advice topics and review editorial coverage.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free topic directory",
+  "terms": "Credit VettedHome and link back to the source under CC BY 4.0. Check the publication date and scope on each topic.",
+  "docs": "https://vettedhome.co.uk/api/",
+  "source": "https://vettedhome.co.uk/api/topics?tier=energy",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/topics",
+    "GET /api/index-snapshot"
+  ],
+  "tags": [
+    "housing",
+    "energy",
+    "home improvement"
+  ]
+}

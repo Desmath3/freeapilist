@@ -1,0 +1,24 @@
+{
+  "slug": "deck-of-cards",
+  "name": "Deck of Cards API",
+  "provider": "Deck of Cards API",
+  "category": "entertainment",
+  "description": "Shuffle decks, draw playing cards and manage separate piles for players.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public calls need no account. Keep the returned deck ID for subsequent draws. The service removes decks after two weeks of inactivity.",
+  "docs": "https://deckofcardsapi.com/",
+  "source": "https://deckofcardsapi.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/deck/new/shuffle/",
+    "GET /api/deck/{deck_id}/draw/"
+  ],
+  "tags": [
+    "playing cards",
+    "blackjack",
+    "poker",
+    "games"
+  ]
+}

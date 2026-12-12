@@ -1,0 +1,25 @@
+{
+  "slug": "uk-parliament-bills",
+  "name": "UK Parliament Bills API",
+  "provider": "UK Parliament",
+  "category": "government",
+  "description": "Browse UK parliamentary bills, bill types and legislative stages.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Open parliamentary data",
+  "terms": "Credit UK Parliament under the Open Parliament Licence. Check third-party material separately. The public method reference gives no numerical rate limit.",
+  "docs": "https://bills-api.parliament.uk/swagger/v1/swagger.json",
+  "source": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/Bills",
+    "GET /api/v1/BillTypes",
+    "GET /api/v1/Stages"
+  ],
+  "tags": [
+    "uk parliament",
+    "bills",
+    "legislation"
+  ]
+}

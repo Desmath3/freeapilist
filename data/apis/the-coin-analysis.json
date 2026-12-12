@@ -1,0 +1,27 @@
+{
+  "slug": "the-coin-analysis",
+  "name": "The Coin Analysis",
+  "provider": "The Coin Analysis",
+  "category": "cryptocurrency",
+  "description": "Fetch live and historical token prices and compare market capitalizations.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3,
+    "period": "hour"
+  },
+  "terms": "Each API key gets three requests per hour on each endpoint. Free keys require an email address and no payment card. Requests above the limit receive HTTP 429 until the next window.",
+  "docs": "https://www.thecoinanalysis.com/developers",
+  "source": "https://www.thecoinanalysis.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/public/v1/prices",
+    "GET /api/public/v1/prices/{symbol}",
+    "GET /api/public/v1/prices/{symbol}/history"
+  ],
+  "tags": [
+    "token prices",
+    "market capitalization",
+    "historical prices"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "stemconsole",
+  "name": "StemConsole",
+  "provider": "StemConsole",
+  "category": "music",
+  "description": "Separate vocals and instruments into stems for music production.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5 songs per month",
+  "terms": "The free plan shares five songs across the API, site and MCP. It includes vocal removal and four stems, with two jobs at once and ten submissions per hour.",
+  "docs": "https://stemconsole.ai/developers/",
+  "source": "https://stemconsole.ai/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/splits"
+  ],
+  "tags": [
+    "music production",
+    "stems",
+    "vocal removal"
+  ]
+}

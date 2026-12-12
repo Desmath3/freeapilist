@@ -1,0 +1,23 @@
+{
+  "slug": "plaid-sandbox",
+  "name": "Plaid Sandbox",
+  "provider": "Plaid",
+  "category": "finance",
+  "description": "Test financial app integrations against a simulated institution catalog.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free development sandbox",
+  "terms": "Use a Plaid client ID and sandbox secret for development with test data. Live financial access requires separate production approval and terms. The overview does not specify a fixed sandbox request allowance.",
+  "docs": "https://plaid.com/docs/api/institutions/",
+  "source": "https://plaid.com/docs/sandbox/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /institutions/get"
+  ],
+  "tags": [
+    "sandbox",
+    "banking",
+    "institution directory"
+  ]
+}

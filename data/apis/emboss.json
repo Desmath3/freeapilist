@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "emboss",
+  "name": "Emboss",
+  "provider": "Emboss",
+  "description": "Detect fields in PDF forms and fill them from structured data.",
+  "terms": "Each month includes five form creations and five fills of each type without a card. Jobs must fit within five pages including supporting documents. Longer jobs need payment.",
+  "docs": "https://getemboss.ai/docs",
+  "source": "https://getemboss.ai/pricing",
+  "endpoints": [
+    "POST /forms",
+    "POST /forms/with-context"
+  ],
+  "tags": [
+    "pdf",
+    "forms",
+    "fields",
+    "automation"
+  ],
+  "allowance": "5 free jobs per type per month"
+}

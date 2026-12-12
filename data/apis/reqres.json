@@ -1,0 +1,23 @@
+{
+  "slug": "reqres",
+  "name": "ReqRes",
+  "provider": "ReqRes",
+  "category": "development",
+  "description": "Test REST clients against predictable sample resources and status codes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Anonymous demo with IP limits",
+  "terms": "The public demo includes read-only JSON examples without a key or account. Anonymous requests are limited per IP. Stored projects and some testing features have separate plans.",
+  "docs": "https://reqres.in/docs",
+  "source": "https://reqres.in/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/unknown"
+  ],
+  "tags": [
+    "mock data",
+    "rest testing",
+    "test fixtures"
+  ]
+}

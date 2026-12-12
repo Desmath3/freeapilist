@@ -1,0 +1,25 @@
+{
+  "slug": "propline-scores",
+  "name": "PropLine Game Scores",
+  "provider": "PropLine",
+  "category": "sports",
+  "description": "Read final game scores and completion status for recent sports events.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The permanent free plan includes the game scores method. It defaults to a three-day window and shares the request limit with other methods.",
+  "docs": "https://prop-line.com/docs",
+  "source": "https://prop-line.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/sports/{sport_key}/scores"
+  ],
+  "tags": [
+    "game scores",
+    "completed games",
+    "results"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "orca-scan",
+  "name": "Orca Scan Barcode Image API",
+  "provider": "Orca Scan",
+  "category": "development",
+  "description": "Render barcodes and QR codes as SVG, PNG, JPEG or PDF files.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 15,
+    "period": "second"
+  },
+  "terms": "Free barcode images need no account or key. Requests to barcode.orcascan.com are limited to 15 per second. If throttled, follow the Retry-After header.",
+  "docs": "https://orcascan.com/guides/free-barcode-image-api-0e4a4fa6",
+  "source": "https://orcascan.com/guides/free-barcode-image-api-0e4a4fa6",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "barcode",
+    "qr code",
+    "code 128",
+    "ean",
+    "data matrix"
+  ]
+}

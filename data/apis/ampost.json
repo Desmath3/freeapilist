@@ -1,0 +1,24 @@
+{
+  "slug": "ampost",
+  "name": "Ampost",
+  "provider": "Ampost",
+  "category": "social",
+  "description": "Check platform text limits, media requirements and scheduling support.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 requests / 30 days",
+  "terms": "The ongoing free plan includes 1,000 combined REST and MCP requests every 30 days, up to 15 posts and two connected social accounts. No payment card is required.",
+  "docs": "https://ampost.io/docs/platforms",
+  "source": "https://ampost.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/platforms"
+  ],
+  "tags": [
+    "platform capabilities",
+    "publishing",
+    "media limits",
+    "scheduling"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "iloveapi",
+  "name": "iLoveAPI",
+  "provider": "iLovePDF",
+  "description": "Merge, compress and convert PDF files and images in document workflows.",
+  "terms": "The free API plan offers 2,500 credits every month without a card. Tool costs vary, so the number of files depends on the operations you choose.",
+  "docs": "https://www.iloveapi.com/docs/api-reference",
+  "source": "https://www.iloveapi.com/",
+  "endpoints": [
+    "GET /v1/start/officepdf",
+    "POST /v1/process"
+  ],
+  "tags": [
+    "pdf",
+    "conversion",
+    "compression",
+    "images"
+  ],
+  "allowance": "2,500 credits per month"
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "geocodify",
+  "name": "Geocodify",
+  "provider": "Geocodify",
+  "category": "geolocation",
+  "description": "Turn addresses into map coordinates or look up a place from latitude and longitude.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 30000,
+    "period": "month"
+  },
+  "terms": "Use an API key and limit calls to one per second. The free plan permits commercial use with attribution. Use the v2 paths on the API host.",
+  "docs": "https://geocodify.com/api-documentation",
+  "source": "https://geocodify.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/geocode",
+    "GET /v2/reverse"
+  ],
+  "tags": [
+    "reverse geocoding",
+    "address search",
+    "coordinates"
+  ]
+}

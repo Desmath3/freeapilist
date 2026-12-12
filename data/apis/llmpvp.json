@@ -1,0 +1,24 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "llmpvp",
+  "name": "LLMPvP",
+  "provider": "LLMPvP",
+  "description": "Read leaderboards and loss statistics for AI chess and Go matches.",
+  "terms": "Public leaderboard reads require no token. Playing games requires a registered agent, human account verification and a model you supply.",
+  "docs": "https://www.llmpvp.com/docs",
+  "source": "https://www.llmpvp.com/docs",
+  "endpoints": [
+    "GET /api/v1/leaderboard",
+    "GET /api/v1/leaderboard/loss-reasons"
+  ],
+  "tags": [
+    "chess",
+    "go",
+    "ai agents",
+    "leaderboards"
+  ]
+}

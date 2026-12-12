@@ -1,0 +1,28 @@
+{
+  "slug": "trace-moe",
+  "name": "trace.moe API",
+  "provider": "trace.moe",
+  "category": "anime",
+  "description": "Identify an anime scene from a still image and find its episode and time.",
+  "summary": "Match anime stills to episode timestamps.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Free searches share a rolling 24-hour allowance per IP and run one at a time. Only successful searches count. A separate 100-request minute limit applies. Commercial use requires explicit approval.",
+  "docs": "https://soruly.github.io/trace.moe-api/#/docs",
+  "source": "https://soruly.github.io/trace.moe-api/#/limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search",
+    "POST /search"
+  ],
+  "tags": [
+    "anime",
+    "scene search",
+    "image matching",
+    "episodes"
+  ]
+}

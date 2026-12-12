@@ -1,0 +1,27 @@
+{
+  "slug": "national-park-service",
+  "name": "National Park Service",
+  "provider": "National Park Service",
+  "category": "open-data",
+  "description": "Look up US national parks and check alerts before planning a visit.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "A free key covers park information and alerts. The default quota uses a rolling hour. Check response headers to see how many requests remain.",
+  "docs": "https://www.nps.gov/subjects/developer/get-started.htm",
+  "source": "https://www.nps.gov/subjects/developer/guides.htm",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/parks",
+    "GET /api/v1/alerts"
+  ],
+  "tags": [
+    "parks",
+    "united states",
+    "visitor information",
+    "alerts"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "slug": "vendid-mrz",
+  "name": "VendID MRZ",
+  "provider": "VendID",
+  "description": "Read the machine-readable zone on passports and identity cards.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 successful scans per month",
+  "terms": "The no-card plan covers 500 successful scans per month, then stops until the next reset. Images go to servers in Belgium. Use only authorized documents and protect the results.",
+  "docs": "https://vend-id.com/sdk/docs",
+  "source": "https://vend-id.com/sdk",
+  "endpoints": [
+    "POST /v1/mrz"
+  ],
+  "tags": [
+    "mrz",
+    "ocr",
+    "documents",
+    "identity"
+  ]
+}

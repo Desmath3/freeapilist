@@ -1,0 +1,27 @@
+{
+  "slug": "freetogame",
+  "name": "FreeToGame API",
+  "provider": "FreeToGame",
+  "category": "entertainment",
+  "description": "Filter free-to-play PC and browser games by genre or platform.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "Personal and commercial projects can use the data with a working link to FreeToGame as credit. The provider asks clients to stay within 10 requests per second.",
+  "docs": "https://www.freetogame.com/api-doc",
+  "source": "https://www.freetogame.com/api-doc",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/games",
+    "GET /api/game"
+  ],
+  "tags": [
+    "pc games",
+    "mmorpg",
+    "browser games",
+    "gaming"
+  ]
+}

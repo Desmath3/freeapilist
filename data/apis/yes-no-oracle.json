@@ -1,0 +1,23 @@
+{
+  "slug": "yes-no-oracle",
+  "name": "Yes or No Oracle",
+  "provider": "Yes or No Oracle",
+  "category": "entertainment",
+  "description": "Get a random yes, no or maybe answer for a game or chatbot.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "About 60 JSON requests / minute",
+  "terms": "Personal and commercial projects are allowed. Soft limits are about 60 JSON or 600 plain-text requests per minute per IP. No signup or API key is required.",
+  "docs": "https://yesnooracle.app/api",
+  "source": "https://yesnooracle.app/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/oracle"
+  ],
+  "tags": [
+    "random answers",
+    "chatbots",
+    "games"
+  ]
+}

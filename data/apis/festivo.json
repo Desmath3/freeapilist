@@ -1,0 +1,25 @@
+{
+  "slug": "festivo",
+  "name": "Festivo Public Holidays",
+  "provider": "Festivo",
+  "category": "calendar",
+  "description": "Retrieve country-level holiday calendars for more than 250 countries.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The free Explorer plan includes one API key and covers national holidays. Regional data, extra languages, city holidays and holiday change notifications require a paid plan or module.",
+  "docs": "https://getfestivo.com/docs",
+  "source": "https://getfestivo.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/public-holidays/list"
+  ],
+  "tags": [
+    "public holidays",
+    "country calendars",
+    "observances"
+  ]
+}

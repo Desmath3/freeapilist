@@ -1,0 +1,25 @@
+{
+  "slug": "google-analytics-data",
+  "name": "Google Analytics Data API",
+  "provider": "Google",
+  "category": "business",
+  "description": "Build audience, traffic and event reports from Google Analytics 4 properties.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "200,000 Core tokens / property / day",
+  "terms": "Free standard properties get 200,000 Core tokens daily and 40,000 hourly, with 14,000 per project per property each hour. Token cost varies by report. Realtime and Funnel requests use separate quotas. You need permission to read the property.",
+  "docs": "https://developers.google.com/analytics/devguides/reporting/data/v1",
+  "source": "https://developers.google.com/analytics/devguides/reporting/data/v1/quotas",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1beta/properties/{propertyId}:runReport"
+  ],
+  "tags": [
+    "ga4",
+    "web analytics",
+    "traffic",
+    "reports",
+    "events"
+  ]
+}

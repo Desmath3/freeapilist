@@ -1,0 +1,26 @@
+{
+  "slug": "ipwhois",
+  "name": "ipwho.is",
+  "provider": "IPWHOIS.io",
+  "category": "geolocation",
+  "description": "Locate an IPv4 or IPv6 address and identify its network and time zone.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free single-IP endpoint allows commercial use. The daily limit applies per client IP, or per domain for browser requests using CORS. Bulk lookups require a paid plan.",
+  "docs": "https://ipwhois.io/documentation",
+  "source": "https://ipwhois.io/documentation",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{ip}"
+  ],
+  "tags": [
+    "ip address",
+    "geoip",
+    "ipv6",
+    "timezone"
+  ]
+}

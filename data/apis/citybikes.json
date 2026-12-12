@@ -1,0 +1,24 @@
+{
+  "slug": "citybikes",
+  "name": "CityBikes",
+  "provider": "CityBikes",
+  "category": "transport",
+  "description": "Locate bike-share stations and check how many bikes and docks are free.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Free access requires a visible credit and link to CityBikes in your app and on your website. Credit PyBikes if you use it directly.",
+  "docs": "https://api.citybik.es/v2/",
+  "source": "https://api.citybik.es/v2/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/networks",
+    "GET /v2/networks/{network_id}"
+  ],
+  "tags": [
+    "bike sharing",
+    "cycling",
+    "stations",
+    "availability"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "hour"
+  },
+  "slug": "vector-express",
+  "name": "Vector Express",
+  "provider": "Vector Express",
+  "description": "Find conversion paths and convert files between vector drawing formats.",
+  "terms": "The public API allows five requests per hour, with a maximum output size of 1 MiB. CPU and memory limits also apply. A paid plan offers higher limits.",
+  "docs": "https://github.com/vector-express/vectorexpress-api",
+  "source": "https://vector.express/pricing",
+  "endpoints": [
+    "GET /api/v2/public/convert/{from}/auto/{to}/",
+    "POST /api/v2/public/convert/{from}/{converter}/{to}/"
+  ],
+  "tags": [
+    "vector",
+    "svg",
+    "dxf",
+    "conversion"
+  ]
+}

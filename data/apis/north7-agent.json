@@ -1,0 +1,23 @@
+{
+  "slug": "north7-agent",
+  "name": "NORTH7 Agent API",
+  "provider": "NORTH7",
+  "category": "finance",
+  "description": "Read a global risk index and broad market conditions for dashboards.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public risk, market regime and service health endpoints require no key. The provider describes limits in response headers. Its credit plans cover additional authenticated endpoints.",
+  "docs": "https://north7.ai/v1/openapi.json",
+  "source": "https://north7.ai/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/risk",
+    "GET /v1/regime"
+  ],
+  "tags": [
+    "global risk",
+    "market conditions",
+    "market data"
+  ]
+}

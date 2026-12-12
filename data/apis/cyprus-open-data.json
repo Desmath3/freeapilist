@@ -1,0 +1,23 @@
+{
+  "slug": "cyprus-open-data",
+  "name": "Cyprus Open Data",
+  "provider": "Republic of Cyprus",
+  "category": "government",
+  "description": "Query individual rows from Cypriot government datasets exposed through the data store.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public resource queries",
+  "terms": "Obtain the resource ID from a dataset’s Data API page. Use a result limit for large tables. Terms for reuse depend on the dataset.",
+  "docs": "https://data.gov.cy/en/resource/4228/api",
+  "source": "https://data.gov.cy/api/action/datastore/search.json?resource_id=84ff41ba-65b8-4ec7-9f31-8130fbe2d1b1&limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/action/datastore/search.json"
+  ],
+  "tags": [
+    "Cyprus",
+    "public datasets",
+    "DKAN"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "al-montaka",
+  "name": "Al Montaka",
+  "provider": "Mofeed",
+  "category": "books",
+  "description": "Explore a multilingual catalog of Islamic resources by language, subject and audience.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog lookups",
+  "terms": "The documented catalog and language lookups work without a key. The provider publishes no fixed allowance for these routes. Confirm reuse rights before redistributing material.",
+  "docs": "https://content.mofeed.org/Api/api-documentation",
+  "source": "https://content.mofeed.org/Api/languages",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /Api/content",
+    "GET /Api/languages",
+    "GET /Api/categories"
+  ],
+  "tags": [
+    "arabic",
+    "languages",
+    "religion",
+    "catalog"
+  ]
+}

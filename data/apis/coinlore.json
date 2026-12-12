@@ -1,0 +1,23 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "coinlore",
+  "name": "CoinLore",
+  "provider": "CoinLore",
+  "description": "Get cryptocurrency prices, market capitalization and historical trading data.",
+  "terms": "The v2 API needs no account or key and has no monthly quota. Keep polling to about one request per second and include a visible source link to CoinLore.",
+  "docs": "https://www.coinlore.com/cryptocurrency-data-api",
+  "source": "https://www.coinlore.com/cryptocurrency-data-api",
+  "endpoints": [
+    "GET /api/v2/price/"
+  ],
+  "tags": [
+    "crypto prices",
+    "market data",
+    "Bitcoin",
+    "historical prices"
+  ]
+}

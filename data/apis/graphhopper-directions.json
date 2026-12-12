@@ -1,0 +1,23 @@
+{
+  "slug": "graphhopper-directions",
+  "name": "GraphHopper Directions API",
+  "provider": "GraphHopper",
+  "category": "transport",
+  "description": "Calculate a route between stops using a supported travel profile.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "500 credits / day",
+  "terms": "The free plan is for noncommercial projects and requires no card. Credits depend on the operation. Routes on this plan allow at most five locations.",
+  "docs": "https://docs.graphhopper.com/",
+  "source": "https://www.graphhopper.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/1/route"
+  ],
+  "tags": [
+    "routing",
+    "directions",
+    "travel"
+  ]
+}

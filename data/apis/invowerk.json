@@ -1,0 +1,25 @@
+{
+  "slug": "invowerk",
+  "name": "Invowerk",
+  "provider": "Invowerk",
+  "category": "data-validation",
+  "description": "Validate an electronic invoice and look up explanations for individual error codes.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 checks / month",
+  "terms": "A free account includes an API key and 500 checks per month without a card. Validating an invoice costs one check. Other actions have their own costs. The provider also offers ten free checks per IP each day without an account.",
+  "docs": "https://invowerk.dev/en/docs",
+  "source": "https://invowerk.dev/en/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/validate",
+    "GET /v1/explain"
+  ],
+  "tags": [
+    "e-invoice",
+    "xrechnung",
+    "zugferd",
+    "invoice checks"
+  ]
+}

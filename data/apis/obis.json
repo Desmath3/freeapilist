@@ -1,0 +1,23 @@
+{
+  "slug": "obis",
+  "name": "Ocean Biodiversity Information System",
+  "provider": "OBIS",
+  "category": "science",
+  "description": "Explore marine biodiversity dataset catalogs and aggregate statistics.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Use the public API for small requests without parallel downloads. Follow the license and credit requirements for each contributing dataset.",
+  "docs": "https://api.obis.org/obis_v3.yml",
+  "source": "https://manual.obis.org/access.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/dataset",
+    "GET /v3/statistics"
+  ],
+  "tags": [
+    "ocean science",
+    "biodiversity",
+    "datasets"
+  ]
+}

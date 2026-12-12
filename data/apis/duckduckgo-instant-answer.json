@@ -1,0 +1,22 @@
+{
+  "slug": "duckduckgo-instant-answer",
+  "name": "DuckDuckGo Instant Answer",
+  "provider": "DuckDuckGo",
+  "category": "development",
+  "description": "Retrieve short topic summaries, official links and related suggestions.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "DuckDuckGo’s archived guide covers Instant Answers only. Identify your app with the t parameter, credit DuckDuckGo and the underlying sources, and obtain approval for commercial use. Some queries return no answer.",
+  "docs": "https://github.com/duckduckgo/duckduckgo-publisher/blob/master/share/site/duckduckgo/api.tx",
+  "source": "https://raw.githubusercontent.com/duckduckgo/duckduckgo-publisher/master/share/site/duckduckgo/api.tx",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "instant answers",
+    "summaries",
+    "topics"
+  ]
+}

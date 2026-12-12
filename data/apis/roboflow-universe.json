@@ -1,0 +1,25 @@
+{
+  "slug": "roboflow-universe",
+  "name": "Roboflow Universe",
+  "provider": "Roboflow",
+  "category": "ai",
+  "description": "Explore computer vision project metadata and published model versions.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 workspace credits / month",
+  "terms": "The Free Tier includes 10 workspace credits per month without a card. Credit costs depend on the operation. New projects default to public visibility on Universe unless changed during creation.",
+  "docs": "https://docs.roboflow.com/reference/platform/rest-api/platform-api-openapi",
+  "source": "https://docs.roboflow.com/platform/billing-and-plans",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{workspace}/{project}",
+    "GET /{workspace}/{project}/models"
+  ],
+  "tags": [
+    "computer vision",
+    "dataset metadata",
+    "model catalog",
+    "project versions"
+  ]
+}

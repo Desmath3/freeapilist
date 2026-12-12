@@ -1,0 +1,25 @@
+{
+  "slug": "openvan",
+  "name": "OpenVan",
+  "provider": "OpenVan.camp",
+  "category": "transport",
+  "description": "Compare published fuel prices by country for road trip planning.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Identify your app with the source parameter and display a visible OpenVan.camp link under CC BY 4.0. Limits apply by IP and some additional routes have lower caps.",
+  "docs": "https://openvan.camp/docs",
+  "source": "https://openvan.camp/api/fuel/prices?source=freeapilist",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/fuel/prices"
+  ],
+  "tags": [
+    "fuel",
+    "prices",
+    "road trips"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "newsflash",
+  "name": "Newsflash",
+  "provider": "Newsflash",
+  "category": "news",
+  "description": "Browse news events grouped across sources and inspect publisher metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "Keyless testing covers 24 hours of events and one stream per IP. An optional free key raises access to 1,000 requests a day, 30 days of history and two streams.",
+  "docs": "https://newsflash.sh/docs",
+  "source": "https://newsflash.sh/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/events",
+    "GET /api/sources"
+  ],
+  "tags": [
+    "breaking news",
+    "event clusters",
+    "publishers"
+  ]
+}

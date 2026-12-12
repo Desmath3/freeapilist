@@ -1,0 +1,27 @@
+{
+  "slug": "mineseedfinder",
+  "name": "MineSeedFinder",
+  "provider": "MineSeedFinder",
+  "category": "games",
+  "description": "Predict the biomes and structures in a Minecraft world from its seed.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The hosted service applies per-IP limits and caches results. Link to SeedFinder wherever you display results. Predictions cover Java and Bedrock worlds.",
+  "docs": "https://www.mineseedfinder.com/documentation",
+  "source": "https://mineseedfinder.vercel.app/seedfinder",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /GetStructures",
+    "GET /GetBiomeAt",
+    "GET /GetBiomes"
+  ],
+  "tags": [
+    "minecraft",
+    "seeds",
+    "biomes"
+  ]
+}

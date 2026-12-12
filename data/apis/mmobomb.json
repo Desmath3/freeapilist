@@ -1,0 +1,23 @@
+{
+  "slug": "mmobomb",
+  "name": "MMOBomb Games API",
+  "provider": "MMOBomb",
+  "category": "games",
+  "description": "Find multiplayer games by platform, genre and release information.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "MMOBomb offers the public API free to everyone with attribution to MMOBomb.com. The guide sets no fixed request quota.",
+  "docs": "https://www.mmobomb.com/api",
+  "source": "https://www.mmobomb.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api1/games",
+    "GET /api1/game"
+  ],
+  "tags": [
+    "mmorpg",
+    "multiplayer",
+    "game catalog"
+  ]
+}

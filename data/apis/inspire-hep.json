@@ -1,0 +1,26 @@
+{
+  "slug": "inspire-hep",
+  "name": "INSPIRE HEP",
+  "provider": "INSPIRE",
+  "category": "science",
+  "description": "Find high-energy physics papers, citations and publication identifiers.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 15,
+    "period": "5 seconds"
+  },
+  "terms": "Free access covers educational and informational use. The rate limit applies per IP address. Respect individual copyright and license conditions.",
+  "docs": "https://github.com/inspirehep/rest-api-doc",
+  "source": "https://help.inspirehep.net/knowledge-base/faq/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/literature",
+    "GET /api/literature/{id}"
+  ],
+  "tags": [
+    "physics",
+    "bibliography",
+    "citations"
+  ]
+}

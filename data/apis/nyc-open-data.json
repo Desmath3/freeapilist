@@ -1,0 +1,23 @@
+{
+  "slug": "nyc-open-data",
+  "name": "NYC Open Data",
+  "provider": "City of New York",
+  "category": "government",
+  "description": "Browse New York City agency datasets and their metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public metadata access",
+  "terms": "Public metadata is available on data.cityofnewyork.us. Anonymous calls share an IP-based limit. Socrata offers app tokens for higher throughput.",
+  "docs": "https://www.nyc.gov/opendata",
+  "source": "https://data.cityofnewyork.us/api/views/metadata/v1?limit=0",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/views/metadata/v1"
+  ],
+  "tags": [
+    "new york city",
+    "municipal data",
+    "socrata"
+  ]
+}

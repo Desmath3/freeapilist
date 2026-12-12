@@ -1,0 +1,23 @@
+{
+  "slug": "listenbrainz",
+  "name": "ListenBrainz",
+  "provider": "MetaBrainz Foundation",
+  "category": "music",
+  "description": "Compare artists and recordings across sitewide listening charts.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Identify your application and provide maintainer contact details in the User-Agent header. Follow the remaining request and reset headers.",
+  "docs": "https://listenbrainz.readthedocs.io/en/latest/users/api/statistics.html",
+  "source": "https://listenbrainz.readthedocs.io/en/latest/users/api/index.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /1/stats/sitewide/artists",
+    "GET /1/stats/sitewide/recordings"
+  ],
+  "tags": [
+    "charts",
+    "listening habits",
+    "recordings"
+  ]
+}

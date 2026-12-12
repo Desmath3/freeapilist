@@ -1,0 +1,27 @@
+{
+  "slug": "launch-library",
+  "name": "Launch Library 2",
+  "provider": "The Space Devs",
+  "category": "science",
+  "description": "Browse space agency directories, celestial bodies and spaceflight events.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 15,
+    "period": "hour"
+  },
+  "terms": "The production API grants 15 unauthenticated requests each hour. Cache results and use the separate development server when building an integration.",
+  "docs": "https://ll.thespacedevs.com/docs",
+  "source": "https://thespacedevs.com/llapi",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /2.3.0/agencies/",
+    "GET /2.3.0/celestial_bodies/",
+    "GET /2.3.0/events/"
+  ],
+  "tags": [
+    "spaceflight",
+    "agencies",
+    "astronomy"
+  ]
+}

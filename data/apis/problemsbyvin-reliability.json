@@ -1,0 +1,24 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "problemsbyvin-reliability",
+  "name": "ProblemsByVin Reliability Data",
+  "provider": "ProblemsByVin",
+  "description": "Read aggregate reliability scores and failure mileage by vehicle model.",
+  "terms": "The public catalog refreshes weekly and includes JSON and CSV downloads. Credit ProblemsByVin under CC BY 4.0. Scores summarize reported complaints and recalls.",
+  "docs": "https://problemsbyvin.com/data/",
+  "source": "https://problemsbyvin.com/data/",
+  "endpoints": [
+    "GET /data/catalog.json",
+    "GET /data/vehicle-reliability-scorecard.json"
+  ],
+  "tags": [
+    "vehicle reliability",
+    "recalls",
+    "nhtsa",
+    "complaints"
+  ]
+}

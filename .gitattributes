@@ -1,0 +1,2 @@
+# The build checks these notices against the upstream text and SHA-256 digest.
+public/third-party/*.txt text eol=lf

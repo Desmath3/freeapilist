@@ -1,0 +1,23 @@
+{
+  "slug": "postcodes-io",
+  "name": "Postcodes.io",
+  "provider": "Postcodes.io",
+  "category": "geolocation",
+  "description": "Match a UK postcode to coordinates, a local authority and a region.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "The public lookup is free. Great Britain data uses the OS OpenData licence. Commercial use of Northern Ireland postcodes requires a separate licence.",
+  "docs": "https://postcodes.io/docs/postcode/lookup/",
+  "source": "https://postcodes.io/docs/licences/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /postcodes/{postcode}"
+  ],
+  "tags": [
+    "uk",
+    "postcode",
+    "geocoding",
+    "districts"
+  ]
+}

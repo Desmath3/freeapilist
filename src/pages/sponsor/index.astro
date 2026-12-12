@@ -1,0 +1,151 @@
+---
+import Layout from "../../layouts/Layout.astro"
+import "../../styles/sponsor-page.css"
+import { ArrowRight, ChevronDown, CircleCheck, Clock3, ShieldCheck } from "@lucide/astro"
+import { apis } from "../../lib/catalog"
+import { sponsors } from "../../lib/sponsors"
+import { tiers, tierIds, price } from "../../lib/sponsor-config"
+import { reviewDate } from "../../lib/schema"
+
+const info = {
+  category: [
+    "category",
+    "Reach developers exploring your API’s category. One listing above the category results.",
+  ],
+  featured: [
+    "homepage",
+    "Introduce your API right below the main search box. Share this strip with up to two other APIs.",
+  ],
+  sidebar: [
+    "sidebar",
+    "Stay visible as developers browse the directory. One partner on larger desktop screens.",
+  ],
+}
+const categoryCount = new Set(apis.map((a) => a.category)).size
+---
+
+<Layout
+  title="Sponsor FreeAPIList"
+  description="Sponsor a category, feature your API on the homepage or become the directory’s sidebar partner. Monthly subscriptions through PayPal."
+  breadcrumbs={[{ name: "Sponsor" }]}
+>
+  <div class="sponsor-page">
+    <div class="page-intro">
+      <h1>Put your API in front of developers</h1>
+      <p>Choose where your API appears. Every placement supports the open-source directory.</p>
+    </div>
+    <div class="tiers">
+      {tierIds.map((id) => {
+        const left = sponsors.available[id]
+        const capacity = id === "category" ? categoryCount : tiers[id].capacity
+        const next = sponsors.nextOpening[id]
+        const open = sponsors.inventoryKnown && left > 0
+        return (
+          <article class="tier panel" data-tier={id}>
+            <div
+              class:list={["diagram", id]}
+              role="img"
+              aria-label={tiers[id].name + " placement highlighted"}
+            >
+              <div class="example-page">
+                <span></span>
+                <div>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                  <i></i>
+                </div>
+              </div>
+            </div>
+            <div class="tier-copy">
+              <h2>{tiers[id].name}</h2>
+              <div class="price">
+                <strong>{price(id)}</strong> / month
+              </div>
+              <p>{info[id][1]}</p>
+              <span class:list={["inventory", { sold: !open }]}>
+                {open ? <CircleCheck size={15} /> : <Clock3 size={15} />}
+                {!sponsors.inventoryKnown
+                  ? "Availability unavailable"
+                  : open
+                    ? left + " of " + capacity + " available"
+                    : next
+                      ? "Next opening " + reviewDate(next)
+                      : "Sold out"}
+              </span>
+              {open ? (
+                <a
+                  class:list={["btn", { primary: id === "featured" }]}
+                  href={"/sponsor/book/?tier=" + id}
+                >
+                  Choose {info[id][0]} <ArrowRight size={16} />
+                </a>
+              ) : (
+                <button class="btn" disabled>
+                  {sponsors.inventoryKnown ? "Fully booked" : "Check back later"}
+                </button>
+              )}
+            </div>
+          </article>
+        )
+      })}
+    </div>
+    <div class="billing-note">
+      <ShieldCheck size={18} />
+      <span>Monthly in USD through PayPal. Cancel anytime. All placements require review.</span>
+    </div>
+    {!sponsors.checkoutEnabled && (
+      <p class="billing-paused" role="status">
+        PayPal checkout is currently unavailable. You can still submit your API for free.
+      </p>
+    )}
+    <section class="faq">
+      <h2>Before you book</h2>
+      <details>
+        <summary>
+          Which APIs qualify?
+          <ChevronDown size={18} />
+        </summary>
+        <p>
+          Choose a reviewed API with an ongoing free plan. If yours is missing,{" "}
+          <a class="link" href="/submit/">
+            submit it for free
+          </a>{" "}
+          first. Every publisher follows the same review process.
+        </p>
+      </details>
+      <details>
+        <summary>
+          When will my placement appear?
+          <ChevronDown size={18} />
+        </summary>
+        <p>
+          Your first payment starts the billing month and holds your spot. A maintainer reviews your
+          description and free plan. Your placement appears after approval and the next site update.
+          We check availability again at checkout.
+        </p>
+      </details>
+      <details>
+        <summary>
+          How do renewals and refunds work?
+          <ChevronDown size={18} />
+        </summary>
+        <p>
+          PayPal renews your subscription each month in USD. Cancel in PayPal to stop future
+          charges. Your placement stays visible through the paid term. If we reject the placement or
+          another payment claimed the last spot, we cancel the subscription and refund you in full.
+        </p>
+      </details>
+      <details>
+        <summary>
+          Does sponsoring change search results?
+          <ChevronDown size={18} />
+        </summary>
+        <p>
+          No. Paid placements are labeled Sponsored. Your API keeps its regular position and must
+          match the same search terms and filters as every other listing.
+        </p>
+      </details>
+    </section>
+  </div>
+</Layout>

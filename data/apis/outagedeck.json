@@ -1,0 +1,27 @@
+{
+  "slug": "outagedeck",
+  "name": "OutageDeck",
+  "provider": "OutageDeck",
+  "category": "development",
+  "description": "Track cloud platform availability, service incidents and recovery history.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "hour"
+  },
+  "terms": "Anonymous requests share 120 reads per IPv4 address or IPv6 /64 each hour. The counter resets at the top of the UTC hour. Optional API keys raise the rate limit.",
+  "docs": "https://outagedeck.com/developers/api",
+  "source": "https://outagedeck.com/developers/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/status",
+    "GET /api/v1/providers/{id}",
+    "GET /api/v1/incidents"
+  ],
+  "tags": [
+    "service status",
+    "uptime",
+    "incident history"
+  ]
+}

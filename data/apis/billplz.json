@@ -1,0 +1,25 @@
+{
+  "slug": "billplz",
+  "name": "Billplz",
+  "provider": "Billplz",
+  "category": "finance",
+  "description": "Test billing integrations and read payment collection details in a sandbox.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Sandbox and free Basic membership",
+  "terms": "Use separate sandbox credentials and test data. Basic has no annual membership fee. Live payments carry transaction charges and require merchant approval.",
+  "docs": "https://support.billplz.com/api",
+  "source": "https://www.billplz.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v3/collections/{collection_id}"
+  ],
+  "tags": [
+    "billing",
+    "collections",
+    "payments",
+    "sandbox",
+    "Malaysia"
+  ]
+}

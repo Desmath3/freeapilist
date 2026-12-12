@@ -1,0 +1,26 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "slug": "carvector",
+  "name": "CarVector",
+  "provider": "CarVector",
+  "description": "Search vehicle specifications by year, make, model and trim.",
+  "terms": "The free account includes 500 calls per month without a card or trial expiry. Send the API key as a bearer token. Some additional datasets have paid tiers.",
+  "docs": "https://carvector.io/docs",
+  "source": "https://carvector.io/pricing",
+  "endpoints": [
+    "GET /v1/vehicles",
+    "GET /v1/vehicles/{id}"
+  ],
+  "tags": [
+    "vehicle catalog",
+    "car specs",
+    "trims"
+  ]
+}

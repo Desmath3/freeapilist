@@ -1,0 +1,23 @@
+{
+  "slug": "microburbs-sandbox",
+  "name": "Microburbs Sandbox",
+  "provider": "Microburbs",
+  "category": "open-data",
+  "description": "Explore Australian suburb profiles using the provider’s fixed sample of nine suburbs.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "9 sample suburbs",
+  "terms": "Use the public sandbox key from the guide. The nine sample areas have no trial expiry or billing. Broader coverage has separate pricing.",
+  "docs": "https://www.microburbs.com.au/developers/api-docs",
+  "source": "https://www.microburbs.com.au/blog/free-australian-property-data-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/suburbs/{suburb}/profile"
+  ],
+  "tags": [
+    "australia",
+    "suburbs",
+    "demographics"
+  ]
+}

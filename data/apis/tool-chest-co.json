@@ -1,0 +1,24 @@
+{
+  "slug": "tool-chest-co",
+  "name": "Tool Chest Co.",
+  "provider": "Tool Chest Co.",
+  "category": "development",
+  "description": "Generate random numbers, flip virtual coins and roll dice for games and test fixtures.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public utility endpoints require no signup or API key. The documentation does not specify a request cap. These examples are for ordinary games and testing.",
+  "docs": "https://toolchestco.com/",
+  "source": "https://toolchestco.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/dice",
+    "GET /api/random",
+    "GET /api/coin"
+  ],
+  "tags": [
+    "dice",
+    "games",
+    "random numbers"
+  ]
+}

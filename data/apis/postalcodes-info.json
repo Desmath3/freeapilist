@@ -1,0 +1,26 @@
+{
+  "slug": "postalcodes-info",
+  "name": "PostalCodes.info",
+  "provider": "PostalCodes.info",
+  "category": "geolocation",
+  "description": "Search postal codes and compare distances between postal areas.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The community allowance is for JSON testing. Include a visible HTML credit link and follow the ODbL requirements. Commercial licenses are offered separately.",
+  "docs": "https://postalcodes.info/api",
+  "source": "https://postalcodes.info/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/distance",
+    "GET /api/v1/reverse-geocode"
+  ],
+  "tags": [
+    "postal codes",
+    "distances",
+    "geocoding"
+  ]
+}

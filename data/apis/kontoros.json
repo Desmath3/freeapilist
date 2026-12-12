@@ -1,0 +1,28 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 3000,
+    "period": "day"
+  },
+  "slug": "kontoros",
+  "name": "Kontoros",
+  "provider": "Kontoros",
+  "description": "Find Lithuanian companies and check VAT codes, filings and payroll figures.",
+  "terms": "Each IP can make 3,000 requests per day and 250 per five minutes without a key. Commercial integrations are permitted within those limits. Avoid repeated unnecessary queries.",
+  "docs": "https://www.kontoros.lt/api",
+  "source": "https://www.kontoros.lt/api",
+  "endpoints": [
+    "GET /api/v1/companies/search",
+    "GET /api/v1/companies/{code}",
+    "GET /api/v1/companies/{code}/full"
+  ],
+  "tags": [
+    "Lithuania",
+    "company registry",
+    "VAT",
+    "financial statements"
+  ]
+}

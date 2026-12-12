@@ -1,0 +1,22 @@
+{
+  "slug": "exchangerate-api",
+  "name": "ExchangeRate-API",
+  "provider": "ExchangeRate-API",
+  "category": "finance",
+  "description": "Get a daily table of exchange rates for a chosen base currency.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The open endpoint requires attribution and permits commercial currency conversion. Cache daily updates and avoid redistributing the rates. Requests are throttled.",
+  "docs": "https://www.exchangerate-api.com/docs/free",
+  "source": "https://www.exchangerate-api.com/docs/free",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v6/latest/{base}"
+  ],
+  "tags": [
+    "exchange rates",
+    "currency conversion",
+    "foreign exchange"
+  ]
+}

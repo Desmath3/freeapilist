@@ -1,0 +1,24 @@
+{
+  "slug": "dati-gov-it",
+  "name": "Dati.gov.it Linked Data",
+  "provider": "Agenzia per l’Italia Digitale",
+  "category": "government",
+  "description": "Explore Italian open data catalog records and their relationships with SPARQL.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public linked data queries",
+  "terms": "Use the national linked data endpoint with bounded queries. Check distribution licenses and preserve publisher attribution when building a derived catalog.",
+  "docs": "https://lod.dati.gov.it/sparql/",
+  "source": "https://www.dati.gov.it/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /sparql/"
+  ],
+  "tags": [
+    "Italy",
+    "SPARQL",
+    "linked data",
+    "DCAT"
+  ]
+}

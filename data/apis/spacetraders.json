@@ -1,0 +1,25 @@
+{
+  "slug": "spacetraders",
+  "name": "SpaceTraders API",
+  "provider": "SpaceTraders",
+  "category": "games",
+  "description": "Check the game server status and reset schedule for SpaceTraders.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2,
+    "period": "second"
+  },
+  "terms": "Status is public. Gameplay needs a registered agent and token. The normal limit applies per IP and account, with a burst allowance of 30 requests per minute.",
+  "docs": "https://spacetraders.io/openapi",
+  "source": "https://docs.spacetraders.io/api-guide/rate-limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2"
+  ],
+  "tags": [
+    "space",
+    "simulation",
+    "game status"
+  ]
+}

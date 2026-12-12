@@ -1,0 +1,23 @@
+{
+  "slug": "amiiboapi",
+  "name": "AmiiboAPI",
+  "provider": "AmiiboAPI",
+  "category": "games",
+  "description": "Look up Nintendo amiibo figures by character, game series or product name.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free for educational projects",
+  "terms": "Use the .org service for education. Cache repeat queries. Nintendo and other owners retain rights to their characters and artwork.",
+  "docs": "https://www.amiiboapi.org/docs/",
+  "source": "https://www.amiiboapi.org/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/amiibo/"
+  ],
+  "tags": [
+    "Nintendo",
+    "collectibles",
+    "figurines"
+  ]
+}

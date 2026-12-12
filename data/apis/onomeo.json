@@ -1,0 +1,24 @@
+{
+  "slug": "onomeo",
+  "name": "onomeo",
+  "provider": "onomeo",
+  "category": "ai",
+  "description": "Send chat prompts to selected language models through a common API.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "30 call units / 5 hours",
+  "terms": "Models marked free use a shared service pool with 30 call units per account and 60 per network every five hours. Long conversations count as multiple units. Catalog availability may change during the public beta.",
+  "docs": "https://onomeo.com/integrations",
+  "source": "https://onomeo.com/zh/help",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/chat/completions"
+  ],
+  "tags": [
+    "chat",
+    "language models",
+    "llm",
+    "inference"
+  ]
+}

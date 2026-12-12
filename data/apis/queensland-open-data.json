@@ -1,0 +1,23 @@
+{
+  "slug": "queensland-open-data",
+  "name": "Queensland Open Data",
+  "provider": "Queensland Government",
+  "category": "government",
+  "description": "Find Queensland Government datasets and inspect links to agency resources.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open CKAN catalog",
+  "terms": "The public catalog provides dataset metadata. Some data-store operations have separate limits. Check the license and freshness of each agency resource.",
+  "docs": "https://www.data.qld.gov.au/article/standards-and-guidance/publishing-guides-standards/api-user-guide/data.qld.gov.au-api-customisation",
+  "source": "https://www.data.qld.gov.au/api/3/action/package_search?rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "Australia",
+    "Queensland",
+    "CKAN"
+  ]
+}

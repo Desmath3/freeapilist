@@ -1,0 +1,25 @@
+{
+  "slug": "macvendorcheck",
+  "name": "MacVendorCheck",
+  "provider": "IPNOVA",
+  "category": "development",
+  "description": "Match an IEEE organization prefix to its registered vendor in JSON.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Free anonymous use is limited to evaluation and personal projects, with 100 lookups daily and 30 per minute per IP. The separate free IPNOVA plan shares 5,000 monthly lookups across services.",
+  "docs": "https://macvendorcheck.com/mac-address-lookup-api",
+  "source": "https://macvendorcheck.com/mac-address-lookup-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/mac/{oui}"
+  ],
+  "tags": [
+    "oui",
+    "vendor registry",
+    "manufacturer"
+  ]
+}

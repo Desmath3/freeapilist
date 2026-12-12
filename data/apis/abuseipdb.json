@@ -1,0 +1,25 @@
+{
+  "slug": "abuseipdb",
+  "name": "AbuseIPDB",
+  "provider": "AbuseIPDB",
+  "category": "security",
+  "description": "Check whether an address in your server logs has recent community abuse reports.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free Individual account covers up to 1,000 daily checks and reports for personal, non-commercial projects. Commercial use requires a paid plan.",
+  "docs": "https://docs.abuseipdb.com/",
+  "source": "https://www.abuseipdb.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/check"
+  ],
+  "tags": [
+    "abuse reports",
+    "ip reputation",
+    "log review"
+  ]
+}

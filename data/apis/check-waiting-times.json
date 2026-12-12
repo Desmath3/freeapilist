@@ -1,0 +1,24 @@
+{
+  "slug": "check-waiting-times",
+  "name": "CheckWaitingTimes",
+  "provider": "CheckWaitingTimes",
+  "category": "health",
+  "description": "Compare waiting times by hospital and specialty in England.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free public feeds",
+  "terms": "Contact the operator before heavy or commercial use. The NHS data carry Open Government Licence attribution requirements.",
+  "docs": "https://checkwaitingtimes.co.uk/developers",
+  "source": "https://checkwaitingtimes.co.uk/api/index.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/index.json",
+    "GET /api/hospital/{slug}.json"
+  ],
+  "tags": [
+    "nhs",
+    "hospitals",
+    "england"
+  ]
+}

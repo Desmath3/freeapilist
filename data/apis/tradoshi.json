@@ -1,0 +1,24 @@
+{
+  "slug": "tradoshi",
+  "name": "Tradoshi Public API",
+  "provider": "Tradoshi",
+  "category": "finance",
+  "description": "Explore finance education directories, rating methods and dated changes.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public directory uses CC BY 4.0. Credit Tradoshi with a direct link to the source page and the date read. The public reference gives no fixed request quota. Private journal data is outside this listing.",
+  "docs": "https://tradoshi.com/en/developers",
+  "source": "https://tradoshi.com/en/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/schools",
+    "GET /api/v1/methodology/{type}",
+    "GET /api/v1/changes"
+  ],
+  "tags": [
+    "education",
+    "methodology",
+    "directory"
+  ]
+}

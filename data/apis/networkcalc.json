@@ -1,0 +1,22 @@
+{
+  "slug": "networkcalc",
+  "name": "NetworkCalc Binary Converter",
+  "provider": "NetworkCalc",
+  "category": "development",
+  "description": "Convert whole numbers between binary, decimal and hexadecimal notation.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "NetworkCalc’s public converter is free and needs no token. Optional parameters support signed numbers and a fixed bit width. The endpoint reference does not specify a fixed call quota.",
+  "docs": "https://networkcalc.com/api/docs/binary-converter/",
+  "source": "https://networkcalc.com/articles/networkcalc-api-guide/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/binary/{number}"
+  ],
+  "tags": [
+    "binary",
+    "hexadecimal",
+    "number conversion"
+  ]
+}

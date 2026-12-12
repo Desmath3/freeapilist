@@ -1,0 +1,26 @@
+{
+  "slug": "justmeme",
+  "name": "justmeme.wtf",
+  "provider": "justmeme.wtf",
+  "category": "entertainment",
+  "description": "Search meme templates and retrieve trending formats and their metadata.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The public API allows 60 requests per minute per IP. Credit justmeme.wtf when possible. Check the rights for each template before redistributing images.",
+  "docs": "https://justmeme.wtf/api-docs",
+  "source": "https://justmeme.wtf/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/trending",
+    "GET /api/v1/templates/search"
+  ],
+  "tags": [
+    "meme templates",
+    "trends",
+    "search"
+  ]
+}

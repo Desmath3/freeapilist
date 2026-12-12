@@ -1,0 +1,27 @@
+{
+  "slug": "nexwall",
+  "name": "NexWall",
+  "provider": "Kodnex Tech",
+  "category": "art-design",
+  "description": "Browse wallpaper categories and search a paginated mobile wallpaper catalog.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "A free bearer key allows 100 requests a day at up to 60 per minute without a card. The pricing table reserves app monetization for paid plans. Confirm rights before a commercial release.",
+  "docs": "https://nexwall.kodnextech.com/wallpaper-api/docs",
+  "source": "https://nexwall.kodnextech.com/wallpaper-api/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/developer/v1/categories",
+    "GET /api/developer/v1/wallpapers"
+  ],
+  "tags": [
+    "wallpapers",
+    "mobile apps",
+    "images",
+    "catalog"
+  ]
+}

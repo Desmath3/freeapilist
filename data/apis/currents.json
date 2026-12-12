@@ -1,0 +1,25 @@
+{
+  "slug": "currents",
+  "name": "Currents API",
+  "provider": "Currents",
+  "category": "news",
+  "description": "Find recent news by language, region, topic and publication date.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 250,
+    "period": "day"
+  },
+  "terms": "The free key covers 30 days of history and 20 results per request. Credit and link to the publisher. AI summaries and republication require separate terms.",
+  "docs": "https://currentsapi.services/en/docs/",
+  "source": "https://currentsapi.services/en/product/price",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/latest-news"
+  ],
+  "tags": [
+    "world news",
+    "headlines",
+    "publishers"
+  ]
+}

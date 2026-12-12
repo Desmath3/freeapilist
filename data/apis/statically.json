@@ -1,0 +1,23 @@
+{
+  "slug": "statically",
+  "name": "Statically",
+  "provider": "Statically",
+  "category": "development",
+  "description": "Serve versioned assets from public Git repositories through a shared content delivery network.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Open-source project assets",
+  "terms": "Use the public CDN for open-source projects. Keep the source license and attribution requirements in mind. Pin a release or commit for stable asset URLs.",
+  "docs": "https://statically.io/",
+  "source": "https://statically.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /gh/{user}/{repo}@{tag}/{file}"
+  ],
+  "tags": [
+    "cdn",
+    "github",
+    "static assets"
+  ]
+}

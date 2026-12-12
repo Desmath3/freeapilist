@@ -1,0 +1,23 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "printsocket",
+  "name": "PrintSocket",
+  "provider": "PrintSocket",
+  "description": "List connected printers and track print jobs from an application.",
+  "terms": "The free plan supports two real devices and 500 jobs a month without a card. Extra live jobs stop at the limit. Virtual test printer jobs are unlimited.",
+  "docs": "https://www.printsocket.com/docs",
+  "source": "https://www.printsocket.com/pricing",
+  "endpoints": [
+    "GET /v1/printers"
+  ],
+  "tags": [
+    "printers",
+    "printing",
+    "job queue"
+  ],
+  "allowance": "500 print jobs per month"
+}

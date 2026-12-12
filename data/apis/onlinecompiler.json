@@ -1,0 +1,24 @@
+{
+  "slug": "onlinecompiler",
+  "name": "OnlineCompiler.io",
+  "provider": "OnlineCompiler.io",
+  "category": "development",
+  "description": "List supported programming languages and compiler versions for coding tools.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Public catalog + 100,000 keyed runs / month",
+  "terms": "The public compiler catalog requires no API key. A separate free key includes 100,000 runs per month for personal or commercial projects without a card. The catalog has no published fixed read quota.",
+  "docs": "https://onlinecompiler.io/docs/compilers",
+  "source": "https://onlinecompiler.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/compilers/"
+  ],
+  "tags": [
+    "programming languages",
+    "compiler versions",
+    "runtime catalog",
+    "developers"
+  ]
+}

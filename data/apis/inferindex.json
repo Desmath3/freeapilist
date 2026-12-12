@@ -1,0 +1,28 @@
+{
+  "slug": "inferindex",
+  "name": "InferIndex Price API",
+  "provider": "InferIndex",
+  "category": "ai",
+  "description": "Find language models and compare current offers from inference providers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "minute"
+  },
+  "terms": "The public price API supports 20 requests per minute without a key or 300 per minute with a free key. Retain source attribution when redistributing benchmark data. The model router has separate terms.",
+  "docs": "https://inferindex.dev/api",
+  "source": "https://inferindex.dev/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /models",
+    "GET /cheapest",
+    "GET /resellers"
+  ],
+  "tags": [
+    "llm",
+    "cost comparison",
+    "model pricing",
+    "inference"
+  ]
+}

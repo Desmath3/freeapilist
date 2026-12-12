@@ -1,0 +1,25 @@
+{
+  "slug": "pokeapi",
+  "name": "PokéAPI",
+  "provider": "PokéAPI",
+  "category": "entertainment",
+  "description": "Look up Pokémon, their abilities and the species behind each form.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public REST service requires no credentials and sets no fixed rate limit. Its fair use policy requires local caching and asks clients to minimize repeated requests.",
+  "docs": "https://pokeapi.co/v2",
+  "source": "https://pokeapi.co/v2",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/pokemon/{id}/",
+    "GET /api/v2/pokemon-species/{id}/"
+  ],
+  "tags": [
+    "pokemon",
+    "pokedex",
+    "video games",
+    "nintendo"
+  ],
+  "allowance": "No fixed quota"
+}

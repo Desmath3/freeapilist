@@ -1,0 +1,28 @@
+{
+  "slug": "sovereign-logos",
+  "name": "Sovereign Logos",
+  "provider": "Sovereign Logos",
+  "category": "books",
+  "description": "Compare Bible passages side by side across public-domain translations and follow the source citations.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "Each IP can make 60 requests per minute and 1,000 per hour without a key. Passages can contain up to 200 verses. The publisher asks that you retain the citation link.",
+  "docs": "https://sovereignlogos.com/developers",
+  "source": "https://sovereignlogos.com/api/v1/scripture/translations",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/scripture/passage",
+    "GET /api/v1/scripture/compare",
+    "GET /api/v1/scripture/translations"
+  ],
+  "tags": [
+    "bible",
+    "public domain",
+    "scripture",
+    "translation comparison"
+  ]
+}

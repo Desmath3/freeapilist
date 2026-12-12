@@ -1,0 +1,27 @@
+{
+  "slug": "netlify",
+  "name": "Netlify API",
+  "provider": "Netlify",
+  "category": "development",
+  "description": "Read project configuration and check deployment metadata for Netlify sites.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "minute"
+  },
+  "terms": "The permanent Free plan includes 300 monthly usage credits with a hard limit. Most API requests allow 500 calls per minute. Some operations have lower limits. Use OAuth 2 or a personal token for authorized sites.",
+  "docs": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+  "source": "https://www.netlify.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/sites",
+    "GET /api/v1/sites/{site_id}"
+  ],
+  "tags": [
+    "hosting",
+    "site metadata",
+    "deployments",
+    "web projects"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "cooper-hewitt",
+  "name": "Cooper Hewitt Collections",
+  "provider": "Cooper Hewitt, Smithsonian Design Museum",
+  "category": "art-design",
+  "description": "Browse design objects and their classifications in the museum’s GraphQL catalog.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public collection queries",
+  "terms": "Public queries require no account. The museum rate-limits anonymous access without specifying a request count. Check object and image rights individually before reuse.",
+  "docs": "https://apidocs.cooperhewitt.org/the-api/",
+  "source": "https://apidocs.cooperhewitt.org/getting-started/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /"
+  ],
+  "tags": [
+    "museum",
+    "design collection",
+    "graphql",
+    "decorative arts"
+  ]
+}

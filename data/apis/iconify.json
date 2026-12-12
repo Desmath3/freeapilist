@@ -1,0 +1,25 @@
+{
+  "slug": "iconify",
+  "name": "Iconify",
+  "provider": "Iconify",
+  "category": "art-design",
+  "description": "Render icons as SVG and look up available collections and their licenses.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public icon API",
+  "terms": "The public API requires no account and lists no fixed request quota. Check the license and attribution requirements of each icon set. You can also host the API yourself.",
+  "docs": "https://iconify.design/docs/api/",
+  "source": "https://iconify.design/docs/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /collections",
+    "GET /{prefix}/{name}.svg"
+  ],
+  "tags": [
+    "icons",
+    "svg",
+    "icon sets",
+    "vector graphics"
+  ]
+}

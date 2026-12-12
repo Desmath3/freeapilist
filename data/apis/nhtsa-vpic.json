@@ -1,0 +1,24 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "nhtsa-vpic",
+  "name": "NHTSA vPIC",
+  "provider": "National Highway Traffic Safety Administration",
+  "description": "Browse US vehicle makes, model names and vehicle type classifications.",
+  "terms": "Public model and classification queries need no key. NHTSA applies traffic controls without publishing a fixed quota. Bulk users can download a standalone database.",
+  "docs": "https://vpic.nhtsa.dot.gov/api/",
+  "source": "https://vpic.nhtsa.dot.gov/api/",
+  "endpoints": [
+    "GET /api/vehicles/GetModelsForMake/{make}",
+    "GET /api/vehicles/GetVehicleTypesForMake/{make}"
+  ],
+  "tags": [
+    "vehicle models",
+    "manufacturers",
+    "nhtsa",
+    "vpic"
+  ]
+}

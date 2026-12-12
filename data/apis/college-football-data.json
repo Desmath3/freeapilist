@@ -1,0 +1,26 @@
+{
+  "slug": "college-football-data",
+  "name": "CollegeFootballData",
+  "provider": "CollegeFootballData.com",
+  "category": "sports",
+  "description": "Browse college football schedules, past game scores and team metadata.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The standard free key includes 1,000 calls each month. The academic tier offers 3,000 to eligible institutional email holders. Some features require higher tiers.",
+  "docs": "https://api.collegefootballdata.com/getting-started",
+  "source": "https://collegefootballdata.com/api-tiers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /games",
+    "GET /teams"
+  ],
+  "tags": [
+    "college football",
+    "NCAA",
+    "game results"
+  ]
+}

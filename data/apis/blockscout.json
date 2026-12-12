@@ -1,0 +1,24 @@
+{
+  "slug": "blockscout",
+  "name": "Blockscout",
+  "provider": "Blockscout",
+  "category": "blockchain",
+  "description": "Compare block totals and daily activity across supported EVM networks.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The free key includes 100,000 credits each day without a card. Request costs vary by endpoint. The five-request-per-second limit also applies. Base is excluded from this tier.",
+  "docs": "https://www.blog.blockscout.com/build-a-multichain-dashboard-with-blockscout-pro-api/",
+  "source": "https://docs.blockscout.com/devs/blockscout-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{chain_id}/api/v2/stats"
+  ],
+  "tags": [
+    "ethereum",
+    "evm",
+    "network statistics",
+    "block explorer"
+  ],
+  "allowance": "100,000 credits / day"
+}

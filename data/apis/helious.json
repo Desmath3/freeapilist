@@ -1,0 +1,24 @@
+{
+  "slug": "helious",
+  "name": "Helious",
+  "provider": "Helious",
+  "category": "finance",
+  "description": "Read economic release calendars and published US Treasury auction results.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 credits / month",
+  "terms": "The free account includes 100 credits per month and up to 60 calls per minute per key. Standard data calls cost one credit. News and market boards are delayed an hour. Commercial use requires an upgrade.",
+  "docs": "https://helious.io/developers/",
+  "source": "https://helious.io/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/calendar",
+    "GET /v1/auctions"
+  ],
+  "tags": [
+    "economic calendar",
+    "treasury",
+    "auctions"
+  ]
+}

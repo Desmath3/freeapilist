@@ -1,0 +1,24 @@
+{
+  "slug": "codecogs-fxtex",
+  "name": "CodeCogs fxTeX",
+  "provider": "CodeCogs",
+  "category": "science",
+  "description": "Convert LaTeX equations to SVG or PNG for web pages and coursework.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Up to 10,000 equations per day",
+  "terms": "For testing and noncommercial use, link back to CodeCogs and notify the provider. Register a free account for routine use. Commercial applications need a license.",
+  "docs": "https://fxeditor.codecogs.com/docs/1-fxtexserver_api.php",
+  "source": "https://fxeditor.codecogs.com/support/3-fair_usage.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /svg.image",
+    "GET /png.image"
+  ],
+  "tags": [
+    "LaTeX",
+    "equations",
+    "typesetting"
+  ]
+}

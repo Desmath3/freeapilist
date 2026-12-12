@@ -1,0 +1,25 @@
+{
+  "slug": "zelothorn",
+  "name": "Zelothorn",
+  "provider": "Zelothorn",
+  "category": "finance",
+  "description": "Read company summaries, revenue breakdowns and links to SEC filings.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "minute"
+  },
+  "terms": "The free company endpoint limits requests by IP address. Wait before retrying a request that returns HTTP 429.",
+  "docs": "https://zelothorn.com/developers",
+  "source": "https://zelothorn.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/company/{ticker}"
+  ],
+  "tags": [
+    "companies",
+    "revenue",
+    "sec filings"
+  ]
+}

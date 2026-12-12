@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "ai-trainer-work",
+  "name": "AI Trainer Work",
+  "provider": "AI Trainer Work",
+  "description": "Find AI training roles and compare pay trends across work platforms.",
+  "terms": "Public JSON is free under CC BY 4.0. Credit the source and link each displayed job to its supplied URL. Requests can return up to 500 openings.",
+  "docs": "https://aitrainer.work/open-data",
+  "source": "https://aitrainer.work/open-data",
+  "endpoints": [
+    "GET /api/jobs.json",
+    "GET /data/market-trends.json"
+  ],
+  "tags": [
+    "ai training",
+    "data annotation",
+    "pay",
+    "remote work"
+  ]
+}

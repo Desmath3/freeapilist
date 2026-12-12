@@ -1,0 +1,25 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "oil-and-miles",
+  "name": "Oil & Miles",
+  "provider": "Oil & Miles",
+  "description": "Look up model-specific coolant references and repair cost ranges.",
+  "terms": "Public JSON files need no key and can be cached for an hour. Credit Oil & Miles under CC BY 4.0 and link each record to its source page.",
+  "docs": "https://oilandmiles.com/developers",
+  "source": "https://oilandmiles.com/developers",
+  "endpoints": [
+    "GET /api/v1/coolant.json",
+    "GET /api/v1/costs.json",
+    "GET /api/v1/coverage/{make}/{model}/{year}.json"
+  ],
+  "tags": [
+    "maintenance",
+    "coolant",
+    "cost ranges",
+    "vehicle coverage"
+  ]
+}

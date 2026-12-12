@@ -1,0 +1,67 @@
+---
+import Layout from "../layouts/Layout.astro"
+import { ArrowRight, CirclePlus, GitPullRequest } from "@lucide/astro"
+import { repo } from "../lib/catalog"
+import Github from "../components/Github.astro"
+import Link from "../components/Link.astro"
+---
+
+<Layout
+  title="Submit a free API"
+  description="Suggest a free API on GitHub, correct an existing listing or send a pull request for maintainer review."
+  breadcrumbs={[{ name: "Submit API" }]}
+>
+  <article class="narrow">
+    <div class="page-intro">
+      <h1>Submit a free API</h1>
+      <p>
+        Suggest a public API with ongoing free access or a recurring free allowance. Both submission
+        options are free and enter the same review queue.
+      </p>
+    </div>
+    <section class="panel choice">
+      <div class="choice-icon">
+        <CirclePlus size={25} />
+      </div>
+      <div>
+        <h2>Suggest an API</h2>
+        <p>
+          Share the documentation, a link to the free plan, usage restrictions and an example
+          endpoint. Leave out personal information, API keys and referral codes.
+        </p>
+        <Link href={repo + "/issues/new?template=new-api.yml"} class="btn primary git">
+          <Github size={19} /> Suggest on GitHub
+        </Link>
+      </div>
+    </section>
+    <section class="panel choice">
+      <div class="choice-icon">
+        <GitPullRequest size={25} />
+      </div>
+      <div>
+        <h2>Open a pull request</h2>
+        <p>
+          Add one JSON listing per product and include your sources. The{" "}
+          <Link class="link" href={repo + "/blob/main/CONTRIBUTING.md"}>
+            contribution guide
+          </Link>{" "}
+          explains the required fields and checks.
+        </p>
+        <Link href={repo + "/new/main/data/apis"} class="btn">
+          Create a listing
+        </Link>
+      </div>
+    </section>
+    <p class="aside-note">
+      Already listed?{" "}
+      <a class="link" href="/sponsor/">
+        Explore sponsorships <ArrowRight size={16} />
+      </a>
+      or{" "}
+      <Link href={repo + "/issues/new?template=correction.yml"} class="link">
+        report a correction
+      </Link>
+      .
+    </p>
+  </article>
+</Layout>

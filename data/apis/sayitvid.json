@@ -1,0 +1,25 @@
+{
+  "slug": "sayitvid",
+  "name": "SayItVid",
+  "provider": "SayItVid",
+  "category": "dictionaries",
+  "description": "Find spoken English words and phrases in videos with timestamps for pronunciation practice.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Sign in for a free key. The standard daily allowance is 100 requests. Confirm permissions separately before reusing video or audio from the results.",
+  "docs": "https://sayitvid.com/api-docs",
+  "source": "https://sayitvid.com/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/search"
+  ],
+  "tags": [
+    "pronunciation",
+    "english",
+    "spoken language"
+  ]
+}

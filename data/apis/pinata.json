@@ -1,0 +1,26 @@
+{
+  "slug": "pinata",
+  "name": "Pinata",
+  "provider": "Pinata",
+  "category": "cloud-storage",
+  "description": "List files stored on IPFS and filter them by file metadata or network.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "A free account includes 1 GB of storage, 10 GB of bandwidth and one gateway. The general API limit is 60 requests per minute. Some data and pinning routes have lower limits. Authenticate with a bearer token.",
+  "docs": "https://docs.pinata.cloud/api-reference/endpoint/list-files",
+  "source": "https://pinata.cloud/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/files/{network}"
+  ],
+  "tags": [
+    "ipfs",
+    "file storage",
+    "pinning",
+    "gateway"
+  ]
+}

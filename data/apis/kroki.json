@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "kroki",
+  "name": "Kroki",
+  "provider": "Kroki",
+  "description": "Turn text descriptions into diagrams in formats such as SVG and PNG.",
+  "terms": "The hosted HTTP API is free without a key. Send diagram text in the request body or encode it in the URL. The service overview gives no fixed request quota.",
+  "docs": "https://docs.kroki.io/kroki/setup/usage/",
+  "source": "https://kroki.io/",
+  "endpoints": [
+    "POST /graphviz/svg",
+    "GET /graphviz/svg/{encodedDiagram}"
+  ],
+  "tags": [
+    "diagrams",
+    "graphviz",
+    "mermaid",
+    "plantuml"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "pubg",
+  "name": "PUBG Game Data API",
+  "provider": "PUBG",
+  "category": "games",
+  "description": "Look up game seasons and their identifiers across PUBG platforms.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "The free developer API defaults to 10 requests per minute per key. Cache the season list and refresh it infrequently. PUBG limits monetization and prohibits building a competing data API.",
+  "docs": "https://documentation.pubg.com/en/getting-started.html",
+  "source": "https://documentation.pubg.com/en/rate-limits.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /shards/{platform}/seasons"
+  ],
+  "tags": [
+    "pubg",
+    "seasons",
+    "game data"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "trakt",
+  "name": "Trakt API",
+  "provider": "Trakt",
+  "category": "entertainment",
+  "description": "Search movies and television shows by exact title or broader keywords.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 500,
+    "period": "5 minutes"
+  },
+  "terms": "Standard API access is free for commercial and personal apps. Public GET requests share a limit of 500 per five minutes per client ID and public IP. Include the required Trakt credit and follow its caching and reuse rules.",
+  "docs": "https://developer.trakt.tv/docs/search",
+  "source": "https://developer.trakt.tv/docs/api-use-policy",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search/movie",
+    "GET /search/show",
+    "GET /search/movie/exact"
+  ],
+  "tags": [
+    "movies",
+    "tv shows",
+    "title search",
+    "metadata"
+  ]
+}

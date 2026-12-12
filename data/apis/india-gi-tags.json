@@ -1,0 +1,25 @@
+{
+  "slug": "india-gi-tags",
+  "name": "India GI Tags API",
+  "provider": "India GI Tags API",
+  "category": "government",
+  "description": "Compare geographical indication totals across Indian states and categories.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "This free keyless API serves a snapshot of the official Indian geographical indications registry. The service allows 100 requests per 15 minutes per IP on each server instance. The metadata includes the source date.",
+  "docs": "https://india-gi-tags-api.vercel.app/docs",
+  "source": "https://india-gi-tags-api.vercel.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/states",
+    "GET /v1/meta"
+  ],
+  "tags": [
+    "india",
+    "geographical indications",
+    "intellectual property",
+    "regions"
+  ]
+}

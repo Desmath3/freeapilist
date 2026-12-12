@@ -1,0 +1,25 @@
+{
+  "slug": "tanod-weather",
+  "name": "Tanod Weather",
+  "provider": "Tanod",
+  "category": "weather",
+  "description": "Retrieve an hourly forecast for a named city.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "day"
+  },
+  "terms": "Opt into the daily allowance by sending X-Tanod-Free with value 1. Other tools have separate pricing and some charge from the first call.",
+  "docs": "https://tanod.dev/",
+  "source": "https://tanod.dev/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/weather"
+  ],
+  "tags": [
+    "hourly forecast",
+    "weather",
+    "city"
+  ]
+}

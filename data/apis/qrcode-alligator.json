@@ -1,0 +1,26 @@
+{
+  "slug": "qrcode-alligator",
+  "name": "QRCode Alligator",
+  "provider": "QRCode Alligator",
+  "category": "development",
+  "description": "List dynamic QR links and retrieve daily scan totals for your codes.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Free accounts created from November 1, 2026 get 100 API calls per UTC day and up to 100 active tracked codes. Keys also have a 60-call minute limit. Older accounts have separate terms.",
+  "docs": "https://qrcode-alligator.com/developers",
+  "source": "https://qrcode-alligator.com/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/links",
+    "GET /api/v1/links/{code}/stats"
+  ],
+  "tags": [
+    "dynamic qr",
+    "scan counts",
+    "link management"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "miconvert",
+  "name": "MiConvert",
+  "provider": "MiConvert",
+  "description": "Convert files and track job status using the direct MiConvert API.",
+  "terms": "Direct guest access supports about 10 conversions per IP per hour and files up to 50 MB. Apps displaying results must credit MiConvert. The RapidAPI plan is separate.",
+  "docs": "https://miconvert.com/en/api-docs",
+  "source": "https://miconvert.com/en/api-docs",
+  "endpoints": [
+    "POST /api/convert",
+    "GET /api/status/{jobId}"
+  ],
+  "tags": [
+    "file conversion",
+    "media",
+    "documents"
+  ],
+  "allowance": "About 10 guest requests per hour"
+}

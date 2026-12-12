@@ -1,0 +1,24 @@
+{
+  "slug": "product-hunt",
+  "name": "Product Hunt API",
+  "provider": "Product Hunt",
+  "category": "social",
+  "description": "Explore newly launched products, topics and curated collections.",
+  "auth": "oauth",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "6,250 query points / 15 minutes",
+  "terms": "Noncommercial applications can use client-only OAuth for read access. Each application receives 6,250 GraphQL complexity points every 15 minutes. Query cost varies by selection. Business use requires permission.",
+  "docs": "https://api.producthunt.com/v2/docs",
+  "source": "https://api.producthunt.com/v2/docs/rate_limits/headers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v2/api/graphql"
+  ],
+  "tags": [
+    "product launches",
+    "startups",
+    "graphql",
+    "collections"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "narwhal-us-per-diem",
+  "name": "US Per Diem API",
+  "provider": "Narwhal APIs",
+  "description": "Look up GSA lodging and meal allowances by US locality and fiscal year.",
+  "terms": "The independent public service needs no API key. Keep requests to a reasonable rate. Check the applicable year against GSA publications before using figures.",
+  "docs": "https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api",
+  "source": "https://us-per-diem-api.narwhalapis.workers.dev/",
+  "endpoints": [
+    "GET /v1/rates"
+  ],
+  "tags": [
+    "united states",
+    "travel",
+    "per diem",
+    "gsa"
+  ]
+}

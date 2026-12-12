@@ -1,0 +1,24 @@
+{
+  "slug": "yumi-wheel-evidence",
+  "name": "Yumi Wheel Evidence",
+  "provider": "noqt",
+  "category": "development",
+  "description": "Compare the wheel tags of published Python packages with a set of interpreter and platform tags.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Up to 8 releases per request",
+  "terms": "Submit up to eight explicit public releases and 256 uncompressed tags. The body limit is 65,536 bytes. Browser origins are restricted. Matching filenames alone cannot guarantee compatibility.",
+  "docs": "https://noqt.no-qt.chatgpt.site/yumi/wheel-evidence",
+  "source": "https://noqt.no-qt.chatgpt.site/api/yumi/wheel-evidence",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/yumi/wheel-evidence",
+    "POST /api/yumi/wheel-evidence"
+  ],
+  "tags": [
+    "pypi",
+    "python wheels",
+    "package metadata"
+  ]
+}

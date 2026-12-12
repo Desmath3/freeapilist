@@ -1,0 +1,27 @@
+{
+  "slug": "api-nba",
+  "name": "API-NBA",
+  "provider": "API-Sports",
+  "category": "sports",
+  "description": "Read NBA league and season metadata alongside completed game results.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Register directly with API-Sports for the free allowance. Check seasons for coverage before querying results. League marks and graphics have separate rights.",
+  "docs": "https://www.api-football.com/news/post/2026-2027-nba-season-guide-to-using-data-with-api-sports",
+  "source": "https://api-sports.io/sports/nba",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /leagues",
+    "GET /seasons",
+    "GET /games"
+  ],
+  "tags": [
+    "basketball",
+    "NBA",
+    "results"
+  ]
+}

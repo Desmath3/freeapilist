@@ -1,0 +1,24 @@
+{
+  "slug": "openshield",
+  "name": "openshield",
+  "provider": "openshield",
+  "category": "security",
+  "description": "Moderate text and images for an application using a shared monthly credit balance.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "2,000 credits / month",
+  "terms": "Credits reset each month without rollover. Costs vary by workflow, content type and length. Paid use draws from a prepaid balance.",
+  "docs": "https://www.openshield.dev/docs",
+  "source": "https://www.openshield.dev/docs/limits-and-quotas",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/text",
+    "POST /v1/image"
+  ],
+  "tags": [
+    "moderation",
+    "text",
+    "images"
+  ]
+}

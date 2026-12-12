@@ -1,0 +1,23 @@
+{
+  "slug": "bkk-gtfs",
+  "name": "BKK Budapest Schedule Feed",
+  "provider": "BKK",
+  "category": "transport",
+  "description": "Import scheduled Budapest public transport services, routes and stops in GTFS format.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Public GTFS schedule",
+  "terms": "Credit BKK Zrt. under CC BY 4.0 and indicate changes. The static timetable is refreshed every few days. Real-time data requires a separate API key.",
+  "docs": "https://opendata.bkk.hu/data-sources",
+  "source": "https://opendata.bkk.hu/data-sources",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/static/v1/public-gtfs/budapest_gtfs.zip"
+  ],
+  "tags": [
+    "budapest",
+    "hungary",
+    "gtfs"
+  ]
+}

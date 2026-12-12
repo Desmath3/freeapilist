@@ -1,0 +1,24 @@
+{
+  "slug": "bc-ferries",
+  "name": "BC Ferries API",
+  "provider": "Samuel Pratt",
+  "category": "transport",
+  "description": "Browse British Columbia ferry routes, sailing schedules and service notes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free route data",
+  "terms": "The independent service offers public route information without a key. Confirm urgent schedule changes with BC Ferries.",
+  "docs": "https://www.bcferriesapi.ca/",
+  "source": "https://bcferriesapi.ca/v2/noncapacity/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/noncapacity/",
+    "GET /v2/capacity"
+  ],
+  "tags": [
+    "ferries",
+    "british columbia",
+    "schedules"
+  ]
+}

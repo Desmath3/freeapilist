@@ -1,0 +1,23 @@
+{
+  "slug": "gyazo-oembed",
+  "name": "Gyazo oEmbed",
+  "provider": "Gyazo",
+  "category": "cloud-storage",
+  "description": "Turn a public Gyazo page link into image dimensions and embedding metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public oEmbed lookups",
+  "terms": "The oEmbed route accepts a public Gyazo image page without a key. No fixed request allowance is specified. This listing covers metadata only. Account history and uploads require separate authorization.",
+  "docs": "https://gyazo.com/api/docs/image?lang=en",
+  "source": "https://help.gyazo.com/Gyazo%20APIs-5de75e1e040e1d0017df436e",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/oembed"
+  ],
+  "tags": [
+    "screenshot metadata",
+    "oembed",
+    "image dimensions"
+  ]
+}

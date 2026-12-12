@@ -1,0 +1,25 @@
+{
+  "slug": "energi-data-service",
+  "name": "Energi Data Service",
+  "provider": "Energinet",
+  "category": "environment",
+  "description": "Read Danish electricity production and grid carbon intensity data.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Rate varies by dataset",
+  "terms": "Downloads are free. Each dataset has its own frequency guidelines. Cache results and serve clients from your own copy. The operator recommends one call per dataset update and returns HTTP 429 for excess traffic.",
+  "docs": "https://www.energidataservice.dk/guides/api-guides",
+  "source": "https://www.energidataservice.dk/guides/api-guides",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /dataset/CO2Emis",
+    "GET /dataset/DeclarationProduction"
+  ],
+  "tags": [
+    "denmark",
+    "power generation",
+    "grid emissions",
+    "electricity"
+  ]
+}

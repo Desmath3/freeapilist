@@ -1,0 +1,24 @@
+{
+  "slug": "geographql",
+  "name": "GeographQL",
+  "provider": "GeographQL",
+  "category": "geolocation",
+  "description": "Query countries, states and cities through a paginated GraphQL API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10,000 query points / hour",
+  "terms": "The public GraphQL service allows 10,000 query points per hour per IP. A single query may cost up to 1,000 points. Requested fields and pagination affect the cost.",
+  "docs": "https://geographql.netlify.app/docs/intro/",
+  "source": "https://geographql.netlify.app/docs/rate-limit/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /graphql"
+  ],
+  "tags": [
+    "graphql",
+    "countries",
+    "cities",
+    "states"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "localscreenshot",
+  "name": "localscreenshot",
+  "provider": "localscreenshot",
+  "category": "art-design",
+  "description": "Preview how a public website looks on different devices and in different regions.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 credits / month",
+  "terms": "Free accounts receive 50 credits per UTC month without a card. Standard captures cost one credit and a selected country costs two. The limit is 10 requests per minute and two simultaneous captures. Unused credits expire.",
+  "docs": "https://docs.localscreenshot.com/take",
+  "source": "https://localscreenshot.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/screenshot",
+    "POST /v1/screenshot"
+  ],
+  "tags": [
+    "website screenshots",
+    "localization",
+    "design review",
+    "device previews"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "dev-community",
+  "name": "DEV Community",
+  "provider": "Forem",
+  "description": "Browse published software articles and discover programming topics.",
+  "terms": "Public reads work without a key. Use the Forem v1 Accept header for versioned responses. Publishing and account-specific data require authentication.",
+  "docs": "https://developers.forem.com/api/v1",
+  "source": "https://developers.forem.com/api/v1",
+  "endpoints": [
+    "GET /api/articles",
+    "GET /api/tags"
+  ],
+  "tags": [
+    "dev.to",
+    "forem",
+    "programming",
+    "articles"
+  ]
+}

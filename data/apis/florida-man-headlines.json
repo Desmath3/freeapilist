@@ -1,0 +1,23 @@
+{
+  "slug": "florida-man-headlines",
+  "name": "Florida Man Headlines",
+  "provider": "juliayxhuang",
+  "category": "news",
+  "description": "Browse a static archive of Florida news headline metadata by date.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "The publisher requests credit and designates the headline dataset for personal, educational and noncommercial projects. No API key is required.",
+  "docs": "https://github.com/juliayxhuang/florida-man-api",
+  "source": "https://github.com/juliayxhuang/florida-man-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /florida-man-api/api/{MM}/{DD}.json",
+    "GET /florida-man-api/api/{MM}/index.json"
+  ],
+  "tags": [
+    "headlines",
+    "Florida",
+    "news archive"
+  ]
+}

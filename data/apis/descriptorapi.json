@@ -1,0 +1,23 @@
+{
+  "slug": "descriptorapi",
+  "name": "DescriptorAPI",
+  "provider": "DescriptorAPI",
+  "category": "finance",
+  "description": "Match a statement descriptor to a merchant and its normalized business name.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 matched merchants / month",
+  "terms": "Only successful enrichments count. The free plan allows two requests per second per key and up to 100 items per batch. Each match costs allowance, including cache hits. Send only the merchant text needed for matching.",
+  "docs": "https://descriptorapi.com/docs",
+  "source": "https://descriptorapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/enrich"
+  ],
+  "tags": [
+    "merchant names",
+    "statement descriptors",
+    "enrichment"
+  ]
+}

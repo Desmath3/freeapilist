@@ -1,0 +1,25 @@
+{
+  "slug": "sthan-india-autocomplete",
+  "name": "India PIN Code Autocomplete",
+  "provider": "sthan.io",
+  "category": "geolocation",
+  "description": "Suggest Indian postal PIN codes, cities and localities from typed prefixes.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The India plan covers PIN code, city and locality suggestions together. The free tier allows up to 1,000 requests per day without a payment card.",
+  "docs": "https://sthan.io/products/pincode-autocomplete-ind",
+  "source": "https://sthan.io/pricing/india",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /AutoComplete/Ind/PinCode/DisplayType/0/{prefix}"
+  ],
+  "tags": [
+    "india",
+    "postal codes",
+    "autocomplete"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "therundown-scores",
+  "name": "TheRundown Scores",
+  "provider": "TheRundown",
+  "category": "sports",
+  "description": "Read completed game scores and status for a sport on a chosen date.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "20,000 daily and 200,000 monthly points",
+  "terms": "The free key allows one request per second with a five-minute delay. Scores-only events typically cost two points each. Daily and monthly caps stop requests without charges.",
+  "docs": "https://therundown.io/blog/sports-scores-api-python",
+  "source": "https://therundown.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/sports/{sport}/events/{date}"
+  ],
+  "tags": [
+    "final scores",
+    "schedules",
+    "game results"
+  ]
+}

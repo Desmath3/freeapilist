@@ -1,0 +1,27 @@
+{
+  "category": "dictionaries",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100000,
+    "period": "day"
+  },
+  "slug": "datamuse",
+  "name": "Datamuse",
+  "provider": "Datamuse",
+  "description": "Find rhymes, related words, spelling matches and autocomplete suggestions.",
+  "terms": "Access is keyless until February 1, 2027, when the same daily limit will apply per key. Credit Datamuse in public apps and contact the provider for customer-facing use.",
+  "docs": "https://www.datamuse.com/api/",
+  "source": "https://www.datamuse.com/api/",
+  "endpoints": [
+    "GET /words",
+    "GET /sug"
+  ],
+  "tags": [
+    "rhymes",
+    "thesaurus",
+    "synonyms",
+    "autocomplete"
+  ]
+}

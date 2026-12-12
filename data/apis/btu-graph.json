@@ -1,0 +1,23 @@
+{
+  "slug": "btu-graph",
+  "name": "BTU Graph",
+  "provider": "BTU Graph",
+  "category": "open-data",
+  "description": "Browse energy companies, industry sectors and the sources behind their profiles.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free company graph",
+  "terms": "Credit BTU Graph and link to the relevant profile. CC BY 4.0 covers its original data and excludes third-party marks and source material.",
+  "docs": "https://btugraph.com/data/",
+  "source": "https://btugraph.com/graph.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /graph.json"
+  ],
+  "tags": [
+    "energy",
+    "companies",
+    "industry"
+  ]
+}

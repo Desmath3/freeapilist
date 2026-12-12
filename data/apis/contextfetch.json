@@ -1,0 +1,25 @@
+{
+  "slug": "contextfetch",
+  "name": "ContextFetch Search",
+  "provider": "ContextFetch",
+  "category": "ai",
+  "description": "Find public web results to support search and question answering.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "Keyless requests share 25 calls per IP each UTC day, with IPv6 grouped by /64. Failed requests also count toward this limit.",
+  "docs": "https://contextfetch.dev/docs/reference",
+  "source": "https://contextfetch.dev/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/search"
+  ],
+  "tags": [
+    "web search",
+    "retrieval",
+    "rag"
+  ]
+}

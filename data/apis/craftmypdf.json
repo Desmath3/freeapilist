@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "craftmypdf",
+  "name": "CraftMyPDF",
+  "provider": "CraftMyPDF",
+  "description": "Generate PDFs and images from reusable templates and structured data.",
+  "terms": "The free plan includes three templates and 50 PDFs or images per month. Signup requires no credit card. Both output formats share the allowance.",
+  "docs": "https://support.craftmypdf.com/flutterflow-integration",
+  "source": "https://craftmypdf.com/pricing/",
+  "endpoints": [
+    "POST /v1/create"
+  ],
+  "tags": [
+    "pdf",
+    "templates",
+    "images",
+    "automation"
+  ],
+  "allowance": "50 PDFs or images per month"
+}

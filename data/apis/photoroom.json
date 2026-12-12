@@ -1,0 +1,26 @@
+{
+  "slug": "photoroom",
+  "name": "Photoroom Image Editing",
+  "provider": "Photoroom",
+  "category": "art-design",
+  "description": "Prototype product photo edits and background changes with watermarked previews.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The no-card sandbox renews with 1,000 Image Editing API calls each month for testing. Sandbox output carries a watermark. Production output is billed separately.",
+  "docs": "https://docs.photoroom.com/image-editing-api-plus-plan/sandbox-mode",
+  "source": "https://www.photoroom.com/api/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v2/edit"
+  ],
+  "tags": [
+    "product photography",
+    "background editing",
+    "sandbox",
+    "watermark"
+  ]
+}

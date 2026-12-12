@@ -1,0 +1,23 @@
+{
+  "slug": "coindcx",
+  "name": "CoinDCX Public Market Data",
+  "provider": "CoinDCX",
+  "category": "cryptocurrency",
+  "description": "Read current spot prices, daily volume and daily ranges across listed markets.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public ticker requires no key and returns a snapshot across listed markets. The published spot operation limits do not specify a fixed rate for this read-only route.",
+  "docs": "https://docs.coindcx.com/",
+  "source": "https://docs.coindcx.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /exchange/ticker"
+  ],
+  "tags": [
+    "india",
+    "spot markets",
+    "ticker",
+    "daily volume"
+  ]
+}

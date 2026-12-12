@@ -1,0 +1,25 @@
+{
+  "slug": "pirate-weather",
+  "name": "Pirate Weather",
+  "provider": "Pirate Weather",
+  "category": "weather",
+  "description": "Read current conditions and hourly forecasts in a Dark Sky-style format.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "A free API key includes 10,000 requests per month. Additional capacity is available to supporters. The basic monthly allowance does not require a donation.",
+  "docs": "https://docs.pirateweather.net/en/latest/API/",
+  "source": "https://pirateweather.net/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /forecast/{key}/{latitude},{longitude}"
+  ],
+  "tags": [
+    "hourly weather",
+    "Dark Sky",
+    "forecasts"
+  ]
+}

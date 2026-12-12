@@ -1,0 +1,25 @@
+{
+  "slug": "theqrcode",
+  "name": "TheQRCode",
+  "provider": "TheQRCode",
+  "category": "development",
+  "description": "Generate a static QR code as a PNG from a JSON request.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "hour"
+  },
+  "terms": "The public endpoint allows 100 requests per hour per IP. Dynamic codes and scan analytics are available only on paid tiers.",
+  "docs": "https://theqrcode.io/qr-code-api",
+  "source": "https://theqrcode.io/api/public/qr-codes/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/public/qr-codes"
+  ],
+  "tags": [
+    "qr codes",
+    "png",
+    "barcodes"
+  ]
+}

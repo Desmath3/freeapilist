@@ -1,0 +1,25 @@
+{
+  "slug": "turkpidya",
+  "name": "Turkpidya",
+  "provider": "Turkpidya",
+  "category": "open-data",
+  "description": "Retrieve Turkish lira exchange rates alongside the date and source of each quote.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Include a visible link to Turkpidya wherever you show data. Anonymous requests share an IP cap. A free key raises it to 300 calls a minute.",
+  "docs": "https://turkpidya.com/developers/",
+  "source": "https://turkpidya.com/wp-json/turkpidya-data/v1/fx/USD",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /wp-json/turkpidya-data/v1/fx/{currency}"
+  ],
+  "tags": [
+    "turkey",
+    "currency",
+    "lira"
+  ]
+}

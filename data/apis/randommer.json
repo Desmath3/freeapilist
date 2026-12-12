@@ -1,0 +1,26 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "slug": "randommer",
+  "name": "Randommer",
+  "provider": "Randommer",
+  "description": "Generate placeholder text in a chosen language for application tests.",
+  "terms": "Registration and a key in the X-API-KEY header are required. The free allowance renews daily and is shared across the available generators.",
+  "docs": "https://randommer.io/api/swagger-docs/index.html",
+  "source": "https://randommer.io/randommer-api",
+  "endpoints": [
+    "GET /api/Text/LoremIpsum",
+    "GET /api/Misc/Cultures"
+  ],
+  "tags": [
+    "test data",
+    "placeholder text",
+    "localization"
+  ]
+}

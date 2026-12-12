@@ -1,0 +1,23 @@
+{
+  "slug": "mailtrap",
+  "name": "Mailtrap Email API",
+  "provider": "Mailtrap",
+  "category": "email",
+  "description": "Deliver transactional messages such as receipts and app notifications.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "4,000 emails / month",
+  "terms": "Live Sending includes one domain and three days of logs. Sending and receiving share a limit of 150 emails per day and 4,000 per month. Free sending stops at the monthly cap.",
+  "docs": "https://docs.mailtrap.io/developers/email-sending/transactional/send-transactional-email",
+  "source": "https://mailtrap.io/pricing/?tab=email-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/send"
+  ],
+  "tags": [
+    "transactional email",
+    "notifications",
+    "receipts"
+  ]
+}

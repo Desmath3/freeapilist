@@ -1,0 +1,24 @@
+{
+  "slug": "bobs-burgers",
+  "name": "Bob’s Burgers API",
+  "provider": "Bob’s Burgers API",
+  "category": "entertainment",
+  "description": "Browse Bob’s Burgers episodes, characters and recurring visual jokes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The project offers free public REST and GraphQL access. Use sorting and limits to select a smaller result set. The documentation gives no fixed request quota or reuse license for series content.",
+  "docs": "https://www.bobsburgersapi.com/documentation",
+  "source": "https://www.bobsburgersapi.com/documentation",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /characters",
+    "GET /episodes"
+  ],
+  "tags": [
+    "animated series",
+    "television",
+    "running gags",
+    "characters"
+  ]
+}

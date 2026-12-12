@@ -1,0 +1,24 @@
+{
+  "slug": "pusher-beams",
+  "name": "Pusher Beams",
+  "provider": "Pusher",
+  "category": "development",
+  "description": "Integrate mobile and browser push notifications with a server-side API.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 subscribers",
+  "terms": "The free Sandbox plan covers up to 1,000 subscribers with standard support. It uses an instance ID and secret key. Larger subscriber pools need a paid plan.",
+  "docs": "https://pusher.com/docs/beams/reference/publish-api/",
+  "source": "https://pusher.com/beams/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /publish_api/v1/instances/{instanceId}/publishes/interests"
+  ],
+  "tags": [
+    "push notifications",
+    "ios",
+    "android",
+    "web push"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "slug": "cookbook-social",
+  "name": "Cookbook Social Nutrition",
+  "provider": "Cookbook Social",
+  "description": "Search ingredients in 20 languages and retrieve nutrient and portion data.",
+  "terms": "A free key covers 1,000 requests per month and 10 per minute. All 41 fields are available, though some values are missing. Retain the supplied Ciqual attribution.",
+  "docs": "https://cookbooksocial.app/api",
+  "source": "https://cookbooksocial.app/api",
+  "endpoints": [
+    "GET /api/v1/foods/search",
+    "GET /api/v1/foods/{id}"
+  ],
+  "tags": [
+    "nutrition",
+    "ingredients",
+    "portions",
+    "multilingual"
+  ]
+}

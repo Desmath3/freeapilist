@@ -1,0 +1,25 @@
+{
+  "slug": "vibe-manufacturing",
+  "name": "Vibe Manufacturing",
+  "provider": "Vibe Manufacturing",
+  "category": "business",
+  "description": "Explore manufacturing suppliers by country and production process.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free supplier directory",
+  "terms": "Public supplier research is free and subject to per-IP limits. Identify the client in its User-Agent header. Country exports use ODbL 1.0. Higher API limits and custom data packs cost extra.",
+  "docs": "https://vibe-manufacturing.com/agents",
+  "source": "https://vibe-manufacturing.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/suppliers",
+    "GET /data/suppliers/index.json"
+  ],
+  "tags": [
+    "manufacturers",
+    "supplier directory",
+    "country coverage",
+    "procurement"
+  ]
+}

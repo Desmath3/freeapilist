@@ -1,0 +1,22 @@
+{
+  "slug": "oddsbench",
+  "name": "OddsBench",
+  "provider": "OddsBench",
+  "category": "development",
+  "description": "Compare published sports data provider prices and response times.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The latest benchmark is a public JSON file. Credit OddsBench and link to the source under CC BY 4.0. No fixed quota is published.",
+  "docs": "https://oddsbench.xyz/api/",
+  "source": "https://oddsbench.xyz/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/latest.json"
+  ],
+  "tags": [
+    "provider comparison",
+    "pricing",
+    "benchmarks"
+  ]
+}

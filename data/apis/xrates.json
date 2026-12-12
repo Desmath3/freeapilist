@@ -1,0 +1,27 @@
+{
+  "slug": "xrates",
+  "name": "XRates API",
+  "provider": "XRates",
+  "category": "finance",
+  "description": "Browse supported currencies and request current or historical exchange-rate tables.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "A free account includes 100 API requests per month for testing and small projects. Requests share the same monthly allowance across endpoints. Check the dashboard for remaining calls.",
+  "docs": "https://xratesapi.com/docs",
+  "source": "https://xratesapi.com/faq",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/latest",
+    "GET /api/v1/{date}",
+    "GET /api/v1/currencies"
+  ],
+  "tags": [
+    "currency codes",
+    "forex",
+    "historical exchange rates"
+  ]
+}

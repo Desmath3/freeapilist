@@ -1,0 +1,26 @@
+{
+  "slug": "transcapi",
+  "name": "TransCAPI",
+  "provider": "TransCAPI",
+  "category": "transport",
+  "description": "Look up bus stops, departure times and scheduled services across Great Britain.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The free plan includes one key and three push alerts. Attribute the underlying sources and distinguish scheduled departures from live estimates.",
+  "docs": "https://www.transcapi.com/docs/getting-started",
+  "source": "https://www.transcapi.com/signup?plan=free",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/bus/stops.json",
+    "GET /v1/bus/stop_timetables/{id}.json"
+  ],
+  "tags": [
+    "great britain",
+    "buses",
+    "timetables"
+  ]
+}

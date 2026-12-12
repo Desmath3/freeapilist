@@ -1,0 +1,27 @@
+{
+  "slug": "ticketmaster-discovery",
+  "name": "Ticketmaster Discovery",
+  "provider": "Ticketmaster",
+  "category": "events",
+  "description": "Search for public events, attractions and venues by keyword, date and location.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "terms": "The default daily limit is 5,000 calls. The FAQ lists two calls per second and the Discovery guide lists five. Start with two and check your key’s limits. Revenue-generating uses need separate permission.",
+  "docs": "https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/",
+  "source": "https://developer.ticketmaster.com/support/faq/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /discovery/v2/events.json",
+    "GET /discovery/v2/venues.json",
+    "GET /discovery/v2/attractions.json"
+  ],
+  "tags": [
+    "live events",
+    "concerts",
+    "tickets"
+  ]
+}

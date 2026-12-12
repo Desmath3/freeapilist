@@ -1,0 +1,25 @@
+{
+  "slug": "microlink",
+  "name": "Microlink",
+  "provider": "Microlink",
+  "category": "open-data",
+  "description": "Turn a public web page into a link preview with title, description and image metadata.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "The free key requires no card. Additional volume and some features require paid access. Respect the original website’s content rights.",
+  "docs": "https://microlink.io/api",
+  "source": "https://microlink.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "metadata",
+    "links",
+    "previews"
+  ]
+}

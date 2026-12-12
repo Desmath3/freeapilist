@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "hunter-logos",
+  "name": "Hunter Logo API",
+  "provider": "Hunter",
+  "description": "Display a company’s logo using its website domain as the identifier.",
+  "terms": "No account or key is needed. Link back to Hunter, cache logos and respect trademark rights. Contact Hunter for sustained use above 200,000 requests per day.",
+  "docs": "https://hunter.io/api/logo",
+  "source": "https://hunter.io/api/logo",
+  "endpoints": [
+    "GET /{domain}"
+  ],
+  "tags": [
+    "logos",
+    "branding",
+    "company",
+    "images"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "slug": "data-and-apis-barcode-lookup",
+  "name": "Barcode Lookup",
+  "provider": "Data and APIs",
+  "description": "Find packaged products by barcode, brand, ingredients or nutrition labels.",
+  "terms": "A free key shares 500 tokens a month across the provider’s APIs. Each call uses one token. Credit the source databases and follow their open-data licenses.",
+  "docs": "https://dataandapis.com/apis/barcode-lookup",
+  "source": "https://dataandapis.com/pricing",
+  "endpoints": [
+    "GET /v1/products",
+    "GET /v1/sources"
+  ],
+  "tags": [
+    "barcode",
+    "packaged food",
+    "product catalog",
+    "nutrition"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "hail-history",
+  "name": "Hail History",
+  "provider": "What Hit My House",
+  "description": "Check historical US radar detections of hail near a map location.",
+  "terms": "Free JSON access needs no key. NOAA detections cover a 0.1-degree grid cell and cannot establish damage to a specific building. Bulk scraping is prohibited.",
+  "docs": "https://whathitmyhouse.com/openapi.json",
+  "source": "https://whathitmyhouse.com/",
+  "endpoints": [
+    "GET /hail-history",
+    "GET /health"
+  ],
+  "tags": [
+    "hail",
+    "radar",
+    "storms",
+    "noaa"
+  ]
+}

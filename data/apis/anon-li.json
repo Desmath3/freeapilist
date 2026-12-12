@@ -1,0 +1,25 @@
+{
+  "slug": "anon-li",
+  "name": "anon.li Alias API",
+  "provider": "anon.li",
+  "category": "email",
+  "description": "Manage forwarding aliases that deliver mail to your own inbox.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "Free accounts include 10 email aliases, one custom alias and one forwarding recipient. API key requests count against a monthly quota. Separate endpoint limits may also apply.",
+  "docs": "https://anon.li/docs/api/alias",
+  "source": "https://anon.li/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/alias"
+  ],
+  "tags": [
+    "forwarding",
+    "email aliases",
+    "inbox"
+  ]
+}

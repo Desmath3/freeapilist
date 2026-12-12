@@ -1,0 +1,25 @@
+{
+  "slug": "bitcoin-halving",
+  "name": "Bitcoin Halving API",
+  "provider": "Twenty-One Million",
+  "category": "cryptocurrency",
+  "description": "Calculate Bitcoin’s subsidy and blocks to the next halving for any height.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "No enforced rate limit",
+  "terms": "No account or key is needed. The provider currently enforces no rate limit and asks for reasonable use and 24-hour caching. Calculations use the supplied height and do not query a live node.",
+  "docs": "https://why21million.com/halving-api/",
+  "source": "https://why21million.com/halving-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/halving/{height}",
+    "GET /api/halving"
+  ],
+  "tags": [
+    "bitcoin",
+    "block height",
+    "halving",
+    "block subsidy"
+  ]
+}

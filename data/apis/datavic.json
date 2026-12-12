@@ -1,0 +1,23 @@
+{
+  "slug": "datavic",
+  "name": "DataVic",
+  "provider": "Victorian Government",
+  "category": "government",
+  "description": "Search Victoria’s open data catalog for state datasets and distribution links.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public search endpoint",
+  "terms": "Use the discover.data.vic.gov.au host for public searches. Each data publisher controls the conditions and timing of its resource releases.",
+  "docs": "https://discover.data.vic.gov.au/en_AU/dataset/datavic-ckan-api-version-1-2-0",
+  "source": "https://discover.data.vic.gov.au/api/3/action/package_search?rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "Victoria",
+    "Australia",
+    "CKAN"
+  ]
+}

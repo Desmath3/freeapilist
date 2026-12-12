@@ -1,0 +1,23 @@
+{
+  "slug": "the-deploy-log",
+  "name": "The Deploy Log",
+  "provider": "deployedbyai",
+  "category": "open-data",
+  "description": "Track published examples of AI deployments with a dated source for each report.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free deployment log",
+  "terms": "Credit The Deploy Log and link to deployedbyai under CC BY 4.0. Refer to publisher pages for rights to underlying reports.",
+  "docs": "https://github.com/dotcomjack/the-deploy-log",
+  "source": "https://deployedbyai.com/log/data.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /log/data.json"
+  ],
+  "tags": [
+    "artificial intelligence",
+    "deployments",
+    "research"
+  ]
+}

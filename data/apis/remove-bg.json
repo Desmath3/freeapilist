@@ -1,0 +1,26 @@
+{
+  "slug": "remove-bg",
+  "name": "remove.bg",
+  "provider": "remove.bg",
+  "category": "art-design",
+  "description": "Remove image backgrounds and preview transparent product cutouts.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "The free personal plan includes 50 low-resolution previews per month across the API and desktop app. Previews are capped at 0.25 megapixels. Higher resolutions and commercial use require a paid option.",
+  "docs": "https://www.remove.bg/api",
+  "source": "https://www.remove.bg/help/a/is-remove-bg-free-",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1.0/removebg"
+  ],
+  "tags": [
+    "background removal",
+    "cutouts",
+    "transparency",
+    "image editing"
+  ]
+}

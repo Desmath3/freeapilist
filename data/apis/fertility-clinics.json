@@ -1,0 +1,27 @@
+{
+  "slug": "fertility-clinics",
+  "name": "FertilityClinics",
+  "provider": "FertilityClinics.fyi",
+  "category": "health",
+  "description": "Browse clinic directory categories, public listings and data sources.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "minute"
+  },
+  "terms": "Display the requested credit line and preserve each source’s licence. The rate limit applies per client.",
+  "docs": "https://fertilityclinics.fyi/developers",
+  "source": "https://fertilityclinics.fyi/api/v1/categories",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/categories",
+    "GET /api/v1/listings",
+    "GET /api/v1/sources"
+  ],
+  "tags": [
+    "clinic directory",
+    "categories",
+    "locations"
+  ]
+}

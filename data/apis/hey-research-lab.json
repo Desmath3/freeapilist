@@ -1,0 +1,27 @@
+{
+  "slug": "hey-research-lab",
+  "name": "HEY Research Lab",
+  "provider": "HEY Research Lab",
+  "category": "blockchain",
+  "description": "Follow blockchain project releases and see the sources behind each update.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Public project summaries and change feeds allow 120 requests per minute without an account. The provider caches public responses for 60 seconds and offers optional keys.",
+  "docs": "https://heyresearch.xyz/developers",
+  "source": "https://heyresearch.xyz/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/changes",
+    "GET /api/projects/{slug}/snapshot"
+  ],
+  "tags": [
+    "web3",
+    "project directory",
+    "releases",
+    "change feed"
+  ]
+}

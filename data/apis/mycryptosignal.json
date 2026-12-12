@@ -1,0 +1,26 @@
+{
+  "slug": "mycryptosignal",
+  "name": "MyCryptoSignal",
+  "provider": "MyCryptoSignal",
+  "category": "cryptocurrency",
+  "description": "Fetch tracked cryptocurrency prices and published market news by category.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 15000,
+    "period": "month"
+  },
+  "terms": "The no-card free plan has additional limits of 60 requests per minute and 1,000 per day. Send the key in a request header. A redistribution license is listed on Enterprise.",
+  "docs": "https://mycryptosignal.com/api/",
+  "source": "https://mycryptosignal.com/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/prices",
+    "GET /api/news"
+  ],
+  "tags": [
+    "market news",
+    "prices",
+    "crypto assets"
+  ]
+}

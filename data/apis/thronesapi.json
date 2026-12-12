@@ -1,0 +1,24 @@
+{
+  "slug": "thronesapi",
+  "name": "ThronesAPI",
+  "provider": "ThronesApi.com",
+  "category": "entertainment",
+  "description": "Look up Game of Thrones character names, families and titles by ID.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The provider publishes keyless character list and detail routes in its OpenAPI specification. It does not specify a request quota or commercial rights to franchise material.",
+  "docs": "https://thronesapi.com/swagger/index.html",
+  "source": "https://thronesapi.com/swagger/v1/swagger.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/Characters",
+    "GET /api/v1/Characters/{id}"
+  ],
+  "tags": [
+    "game of thrones",
+    "characters",
+    "fantasy",
+    "families"
+  ]
+}

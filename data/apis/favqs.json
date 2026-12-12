@@ -1,0 +1,22 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "favqs",
+  "name": "FavQs",
+  "provider": "FavQs",
+  "description": "Fetch a daily quotation with author information and a source link.",
+  "terms": "The daily quote works without a key. Credit the author and link to FavQs, or name FavQs where linking is impossible. Rights to the underlying text may vary.",
+  "docs": "https://favqs.com/api",
+  "source": "https://favqs.com/api_terms",
+  "endpoints": [
+    "GET /api/qotd"
+  ],
+  "tags": [
+    "daily quote",
+    "authors",
+    "quotations"
+  ]
+}

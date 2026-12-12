@@ -1,0 +1,23 @@
+{
+  "slug": "velib-metropole",
+  "name": "Vélib’ Métropole",
+  "provider": "Vélib’ Métropole",
+  "category": "transport",
+  "description": "Find bike-share stations in greater Paris and read their names, locations and capacities.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Open GBFS feed",
+  "terms": "The public GBFS feed needs no key. Credit the source and indicate the update date under France’s Open License. Respect the feed’s refresh interval.",
+  "docs": "https://www.velib-metropole.fr/fr/donnees-open-data-gbfs-du-service-velib-metropole",
+  "source": "https://www.velib-metropole.fr/fr/donnees-open-data-gbfs-du-service-velib-metropole",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /opendata/Velib_Metropole/station_information.json"
+  ],
+  "tags": [
+    "paris",
+    "cycling",
+    "gbfs"
+  ]
+}

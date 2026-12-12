@@ -1,0 +1,25 @@
+{
+  "slug": "farmdash",
+  "name": "FarmDash Protocol Directory",
+  "provider": "FarmDash",
+  "category": "finance",
+  "description": "Browse decentralized finance protocols and public network metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The free Scout tier allows 100 eligible discovery requests per rolling 24 hours per IP without a key. This listing covers the read-only protocol directory. Other services have separate conditions.",
+  "docs": "https://www.farmdash.one/agents/openapi.yaml",
+  "source": "https://www.farmdash.one/agents",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/agent/protocols"
+  ],
+  "tags": [
+    "defi",
+    "protocol registry",
+    "network metadata"
+  ]
+}

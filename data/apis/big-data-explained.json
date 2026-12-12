@@ -1,0 +1,24 @@
+{
+  "slug": "big-data-explained",
+  "name": "Big Data Explained",
+  "provider": "Big Data Explained",
+  "category": "open-data",
+  "description": "Compare cloud warehouse pricing units and inspect the history of published rates.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free pricing feeds",
+  "terms": "Credit Big Data Explained for the CC BY 4.0 compilation and check when each provider price was last verified.",
+  "docs": "https://bigdataexplained.com/data",
+  "source": "https://bigdataexplained.com/api/pricing.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/pricing.json",
+    "GET /api/history.jsonl"
+  ],
+  "tags": [
+    "warehouses",
+    "cloud",
+    "pricing"
+  ]
+}

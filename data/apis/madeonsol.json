@@ -1,0 +1,26 @@
+{
+  "slug": "madeonsol",
+  "name": "MadeOnSol",
+  "provider": "MadeOnSol",
+  "category": "cryptocurrency",
+  "description": "Search Solana token listings by symbol or name and read market trends.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "day"
+  },
+  "terms": "Free keys renew every 30 days and allow up to 60 requests per minute. Token search has no added delay. Selected live feeds arrive five minutes late on Free.",
+  "docs": "https://madeonsol.com/api-docs",
+  "source": "https://madeonsol.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/tokens/search",
+    "GET /api/v1/kol/tokens/trending"
+  ],
+  "tags": [
+    "Solana",
+    "token search",
+    "market activity"
+  ]
+}

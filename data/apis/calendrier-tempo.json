@@ -1,0 +1,27 @@
+{
+  "slug": "calendrier-tempo",
+  "name": "Calendrier Tempo",
+  "provider": "Calendrier Tempo EDF",
+  "category": "environment",
+  "description": "Read France’s EDF Tempo electricity tariff colors and upcoming forecasts.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No key, attribution required",
+  "terms": "The public JSON feed uses CC BY 4.0. Credit calendrier-tempo.fr with a link. Current readings are cached for two minutes, and polling every 30 minutes is sufficient. Predictions can differ from official EDF announcements.",
+  "docs": "https://www.calendrier-tempo.fr/api-tempo",
+  "source": "https://www.calendrier-tempo.fr/api-tempo",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/today",
+    "GET /api/tomorrow",
+    "GET /api/predictions"
+  ],
+  "tags": [
+    "edf",
+    "electricity",
+    "france",
+    "tempo",
+    "tariff colors"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "hyrule-compendium",
+  "name": "Hyrule Compendium API",
+  "provider": "Hyrule Compendium",
+  "description": "Find creatures and plants in Breath of the Wild and Tears of the Kingdom.",
+  "terms": "Public compendium entries are available without a key. Use the current v3 service. The project gives no fixed quota or commercial rights to Nintendo content.",
+  "docs": "https://hyrule-compendium.com/",
+  "source": "https://github.com/gadhagod/Hyrule-Compendium-API",
+  "endpoints": [
+    "GET /v3/compendium/entry/{entry}"
+  ],
+  "tags": [
+    "zelda",
+    "nintendo",
+    "hyrule",
+    "compendium"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "tankerkoenig",
+  "name": "Tankerkönig",
+  "provider": "Tankerkönig",
+  "category": "transport",
+  "description": "Compare current E5, E10 and diesel prices at petrol stations across Germany.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1,
+    "period": "minute"
+  },
+  "terms": "Register for the free live data key and credit Tankerkönig under CC BY 4.0. Searches cover up to 25 km. Automated systems should wait five minutes between polls. Oil industry access is restricted and historical data has separate terms.",
+  "docs": "https://creativecommons.tankerkoenig.de/",
+  "source": "https://creativecommons.tankerkoenig.de/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /json/list.php"
+  ],
+  "tags": [
+    "fuel",
+    "germany",
+    "petrol"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "unitpost",
+  "name": "Unitpost",
+  "provider": "Unitpost",
+  "category": "email",
+  "description": "Use saved templates to deliver transactional email from a verified domain.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5,000 emails / month",
+  "terms": "The free plan covers five domains and 10,000 contacts. Email stops at 200 sends per day or 5,000 per month. A verified sending domain is required and paid overage pricing does not apply to the free plan.",
+  "docs": "https://www.unitpost.com/docs/email",
+  "source": "https://www.unitpost.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/email"
+  ],
+  "tags": [
+    "transactional email",
+    "templates",
+    "smtp"
+  ]
+}

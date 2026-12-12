@@ -1,0 +1,26 @@
+{
+  "slug": "country-state-city",
+  "name": "Country State City",
+  "provider": "Country State City",
+  "category": "geolocation",
+  "description": "Populate country, state and city selectors from a geographic reference database.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Community is for personal projects and exploration. The 100 daily requests also count against 3,000 requests per month. It includes basic fields and requires a free API key without a card.",
+  "docs": "https://docs.countrystatecity.in/api/endpoints/get-states-by-country",
+  "source": "https://countrystatecity.in/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/countries/{country}/states"
+  ],
+  "tags": [
+    "states",
+    "regions",
+    "countries",
+    "form dropdowns"
+  ]
+}

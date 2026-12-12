@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "google-fonts",
+  "name": "Google Fonts CSS API",
+  "provider": "Google",
+  "description": "Request web font stylesheets by family, weight and variable font axes.",
+  "terms": "The CSS endpoint serves stylesheets without an account or key. Specify a font family and the styles you need. Redistribution depends on each font’s license.",
+  "docs": "https://developers.google.com/fonts/docs/css2",
+  "source": "https://developers.google.com/fonts/docs/getting_started",
+  "endpoints": [
+    "GET /css2"
+  ],
+  "tags": [
+    "web fonts",
+    "typography",
+    "css",
+    "variable fonts"
+  ]
+}

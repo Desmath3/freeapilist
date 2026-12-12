@@ -1,0 +1,23 @@
+{
+  "slug": "disease-sh",
+  "name": "Open Disease Data",
+  "provider": "disease.sh",
+  "category": "health",
+  "description": "Read aggregate COVID-19 reporting totals worldwide.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free aggregate statistics",
+  "terms": "Public totals may be historical. Check the update timestamp and the original reporting source before comparing periods.",
+  "docs": "https://github.com/disease-sh/API",
+  "source": "https://disease.sh/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/covid-19/all"
+  ],
+  "tags": [
+    "statistics",
+    "historical",
+    "covid-19"
+  ]
+}

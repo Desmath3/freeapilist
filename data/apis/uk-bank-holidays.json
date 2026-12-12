@@ -1,0 +1,23 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "uk-bank-holidays",
+  "name": "UK Bank Holidays",
+  "provider": "Government Digital Service",
+  "description": "Get official bank holiday dates for each of the UK’s three calendar regions.",
+  "terms": "One public JSON file covers England and Wales, Scotland and Northern Ireland. Credit the source under the Open Government Licence v3.0. GOV.UK can throttle excessive requests.",
+  "docs": "https://www.api.gov.uk/gds/bank-holidays/",
+  "source": "https://www.gov.uk/help/reuse-govuk-content",
+  "endpoints": [
+    "GET /bank-holidays.json"
+  ],
+  "tags": [
+    "United Kingdom",
+    "bank holidays",
+    "GOV.UK",
+    "public holidays"
+  ]
+}

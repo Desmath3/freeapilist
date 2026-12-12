@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "formfeed",
+  "name": "Formfeed",
+  "provider": "Formfeed",
+  "description": "Generate PDFs, images and office documents from reusable templates.",
+  "terms": "The free plan provides 100 units a month without a card. A PDF of up to five pages, one image or one Word or PowerPoint file uses one unit. Test renders are free.",
+  "docs": "https://docs.formfeed.dev/api/overview",
+  "source": "https://formfeed.dev/",
+  "endpoints": [
+    "POST /v1/renders"
+  ],
+  "tags": [
+    "templates",
+    "pdf",
+    "images",
+    "documents"
+  ],
+  "allowance": "100 document units per month"
+}

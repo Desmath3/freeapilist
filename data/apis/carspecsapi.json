@@ -1,0 +1,27 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "slug": "carspecsapi",
+  "name": "CarSpecsAPI",
+  "provider": "CarSpecsAPI",
+  "description": "Look up vehicle makes, models and generations in a structured catalog.",
+  "terms": "One no-card key permits 100 calls daily and three per second. The free plan covers make, model and generation listings. Detailed specifications have separate access rules.",
+  "docs": "https://carspecsapi.com/docs",
+  "source": "https://carspecsapi.com/",
+  "endpoints": [
+    "GET /api/v2/cars/makes",
+    "GET /api/v2/cars/makes/{makeId}/models",
+    "GET /api/v2/cars/models/{modelId}/generations"
+  ],
+  "tags": [
+    "vehicles",
+    "car models",
+    "generations"
+  ]
+}

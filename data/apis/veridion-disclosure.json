@@ -1,0 +1,27 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 60,
+    "period": "hour"
+  },
+  "slug": "veridion-disclosure",
+  "name": "Veridion Disclosure API",
+  "provider": "Veridion Markets",
+  "description": "Track public disclosure coverage and recent US government filings.",
+  "terms": "Public access covers the last 30 days with 25 rows per call, 60 calls per hour and 1,000 rows per day. Credit Veridion. Investment firms may need a separate license.",
+  "docs": "https://www.veridionmarkets.com/data-api/docs",
+  "source": "https://www.veridionmarkets.com/data-api/docs",
+  "endpoints": [
+    "GET /api/v1/coverage",
+    "GET /api/v1/disclosures"
+  ],
+  "tags": [
+    "disclosures",
+    "public filings",
+    "transparency",
+    "united states"
+  ]
+}

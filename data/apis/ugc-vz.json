@@ -1,0 +1,23 @@
+{
+  "slug": "ugc-vz",
+  "name": "UGC VZ",
+  "provider": "UGC VZ",
+  "category": "business",
+  "description": "Browse creator marketplace categories, industries and search filters.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public vocabulary and directory are available without a subscription. Limits apply per IP and searches count more heavily. Outreach sends real email and campaign billing carries a 15% service fee.",
+  "docs": "https://ugc-vz.de/developers",
+  "source": "https://ugc-vz.de/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/vocab"
+  ],
+  "tags": [
+    "creator marketing",
+    "categories",
+    "search filters",
+    "German"
+  ]
+}

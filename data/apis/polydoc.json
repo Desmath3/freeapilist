@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "polydoc",
+  "name": "PolyDoc",
+  "provider": "PolyDoc",
+  "description": "Render HTML into PDF documents and images using reusable templates.",
+  "terms": "The permanent free plan includes 150 conversions a month and a 30-second timeout without a card. Limited extra usage is permitted in up to four months per year.",
+  "docs": "https://docs.polydoc.tech/api-reference/",
+  "source": "https://polydoc.tech/",
+  "endpoints": [
+    "POST /pdf/convert"
+  ],
+  "tags": [
+    "html",
+    "pdf",
+    "templates",
+    "rendering"
+  ],
+  "allowance": "150 conversions per month"
+}

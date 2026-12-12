@@ -1,0 +1,23 @@
+{
+  "slug": "opendata-swiss",
+  "name": "Opendata.swiss",
+  "provider": "Swiss Federal Statistical Office",
+  "category": "government",
+  "description": "Search Switzerland’s multilingual public data catalog for datasets and responsible agencies.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public metadata queries",
+  "terms": "Use the CKAN service to search metadata and retrieve resource links. Check the stated conditions of use on each dataset, including attribution requirements.",
+  "docs": "https://handbook.opendata.swiss/de/content/nutzen/api-nutzen.html",
+  "source": "https://ckan.opendata.swiss/api/3/action/package_search?rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "Switzerland",
+    "CKAN",
+    "multilingual"
+  ]
+}

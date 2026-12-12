@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "hundredth-run-gpu-prices",
+  "name": "Hundredth Run GPU Prices",
+  "provider": "Hundredth Run",
+  "description": "Compare public GPU rental prices with source links and observation dates.",
+  "terms": "No account or API key is needed. The CC BY 4.0 license permits commercial use with attribution. Credit Hundredth Run and link to the source.",
+  "docs": "https://hundredthrun.com/open-data",
+  "source": "https://hundredthrun.com/open-data",
+  "endpoints": [
+    "GET /api/v1/gpus.json",
+    "GET /api/v1/prices.json"
+  ],
+  "tags": [
+    "gpu",
+    "cloud pricing",
+    "compute",
+    "hardware"
+  ]
+}

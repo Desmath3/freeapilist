@@ -1,0 +1,24 @@
+{
+  "slug": "bundestag-dip",
+  "name": "Bundestag DIP",
+  "provider": "Deutscher Bundestag",
+  "category": "government",
+  "description": "Find German parliamentary proceedings and publication metadata.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free parliamentary metadata",
+  "terms": "The shared public key expires periodically. A permanent key is available on request. Credit Deutscher Bundestag/Bundesrat – DIP when redistributing information and identify changes.",
+  "docs": "https://search.dip.bundestag.de/api/v1/swagger-ui/",
+  "source": "https://dip.bundestag.de/documents/nutzungsbedingungen_dip.pdf",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/vorgang",
+    "GET /api/v1/drucksache"
+  ],
+  "tags": [
+    "germany",
+    "bundestag",
+    "parliament"
+  ]
+}

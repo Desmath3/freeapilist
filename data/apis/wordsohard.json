@@ -1,0 +1,27 @@
+{
+  "slug": "wordsohard",
+  "name": "WordSoHard",
+  "provider": "WordSoHard",
+  "category": "dictionaries",
+  "description": "Find definitions, validate Scrabble plays, solve anagrams and fetch a word of the day.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "About 60 requests / minute per IP",
+  "terms": "Personal and commercial apps can use the keyless API. Credit WordSoHard where definitions appear. Aim to stay below about 60 requests per minute per IP and cache repeated lookups.",
+  "docs": "https://wordsohard.com/api",
+  "source": "https://wordsohard.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/define/{word}",
+    "GET /api/v1/check/{words}",
+    "GET /api/v1/unscramble/{letters}",
+    "GET /api/v1/word-of-the-day"
+  ],
+  "tags": [
+    "word games",
+    "scrabble",
+    "definitions",
+    "anagrams"
+  ]
+}

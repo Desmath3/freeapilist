@@ -1,0 +1,23 @@
+{
+  "slug": "superduperbundle",
+  "name": "SuperDuperBundle Game Price API",
+  "provider": "SuperDuperBundle",
+  "category": "games",
+  "description": "Compare PC game prices by title, Steam app ID or store link.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "600 uncached games per 10 minutes",
+  "terms": "The limit applies per IP and counts each game in a batch. Link each price to its source, credit SuperDuperBundle and show the check time or refresh daily. Resale and database mirrors are prohibited.",
+  "docs": "https://superduperbundle.com/tools/api/",
+  "source": "https://superduperbundle.com/tools/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/lookup/"
+  ],
+  "tags": [
+    "steam",
+    "games",
+    "price comparison"
+  ]
+}

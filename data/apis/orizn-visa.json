@@ -1,0 +1,25 @@
+{
+  "slug": "orizn-visa",
+  "name": "Orizn Visa API",
+  "provider": "Orizn",
+  "category": "transport",
+  "description": "Find published entry requirements by passport country and travel destination.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The Evaluation plan includes a recurring monthly quota for noncommercial use. Check requirements with the relevant authorities before travelling.",
+  "docs": "https://visa.orizn.app/",
+  "source": "https://visa.orizn.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/visa"
+  ],
+  "tags": [
+    "visa",
+    "countries",
+    "travel"
+  ]
+}

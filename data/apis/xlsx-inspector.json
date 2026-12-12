@@ -1,0 +1,23 @@
+{
+  "slug": "xlsx-inspector",
+  "name": "XLSX Inspector",
+  "provider": "LifeStep",
+  "category": "development",
+  "description": "Read workbook structure, sheet names, formula counts and merged ranges from XLSX or XLSM files.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "15 MiB per workbook",
+  "terms": "The hosted inspector accepts files up to 15 MiB without an API key. It reports structure without recalculating formulas. Use only workbooks you have permission to send to the service.",
+  "docs": "https://api.lifestep.io/docs",
+  "source": "https://api.lifestep.io/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /inspect"
+  ],
+  "tags": [
+    "spreadsheets",
+    "xlsx",
+    "workbook metadata"
+  ]
+}

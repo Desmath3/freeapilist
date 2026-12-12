@@ -1,0 +1,25 @@
+{
+  "slug": "dummyimage",
+  "name": "DummyImage",
+  "provider": "DummyImage.com",
+  "category": "art-design",
+  "description": "Request placeholder images with custom dimensions, colors, text and format.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public placeholder URLs",
+  "terms": "Build a public image URL with the desired dimensions, colors and file type. A single dimension creates a square. The provider lists no fixed request quota or separate commercial terms for hosted access.",
+  "docs": "https://dummyimage.com/",
+  "source": "https://dummyimage.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{width}x{height}",
+    "GET /{size}/{background}/{foreground}.png"
+  ],
+  "tags": [
+    "placeholder images",
+    "mockups",
+    "png",
+    "wireframes"
+  ]
+}

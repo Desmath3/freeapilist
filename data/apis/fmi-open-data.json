@@ -1,0 +1,26 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 20000,
+    "period": "day"
+  },
+  "slug": "fmi-open-data",
+  "name": "FMI Open Data",
+  "provider": "Finnish Meteorological Institute",
+  "description": "Download Finnish weather forecasts, observations and air quality data.",
+  "terms": "The WFS download limit is 20,000 calls a day. Downloads and map views share 600 requests per five minutes. Credit the source under CC BY 4.0.",
+  "docs": "https://en.ilmatieteenlaitos.fi/open-data-manual-fmi-wfs-services",
+  "source": "https://en.ilmatieteenlaitos.fi/open-data",
+  "endpoints": [
+    "GET /wfs"
+  ],
+  "tags": [
+    "finland",
+    "forecast",
+    "wfs",
+    "air quality"
+  ]
+}

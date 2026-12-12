@@ -1,0 +1,25 @@
+{
+  "slug": "merriam-webster",
+  "name": "Merriam-Webster Dictionary",
+  "provider": "Merriam-Webster",
+  "category": "dictionaries",
+  "description": "Look up English headwords, definitions and pronunciations in Merriam-Webster’s Collegiate Dictionary.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Free for non-commercial applications using up to two reference APIs. Each key allows 1,000 queries per day. Display the required Merriam-Webster logo. Advertising and other commercial uses require a license.",
+  "docs": "https://dictionaryapi.com/products/api-collegiate-dictionary",
+  "source": "https://dictionaryapi.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v3/references/collegiate/json/{word}"
+  ],
+  "tags": [
+    "dictionary",
+    "english vocabulary",
+    "pronunciation"
+  ]
+}

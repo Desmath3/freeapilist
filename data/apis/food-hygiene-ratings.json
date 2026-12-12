@@ -1,0 +1,24 @@
+{
+  "slug": "food-hygiene-ratings",
+  "name": "Food Hygiene Ratings",
+  "provider": "Food Standards Agency",
+  "category": "open-data",
+  "description": "Check a UK food business’s hygiene rating and inspection details.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Access is free without registration. Send the x-api-version header with the value 2. English is the default, and Welsh is also available.",
+  "docs": "https://api.ratings.food.gov.uk/Help/Index/",
+  "source": "https://api.ratings.food.gov.uk/Help",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /Establishments",
+    "GET /Establishments/{id}"
+  ],
+  "tags": [
+    "food safety",
+    "inspections",
+    "restaurants",
+    "united kingdom"
+  ]
+}

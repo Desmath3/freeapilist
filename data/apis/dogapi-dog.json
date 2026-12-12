@@ -1,0 +1,30 @@
+{
+  "slug": "dogapi-dog",
+  "name": "Dog API by kinduff",
+  "provider": "kinduff",
+  "category": "animals",
+  "description": "Retrieve dog breed profiles, pictures, breed groups and random facts.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "minute"
+  },
+  "terms": "No signup or key is required. The limit is shared by everyone using the same IP address. Request up to five facts at a time. The image endpoint redirects to the photo.",
+  "docs": "https://dogapi.dog/",
+  "source": "https://dogapi.dog/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/facts",
+    "GET /api/v2/breeds",
+    "GET /api/v2/groups",
+    "GET /api/v2/breeds/image"
+  ],
+  "tags": [
+    "dogs",
+    "breeds",
+    "groups",
+    "dog facts",
+    "pictures"
+  ]
+}

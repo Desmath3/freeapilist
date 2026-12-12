@@ -1,0 +1,26 @@
+{
+  "slug": "utilorax",
+  "name": "Utilorax",
+  "provider": "Utilorax",
+  "category": "development",
+  "description": "Discover supported unit categories and convert lengths between measurement systems.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 40,
+    "period": "day"
+  },
+  "terms": "Anonymous clients get 40 daily requests. One free key per account provides 500 monthly requests, resetting on the first day of the month in UTC. Commercial use is listed on paid plans.",
+  "docs": "https://utilorax.com/api",
+  "source": "https://utilorax.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/convert/categories",
+    "GET /api/v1/convert/length"
+  ],
+  "tags": [
+    "unit conversion",
+    "measurements",
+    "length"
+  ]
+}

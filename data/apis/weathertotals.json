@@ -1,0 +1,27 @@
+{
+  "slug": "weathertotals",
+  "name": "WeatherTotals",
+  "provider": "WeatherTotals",
+  "category": "weather",
+  "description": "Explore snowfall totals, rain records and aurora summaries by US state.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Each IP gets 120 calls per minute. Credit and link to WeatherTotals, name CC BY 4.0 and retain source notices. Responses are cached for five to sixty minutes.",
+  "docs": "https://weathertotals.com/api",
+  "source": "https://weathertotals.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/snow/season",
+    "GET /api/v1/snow/reports",
+    "GET /api/v1/aurora/now"
+  ],
+  "tags": [
+    "snowfall",
+    "rainfall",
+    "aurora"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "trafiklab-realtime",
+  "name": "Trafiklab Realtime APIs",
+  "provider": "Trafiklab",
+  "category": "transport",
+  "description": "Find public transport stops by name or fetch the full Swedish stop directory.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100000,
+    "period": "month"
+  },
+  "terms": "The free Bronze key permits 25 calls per minute and 100,000 per month across the real-time APIs. Higher limits can be requested for free.",
+  "docs": "https://www.trafiklab.se/api/our-apis/trafiklab-realtime-apis/stop-lookup/",
+  "source": "https://www.trafiklab.se/sv/api/our-apis/trafiklab-realtime-apis/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/stops/name/{searchValue}",
+    "GET /v1/stops/list/"
+  ],
+  "tags": [
+    "sweden",
+    "transit",
+    "stops"
+  ]
+}

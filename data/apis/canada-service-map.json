@@ -1,0 +1,26 @@
+{
+  "slug": "canada-service-map",
+  "name": "Canada Service Map",
+  "provider": "Canada Service Map",
+  "category": "government",
+  "description": "Identify Canadian public services and the agencies responsible for them.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The limit is shared by the API and MCP server per IP. Lists contain up to 25 results. Link to the cited page with its check date and follow each source license.",
+  "docs": "https://canadaservicemap.ca/developers",
+  "source": "https://canadaservicemap.ca/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/services",
+    "GET /api/bodies/search"
+  ],
+  "tags": [
+    "canada",
+    "public services",
+    "agencies"
+  ]
+}

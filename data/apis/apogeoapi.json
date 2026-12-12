@@ -1,0 +1,25 @@
+{
+  "slug": "apogeoapi",
+  "name": "ApogeoAPI",
+  "provider": "ApogeoAPI",
+  "category": "geolocation",
+  "description": "Retrieve country information and browse states and provinces.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The no-card plan allows five requests per minute with one key. Only countries and states remain free. City, exchange-rate and IP data are part of the initial 14-day preview.",
+  "docs": "https://apogeoapi.com/",
+  "source": "https://apogeoapi.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/countries/{code}"
+  ],
+  "tags": [
+    "countries",
+    "states",
+    "provinces"
+  ]
+}

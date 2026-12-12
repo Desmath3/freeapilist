@@ -1,0 +1,24 @@
+{
+  "slug": "audexum",
+  "name": "Audexum",
+  "provider": "Audexum",
+  "category": "ai",
+  "description": "Browse speech synthesis voices and languages for narration projects.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "250 credits / day",
+  "terms": "The personal free plan replenishes 250 credits daily. Speech work consumes credits at the applicable rate. Signup bonuses are one-time grants and commercial usage requires a paid plan.",
+  "docs": "https://audexum.com/docs",
+  "source": "https://audexum.com/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/voices"
+  ],
+  "tags": [
+    "text to speech",
+    "narration",
+    "languages",
+    "voices"
+  ]
+}

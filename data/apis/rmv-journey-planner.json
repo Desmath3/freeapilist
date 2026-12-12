@@ -1,0 +1,26 @@
+{
+  "slug": "rmv-journey-planner",
+  "name": "RMV Journey Planner",
+  "provider": "Rhein-Main-Verkehrsverbund",
+  "category": "transport",
+  "description": "Find stops for journey planning in Frankfurt and the wider Rhine-Main region.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "terms": "Registered use is free for up to 600 requests an hour and 5,000 a day. Provide RMV with a test version before release, credit RMV and avoid bulk queries.",
+  "docs": "https://www.rmv.de/c/de/fahrplan/fahrplaene/service-fuer-entwickler",
+  "source": "https://www.rmv.de/s/de/rmv-open-data/nutzungsbedingung",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /hapi/location.name"
+  ],
+  "tags": [
+    "frankfurt",
+    "germany",
+    "transit",
+    "stops"
+  ]
+}

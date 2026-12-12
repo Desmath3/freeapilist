@@ -1,0 +1,12 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Directory from "../components/Directory.astro"
+import { apis } from "../lib/catalog"
+---
+
+<Layout
+  title="Find a free API"
+  description="Browse reviewed free APIs by provider, endpoint, authentication and free request limits. Save your picks or compare restrictions side by side."
+>
+  <Directory items={apis} />
+</Layout>

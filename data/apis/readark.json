@@ -1,0 +1,26 @@
+{
+  "slug": "readark",
+  "name": "Readark",
+  "provider": "Readark",
+  "category": "books",
+  "description": "Search adult romance novels by subgenre, trope, author and content ratings.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "About 1 request / second",
+  "terms": "Keep traffic near one request a second, cache responses and link back where you show ratings. The catalog covers adult fiction. Cover art has separate rights and purchase links may be affiliate links.",
+  "docs": "https://readark.app/developers/",
+  "source": "https://readark.app/wp-json/readark/v1/taxonomies",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /wp-json/readark/v1/books",
+    "GET /wp-json/readark/v1/books/{id}",
+    "GET /wp-json/readark/v1/taxonomies"
+  ],
+  "tags": [
+    "romance books",
+    "ratings",
+    "authors",
+    "tropes"
+  ]
+}

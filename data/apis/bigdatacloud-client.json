@@ -1,0 +1,24 @@
+{
+  "slug": "bigdatacloud-client",
+  "name": "BigDataCloud Client Geocoding",
+  "provider": "BigDataCloud",
+  "category": "geolocation",
+  "description": "Resolve a consenting user’s current device location to a city and country.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Client-side fair use",
+  "terms": "Use only in a browser or mobile app with the device’s current location. Respect user permission. The free service excludes server requests, stored coordinates and other people’s locations. No fixed quota is published for compliant use.",
+  "docs": "https://www.bigdatacloud.com/docs/free-api/free-reverse-geocode-to-city-api",
+  "source": "https://www.bigdatacloud.com/free-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/reverse-geocode-client"
+  ],
+  "tags": [
+    "reverse geocoding",
+    "device location",
+    "city",
+    "browser"
+  ]
+}

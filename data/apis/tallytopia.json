@@ -1,0 +1,26 @@
+{
+  "slug": "tallytopia",
+  "name": "Tallytopia",
+  "provider": "Tallytopia",
+  "category": "science",
+  "description": "Browse calculator definitions, input ranges and calculation steps.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The per-IP limit applies across the API. Any use is permitted without a key. A link to the calculator page is appreciated and there is no uptime guarantee.",
+  "docs": "https://tallytopia.com/api-docs",
+  "source": "https://tallytopia.com/api/v1/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/calculators",
+    "GET /api/v1/calculators/{slug}"
+  ],
+  "tags": [
+    "calculators",
+    "mathematics",
+    "formulas"
+  ]
+}

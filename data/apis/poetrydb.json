@@ -1,0 +1,27 @@
+{
+  "slug": "poetrydb",
+  "name": "PoetryDB",
+  "provider": "PoetryDB",
+  "category": "books",
+  "description": "Find poems by author, title or a fragment of a remembered line.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public poetry search",
+  "terms": "The hosted API accepts keyless searches. No fixed quota is given in the project reference. Check the rights to each poem before reproducing its text.",
+  "docs": "https://github.com/thundercomb/poetrydb",
+  "source": "https://poetrydb.org/author",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /author",
+    "GET /author/{author}",
+    "GET /title/{title}",
+    "GET /lines/{text}"
+  ],
+  "tags": [
+    "poetry",
+    "poems",
+    "authors",
+    "literature"
+  ]
+}

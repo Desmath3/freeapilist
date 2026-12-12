@@ -1,0 +1,24 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "thecocktaildb",
+  "name": "TheCocktailDB",
+  "provider": "TheCocktailDB",
+  "description": "Look up drink recipes, ingredients, glass types and categories.",
+  "terms": "A public test key covers development and education. Free listings are limited to 100 items. Public app-store releases need a paid production key.",
+  "docs": "https://www.thecocktaildb.com/api.php",
+  "source": "https://www.thecocktaildb.com/api.php",
+  "endpoints": [
+    "GET /api/json/v1/{key}/search.php",
+    "GET /api/json/v1/{key}/list.php"
+  ],
+  "tags": [
+    "cocktails",
+    "recipes",
+    "drinks",
+    "ingredients"
+  ]
+}

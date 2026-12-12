@@ -1,0 +1,22 @@
+{
+  "slug": "corporate-buzzwords",
+  "name": "Corporate Buzz Words",
+  "provider": "Sameer Kumar",
+  "category": "entertainment",
+  "description": "Generate a random piece of corporate jargon for a test page or office game.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public generator accepts a simple GET without an account or API key. The project has no published numeric request limit.",
+  "docs": "https://github.com/sameerkumar18/corporate-bs-generator-api",
+  "source": "https://github.com/sameerkumar18/corporate-bs-generator-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "buzzwords",
+    "placeholder text",
+    "random phrases"
+  ]
+}

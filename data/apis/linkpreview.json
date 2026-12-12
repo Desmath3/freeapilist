@@ -1,0 +1,25 @@
+{
+  "slug": "linkpreview",
+  "name": "LinkPreview",
+  "provider": "LinkPreview",
+  "category": "open-data",
+  "description": "Generate a title, summary and thumbnail for a public web link.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 60,
+    "period": "hour"
+  },
+  "terms": "The free key is for personal projects only. Paid plans cover commercial use and extra metadata.",
+  "docs": "https://www.linkpreview.net/",
+  "source": "https://www.linkpreview.net/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "metadata",
+    "link previews",
+    "web"
+  ]
+}

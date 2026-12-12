@@ -1,0 +1,25 @@
+{
+  "slug": "mxverify",
+  "name": "mxverify BV API",
+  "provider": "mxverify",
+  "category": "development",
+  "description": "Retrieve a site’s estimated backlink value for editorial analysis.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Free keys allow 1,000 site lookups per day, including at most 25 previously unvalued sites. Display “BV by mxverify” with a link to the site’s report. Bulk valuation jobs require a partner key.",
+  "docs": "https://bklink.uk/docs/api",
+  "source": "https://bklink.uk/docs/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/bv/{domain}"
+  ],
+  "tags": [
+    "backlink value",
+    "publishing",
+    "seo"
+  ]
+}

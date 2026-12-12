@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "httpbin",
+  "name": "httpbin",
+  "provider": "httpbin",
+  "description": "Test HTTP clients against predictable status codes and response formats.",
+  "terms": "The public service allows about 17 requests per second per IP, or 2 per second for body echoes. Request bodies can be up to 1 MiB. Honor Retry-After on rate limits.",
+  "docs": "https://httpbin.org/",
+  "source": "https://httpbin.org/",
+  "endpoints": [
+    "GET /status/{code}"
+  ],
+  "tags": [
+    "http",
+    "testing",
+    "status codes",
+    "mock server"
+  ],
+  "allowance": "About 17 requests per second"
+}

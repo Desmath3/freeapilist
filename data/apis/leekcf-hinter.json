@@ -1,0 +1,24 @@
+{
+  "slug": "leekcf-hinter",
+  "name": "LeekCF Hinter",
+  "provider": "LeekCF",
+  "category": "development",
+  "description": "Look up progressively more detailed practice hints for Codeforces problems.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "About 1 request / second",
+  "terms": "The free public API requires no account or key. Cache results, identify your application and stay near one request per second per IP. Coverage is incomplete and the AI-generated hints can contain errors.",
+  "docs": "https://leekcf-hinter-api.leekcf.workers.dev/",
+  "source": "https://codeforces.com/blog/entry/158428",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/problems/{contestId}/{index}/hints"
+  ],
+  "tags": [
+    "competitive programming",
+    "practice hints",
+    "codeforces",
+    "algorithms"
+  ]
+}

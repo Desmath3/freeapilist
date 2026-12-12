@@ -1,0 +1,27 @@
+{
+  "slug": "gitlab-rest",
+  "name": "GitLab REST API",
+  "provider": "GitLab",
+  "category": "development",
+  "description": "Find public GitLab projects and inspect their repository metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "hour"
+  },
+  "terms": "GitLab.com allows 60 anonymous requests per hour per IP. Public project listings include fewer fields than authenticated responses. Self-managed instances set their own limits.",
+  "docs": "https://docs.gitlab.com/api/projects/",
+  "source": "https://docs.gitlab.com/user/gitlab_com/rate_limits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v4/projects",
+    "GET /api/v4/projects/{id}"
+  ],
+  "tags": [
+    "git",
+    "repositories",
+    "projects",
+    "open source"
+  ]
+}

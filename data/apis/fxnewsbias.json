@@ -1,0 +1,26 @@
+{
+  "slug": "fxnewsbias",
+  "name": "FXNewsBias",
+  "provider": "FXNewsBias",
+  "category": "finance",
+  "description": "Read news sentiment scores for eight major currencies in one response.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "Free keys allow 25 daily calls to the sentiment endpoint for noncommercial use with attribution. Scores lag by one three-hour cycle. Other endpoints require a paid plan.",
+  "docs": "https://fxnewsbias.com/developers",
+  "source": "https://fxnewsbias.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/sentiment"
+  ],
+  "tags": [
+    "currency",
+    "forex",
+    "sentiment",
+    "news"
+  ]
+}

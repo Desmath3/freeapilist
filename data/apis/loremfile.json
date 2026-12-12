@@ -1,0 +1,25 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "loremfile",
+  "name": "loremfile.dev",
+  "provider": "loremfile.dev",
+  "description": "Browse versioned test files by format, exact size and checksum.",
+  "terms": "The public manifest indexes CC0 sample files. Keep automated access below 30 requests a second per IP. Cache fixtures locally for repeated test runs.",
+  "docs": "https://loremfile.dev/docs/manifest",
+  "source": "https://loremfile.dev/",
+  "endpoints": [
+    "GET /manifest.json",
+    "GET /{format}/index.json"
+  ],
+  "tags": [
+    "test fixtures",
+    "sample files",
+    "checksums",
+    "manifest"
+  ],
+  "allowance": "Under 30 requests per second"
+}

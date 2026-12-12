@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "makespdf",
+  "name": "makesPDF",
+  "provider": "makesPDF",
+  "description": "Render Markdown and reusable templates as accessible PDF documents.",
+  "terms": "The free account plan includes 10 documents a month, each up to 10 pages. Authoring, validation and previews are free. Preview calls have a separate hourly limit.",
+  "docs": "https://makespdf.com/docs/api",
+  "source": "https://makespdf.com/pricing",
+  "endpoints": [
+    "POST /api/v1/render",
+    "POST /api/v1/preview"
+  ],
+  "tags": [
+    "pdf",
+    "markdown",
+    "templates",
+    "accessibility"
+  ],
+  "allowance": "10 documents per month"
+}

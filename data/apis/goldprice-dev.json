@@ -1,0 +1,26 @@
+{
+  "slug": "goldprice-dev",
+  "name": "Goldprice.dev",
+  "provider": "Goldprice.dev",
+  "category": "finance",
+  "description": "Retrieve spot prices and recent daily history for precious metals.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "The free key includes 5,000 calls per month at 10 per minute, with 30 days of daily history. No card is required. Commercial use is permitted, but resale and redistribution need a separate agreement.",
+  "docs": "https://goldprice.dev/docs",
+  "source": "https://goldprice.dev/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/prices"
+  ],
+  "tags": [
+    "gold",
+    "silver",
+    "spot prices",
+    "metals"
+  ]
+}

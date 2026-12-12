@@ -1,0 +1,24 @@
+{
+  "slug": "propraven",
+  "name": "PropRaven",
+  "provider": "PropRaven",
+  "category": "open-data",
+  "description": "Check US property dataset coverage by jurisdiction and track account usage.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 lookups / month",
+  "terms": "The free plan includes 1,000 lookups a month without a card. Some datasets and bulk access have separate conditions.",
+  "docs": "https://propraven.com/developers",
+  "source": "https://propraven.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/coverage",
+    "GET /api/v1/account/usage"
+  ],
+  "tags": [
+    "property",
+    "coverage",
+    "us counties"
+  ]
+}

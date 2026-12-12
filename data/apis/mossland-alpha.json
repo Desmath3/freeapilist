@@ -1,0 +1,24 @@
+{
+  "slug": "mossland-alpha",
+  "name": "Alpha by Mossland",
+  "provider": "Mossland",
+  "category": "cryptocurrency",
+  "description": "Track crypto news topics and price events from Korean and global sources.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "No cap on read-only feeds",
+  "terms": "Public read-only JSON feeds have no stated request cap. Link to the source when quoting material. Bulk users should contact Mossland. AI question endpoints have separate limits.",
+  "docs": "https://alpha.moss.land/developers",
+  "source": "https://alpha.moss.land/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/pulse/active.json",
+    "GET /api/canonical/topics.json"
+  ],
+  "tags": [
+    "korean news",
+    "crypto events",
+    "price changes"
+  ]
+}

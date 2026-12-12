@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "jobven",
+  "name": "Jobven",
+  "provider": "Jobven",
+  "description": "Find recent job listings and track new openings by posting date.",
+  "terms": "After the seven-day introduction, a free key includes 300 job records per month. Only returned records count. Requests stop at the quota until it resets.",
+  "docs": "https://jobven.com/docs/getting-started",
+  "source": "https://jobven.com/pricing",
+  "endpoints": [
+    "GET /v1/public/jobs"
+  ],
+  "tags": [
+    "vacancies",
+    "hiring",
+    "job listings",
+    "posting dates"
+  ],
+  "allowance": "300 job records per month"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "numbers-sg",
+  "name": "Numbers.sg",
+  "provider": "Numbers.sg",
+  "category": "finance",
+  "description": "Look up Singapore interest rates, exchange rates and other public figures.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "10 seconds"
+  },
+  "terms": "Free keyless access allows up to 60 requests per 10 seconds per address. Use the supplied credit and source notices under CC BY 4.0. Some datasets contain facts from publishers with separate limits on reproducing a series.",
+  "docs": "https://numbers.sg/developers/",
+  "source": "https://numbers.sg/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/sora",
+    "GET /api/v1/status"
+  ],
+  "tags": [
+    "singapore",
+    "sora",
+    "interest rates",
+    "exchange rates"
+  ]
+}

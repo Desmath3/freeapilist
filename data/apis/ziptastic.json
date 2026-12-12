@@ -1,0 +1,23 @@
+{
+  "slug": "ziptastic",
+  "name": "Ziptastic API",
+  "provider": "Ziptastic",
+  "category": "geolocation",
+  "description": "Read the city, state and country associated with a US ZIP code.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public ZIP code lookup",
+  "terms": "The original service documents an unauthenticated lookup with optional JSONP. Examples use HTTP and the page gives no fixed limit. Avoid sensitive input.",
+  "docs": "https://ziptasticapi.com/",
+  "source": "https://ziptasticapi.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{zipCode}"
+  ],
+  "tags": [
+    "zip codes",
+    "city",
+    "state"
+  ]
+}

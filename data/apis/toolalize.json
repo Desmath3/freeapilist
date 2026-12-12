@@ -1,0 +1,22 @@
+{
+  "slug": "toolalize",
+  "name": "Toolalize Conversion API",
+  "provider": "Toolalize",
+  "category": "science",
+  "description": "Convert measurements between compatible units by name or symbol.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The conversion API requires attribution to Toolalize. The public specification does not require authentication or state a fixed request quota.",
+  "docs": "https://toolalize.com/openapi.json",
+  "source": "https://toolalize.com/en/about",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/convert"
+  ],
+  "tags": [
+    "measurements",
+    "unit conversion",
+    "physics"
+  ]
+}

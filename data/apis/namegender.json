@@ -1,0 +1,23 @@
+{
+  "slug": "namegender",
+  "name": "NameGender",
+  "provider": "NameGender",
+  "category": "development",
+  "description": "Explore statistical gender associations for given names by country.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 credits / day",
+  "terms": "Free accounts get 100 credits every day for the API and spreadsheet jobs. Credits measure names processed. Results are statistical estimates and cannot establish an individual’s identity.",
+  "docs": "https://namegender.com/docs",
+  "source": "https://namegender.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/gender"
+  ],
+  "tags": [
+    "given names",
+    "probabilities",
+    "name statistics"
+  ]
+}

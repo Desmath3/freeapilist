@@ -1,0 +1,26 @@
+{
+  "slug": "amanah-sunnah",
+  "name": "Amanah Sunnah",
+  "provider": "Amanah Sunnah",
+  "category": "books",
+  "description": "Search Quran passages, hadith and commentaries together, or fetch a reference by its identifier.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free with an identification key",
+  "terms": "Request a free key and send it in the X-API-Key header. The developer guide lists no billing or usage cap. Check each source before republishing its text.",
+  "docs": "https://sunnah.llm-kita.com/developers",
+  "source": "https://sunnah.amanahagent.cloud/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/search",
+    "GET /api/v1/quran/{key}",
+    "GET /api/v1/hadith/{key}"
+  ],
+  "tags": [
+    "islamic references",
+    "quran",
+    "hadith",
+    "tafsir"
+  ]
+}

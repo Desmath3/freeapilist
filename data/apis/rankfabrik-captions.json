@@ -1,0 +1,24 @@
+{
+  "slug": "rankfabrik-captions",
+  "name": "RankFabrik Captions",
+  "provider": "RankFabrik",
+  "category": "entertainment",
+  "description": "Check caption availability and languages for public YouTube videos.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 transcripts per month",
+  "terms": "A free key provides 500 returned transcripts per month with no card or expiry date. Inspection is free. Only existing captions on unrestricted public videos are available.",
+  "docs": "https://rankfabrik.com/produits/transcription",
+  "source": "https://rankfabrik.com/inscription",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /transcrire"
+  ],
+  "tags": [
+    "captions",
+    "subtitles",
+    "youtube",
+    "languages"
+  ]
+}

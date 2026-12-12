@@ -1,0 +1,23 @@
+{
+  "slug": "data-wa",
+  "name": "Data WA",
+  "provider": "Government of Western Australia",
+  "category": "government",
+  "description": "Find Western Australian government datasets using keywords and catalog filters.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog search",
+  "terms": "Use the catalogue.data.wa.gov.au host and paginate large result sets. Some linked resources have access conditions beyond the public metadata listing.",
+  "docs": "https://toolkit.data.wa.gov.au/hc/en-gb/articles/4413492209935-Search-using-Solr-query-language",
+  "source": "https://catalogue.data.wa.gov.au/api/3/action/package_search?rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "Western Australia",
+    "open data",
+    "CKAN"
+  ]
+}

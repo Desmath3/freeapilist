@@ -1,0 +1,26 @@
+{
+  "slug": "transcriptyt",
+  "name": "TranscriptYT",
+  "provider": "TranscriptYT",
+  "category": "entertainment",
+  "description": "Search public YouTube videos or list the contents of a playlist using a shared daily allowance.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "terms": "Free keys include 10 uncached searches and playlist lookups combined per day. Additional lookups cost one credit each. This listing excludes the separate introductory transcript credits.",
+  "docs": "https://transcript-yt.com/docs",
+  "source": "https://transcript-yt.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search",
+    "GET /v1/playlist"
+  ],
+  "tags": [
+    "youtube",
+    "search",
+    "playlists"
+  ]
+}

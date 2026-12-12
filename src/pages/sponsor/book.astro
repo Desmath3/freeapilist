@@ -1,0 +1,145 @@
+---
+import Layout from "../../layouts/Layout.astro"
+import "../../styles/sponsor-page.css"
+import { Info } from "@lucide/astro"
+import { apis, categories } from "../../lib/catalog"
+import { authLabels, quotaText } from "../../lib/schema"
+import { sponsors, workerURL } from "../../lib/sponsors"
+import { tiers, tierIds, price } from "../../lib/sponsor-config"
+const products = apis
+  .map((a) => ({
+    slug: a.slug,
+    category: a.category,
+    name: a.name,
+    summary: a.summary || a.description,
+    quota: quotaText(a),
+    auth: authLabels[a.auth],
+  }))
+  .sort((a, b) => a.name.localeCompare(b.name, "en"))
+const inventory = {
+  enabled: sponsors.checkoutEnabled,
+  available: sponsors.available,
+  open: sponsors.openCategories,
+  featured: sponsors.bookedFeatured,
+}
+---
+
+<Layout
+  title="Book a sponsorship"
+  description="Choose a reviewed API and check your monthly subscription before continuing to PayPal."
+  breadcrumbs={[{ name: "Sponsor", path: "/sponsor/" }, { name: "Book a placement" }]}
+  noindex
+>
+  <div class="checkout">
+    <div class="page-intro">
+      <h1>Book a placement</h1>
+      <p>Choose a listed API and review how it will appear.</p>
+    </div>
+    <div
+      class="booking-grid"
+      id="booking-grid"
+      data-worker={workerURL}
+      data-inventory={JSON.stringify(inventory)}
+      data-products={JSON.stringify(products)}
+    >
+      <form id="booking" class="panel form-layout">
+        <label>
+          Placement
+          <select id="booking-tier" required>
+            {tierIds.map((id) => (
+              <option value={id} disabled={!sponsors.available[id]}>
+                {tiers[id].name} · {price(id)}/month{!sponsors.available[id] ? " (sold out)" : ""}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label id="category-label">
+          Category
+          <select id="booking-category">
+            {categories
+              .filter((c) => apis.some((a) => a.category === c.slug))
+              .map((c) => (
+                <option value={c.slug} disabled={!sponsors.openCategories.includes(c.slug)}>
+                  {c.name}
+                  {!sponsors.openCategories.includes(c.slug) ? " — Booked" : ""}
+                </option>
+              ))}
+          </select>
+        </label>
+        <label>
+          Reviewed API
+          <select id="product" required>
+            <option value="">Select an API</option>
+          </select>
+        </label>
+        <small class="helper">
+          Missing your API?{" "}
+          <a class="link" href="/submit/">
+            Submit it for free
+          </a>
+        </small>
+        <label>
+          <span class="row">
+            <span>
+              Tagline <small>(optional)</small>
+            </span>
+            <small id="remaining">0 / 110</small>
+          </span>
+          <textarea
+            id="tagline"
+            rows="3"
+            maxlength="110"
+            placeholder="Describe what developers can build with your API."
+          ></textarea>
+        </label>
+        <div class="sample">
+          <small>Placement preview</small>
+          <div id="sample-product" aria-live="polite">
+            <div id="sample-name" hidden>
+              <strong></strong>
+              <small>Sponsored</small>
+            </div>
+            <p>Select an API to see its free allowance and description here.</p>
+            <strong id="sample-facts"></strong>
+          </div>
+        </div>
+      </form>
+      <section class="panel summary-panel">
+        <h2>Order summary</h2>
+        <div class="row">
+          <span id="tier-name"></span>
+          <b id="monthly"></b>
+        </div>
+        <div id="order-info"></div>
+        <div class="row total">
+          <strong>Due today</strong>
+          <strong id="due"></strong>
+        </div>
+        <p>
+          Renews monthly at <span id="recurring"></span> until canceled in PayPal. Billing starts
+          today. Publication follows review.
+        </p>
+        <p>Rejected bookings and payments for unavailable spots receive a full refund.</p>
+        <button type="submit" form="booking" class="btn paypal" id="continue" disabled>
+          Continue with <b>PayPal</b>
+        </button>
+        <div class="notice" id="checkout-status" role="status">
+          <Info size={16} />
+          <span>
+            {sponsors.checkoutEnabled
+              ? "PayPal will ask you to approve the subscription."
+              : "PayPal checkout is currently unavailable."}
+          </span>
+        </div>
+        <a class="link alternatives" href="/sponsor/">
+          View all placements
+        </a>
+      </section>
+    </div>
+    <noscript>Enable JavaScript to choose your placement and check availability.</noscript>
+  </div>
+</Layout>
+<script>
+  import { initBooking } from "../../lib/sponsor-checkout"
+  initBooking()
+</script>

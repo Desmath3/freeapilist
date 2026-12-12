@@ -1,0 +1,27 @@
+{
+  "slug": "datacite",
+  "name": "DataCite",
+  "provider": "DataCite",
+  "category": "science",
+  "description": "Retrieve research dataset descriptions, creators and related works by DOI.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "5 minutes"
+  },
+  "terms": "The public API provides read-only metadata. Anonymous clients get 500 requests per five minutes per IP. Supplying a contact email raises that to 1,000.",
+  "docs": "https://support.datacite.org/docs/how-do-i-query-the-rest-api-and-whats-in-the-response",
+  "source": "https://support.datacite.org/docs/rate-limit",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /dois",
+    "GET /dois/{doi}"
+  ],
+  "tags": [
+    "datasets",
+    "doi",
+    "citations",
+    "metadata"
+  ]
+}

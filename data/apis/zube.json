@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "account",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "zube",
+  "name": "Zube API",
+  "provider": "Zube",
+  "description": "List project boards and connect project workflows to GitHub.",
+  "terms": "The free plan includes up to four users and four projects with GitHub integration. API requests require a client ID and an access token obtained with a private key.",
+  "docs": "https://zube.io/docs/api",
+  "source": "https://zube.io/pricing",
+  "endpoints": [
+    "GET /api/projects"
+  ],
+  "tags": [
+    "github",
+    "projects",
+    "kanban",
+    "agile"
+  ],
+  "allowance": "4 users and 4 projects"
+}

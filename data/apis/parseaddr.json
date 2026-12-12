@@ -1,0 +1,26 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2000,
+    "period": "month"
+  },
+  "slug": "parseaddr",
+  "name": "parseaddr",
+  "provider": "parseaddr",
+  "description": "Split free-form postal addresses into structured components.",
+  "terms": "Free keys include 2,000 parses each month without a card or time limit. The service returns 429 at the cap. Send only addresses you are authorized to process.",
+  "docs": "https://parseaddr.com/docs",
+  "source": "https://parseaddr.com/",
+  "endpoints": [
+    "POST /v1/parse"
+  ],
+  "tags": [
+    "postal addresses",
+    "libpostal",
+    "parsing",
+    "normalization"
+  ]
+}

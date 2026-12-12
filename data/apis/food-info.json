@@ -1,0 +1,26 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "slug": "food-info",
+  "name": "Food Info",
+  "provider": "Food Info",
+  "description": "Search food reference records and look up nutrient definitions.",
+  "terms": "Free accounts get 100 requests a day and 10 a minute, shared across keys. Reads work server-side only. Recipe analysis needs a paid plan.",
+  "docs": "https://food-info.org/developer",
+  "source": "https://food-info.org/developer",
+  "endpoints": [
+    "GET /api/v1/foods/search",
+    "GET /api/v1/nutrients"
+  ],
+  "tags": [
+    "nutrition",
+    "food search",
+    "nutrients"
+  ]
+}

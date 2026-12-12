@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "the-drive-ai",
+  "name": "The Drive AI",
+  "provider": "The Drive AI",
+  "description": "Extract structured fields from documents and generate preview images.",
+  "terms": "The free tier includes 100 credits per month without a card. The document APIs share a key and credit balance. Costs depend on the operation.",
+  "docs": "https://thedrive.ai/blog/getting-started-drive-ai-developer-platform",
+  "source": "https://dev.thedrive.ai/",
+  "endpoints": [
+    "POST /api/v1/extract",
+    "POST /api/v1/thumbnails"
+  ],
+  "tags": [
+    "documents",
+    "thumbnails",
+    "extraction",
+    "json"
+  ],
+  "allowance": "100 credits per month"
+}

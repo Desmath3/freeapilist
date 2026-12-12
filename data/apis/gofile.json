@@ -1,0 +1,23 @@
+{
+  "slug": "gofile",
+  "name": "Gofile",
+  "provider": "Gofile",
+  "category": "cloud-storage",
+  "description": "Share a temporary file through a public link and organize subsequent uploads into folders.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 GB traffic / 30 days",
+  "terms": "An initial guest upload needs no existing token. Retain the returned token for subsequent account operations. Free storage is temporary, with 100 GB of traffic per 30 days. Separate request limits apply per account and IP.",
+  "docs": "https://gofile.io/api",
+  "source": "https://gofile.io/premium",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /uploadfile"
+  ],
+  "tags": [
+    "temporary files",
+    "file sharing",
+    "guest uploads"
+  ]
+}

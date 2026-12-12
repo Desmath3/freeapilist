@@ -1,0 +1,22 @@
+{
+  "slug": "sunrise-sunset",
+  "name": "Sunrise-Sunset.org",
+  "provider": "Sunrise-Sunset.org",
+  "category": "science",
+  "description": "Calculate sunrise, sunset, twilight and daylight hours for a date range.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Credit Sunrise-Sunset.org visibly. Cache results and group up to a year of dates in one request. The service uses a fair-use limit and sends Retry-After on throttling.",
+  "docs": "https://sunrise-sunset.org/api",
+  "source": "https://sunrise-sunset.org/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2"
+  ],
+  "tags": [
+    "daylight",
+    "sunrise",
+    "sunset"
+  ]
+}

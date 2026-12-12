@@ -1,0 +1,27 @@
+{
+  "slug": "studio-ghibli",
+  "name": "Studio Ghibli API",
+  "provider": "Ghibli API community",
+  "category": "anime",
+  "description": "Find Studio Ghibli films by ID and explore their fictional worlds.",
+  "summary": "Film details and fictional locations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public film lookups",
+  "terms": "This unofficial catalog provides keyless access to film and location records. Use the fields parameter to request only the data you need. The reference gives no fixed rate limit or commercial rights to film assets.",
+  "docs": "https://ghibliapi.vercel.app/",
+  "source": "https://ghibliapi.vercel.app/swagger.yaml",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /films",
+    "GET /films/{id}",
+    "GET /locations"
+  ],
+  "tags": [
+    "studio ghibli",
+    "films",
+    "animation",
+    "locations"
+  ]
+}

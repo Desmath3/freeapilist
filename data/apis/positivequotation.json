@@ -1,0 +1,24 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "positivequotation",
+  "name": "PositiveQuotation",
+  "provider": "PositiveQuotation",
+  "description": "Read a small collection of English proverbs with source references.",
+  "terms": "The free, keyless beta includes 30 proverbs from a US public-domain edition. Preserve attribution and source details. Check rights where you plan to publish.",
+  "docs": "https://positivequotation.com/developers/public-domain-quotes-api",
+  "source": "https://positivequotation.com/developers/public-domain-quotes-api",
+  "endpoints": [
+    "GET /api/v1/quotes",
+    "GET /api/v1/quotes/random"
+  ],
+  "tags": [
+    "proverbs",
+    "english",
+    "quotations",
+    "public domain"
+  ]
+}

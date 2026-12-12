@@ -1,0 +1,25 @@
+{
+  "slug": "openfda",
+  "name": "openFDA",
+  "provider": "US Food and Drug Administration",
+  "category": "health",
+  "description": "Review public US food recall enforcement reports for historical analysis.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120000,
+    "period": "day"
+  },
+  "terms": "The free key allows 120,000 requests per day and 240 per minute. FDA cautions against using these records to issue public alerts or track recall status.",
+  "docs": "https://open.fda.gov/apis/food/enforcement/",
+  "source": "https://open.fda.gov/apis/authentication/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /food/enforcement.json"
+  ],
+  "tags": [
+    "food safety",
+    "enforcement",
+    "recalls"
+  ]
+}

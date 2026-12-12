@@ -1,0 +1,23 @@
+{
+  "slug": "meowfacts",
+  "name": "MeowFacts",
+  "provider": "MeowFacts",
+  "category": "animals",
+  "description": "Fetch random cat facts or look up a fact by ID in a supported language.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public endpoint returns one fact by default. Use count for several facts, id for a specific entry or lang to select a language. No request rate is published.",
+  "docs": "https://github.com/wh-iterabb-it/meowfacts",
+  "source": "https://github.com/wh-iterabb-it/meowfacts",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "cats",
+    "trivia",
+    "facts",
+    "languages"
+  ]
+}

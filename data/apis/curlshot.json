@@ -1,0 +1,23 @@
+{
+  "slug": "curlshot",
+  "name": "CurlShot",
+  "provider": "CurlShot",
+  "category": "development",
+  "description": "Render a web page as an image with configurable dimensions and caching.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 screenshots / month",
+  "terms": "Free accounts can make 10 requests a minute with one render at a time. Failed renders and cache hits do not count against the 50 monthly screenshots. No card is required.",
+  "docs": "https://curlshot.com/docs",
+  "source": "https://curlshot.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/screenshot"
+  ],
+  "tags": [
+    "screenshots",
+    "web pages",
+    "rendering"
+  ]
+}

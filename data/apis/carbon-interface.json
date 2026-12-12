@@ -1,0 +1,27 @@
+{
+  "slug": "carbon-interface",
+  "name": "Carbon Interface",
+  "provider": "Carbon Interface",
+  "category": "environment",
+  "description": "Estimate greenhouse gas emissions from electricity use and travel.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "month"
+  },
+  "terms": "The free Hobby plan includes 200 REST requests per month and a usage dashboard. An API key is required, and both creating and retrieving estimates use the API. No fixed minute limit is specified on the plan page.",
+  "docs": "https://docs.carboninterface.com/",
+  "source": "https://www.carboninterface.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/estimates",
+    "GET /api/v1/estimates/{id}"
+  ],
+  "tags": [
+    "carbon footprint",
+    "emissions",
+    "electricity",
+    "transport"
+  ]
+}

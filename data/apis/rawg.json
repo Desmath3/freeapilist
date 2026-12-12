@@ -1,0 +1,27 @@
+{
+  "slug": "rawg",
+  "name": "RAWG Video Games Database",
+  "provider": "RAWG",
+  "category": "games",
+  "description": "Search video game releases by title, date, genre and platform.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 20000,
+    "period": "month"
+  },
+  "terms": "The free plan lists 20,000 requests per month for noncommercial projects. Link to RAWG on every page using its data and avoid redistribution. Confirm commercial eligibility directly because the page also lists exceptions for small projects.",
+  "docs": "https://rawg.io/apidocs",
+  "source": "https://rawg.io/apidocs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/games",
+    "GET /api/platforms"
+  ],
+  "tags": [
+    "video games",
+    "release dates",
+    "platforms",
+    "game database"
+  ]
+}

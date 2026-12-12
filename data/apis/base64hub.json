@@ -1,0 +1,29 @@
+{
+  "slug": "base64hub",
+  "name": "Base64Hub",
+  "provider": "Base64Hub",
+  "category": "development",
+  "description": "Encode, decode and validate Base64 text or bytes through a JSON API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "10 seconds"
+  },
+  "terms": "The keyless API accepts request bodies up to 1 MiB. The limit applies per IP across version 1 routes. Excess calls receive HTTP 429.",
+  "docs": "https://base64hub.com/docs/api/",
+  "source": "https://base64hub.com/docs/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/encode",
+    "POST /v1/decode",
+    "POST /v1/validate",
+    "GET /v1/health"
+  ],
+  "tags": [
+    "Base64",
+    "encoding",
+    "decoding",
+    "validation"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "quran-foundation",
+  "name": "Quran Foundation Content API",
+  "provider": "Quran Foundation",
+  "category": "books",
+  "description": "Browse Quran chapters, verse text, translations, recitations and commentary from Quran.com.",
+  "auth": "oauth",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free registered applications",
+  "terms": "Register an app and use its OAuth credentials. The provider lists no fixed rate and asks clients to back off on HTTP 429. Paid apps are allowed under the developer terms. Preserve Quran text and do not resell or redistribute raw content.",
+  "docs": "https://api-docs.quran.com/docs/quickstart/first-api-call/",
+  "source": "https://api-docs.quran.com/docs/tutorials/faq/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /content/api/v4/chapters"
+  ],
+  "tags": [
+    "quran.com",
+    "verses",
+    "translations",
+    "tafsir",
+    "recitations"
+  ]
+}

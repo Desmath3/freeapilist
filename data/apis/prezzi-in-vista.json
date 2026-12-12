@@ -1,0 +1,28 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "slug": "prezzi-in-vista",
+  "name": "Prezzi in Vista",
+  "provider": "Radar Volantini",
+  "description": "Compare offers from current Italian supermarket and electronics flyers.",
+  "terms": "The REST guide specifies 120 requests per minute per IP. Credit the source and preserve the offer dates. Bulk copying for redistribution or resale is prohibited.",
+  "docs": "https://www.prezzinvista.it/developers/",
+  "source": "https://www.prezzinvista.it/developers/",
+  "endpoints": [
+    "GET /api/v1/offers",
+    "GET /api/v1/flyers",
+    "GET /api/v1/prices"
+  ],
+  "tags": [
+    "italy",
+    "flyers",
+    "grocery prices",
+    "discounts"
+  ]
+}

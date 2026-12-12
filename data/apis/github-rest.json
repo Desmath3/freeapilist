@@ -1,0 +1,28 @@
+{
+  "slug": "github-rest",
+  "name": "GitHub REST API",
+  "provider": "GitHub",
+  "category": "development",
+  "description": "Read repository details and list the public projects in an organization.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "hour"
+  },
+  "terms": "Anonymous requests for public data share 60 calls per hour per IP address. Search has tighter limits, and GitHub also applies secondary limits.",
+  "docs": "https://docs.github.com/en/rest/repos/repos",
+  "source": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /repos/{owner}/{repo}",
+    "GET /orgs/{org}/repos"
+  ],
+  "tags": [
+    "git",
+    "repositories",
+    "organizations",
+    "open source"
+  ],
+  "summary": "Public repositories and organizations."
+}

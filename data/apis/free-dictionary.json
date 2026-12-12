@@ -1,0 +1,22 @@
+{
+  "slug": "free-dictionary",
+  "name": "Free Dictionary API",
+  "provider": "Free Dictionary API",
+  "category": "dictionaries",
+  "description": "Look up English definitions, phonetic spellings, examples and available pronunciation recordings.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "English lookups require no account or key. The provider does not publish a numerical request quota. Check the source and license fields before reusing text or audio.",
+  "docs": "https://dictionaryapi.dev/",
+  "source": "https://api.dictionaryapi.dev/api/v2/entries/en/hello",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/entries/en/{word}"
+  ],
+  "tags": [
+    "english",
+    "definitions",
+    "pronunciation"
+  ]
+}

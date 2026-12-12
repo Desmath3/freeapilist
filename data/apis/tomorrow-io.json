@@ -1,0 +1,26 @@
+{
+  "slug": "tomorrow-io",
+  "name": "Tomorrow.io Weather",
+  "provider": "Tomorrow.io",
+  "category": "weather",
+  "description": "Retrieve local weather readings for a city, address or pair of coordinates.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "The free plan covers temperature, wind, precipitation and humidity. It also limits traffic to 25 requests per hour and three per second, with a daily reset at midnight UTC.",
+  "docs": "https://docs.tomorrow.io/reference/realtime-weather",
+  "source": "https://support.tomorrow.io/hc/en-us/articles/20273728362644-Free-API-Plan-Rate-Limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v4/weather/realtime"
+  ],
+  "tags": [
+    "realtime weather",
+    "temperature",
+    "humidity",
+    "weather forecast"
+  ]
+}

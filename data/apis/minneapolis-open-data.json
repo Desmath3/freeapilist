@@ -1,0 +1,23 @@
+{
+  "slug": "minneapolis-open-data",
+  "name": "OpenDataMPLS",
+  "provider": "City of Minneapolis",
+  "category": "open-data",
+  "description": "Find Minneapolis datasets and download links in a machine-readable DCAT catalog.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public catalog",
+  "terms": "The city publishes catalog metadata without a key. Check the terms of the linked datasets before reusing them.",
+  "docs": "https://opendata.minneapolismn.gov/",
+  "source": "https://opendata.minneapolismn.gov/api/feed/dcat-us/1.1.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/feed/dcat-us/1.1.json"
+  ],
+  "tags": [
+    "minneapolis",
+    "municipal",
+    "metadata"
+  ]
+}

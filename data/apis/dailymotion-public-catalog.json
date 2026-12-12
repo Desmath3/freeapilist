@@ -1,0 +1,23 @@
+{
+  "slug": "dailymotion-public-catalog",
+  "name": "Dailymotion Public Catalog",
+  "provider": "Dailymotion",
+  "category": "entertainment",
+  "description": "List public video metadata and filter results by channel using the legacy catalog API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public metadata on the legacy API",
+  "terms": "The documented legacy catalog returned public video IDs without a key. Dailymotion recommends v2 for new integrations. Check its authentication rules separately. This listing excludes private content, uploads and partner tools.",
+  "docs": "https://developers.dailymotion.com/v0/reference/perform-an-api-call",
+  "source": "https://api.dailymotion.com/videos?fields=id&limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /videos"
+  ],
+  "tags": [
+    "dailymotion",
+    "video",
+    "metadata"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "productguru",
+  "name": "ProductGuru",
+  "provider": "ProductGuru",
+  "category": "open-data",
+  "description": "Look up product names, brands and manufacturers using an EAN barcode.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public lookups",
+  "terms": "The provider offers free REST lookups without registration. Check rights before republishing product materials.",
+  "docs": "https://myproduct.guru/about",
+  "source": "https://myproduct.guru/about",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /lookup/{ean}.json",
+    "GET /search"
+  ],
+  "tags": [
+    "barcodes",
+    "ean",
+    "products"
+  ]
+}

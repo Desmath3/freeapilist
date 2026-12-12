@@ -1,0 +1,25 @@
+{
+  "slug": "met-norway",
+  "name": "MET Norway Locationforecast",
+  "provider": "Norwegian Meteorological Institute",
+  "category": "weather",
+  "description": "Fetch forecasts for a point on Earth in compact or detailed JSON.",
+  "auth": "header",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Keep total traffic below 20 requests per second. Identify the app in the User-Agent, cache responses and credit MET Norway under CC BY 4.0.",
+  "docs": "https://api.met.no/weatherapi/locationforecast/2.0/documentation",
+  "source": "https://api.met.no/doc/TermsOfService",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /weatherapi/locationforecast/2.0/compact",
+    "GET /weatherapi/locationforecast/2.0/complete"
+  ],
+  "tags": [
+    "forecast",
+    "nordic",
+    "temperature",
+    "wind"
+  ],
+  "allowance": "Below 20 / second"
+}

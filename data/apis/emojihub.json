@@ -1,0 +1,26 @@
+{
+  "slug": "emojihub",
+  "name": "EmojiHub",
+  "provider": "EmojiHub",
+  "category": "art-design",
+  "description": "Find emoji by name, category or group and get their Unicode and HTML codes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free emoji lookups",
+  "terms": "The free public service supports search, random picks and related emoji without a key. The documentation lists no fixed request allowance or commercial terms for the hosted API.",
+  "docs": "https://github.com/cheatsnake/emojihub",
+  "source": "https://github.com/cheatsnake/emojihub",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/categories",
+    "GET /api/search",
+    "GET /api/similar/{name}"
+  ],
+  "tags": [
+    "emoji",
+    "unicode",
+    "html codes",
+    "symbols"
+  ]
+}

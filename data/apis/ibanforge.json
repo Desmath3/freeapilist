@@ -1,0 +1,28 @@
+{
+  "slug": "ibanforge",
+  "name": "IBANforge",
+  "provider": "IBANforge",
+  "category": "finance",
+  "description": "Validate IBAN structure and look up BIC and Swiss clearing references.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "month"
+  },
+  "terms": "A free key starts with 25 requests per month without a card or email. Verifying an email raises that to 200. Batch validation counts each IBAN separately. Format and checksum checks also have a keyless route.",
+  "docs": "https://ibanforge.com/docs",
+  "source": "https://ibanforge.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/bic/{code}",
+    "GET /v1/ch/clearing/{iid}",
+    "POST /v1/iban/format"
+  ],
+  "tags": [
+    "iban",
+    "bic",
+    "clearing codes",
+    "bank codes"
+  ]
+}

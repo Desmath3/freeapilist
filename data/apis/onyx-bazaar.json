@@ -1,0 +1,23 @@
+{
+  "slug": "onyx-bazaar",
+  "name": "Onyx Bazaar",
+  "provider": "Onyx",
+  "category": "open-data",
+  "description": "Read a ranked overview of service usage in the x402 marketplace.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free leaderboard",
+  "terms": "The public leaderboard is free to read. Its listed services have separate charges. Link back when citing the rankings.",
+  "docs": "https://onyx-actions.onrender.com/bazaar",
+  "source": "https://onyx-actions.onrender.com/bazaar.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /bazaar.json"
+  ],
+  "tags": [
+    "marketplace",
+    "statistics",
+    "x402"
+  ]
+}

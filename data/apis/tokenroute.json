@@ -1,0 +1,23 @@
+{
+  "slug": "tokenroute",
+  "name": "TokenRoute",
+  "provider": "TokenRoute",
+  "category": "ai",
+  "description": "Access selected free language models through a compatible chat API.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The free catalog works with a zero balance and requires no card. Only explicitly free models qualify. Availability varies and the provider does not specify a universal request quota.",
+  "docs": "https://tokenroute.app/models/openrouter/free",
+  "source": "https://tokenroute.app/cheapest-ai-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/chat/completions"
+  ],
+  "tags": [
+    "llm",
+    "model gateway",
+    "chat",
+    "inference"
+  ]
+}

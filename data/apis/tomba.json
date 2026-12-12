@@ -1,0 +1,23 @@
+{
+  "slug": "tomba",
+  "name": "Tomba",
+  "provider": "Tomba",
+  "category": "business",
+  "description": "Find company information such as industry, size and location from a business domain.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "25 search credits / 30 days",
+  "terms": "Free accounts receive 25 shared search credits every 30 days. Each returned company costs one credit. Company lookups allow one request a second, two a minute and five a day. Keep the API key and account secret on the server.",
+  "docs": "https://docs.tomba.io/migration/clearbit/company-api",
+  "source": "https://docs.tomba.io/usage-and-quotas",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/companies/find"
+  ],
+  "tags": [
+    "company enrichment",
+    "company data",
+    "business domains"
+  ]
+}

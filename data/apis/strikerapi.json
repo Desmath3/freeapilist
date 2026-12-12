@@ -1,0 +1,24 @@
+{
+  "slug": "strikerapi",
+  "name": "StrikerAPI",
+  "provider": "StrikerAPI",
+  "category": "sports",
+  "description": "Explore soccer club directories and league tables based on final results.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "500 credits per month",
+  "terms": "The free balance renews monthly. Club lists cost one credit and standings cost two. Commercial applications may use derived results without reselling raw data.",
+  "docs": "https://strikerapi.com/docs",
+  "source": "https://strikerapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/list_teams",
+    "POST /v1/get_standings"
+  ],
+  "tags": [
+    "soccer",
+    "clubs",
+    "league tables"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "second"
+  },
+  "slug": "world-air-quality-index",
+  "name": "World Air Quality Index",
+  "provider": "World Air Quality Index Project",
+  "description": "Find current air quality readings and pollutant levels by city or station.",
+  "terms": "Free tokens require credit to WAQI and the source agency. No paid apps, resale or cached redistribution. Public projects face extra notice or approval rules.",
+  "docs": "https://aqicn.org/api/",
+  "source": "https://aqicn.org/api/",
+  "endpoints": [
+    "GET /feed/{city}/"
+  ],
+  "tags": [
+    "aqi",
+    "pollution",
+    "aqicn",
+    "air quality"
+  ]
+}

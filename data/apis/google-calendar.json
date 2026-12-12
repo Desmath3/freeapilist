@@ -1,0 +1,26 @@
+{
+  "slug": "google-calendar",
+  "name": "Google Calendar",
+  "provider": "Google",
+  "category": "calendar",
+  "description": "Connect calendar applications to shared schedules and event metadata.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "minute"
+  },
+  "terms": "The Standard Tier has no charge. The default REST limits are 10,000 requests per minute per project and 600 per minute per user within that project. OAuth access depends on the selected scopes.",
+  "docs": "https://developers.google.com/workspace/calendar/api/v3/reference/colors/get",
+  "source": "https://developers.google.com/workspace/calendar/api/guides/quotas",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /calendar/v3/colors"
+  ],
+  "tags": [
+    "Google Workspace",
+    "scheduling",
+    "events",
+    "calendar colors"
+  ]
+}

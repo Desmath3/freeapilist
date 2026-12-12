@@ -1,0 +1,25 @@
+{
+  "slug": "youtube-data",
+  "name": "YouTube Data API",
+  "provider": "Google",
+  "category": "entertainment",
+  "description": "Look up YouTube video metadata and search the public video catalog.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10,000 units + 100 searches / day",
+  "terms": "Enable the API in a Google Cloud project. Video lookups cost one unit from the 10,000-unit daily pool. Search and upload each have a separate 100-call daily allowance. Quotas reset at midnight Pacific time. Private data needs OAuth.",
+  "docs": "https://developers.google.com/youtube/v3/docs/videos/list",
+  "source": "https://developers.google.com/youtube/data/determine_quota_cost",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /youtube/v3/videos",
+    "GET /youtube/v3/search"
+  ],
+  "tags": [
+    "youtube",
+    "videos",
+    "search",
+    "metadata"
+  ]
+}

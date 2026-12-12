@@ -1,0 +1,25 @@
+{
+  "slug": "quran-api",
+  "name": "Quran API by Fawaz Ahmed",
+  "provider": "Fawaz Ahmed",
+  "category": "books",
+  "description": "Select a Quran translation from the edition index and fetch individual chapters as static JSON.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free translation files",
+  "terms": "No key is needed for the versioned files on jsDelivr. Cache copies for repeated reads. Check the terms for the translation you choose before republishing it.",
+  "docs": "https://github.com/fawazahmed0/quran-api",
+  "source": "https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /gh/fawazahmed0/quran-api@1/editions.json",
+    "GET /gh/fawazahmed0/quran-api@1/editions/{edition}/{chapter}.json"
+  ],
+  "tags": [
+    "quran",
+    "translations",
+    "multilingual",
+    "static json"
+  ]
+}

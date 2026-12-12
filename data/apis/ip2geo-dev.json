@@ -1,0 +1,26 @@
+{
+  "slug": "ip2geo-dev",
+  "name": "ip2geo.dev",
+  "provider": "ip2geo.dev",
+  "category": "geolocation",
+  "description": "Match an IP address to a country, approximate city and local currency.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "A free project includes 1,000 conversions per month with no card required. At the cap, requests stop until reset or upgrade. City and regional results are estimates.",
+  "docs": "https://ip2geo.dev/developers",
+  "source": "https://ip2geo.dev/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /convert"
+  ],
+  "tags": [
+    "geolocation",
+    "country",
+    "currency",
+    "time zone"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "runescape-wiki-prices",
+  "name": "RuneScape Wiki Prices",
+  "provider": "RuneScape Wiki",
+  "category": "games",
+  "description": "Look up RuneScape item identifiers and in-game Grand Exchange prices.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The wiki offers public item data with no fixed request quota. Send a descriptive User-Agent and use bulk results for multiple items. The operator may restrict traffic that affects service stability.",
+  "docs": "https://runescape.wiki/w/RuneScape%3AReal-time_Prices",
+  "source": "https://runescape.wiki/w/RuneScape%3AReal-time_Prices",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/rs/mapping",
+    "GET /api/v2/rs/latest"
+  ],
+  "tags": [
+    "runescape",
+    "grand exchange",
+    "item prices",
+    "game economy"
+  ]
+}

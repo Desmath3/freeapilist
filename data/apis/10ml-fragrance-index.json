@@ -1,0 +1,24 @@
+{
+  "slug": "10ml-fragrance-index",
+  "name": "10ML Fragrance Index",
+  "provider": "10ML",
+  "category": "open-data",
+  "description": "Search perfumes by name or notes and retrieve individual fragrance profiles.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free read-only access",
+  "terms": "Credit the 10ML Fragrance Index with a visible link. Commercial use and caching are permitted. Contact the operator before high-volume use.",
+  "docs": "https://mcp.10ml.com/openapi.json",
+  "source": "https://mcp.10ml.com/api/v1/perfumes?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/perfumes",
+    "GET /api/v1/perfumes/{id}"
+  ],
+  "tags": [
+    "fragrances",
+    "perfume",
+    "notes"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vocaflare-corpus",
+  "name": "VocaFlare Corpus Statistics",
+  "provider": "VocaFlare",
+  "category": "dictionaries",
+  "description": "Compare indexed languages, vocabulary coverage and clip counts across English and Spanish learning materials.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Public corpus statistics",
+  "terms": "Only the corpus statistics endpoint is listed here. It needs no key. Search and transcripts require a trial or payment. Commercial traffic needs a paid plan.",
+  "docs": "https://clips.vocaflare.com/guides/quickstart",
+  "source": "https://clips.vocaflare.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/corpus"
+  ],
+  "tags": [
+    "language learning",
+    "vocabulary",
+    "corpus statistics"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "hugging-face-inference",
+  "name": "Hugging Face Inference Providers",
+  "provider": "Hugging Face",
+  "category": "ai",
+  "description": "Access chat models from several providers through a shared API.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "$0.10 in credits / month",
+  "terms": "Free accounts receive $0.10 in monthly inference credits, subject to change. Model prices determine the number of calls. Using the service beyond the allowance requires purchasing credits. Check individual model licenses.",
+  "docs": "https://huggingface.co/docs/inference-providers/main/pricing",
+  "source": "https://huggingface.co/docs/inference-providers/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/chat/completions"
+  ],
+  "tags": [
+    "language models",
+    "inference",
+    "llm",
+    "chat"
+  ]
+}

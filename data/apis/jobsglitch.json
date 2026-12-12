@@ -1,0 +1,27 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "slug": "jobsglitch",
+  "name": "JobsGlitch",
+  "provider": "JobsGlitch",
+  "description": "Search employer job boards for open roles and related vacancies.",
+  "terms": "Personal use only. Free keys allow 100 calls per day and 10 per minute across REST and MCP, with 20 jobs per call. Keep the JobsGlitch links.",
+  "docs": "https://jobsglitch.com/developer",
+  "source": "https://jobsglitch.com/developer/terms",
+  "endpoints": [
+    "GET /api/public/v1/jobs/search",
+    "GET /api/public/v1/jobs/{job_id}"
+  ],
+  "tags": [
+    "job boards",
+    "employers",
+    "vacancies",
+    "search"
+  ]
+}

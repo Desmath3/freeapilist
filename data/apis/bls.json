@@ -1,0 +1,26 @@
+{
+  "slug": "bls",
+  "name": "BLS Public Data",
+  "provider": "U.S. Bureau of Labor Statistics",
+  "category": "open-data",
+  "description": "Compare US employment, wages and consumer prices across time periods.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "Version 1 allows 25 series and ten years per query without registration. Register for version 2 to get 500 daily queries and renew your key annually.",
+  "docs": "https://www.bls.gov/developers/api_signature.htm",
+  "source": "https://www.bls.gov/developers/api_faqs.htm",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /publicAPI/v1/timeseries/data/{series_id}"
+  ],
+  "tags": [
+    "employment",
+    "wages",
+    "labor statistics",
+    "inflation"
+  ]
+}

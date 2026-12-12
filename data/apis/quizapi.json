@@ -1,0 +1,26 @@
+{
+  "slug": "quizapi",
+  "name": "QuizAPI",
+  "provider": "QuizAPI",
+  "category": "games",
+  "description": "Browse quizzes and questions to build tests and interactive games.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The ongoing free plan includes 500 API calls per month, up to five quizzes and three AI generations per month. Create an account for a key without a payment card.",
+  "docs": "https://quizapi.io/docs",
+  "source": "https://quizapi.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/quizzes"
+  ],
+  "tags": [
+    "quizzes",
+    "trivia",
+    "questions",
+    "education"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "openapps",
+  "name": "OpenApps API",
+  "provider": "OpenApps",
+  "category": "development",
+  "description": "Explore AI app stores, recent launches and app popularity rankings.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "Public access allows 1,000 calls per hour per IP and 5,000 calls and rows per rolling day across channels. Anonymous charts cover the US top 200. A free key raises limits to 3,000 calls per hour and 15,000 per day.",
+  "docs": "https://theopenapps.com/docs/api",
+  "source": "https://theopenapps.com/docs/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/stores",
+    "GET /v1/charts/{store}/{chart}"
+  ],
+  "tags": [
+    "app stores",
+    "ai apps",
+    "rankings",
+    "launches"
+  ]
+}

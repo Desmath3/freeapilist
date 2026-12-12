@@ -1,0 +1,22 @@
+{
+  "slug": "wmata",
+  "name": "WMATA Metro API",
+  "provider": "Washington Metropolitan Area Transit Authority",
+  "category": "transport",
+  "description": "List Washington Metrorail stations with their codes and connecting lines.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Request a free developer key and observe the terms of Metro’s developer license. Check the subscription’s current limits in the portal.",
+  "docs": "https://developer.wmata.com/",
+  "source": "https://www.wmata.com/about/developers.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /Rail.svc/json/jStations"
+  ],
+  "tags": [
+    "washington dc",
+    "metro",
+    "stations"
+  ]
+}

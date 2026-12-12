@@ -1,0 +1,27 @@
+{
+  "slug": "openfigi",
+  "name": "OpenFIGI",
+  "provider": "OpenFIGI",
+  "category": "finance",
+  "description": "Map financial instrument identifiers to FIGIs and reference metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "minute"
+  },
+  "terms": "Free anonymous mapping allows 25 requests per minute per IP with up to 10 jobs each. Search and filter allow five requests per minute. A free key raises mapping to 250 calls per minute and 100 jobs per call.",
+  "docs": "https://www.openfigi.com/api/documentation",
+  "source": "https://www.openfigi.com/api/overview",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v3/mapping",
+    "GET /v3/mapping/values/{key}"
+  ],
+  "tags": [
+    "figi",
+    "instrument identifiers",
+    "symbology",
+    "securities"
+  ]
+}

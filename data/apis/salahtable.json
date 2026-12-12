@@ -1,0 +1,25 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "salahtable",
+  "name": "SalahTable",
+  "provider": "SalahTable",
+  "description": "Get daily or monthly Islamic prayer times by city and calculation method.",
+  "terms": "No signup or key is required. Link visibly to the relevant SalahTable city page and cache responses for a few minutes. Monthly lookups span two months back to twelve months ahead.",
+  "docs": "https://salahtable.com/prayer-times-api",
+  "source": "https://salahtable.com/prayer-times-api",
+  "endpoints": [
+    "GET /api/times/{country}/{city}",
+    "GET /api/month/{country}/{city}/{month}-{year}",
+    "GET /{country}/{city}/prayer-times.ics"
+  ],
+  "tags": [
+    "prayer times",
+    "Islamic calendar",
+    "salah",
+    "iCalendar"
+  ]
+}

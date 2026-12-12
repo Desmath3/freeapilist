@@ -1,0 +1,28 @@
+{
+  "slug": "africa-compliance-data",
+  "name": "Africa Compliance Data",
+  "provider": "Africa Compliance Data",
+  "category": "calendar",
+  "description": "Find national holidays and calculate business days across Africa.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 3000,
+    "period": "month"
+  },
+  "terms": "The free API allows 30 requests per minute for noncommercial use with credit. It includes holidays and business days. Public iCalendar feeds separately allow commercial use with attribution.",
+  "docs": "https://africacompliancedata.com/docs",
+  "source": "https://africacompliancedata.com/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/countries",
+    "GET /v1/countries/{cc}/holidays",
+    "GET /v1/countries/{cc}/business-days"
+  ],
+  "tags": [
+    "Africa",
+    "public holidays",
+    "business days",
+    "iCalendar"
+  ]
+}

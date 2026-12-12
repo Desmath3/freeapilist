@@ -1,0 +1,24 @@
+{
+  "slug": "tohuman",
+  "name": "ToHuman",
+  "provider": "ToHuman",
+  "category": "ai",
+  "description": "Rewrite passages in a more conversational style with adjustable intensity.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "2,500 words / month",
+  "terms": "The ongoing free plan covers 2,500 words per month including API usage, without a card. Word packs and larger monthly plans are optional. A bearer key is required.",
+  "docs": "https://tohuman.io/docs/quickstart",
+  "source": "https://tohuman.io/docs/quickstart",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/humanizations/sync"
+  ],
+  "tags": [
+    "rewriting",
+    "style editing",
+    "tone",
+    "writing tools"
+  ]
+}

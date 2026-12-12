@@ -1,0 +1,24 @@
+{
+  "slug": "open-guitar-chords",
+  "name": "Open Guitar Chords",
+  "provider": "Open Guitar Chords",
+  "category": "music",
+  "description": "Look up guitar chord shapes, scale patterns and fretboard positions.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Read the public JSON files without a key and cache them for a day. Commercial use is allowed and credit is appreciated.",
+  "docs": "https://openguitarchords.com/data",
+  "source": "https://openguitarchords.com/data",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/chords.json",
+    "GET /data/scales.json",
+    "GET /data/fretboard-explorer.json"
+  ],
+  "tags": [
+    "guitar",
+    "chords",
+    "music theory"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "vessel-class-finder",
+  "name": "Vessel Class Finder",
+  "provider": "Vessel Class Finder",
+  "category": "transport",
+  "description": "Check classification society and survey status for commercial shipping records.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 lookups / month",
+  "terms": "A verified email and API key give 100 free vessel lookups per month. Count lookups individually when submitting a batch. Higher volumes use paid plans.",
+  "docs": "https://vesselclassfinder.com/blog/vessel-classification-api.html",
+  "source": "https://vesselclassfinder.com/blog/vessel-classification-api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /vessels"
+  ],
+  "tags": [
+    "maritime",
+    "classification",
+    "surveys"
+  ]
+}

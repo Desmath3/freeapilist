@@ -1,0 +1,24 @@
+{
+  "slug": "twelve-data",
+  "name": "Twelve Data",
+  "provider": "Twelve Data",
+  "category": "finance",
+  "description": "Read stock price history and browse the available stock symbol directory.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "800 API credits / day",
+  "terms": "Basic allows eight API credits per minute and 800 per day, resetting at midnight UTC. Request costs depend on the endpoint. Use is limited to personal or internal work. Public display needs separate rights.",
+  "docs": "https://twelvedata.com/stocks",
+  "source": "https://twelvedata.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /time_series",
+    "GET /stocks"
+  ],
+  "tags": [
+    "stock prices",
+    "time series",
+    "symbols"
+  ]
+}

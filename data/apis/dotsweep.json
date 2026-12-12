@@ -1,0 +1,22 @@
+{
+  "slug": "dotsweep",
+  "name": "dotsweep",
+  "provider": "dotsweep",
+  "category": "development",
+  "description": "Browse domain extensions, standard prices and minimum registration periods.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The cached extension list needs no account or key. Prices are in USD and may be absent where no supported registrar lists the extension. The documentation gives no separate request limit for this feed.",
+  "docs": "https://dotsweep.com/docs",
+  "source": "https://dotsweep.com/tlds",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /tlds"
+  ],
+  "tags": [
+    "domain extensions",
+    "registrars",
+    "pricing"
+  ]
+}

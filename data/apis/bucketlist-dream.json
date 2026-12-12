@@ -1,0 +1,23 @@
+{
+  "slug": "bucketlist-dream",
+  "name": "Bucketlist Dream of the Day",
+  "provider": "Bucketlist.nl",
+  "category": "entertainment",
+  "description": "Display a daily activity idea with an image, source link and localized description.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Daily public feed",
+  "terms": "No key is required for the daily JSON feed. Cache each daily result and preserve the source information and canonical link provided with it.",
+  "docs": "https://bucketlist.nl/samenwerken",
+  "source": "https://bucketlist.nl/samenwerken",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/droom-van-de-dag"
+  ],
+  "tags": [
+    "activity ideas",
+    "daily inspiration",
+    "netherlands"
+  ]
+}

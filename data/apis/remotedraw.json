@@ -1,0 +1,24 @@
+{
+  "slug": "remotedraw",
+  "name": "RemoteDraw",
+  "provider": "RemoteDraw",
+  "category": "development",
+  "description": "Add live drawing input from a phone to an application on another screen.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 drawing sessions / month",
+  "terms": "Free Standard covers ten native drawing sessions per UTC month per tenant. Select billingMode “free” explicitly. One free session can run at a time, with one phone and up to 30 minutes per session. Paid modes are separate.",
+  "docs": "https://docs.remotedraw.com/docs/api-reference.md",
+  "source": "https://docs.remotedraw.com/docs/free-standard.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/sessions"
+  ],
+  "tags": [
+    "drawing",
+    "live input",
+    "mobile",
+    "canvas"
+  ]
+}

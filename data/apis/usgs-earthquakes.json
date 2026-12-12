@@ -1,0 +1,23 @@
+{
+  "slug": "usgs-earthquakes",
+  "name": "USGS Earthquake Catalog",
+  "provider": "U.S. Geological Survey",
+  "category": "science",
+  "description": "Search seismic events by date, magnitude, depth and distance from a location.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public searches return up to 20,000 events. Narrow the date range or filter by magnitude if a query exceeds that limit.",
+  "docs": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /fdsnws/event/1/query"
+  ],
+  "tags": [
+    "earthquakes",
+    "seismology",
+    "magnitude",
+    "geojson"
+  ]
+}

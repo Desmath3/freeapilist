@@ -1,0 +1,27 @@
+{
+  "slug": "duceus",
+  "name": "Duceus",
+  "provider": "Duceus",
+  "category": "finance",
+  "description": "Read delayed public disclosures about insider transactions and major shareholders in Europe.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "hour"
+  },
+  "terms": "Free filings appear after 14 days. Insider transactions cover Germany, Spain, Sweden and the United Kingdom from 2024. Major shareholding disclosures cover the Netherlands.",
+  "docs": "https://duceusapi.com/docs",
+  "source": "https://duceusapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /transactions",
+    "GET /holdings"
+  ],
+  "tags": [
+    "filings",
+    "ownership",
+    "shareholdings",
+    "Europe"
+  ]
+}

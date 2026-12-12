@@ -1,0 +1,26 @@
+{
+  "slug": "sthan-us-address-verification",
+  "name": "USA Address Verification",
+  "provider": "sthan.io",
+  "category": "data-validation",
+  "description": "Match a US street address against reference records and return a standardized result.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3000,
+    "period": "month"
+  },
+  "terms": "The free verification plan permits 3,000 calls per month with a daily limit of 100. No card is required. Autocomplete and address parsing are separate products.",
+  "docs": "https://sthan.io/products/address-verification-usa",
+  "source": "https://sthan.io/pricing/united-states",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/address-verification/usa/speculative/{address}"
+  ],
+  "tags": [
+    "address validation",
+    "postal addresses",
+    "united states",
+    "normalization"
+  ]
+}

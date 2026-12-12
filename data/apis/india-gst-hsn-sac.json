@@ -1,0 +1,25 @@
+{
+  "slug": "india-gst-hsn-sac",
+  "name": "India GST HSN & SAC",
+  "provider": "India GST HSN & SAC API",
+  "category": "finance",
+  "description": "Search Indian goods and service classification codes by text or prefix.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public classification API is free without a key. It uses a dated snapshot of its source data and excludes GST tax rates. The documentation gives no fixed request quota.",
+  "docs": "https://gst-hsn-sac-api.vercel.app/docs",
+  "source": "https://gst-hsn-sac-api.vercel.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/hsn/search",
+    "GET /v1/sac/search",
+    "GET /v1/freshness"
+  ],
+  "tags": [
+    "india",
+    "gst",
+    "hsn",
+    "sac"
+  ]
+}

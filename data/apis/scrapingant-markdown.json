@@ -1,0 +1,23 @@
+{
+  "slug": "scrapingant-markdown",
+  "name": "ScrapingAnt Markdown",
+  "provider": "ScrapingAnt",
+  "category": "development",
+  "description": "Convert a public page you have permission to reuse into Markdown for documentation or indexing.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10,000 credits / month",
+  "terms": "The free plan supplies 10,000 credits per month without a payment card. Cost varies by request. Check the credit cost returned with each response.",
+  "docs": "https://docs.scrapingant.com/llm-markdown",
+  "source": "https://scrapingant.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/markdown"
+  ],
+  "tags": [
+    "markdown",
+    "content conversion",
+    "documentation"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "qrkept",
+  "name": "QR Kept API",
+  "provider": "Maelstrom Lab",
+  "category": "development",
+  "description": "Create static SVG QR codes that point directly to a chosen URL.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No enforced quota",
+  "terms": "The public SVG endpoint requires no account or key. The provider currently enforces no quota and caches results for an hour. Commercial products can use the output without attribution.",
+  "docs": "https://qrkept.com/free-qr-code-api",
+  "source": "https://qrkept.com/free-qr-code-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/qr"
+  ],
+  "tags": [
+    "static qr",
+    "svg",
+    "links"
+  ]
+}

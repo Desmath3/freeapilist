@@ -1,0 +1,26 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "hour"
+  },
+  "slug": "astroway",
+  "name": "AstroWay",
+  "provider": "AstroWay",
+  "description": "Read astrology reference tables for zodiac signs, planets and aspects.",
+  "terms": "Public reference tables cost no credits and require no account. The 30-per-hour limit applies per IP. Other calculations can require a key and credits.",
+  "docs": "https://api.astroway.info/docs/",
+  "source": "https://api.astroway.info/rate-limits-credits/",
+  "endpoints": [
+    "GET /v1/reference/signs",
+    "GET /v1/reference/planets"
+  ],
+  "tags": [
+    "astrology",
+    "zodiac",
+    "planets"
+  ]
+}

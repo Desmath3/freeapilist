@@ -1,0 +1,24 @@
+{
+  "slug": "vertov",
+  "name": "Vertov API",
+  "provider": "Vertov",
+  "category": "entertainment",
+  "description": "List screen recordings available to a workspace and organize a shared video library.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "180 minutes of workspace storage",
+  "terms": "The Free workspace includes API keys, webhooks and 180 minutes of stored video, with up to 15 minutes per recording. No card is required. The storage cap applies to the whole workspace.",
+  "docs": "https://vertov.app/docs/api",
+  "source": "https://vertov.app/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/videos"
+  ],
+  "tags": [
+    "recordings",
+    "workspace",
+    "video",
+    "webhooks"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "chuck-norris",
+  "name": "Chuck Norris Jokes",
+  "provider": "chucknorris.io",
+  "category": "entertainment",
+  "description": "Retrieve a random Chuck Norris joke or search jokes by category and keyword.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The JSON feed requires no key. No fixed quota was confirmed. Some categories contain adult language, so check suitability for your audience.",
+  "docs": "https://api.chucknorris.io/",
+  "source": "https://api.chucknorris.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /jokes/categories",
+    "GET /jokes/random",
+    "GET /jokes/search"
+  ],
+  "tags": [
+    "humor",
+    "jokes",
+    "chuck norris"
+  ]
+}

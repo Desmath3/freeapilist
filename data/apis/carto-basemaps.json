@@ -1,0 +1,26 @@
+{
+  "slug": "carto-basemaps",
+  "name": "CARTO Basemaps",
+  "provider": "CARTO",
+  "category": "open-data",
+  "description": "Render background street maps using raster tiles or a vector style.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000000,
+    "period": "month"
+  },
+  "terms": "The free commercial allowance is one million tile requests a month. Noncommercial projects get five million. Counts span all keys. Keep map credits visible.",
+  "docs": "https://www.carto.com/basemaps/apikey/index.html",
+  "source": "https://www.carto.com/basemaps/apikey/index.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /rastertiles/voyager/{z}/{x}/{y}.png",
+    "GET /gl/voyager-gl-style/style.json"
+  ],
+  "tags": [
+    "tiles",
+    "cartography",
+    "maps"
+  ]
+}

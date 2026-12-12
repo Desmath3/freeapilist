@@ -1,0 +1,26 @@
+{
+  "slug": "anilist",
+  "name": "AniList",
+  "provider": "AniList",
+  "category": "anime",
+  "description": "Query anime and manga titles, characters, staff and airing schedules via GraphQL.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Public catalog queries need no token. The current temporary limit is 30 requests per minute. Use is free for noncommercial projects and commercial apps earning under $150 per month. Bulk collection and competing trackers are prohibited.",
+  "docs": "https://docs.anilist.co/guide/graphql/",
+  "source": "https://docs.anilist.co/guide/terms-of-use",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /"
+  ],
+  "tags": [
+    "graphql",
+    "manga",
+    "characters",
+    "airing schedule"
+  ]
+}

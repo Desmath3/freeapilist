@@ -1,0 +1,23 @@
+{
+  "slug": "discord-timestamp-generator",
+  "name": "Discord Timestamp Generator",
+  "provider": "Discord Timestamp Generator",
+  "category": "development",
+  "description": "Convert a date or Unix time into Discord timestamp codes and previews.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public API accepts dates and Unix timestamps without a key. The operator welcomes normal integrations and testing, asks users to avoid bulk traffic and publishes no fixed rate.",
+  "docs": "https://discordtimestampgen.com/developers",
+  "source": "https://discordtimestampgen.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/timestamp",
+    "GET /api/formats"
+  ],
+  "tags": [
+    "discord",
+    "timestamps",
+    "unix time"
+  ]
+}

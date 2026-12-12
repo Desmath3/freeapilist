@@ -1,0 +1,24 @@
+{
+  "slug": "attestwire",
+  "name": "Attestwire",
+  "provider": "Attestwire",
+  "category": "data-validation",
+  "description": "Check European electronic invoices against EN 16931 and get explanations of validation failures.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 documents / month",
+  "terms": "The free key covers 100 documents per month with no card or expiry date. The API stops at the quota and returns HTTP 429. Each email address can register one free key.",
+  "docs": "https://api.attestwire.com/docs",
+  "source": "https://attestwire.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/validate",
+    "POST /v1/generate"
+  ],
+  "tags": [
+    "e-invoices",
+    "en 16931",
+    "invoice validation"
+  ]
+}

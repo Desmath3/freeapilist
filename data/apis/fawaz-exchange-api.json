@@ -1,0 +1,25 @@
+{
+  "slug": "fawaz-exchange-api",
+  "name": "Exchange API by Fawaz Ahmed",
+  "provider": "Fawaz Ahmed",
+  "category": "finance",
+  "description": "Fetch a dated exchange-rate table for a chosen base currency from a static JSON file.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free daily JSON files",
+  "terms": "The project publishes keyless exchange-rate files and sets no fixed API quota. Cache the snapshot between daily updates. The hosting CDN has its own usage policies.",
+  "docs": "https://github.com/fawazahmed0/exchange-api",
+  "source": "https://github.com/fawazahmed0/currency-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /npm/@fawazahmed0/currency-api@latest/v1/currencies.json",
+    "GET /npm/@fawazahmed0/currency-api@latest/v1/currencies/{base}.json"
+  ],
+  "tags": [
+    "currency-api",
+    "forex",
+    "daily rates",
+    "currency codes"
+  ]
+}

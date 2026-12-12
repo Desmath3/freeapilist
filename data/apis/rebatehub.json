@@ -1,0 +1,24 @@
+{
+  "slug": "rebatehub",
+  "name": "RebateHub",
+  "provider": "RebateHub.ca",
+  "category": "open-data",
+  "description": "Discover Canadian rebate programs and read eligibility notes and verification dates.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free program data",
+  "terms": "Credit RebateHub.ca under CC BY 4.0 and confirm program availability at the original source.",
+  "docs": "https://rebatehub.ca/data",
+  "source": "https://rebatehub.ca/data/rebates.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/rebates.json",
+    "GET /api/v1/programs"
+  ],
+  "tags": [
+    "canada",
+    "incentives",
+    "rebates"
+  ]
+}

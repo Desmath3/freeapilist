@@ -1,0 +1,24 @@
+{
+  "slug": "mfapi-in",
+  "name": "MFapi.in",
+  "provider": "MFapi.in",
+  "category": "finance",
+  "description": "Find Indian mutual fund schemes and read net asset value histories.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The free public API requires no key. The documentation asks callers to cache results and mentions fair-use limits without giving a fixed quota.",
+  "docs": "https://www.mfapi.in/docs/",
+  "source": "https://www.mfapi.in/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /mf/search",
+    "GET /mf/{scheme_code}",
+    "GET /mf/{scheme_code}/latest"
+  ],
+  "tags": [
+    "india",
+    "mutual funds",
+    "nav"
+  ]
+}

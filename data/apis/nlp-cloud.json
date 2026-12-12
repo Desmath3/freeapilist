@@ -1,0 +1,24 @@
+{
+  "slug": "nlp-cloud",
+  "name": "NLP Cloud",
+  "provider": "NLP Cloud",
+  "category": "ai",
+  "description": "Summarize documents and classify the sentiment of text with pretrained models.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "New accounts start on a free development and testing plan with limited throughput. Production use is excluded. The provider permits one free plan per application or website and per IP address.",
+  "docs": "https://docs.nlpcloud.com/",
+  "source": "https://nlpcloud.com/tos.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/{model_name}/sentiment",
+    "POST /v1/{model_name}/summarization"
+  ],
+  "tags": [
+    "nlp",
+    "sentiment",
+    "summarization",
+    "text analysis"
+  ]
+}

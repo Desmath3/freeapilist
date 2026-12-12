@@ -1,0 +1,26 @@
+{
+  "slug": "on-va-ou",
+  "name": "On va où ? Routing API",
+  "provider": "On va où ?",
+  "category": "transport",
+  "description": "Compare European cycling, scooter and wheelchair routes with different path preferences.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The free plan covers noncommercial use, blocks overages and permits one request a second. A route calculation includes up to three variants. Geocoding has a separate cap.",
+  "docs": "https://onvaou.app/developers/routing-api.html",
+  "source": "https://onvaou.app/developers/routing-api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/routes",
+    "POST /v1/geocode"
+  ],
+  "tags": [
+    "europe",
+    "cycling",
+    "accessible routes"
+  ]
+}

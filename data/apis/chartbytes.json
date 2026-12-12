@@ -1,0 +1,23 @@
+{
+  "slug": "chartbytes",
+  "name": "ChartBytes",
+  "provider": "Meridian Digital",
+  "category": "development",
+  "description": "Turn a series of numbers and labels into an embeddable PNG or SVG chart.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 chart renders / month",
+  "terms": "The free tier includes light-theme charts without a watermark. Other themes require an upgrade. Chart values are included in the request URL, so use public data.",
+  "docs": "https://chartbytes.meridian-digital.pro/",
+  "source": "https://chartbytes.meridian-digital.pro/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /chart"
+  ],
+  "tags": [
+    "charts",
+    "png",
+    "svg"
+  ]
+}

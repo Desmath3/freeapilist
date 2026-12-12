@@ -1,0 +1,27 @@
+{
+  "slug": "tensorfeed",
+  "name": "TensorFeed",
+  "provider": "TensorFeed",
+  "category": "ai",
+  "description": "Look up AI model prices and compare model provider uptime rankings.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Free public routes allow 120 requests per IP per minute without a key. Cache responses, identify automated clients and respect attribution for third-party content. Premium recommendations are separate.",
+  "docs": "https://tensorfeed.ai/developers",
+  "source": "https://tensorfeed.ai/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/models",
+    "GET /api/status/leaderboard"
+  ],
+  "tags": [
+    "model metadata",
+    "pricing",
+    "uptime",
+    "llm"
+  ]
+}

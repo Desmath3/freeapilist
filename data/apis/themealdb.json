@@ -1,0 +1,24 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "themealdb",
+  "name": "TheMealDB",
+  "provider": "TheMealDB",
+  "description": "Find recipes, cooking instructions and meal categories by region.",
+  "terms": "The public test key is free for education and app development. Basic listings stop at 100 items. App-store publication and full database listings require supporter access.",
+  "docs": "https://www.themealdb.com/api.php",
+  "source": "https://www.themealdb.com/api.php",
+  "endpoints": [
+    "GET /api/json/v1/{key}/search.php",
+    "GET /api/json/v1/{key}/categories.php"
+  ],
+  "tags": [
+    "recipes",
+    "ingredients",
+    "cooking",
+    "meals"
+  ]
+}

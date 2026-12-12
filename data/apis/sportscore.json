@@ -1,0 +1,23 @@
+{
+  "slug": "sportscore",
+  "name": "SportScore",
+  "provider": "SportScore",
+  "category": "sports",
+  "description": "Browse fixtures and league tables for football, basketball and other sports.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Display a visible Powered by SportScore link wherever the data appears. The provider allows about 10,000 requests per 24 hours per IP. Contact it for unbranded use.",
+  "docs": "https://sportscore.com/developers/",
+  "source": "https://sportscore.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/widget/matches/",
+    "GET /api/widget/standings/"
+  ],
+  "tags": [
+    "football",
+    "basketball",
+    "standings"
+  ]
+}

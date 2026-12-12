@@ -1,0 +1,25 @@
+{
+  "slug": "zipcodeapi",
+  "name": "ZipCodeAPI",
+  "provider": "ZipCodeAPI",
+  "category": "geolocation",
+  "description": "Look up US ZIP code metadata including city, state and coordinates.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "hour"
+  },
+  "terms": "The free key starts at 50 requests per hour for two weeks, then continues at 10 per hour. The provider enforces the hourly limit.",
+  "docs": "https://www.zipcodeapi.com/API",
+  "source": "https://www.zipcodeapi.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /rest/{key}/info.json/{zipcode}/{units}"
+  ],
+  "tags": [
+    "united states",
+    "zip codes",
+    "coordinates"
+  ]
+}

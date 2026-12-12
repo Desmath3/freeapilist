@@ -1,0 +1,23 @@
+{
+  "slug": "bountycheck",
+  "name": "BountyCheck",
+  "provider": "BountyCheck",
+  "category": "development",
+  "description": "Read summary counts from a dated snapshot of open-source bounty issues.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free aggregate statistics",
+  "terms": "The public statistics route covers a machine-generated sample and reports when it was produced. Detailed checks and the full dataset are paid. No refresh schedule or request quota is promised.",
+  "docs": "https://bountycheck.vercel.app/openapi.json",
+  "source": "https://bountycheck.vercel.app/llms.txt",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/stats"
+  ],
+  "tags": [
+    "open source",
+    "GitHub issues",
+    "dataset statistics"
+  ]
+}

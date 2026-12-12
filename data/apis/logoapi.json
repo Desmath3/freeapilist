@@ -1,0 +1,29 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 2000000,
+    "period": "month"
+  },
+  "slug": "logoapi",
+  "name": "LogoAPI.sh",
+  "provider": "LogoAPI.sh",
+  "description": "Look up company logos and website favicons by domain name.",
+  "summary": "Logos and favicons by domain.",
+  "terms": "Each site gets two million requests per month without signing up or crediting the service. Commercial apps may use logos for identification. Respect individual asset rights and avoid bulk copying the catalog.",
+  "docs": "https://logoapi.sh/docs",
+  "source": "https://logoapi.sh/terms",
+  "endpoints": [
+    "GET /icon/{domain}",
+    "GET /{domain}",
+    "GET /search"
+  ],
+  "tags": [
+    "favicons",
+    "logos",
+    "brands",
+    "domains"
+  ]
+}

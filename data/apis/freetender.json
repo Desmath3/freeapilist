@@ -1,0 +1,24 @@
+{
+  "slug": "freetender",
+  "name": "FreeTender",
+  "provider": "FreeTender",
+  "category": "government",
+  "description": "Read open public procurement and grant opportunities by country or sector.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "One poll / 15 minutes",
+  "terms": "The free JSON feed contains up to 200 recent opportunities. Send an identifying User-Agent with a project name and contact address. Cache results, poll at most once every 15 minutes and link back to FreeTender when publishing.",
+  "docs": "https://freetender.net/developers",
+  "source": "https://freetender.net/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /feed.json"
+  ],
+  "tags": [
+    "procurement",
+    "grants",
+    "tenders",
+    "json feed"
+  ]
+}

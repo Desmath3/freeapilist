@@ -1,0 +1,26 @@
+{
+  "slug": "gankdat",
+  "name": "gankdat",
+  "provider": "gankdat",
+  "category": "government",
+  "description": "Search public UK tenders by contract value and procurement status.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 250,
+    "period": "month"
+  },
+  "terms": "The free account provides 250 monthly calls at 60 per minute for evaluation and light use. No card is needed. Commercial reuse depends on each source license. Do not resell or mirror the API.",
+  "docs": "https://gankdat.com/docs",
+  "source": "https://gankdat.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/data/uk-tenders"
+  ],
+  "tags": [
+    "procurement",
+    "tenders",
+    "united kingdom",
+    "contracts"
+  ]
+}

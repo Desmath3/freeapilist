@@ -1,0 +1,25 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "exmo",
+  "name": "EXMO Public API",
+  "provider": "EXMO",
+  "description": "Read EXMO market tickers, currency details and trading pair metadata.",
+  "terms": "EXMO documents public market and currency queries without authorization. Account and trading methods require separate credentials. Check the endpoint reference for current limits.",
+  "docs": "https://documenter.getpostman.com/view/10287440/SzYXWKPi",
+  "source": "https://documenter.getpostman.com/view/10287440/SzYXWKPi",
+  "endpoints": [
+    "GET /v1.1/ticker",
+    "GET /v1.1/pair_settings",
+    "GET /v1.1/currency/list/extended"
+  ],
+  "tags": [
+    "currency metadata",
+    "market data",
+    "tickers",
+    "trading pairs"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "transcript-dock",
+  "name": "Transcript Dock",
+  "provider": "Transcript Dock",
+  "category": "entertainment",
+  "description": "Export existing YouTube and TikTok captions as timestamped text, JSON or subtitle files.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 caption credits / 30 days",
+  "terms": "Free API keys receive 50 caption credits every 30 days without a card. Each successful caption job costs one credit. Submit one link at a time, at most 10 per minute. Files are retained for seven days. AI transcription is paid.",
+  "docs": "https://www.transcriptdock.com/docs",
+  "source": "https://www.transcriptdock.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/jobs",
+    "GET /v1/jobs/{id}"
+  ],
+  "tags": [
+    "video",
+    "captions",
+    "subtitles",
+    "transcripts"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "currencyfreaks-open-rates",
+  "name": "CurrencyFreaks Open Rates",
+  "provider": "CurrencyFreaks",
+  "category": "finance",
+  "description": "Get daily reference rates from central banks and other official sources for a base currency and date.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free daily reference data",
+  "terms": "The keyless Open Rates API is for personal and non-commercial projects. IP-based throttling applies. Commercial use and faster market updates require a separate plan.",
+  "docs": "https://currencyfreaks.com/open-rates-api",
+  "source": "https://open-rates.currencyfreaks.com/rates?base=USD",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /rates"
+  ],
+  "tags": [
+    "forex",
+    "currency conversion",
+    "central banks",
+    "historical rates"
+  ]
+}

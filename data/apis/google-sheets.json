@@ -1,0 +1,25 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "google-sheets",
+  "name": "Google Sheets API",
+  "provider": "Google",
+  "description": "Read spreadsheet ranges and update cell values in Google Sheets.",
+  "terms": "Reads and writes are free. Each has its own allowance of 60 per minute per user per project and 300 per minute across the project.",
+  "docs": "https://developers.google.com/workspace/sheets/api/reference/rest",
+  "source": "https://developers.google.com/workspace/sheets/api/limits",
+  "endpoints": [
+    "GET /v4/spreadsheets/{spreadsheetId}",
+    "GET /v4/spreadsheets/{spreadsheetId}/values/{range}"
+  ],
+  "tags": [
+    "spreadsheets",
+    "workspace",
+    "cells",
+    "ranges"
+  ],
+  "allowance": "60 reads per minute per user"
+}

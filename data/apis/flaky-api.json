@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "flaky-api",
+  "name": "Flaky API",
+  "provider": "Flaky API",
+  "description": "Test loading states, retries and error screens with mock REST responses.",
+  "terms": "Read public test data without an account. Optional query settings simulate delays, response codes or intermittent failures. A fixed read quota is not stated.",
+  "docs": "https://flakyapi.dev/",
+  "source": "https://flakyapi.dev/",
+  "endpoints": [
+    "GET /v1/products",
+    "GET /v1/posts"
+  ],
+  "tags": [
+    "mock api",
+    "error handling",
+    "retries",
+    "latency"
+  ]
+}

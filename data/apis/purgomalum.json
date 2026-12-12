@@ -1,0 +1,25 @@
+{
+  "slug": "purgomalum",
+  "name": "PurgoMalum",
+  "provider": "PurgoMalum",
+  "category": "data-validation",
+  "description": "Flag unwanted words in a text field or replace them before showing the result.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public text filter",
+  "terms": "The hosted service takes text in a URL and requires no key. Keep sensitive text out of requests. No fixed request cap was confirmed.",
+  "docs": "https://www.purgomalum.com/",
+  "source": "https://www.purgomalum.com/service/json?text=hello",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /service/json",
+    "GET /service/xml",
+    "GET /service/containsprofanity"
+  ],
+  "tags": [
+    "profanity",
+    "text moderation",
+    "word filter"
+  ]
+}

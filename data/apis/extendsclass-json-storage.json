@@ -1,0 +1,27 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "slug": "extendsclass-json-storage",
+  "name": "ExtendsClass JSON Storage",
+  "provider": "ExtendsClass",
+  "description": "Store small JSON documents in bins and retrieve them from test clients.",
+  "terms": "A free account supplies an API key and 10 MB of storage. Bins can hold up to 100 KB each and are public by default. Private bins require a security key.",
+  "docs": "https://extendsclass.com/json-storage.html",
+  "source": "https://extendsclass.com/json-storage.html",
+  "endpoints": [
+    "GET /bin/{id}",
+    "POST /bin"
+  ],
+  "tags": [
+    "JSON",
+    "storage",
+    "mock data",
+    "prototyping"
+  ]
+}

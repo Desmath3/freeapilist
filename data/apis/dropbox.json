@@ -1,0 +1,24 @@
+{
+  "slug": "dropbox",
+  "name": "Dropbox API",
+  "provider": "Dropbox",
+  "category": "cloud-storage",
+  "description": "List files and folders in a connected Dropbox account and follow changes with a cursor.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "2 GB on Dropbox Basic",
+  "terms": "The API works with free Basic accounts, which include 2 GB of storage. Register an app and request the user’s consent. Development apps have user limits and wider distribution may require review.",
+  "docs": "https://developers.dropbox.com/en-us/dbx-team-files-guide",
+  "source": "https://www.dropbox.com/developers/support",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /2/files/list_folder",
+    "POST /2/files/list_folder/continue"
+  ],
+  "tags": [
+    "folder sync",
+    "file metadata",
+    "cloud drive"
+  ]
+}

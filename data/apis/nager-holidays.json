@@ -1,0 +1,23 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "nager-holidays",
+  "name": "Nager.Holidays",
+  "provider": "Nager.Holidays",
+  "description": "Get public holidays by country and year, including regional observances.",
+  "terms": "The hosted API is free for private and nonprofit projects and publishes no request cap. Commercial use requires active sponsorship. Nager.Date now directs developers to this service.",
+  "docs": "https://nagerholidays.com/api",
+  "source": "https://nagerholidays.com/legal/termsofservice",
+  "endpoints": [
+    "GET /api/v4/Holidays/{countryCode}/{year}"
+  ],
+  "tags": [
+    "Nager.Date",
+    "public holidays",
+    "countries",
+    "regional holidays"
+  ]
+}

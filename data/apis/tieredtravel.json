@@ -1,0 +1,26 @@
+{
+  "slug": "tieredtravel",
+  "name": "TieredTravel",
+  "provider": "TieredTravel",
+  "category": "transport",
+  "description": "Browse published travel destinations and compare typical daily budgets by city.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "minute"
+  },
+  "terms": "Anonymous usage is limited by IP. Optional tokens receive 1,000 requests a minute per client. Check the terms before republishing guides.",
+  "docs": "https://tieredtravel.com/api-docs",
+  "source": "https://tieredtravel.com/api/v1/destinations?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/destinations",
+    "GET /api/v1/destinations/{slug}"
+  ],
+  "tags": [
+    "cities",
+    "travel",
+    "budget"
+  ]
+}

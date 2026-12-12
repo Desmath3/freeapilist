@@ -1,0 +1,26 @@
+{
+  "slug": "the-news-api",
+  "name": "The News API",
+  "provider": "The News API",
+  "category": "news",
+  "description": "Find real-time headlines and top news stories by locale and language.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "The free token covers up to three articles per news request and includes headline and top story metadata. No payment details are needed.",
+  "docs": "https://www.thenewsapi.com/documentation",
+  "source": "https://www.thenewsapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/news/headlines",
+    "GET /v1/news/top"
+  ],
+  "tags": [
+    "top stories",
+    "international news",
+    "headlines"
+  ]
+}

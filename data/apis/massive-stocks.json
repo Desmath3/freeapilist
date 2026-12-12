@@ -1,0 +1,25 @@
+{
+  "slug": "massive-stocks",
+  "name": "Massive Stocks",
+  "provider": "Massive",
+  "category": "finance",
+  "description": "Browse US stock tickers and their reference details through the former Polygon API.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5,
+    "period": "minute"
+  },
+  "terms": "Stocks Basic is free for individual use. It covers US stock reference data, end-of-day data and up to two years of history. Business use requires a separate plan.",
+  "docs": "https://massive.com/docs/rest/stocks/tickers/all-tickers",
+  "source": "https://massive.com/pricing?product=stocks",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/reference/tickers"
+  ],
+  "tags": [
+    "polygon.io",
+    "us equities",
+    "tickers"
+  ]
+}

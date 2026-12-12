@@ -1,0 +1,24 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "birkinbagstock",
+  "name": "BirkinBagStock",
+  "provider": "BirkinBagStock",
+  "description": "Compare Hermès Birkin resale listings and recent auction results.",
+  "terms": "The public inventory feed needs no key. Cite BirkinBagStock and keep its links when displaying listings. A fixed call limit is not stated.",
+  "docs": "https://birkinbagstock.com/api-docs",
+  "source": "https://birkinbagstock.com/.well-known/openapi.json",
+  "endpoints": [
+    "GET /api/v1/inventory",
+    "GET /api/v1/auction-results"
+  ],
+  "tags": [
+    "handbags",
+    "resale",
+    "hermes",
+    "auctions"
+  ]
+}

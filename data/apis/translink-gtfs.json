@@ -1,0 +1,23 @@
+{
+  "slug": "translink-gtfs",
+  "name": "TransLink Schedule Feed",
+  "provider": "TransLink",
+  "category": "transport",
+  "description": "Import the transit schedule for Metro Vancouver from weekly GTFS releases.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Public GTFS schedule",
+  "terms": "The public schedule feed has no listed key requirement. Display TransLink’s prescribed attribution. Charging users directly or indirectly can trigger additional conditions or fees. Real-time APIs use a separate key.",
+  "docs": "https://www.translink.ca/about-us/doing-business-with-translink/app-developer-resources/gtfs/gtfs-data",
+  "source": "https://www.translink.ca/about-us/doing-business-with-translink/app-developer-resources/gtfs/gtfs-data",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /gtfs/google_transit.zip"
+  ],
+  "tags": [
+    "canada",
+    "vancouver",
+    "gtfs"
+  ]
+}

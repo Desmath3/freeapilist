@@ -1,0 +1,27 @@
+{
+  "slug": "pexafy",
+  "name": "Pexafy",
+  "provider": "Pexafy",
+  "category": "art-design",
+  "description": "Search stock photos by keyword, color, orientation and license.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "The ongoing free plan includes one API key, 5,000 requests per month and 20 per minute without a card. Check each photo’s source license and attribution requirements.",
+  "docs": "https://docs.pexafy.com/api-reference/search/search-photos-by-text",
+  "source": "https://docs.pexafy.com/plans",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/search/photos",
+    "GET /api/v1/facets/colors"
+  ],
+  "tags": [
+    "stock photography",
+    "image search",
+    "color",
+    "license filters"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "advice-slip",
+  "name": "Advice Slip",
+  "provider": "Advice Slip",
+  "description": "Get a short piece of advice at random, by ID or by keyword.",
+  "terms": "The JSON API is free without a key. Random results are cached for two seconds, so rapid repeat calls can return the same advice.",
+  "docs": "https://api.adviceslip.com/",
+  "source": "https://api.adviceslip.com/",
+  "endpoints": [
+    "GET /advice",
+    "GET /advice/{slip_id}",
+    "GET /advice/search/{query}"
+  ],
+  "tags": [
+    "advice",
+    "random",
+    "sayings"
+  ]
+}

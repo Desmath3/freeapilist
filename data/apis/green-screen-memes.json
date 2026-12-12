@@ -1,0 +1,26 @@
+{
+  "slug": "green-screen-memes",
+  "name": "Green Screen Memes Sandbox",
+  "provider": "Green Screen Memes",
+  "category": "entertainment",
+  "description": "Search a catalog of video meme templates and inspect trending clip metadata while developing an app.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 30000,
+    "period": "month"
+  },
+  "terms": "The free sandbox allows 30,000 API calls per month and 120 per minute for building and testing only. The 50 video downloads are one-time. Publishing to end users requires a paid plan.",
+  "docs": "https://api.greenscreenmemes.app/docs",
+  "source": "https://api.greenscreenmemes.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/memes",
+    "GET /v1/trending"
+  ],
+  "tags": [
+    "meme templates",
+    "video metadata",
+    "sandbox"
+  ]
+}

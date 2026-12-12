@@ -1,0 +1,26 @@
+{
+  "slug": "needaticket",
+  "name": "NeedATicket",
+  "provider": "NeedATicket.co.uk",
+  "category": "events",
+  "description": "Find the lowest listed resale ticket prices and recent price history for UK events.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "hour"
+  },
+  "terms": "Each address gets 60 price feed calls per hour. Travel data has its own hourly budget. Attribute displayed prices to NeedATicket.co.uk and link to the event. Listings can change.",
+  "docs": "https://needaticket.co.uk/developers",
+  "source": "https://needaticket.co.uk/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /prices.json",
+    "GET /travel.json"
+  ],
+  "tags": [
+    "ticket prices",
+    "united kingdom",
+    "live shows"
+  ]
+}

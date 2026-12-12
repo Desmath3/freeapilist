@@ -1,0 +1,25 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "sellerscalc-marketplace-fees",
+  "name": "SellersCalc Marketplace Fees",
+  "provider": "SellersCalc",
+  "description": "Read published seller fees for US marketplaces and payment platforms.",
+  "terms": "The JSON files need no key and have no published rate cap. Credit SellersCalc under CC BY 4.0 and check the source links and verification dates for each rate.",
+  "docs": "https://www.sellerscalc.com/data",
+  "source": "https://www.sellerscalc.com/data",
+  "endpoints": [
+    "GET /data/index.json",
+    "GET /data/fees.json",
+    "GET /data/fees/{platform}.json"
+  ],
+  "tags": [
+    "seller fees",
+    "marketplaces",
+    "payments",
+    "ecommerce"
+  ]
+}

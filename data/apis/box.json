@@ -1,0 +1,24 @@
+{
+  "slug": "box",
+  "name": "Box Platform",
+  "provider": "Box",
+  "category": "cloud-storage",
+  "description": "Browse a folder’s files, links and subfolders while building a Box integration.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 GB developer storage",
+  "terms": "The free developer account includes 10 GB of storage, one file version and a 250 MB limit per file. OAuth is supported. Review the plan requirements before rolling out a multi-user integration.",
+  "docs": "https://developer.box.com/reference/get-folders-id-items",
+  "source": "https://developer.box.com/guides/getting-started/free-developer-plan",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /2.0/folders/{folder_id}/items"
+  ],
+  "tags": [
+    "cloud storage",
+    "folders",
+    "file metadata",
+    "document management"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "vuntum",
+  "name": "Vuntum",
+  "provider": "Vuntum",
+  "category": "open-data",
+  "description": "Browse public robot catalog entries and compare models by market segment.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 300,
+    "period": "day"
+  },
+  "terms": "The REST service permits 300 requests a day and 120 a minute per IP. Attribute Vuntum. CC BY-NC 4.0 limits reuse to noncommercial work.",
+  "docs": "https://vuntum.com/en/api-mcp",
+  "source": "https://vuntum.com/api/v1/robots?segment=toy&limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/robots"
+  ],
+  "tags": [
+    "catalog",
+    "robotics",
+    "products"
+  ]
+}

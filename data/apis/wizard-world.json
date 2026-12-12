@@ -1,0 +1,26 @@
+{
+  "slug": "wizard-world",
+  "name": "Wizard World API",
+  "provider": "MossPiglets",
+  "category": "books",
+  "description": "Explore Harry Potter house details, fictional characters and spells from a fan-maintained catalog.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public fan catalog",
+  "terms": "The hosted read routes require no key and publish no fixed request quota. The repository license covers the code. Check the underlying fan wiki and franchise rights before reusing content.",
+  "docs": "https://wizard-world-api.herokuapp.com/swagger/index.html",
+  "source": "https://github.com/MossPiglets/WizardWorldAPI",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /Houses",
+    "GET /Wizards",
+    "GET /Spells"
+  ],
+  "tags": [
+    "harry potter",
+    "fiction",
+    "characters",
+    "hogwarts"
+  ]
+}

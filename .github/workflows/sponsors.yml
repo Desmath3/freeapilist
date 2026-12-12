@@ -1,0 +1,115 @@
+name: Sponsorships
+
+on:
+  repository_dispatch:
+    types: [sponsor_update]
+  pull_request_target:
+    branches: [main]
+    types: [closed]
+  schedule:
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+    inputs:
+      key:
+        description: 'Optional public placement UUID to recover a missing review. Leave blank to reconcile and rebuild.'
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+env:
+  SPONSOR_APP_LOGIN: ${{ vars.SPONSOR_APP_LOGIN }}
+  SPONSOR_MAINTAINERS: ${{ vars.SPONSOR_MAINTAINERS }}
+  SPONSOR_WORKER_URL: ${{ vars.SPONSOR_WORKER_URL }}
+
+jobs:
+  review:
+    if: >-
+      github.ref == 'refs/heads/main' && vars.SPONSOR_WORKER_URL != '' &&
+      ((github.event_name == 'repository_dispatch' && github.actor == vars.SPONSOR_DISPATCH_LOGIN &&
+        github.event.client_payload.action == 'review') ||
+       (github.event_name == 'workflow_dispatch' && inputs.key != ''))
+    environment: sponsorships
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: sponsor-review-${{ github.event.client_payload.key || inputs.key }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: ./.github/actions/sponsor-runtime
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        id: app
+        with:
+          client-id: ${{ vars.SPONSOR_APP_CLIENT_ID }}
+          private-key: ${{ secrets.SPONSOR_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+      - name: Open a single editorial review
+        run: node --experimental-strip-types scripts/sponsor-automation.mjs review
+        env:
+          GITHUB_TOKEN: ${{ steps.app.outputs.token }}
+          ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
+          SNAPSHOT_TOKEN: ${{ secrets.SNAPSHOT_TOKEN }}
+
+  decision:
+    if: >-
+      github.event_name == 'pull_request_target' && vars.SPONSOR_WORKER_URL != '' &&
+      github.event.pull_request.user.type == 'Bot' &&
+      github.event.pull_request.user.login == vars.SPONSOR_APP_LOGIN &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.event.pull_request.head.ref, 'sponsor/')
+    environment: sponsorships
+    permissions:
+      contents: read
+      pull-requests: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # github.sha is the trusted base revision for pull_request_target.
+      # Never check out, build or install code from the PR head.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: ./.github/actions/sponsor-runtime
+      - name: Confirm the review and record its outcome
+        run: node --experimental-strip-types scripts/sponsor-automation.mjs decision
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
+
+  rebuild:
+    if: >-
+      github.ref == 'refs/heads/main' && vars.SPONSOR_WORKER_URL != '' &&
+      ((github.event_name == 'repository_dispatch' && github.actor == vars.SPONSOR_DISPATCH_LOGIN &&
+        github.event.client_payload.action == 'rebuild') ||
+       (github.event_name == 'workflow_dispatch' && inputs.key == '') ||
+       github.event_name == 'schedule')
+    environment: sponsorships
+    permissions:
+      contents: read
+      actions: read
+    concurrency:
+      group: sponsorship-publication
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: ./.github/actions/sponsor-runtime
+      - name: Rebuild verified main and compare published inventory
+        run: node --experimental-strip-types scripts/sponsor-automation.mjs rebuild
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ADMIN_TOKEN: ${{ github.event_name != 'repository_dispatch' && secrets.ADMIN_TOKEN || '' }}
+          SNAPSHOT_TOKEN: ${{ secrets.SNAPSHOT_TOKEN }}
+          SITE_ORIGIN: ${{ vars.SITE_ORIGIN }}
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_SERVICE_ID: ${{ vars.RAILWAY_SERVICE_ID }}
+          RAILWAY_ENVIRONMENT_ID: ${{ vars.RAILWAY_ENVIRONMENT_ID }}

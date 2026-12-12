@@ -1,0 +1,26 @@
+{
+  "slug": "mod-io",
+  "name": "mod.io REST API",
+  "provider": "mod.io",
+  "category": "games",
+  "description": "Browse the game catalog and discover available modding communities.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Approved users can access the API for free with a mod.io account and key. User-linked API keys allow 60 requests per minute. Show mod.io branding and observe any endpoint-specific limits.",
+  "docs": "https://docs.mod.io/restapi/introduction",
+  "source": "https://mod.io/legal/apiterms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/games",
+    "GET /v1/games/{game-id}"
+  ],
+  "tags": [
+    "mods",
+    "game catalog",
+    "modding"
+  ]
+}

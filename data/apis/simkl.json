@@ -1,0 +1,28 @@
+{
+  "slug": "simkl",
+  "name": "Simkl API",
+  "provider": "Simkl",
+  "category": "entertainment",
+  "description": "Find movie, TV and anime metadata by title or external database ID.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "Public search uses an app client ID, name and version. GET requests are limited to 10 per second, with daily limits depending on authorization. Credit Simkl visibly. Apps earning $150 a month or more need a commercial license.",
+  "docs": "https://api.simkl.org/guides/search",
+  "source": "https://api.simkl.org/api-rules",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search/movie",
+    "GET /search/tv",
+    "GET /search/anime"
+  ],
+  "tags": [
+    "film",
+    "television",
+    "anime",
+    "metadata"
+  ]
+}

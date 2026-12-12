@@ -1,0 +1,26 @@
+{
+  "slug": "etherscan",
+  "name": "Etherscan",
+  "provider": "Etherscan",
+  "category": "blockchain",
+  "description": "List supported Ethereum-compatible networks and their block explorers.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100000,
+    "period": "day"
+  },
+  "terms": "The free API key covers selected chains and allows up to three calls per second. Calls stop at 100,000 per day with no overage fees. Pro endpoints are excluded.",
+  "docs": "https://docs.etherscan.io/api-reference/endpoint/chainlist",
+  "source": "https://docs.etherscan.io/resources/rate-limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/chainlist"
+  ],
+  "tags": [
+    "ethereum",
+    "network metadata",
+    "block explorers",
+    "chain ids"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "data-gouv-fr",
+  "name": "Data.gouv.fr Catalog",
+  "provider": "Data.gouv.fr",
+  "category": "government",
+  "description": "Search French open datasets and identify their publishing organizations and resources.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open dataset discovery",
+  "terms": "Public catalog reads do not require credentials. Follow the pagination links and check the reuse license attached to each dataset. Publishing changes requires separate access.",
+  "docs": "https://guides.data.gouv.fr/api-de-data.gouv.fr/reference/datasets",
+  "source": "https://www.data.gouv.fr/api/1/datasets/?page_size=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/1/datasets/"
+  ],
+  "tags": [
+    "France",
+    "public datasets",
+    "metadata"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "botledger",
+  "name": "BotLedger",
+  "provider": "BotLedger",
+  "category": "security",
+  "description": "Review crawler traffic on a website you operate and track the usage of your account.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The free key covers 10,000 calls a month. Review the privacy policy before sharing any request metadata with a third party.",
+  "docs": "https://aibots.kaderagha.com/api-docs",
+  "source": "https://aibots.kaderagha.com/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/aibots/v1/usage",
+    "POST /api/aibots/v1/verify-signature"
+  ],
+  "tags": [
+    "website administration",
+    "traffic",
+    "usage"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "wallhaven",
+  "name": "Wallhaven",
+  "provider": "wallhaven.cc",
+  "category": "art-design",
+  "description": "Find wallpapers by keyword, resolution and aspect ratio.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 45,
+    "period": "minute"
+  },
+  "terms": "Public searches work without a key and default to safe-for-work wallpapers. The API allows 45 requests per minute. The API reference does not grant blanket commercial rights to the images.",
+  "docs": "https://wallhaven.cc/help/api",
+  "source": "https://wallhaven.cc/help/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/tag/{id}"
+  ],
+  "tags": [
+    "wallpapers",
+    "backgrounds",
+    "resolution",
+    "tags"
+  ]
+}

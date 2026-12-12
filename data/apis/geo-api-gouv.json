@@ -1,0 +1,26 @@
+{
+  "slug": "geo-api-gouv",
+  "name": "API Découpage administratif",
+  "provider": "French government",
+  "category": "geolocation",
+  "description": "Retrieve French communes, departments and regions with official administrative codes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open administrative data",
+  "terms": "Public JSON routes require no key. Cache reference lists and follow the source datasets’ reuse terms. This service provides administrative records rather than street address matching.",
+  "docs": "https://geo.api.gouv.fr/decoupage-administratif",
+  "source": "https://geo.api.gouv.fr/decoupage-administratif/communes",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /communes",
+    "GET /departements",
+    "GET /regions"
+  ],
+  "tags": [
+    "France",
+    "regions",
+    "INSEE",
+    "municipalities"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "nekos-best",
+  "name": "NekosBest API",
+  "provider": "NEKOSBEST",
+  "category": "anime",
+  "description": "Discover anime reaction categories, available formats and image credits.",
+  "summary": "Anime reactions and category metadata.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "200 / minute per category",
+  "terms": "Free for noncommercial use by people aged 13 or older. Category requests allow 200 per minute per category. Search allows seven calls per five seconds. Keep credits intact. Rehosting, bulk downloads and AI training are prohibited.",
+  "docs": "https://docs.nekos.best/getting-started/api-endpoints.html",
+  "source": "https://docs.nekos.best/legal/tos",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/endpoints",
+    "GET /api/v2/search"
+  ],
+  "tags": [
+    "anime",
+    "reactions",
+    "gifs",
+    "categories"
+  ]
+}

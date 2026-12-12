@@ -1,0 +1,23 @@
+{
+  "slug": "church-calendar",
+  "name": "Church Calendar API",
+  "provider": "Church Calendar API",
+  "category": "calendar",
+  "description": "Read Roman Catholic liturgical dates, seasons and daily celebrations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public reference service runs over unencrypted HTTP only. The maintainer offers no availability guarantee and suggests self-hosting for heavy use. No fixed request cap is documented.",
+  "docs": "https://github.com/igneus/church-calendar-api",
+  "source": "https://github.com/igneus/church-calendar-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v0/en/calendars",
+    "GET /api/v0/en/calendars/default/today"
+  ],
+  "tags": [
+    "liturgical calendar",
+    "Catholic",
+    "feast days"
+  ]
+}

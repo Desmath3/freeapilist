@@ -1,0 +1,23 @@
+{
+  "slug": "nantes-open-data",
+  "name": "Nantes Métropole Open Data",
+  "provider": "Nantes Métropole",
+  "category": "government",
+  "description": "Search open datasets and descriptions from the Nantes metropolitan area.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open catalog search",
+  "terms": "The public Explore API supports anonymous catalog requests. Individual datasets may have separate use conditions. The portal gives no general free request quota.",
+  "docs": "https://data.nantesmetropole.fr/api-console/explore/v2.1/",
+  "source": "https://data.nantesmetropole.fr/api/explore/v2.1/catalog/datasets?limit=0",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/explore/v2.1/catalog/datasets"
+  ],
+  "tags": [
+    "france",
+    "nantes",
+    "municipal data"
+  ]
+}

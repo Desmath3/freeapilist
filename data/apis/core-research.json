@@ -1,0 +1,25 @@
+{
+  "slug": "core-research",
+  "name": "CORE API",
+  "provider": "CORE",
+  "category": "science",
+  "description": "Search scholarly papers from open repositories and academic journals.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5,
+    "period": "10 seconds"
+  },
+  "terms": "Eligible individuals and public research organizations can use the free license under CORE’s terms. Allow five single requests or one batch per ten seconds.",
+  "docs": "https://api.core.ac.uk/docs/v3",
+  "source": "https://core.ac.uk/services/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/search/works/"
+  ],
+  "tags": [
+    "research papers",
+    "open access",
+    "repositories"
+  ]
+}

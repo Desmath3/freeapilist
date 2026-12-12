@@ -1,0 +1,23 @@
+{
+  "slug": "urlchart",
+  "name": "UrlChart",
+  "provider": "UrlChart",
+  "category": "development",
+  "description": "Generate chart images with URL parameters for data, labels and image dimensions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 unique renders / month",
+  "terms": "The free tier counts unique renders. Keep each dimension within 1,000 pixels and the total image size at or below one megapixel. Use public chart data in URLs.",
+  "docs": "https://urlchart.com/",
+  "source": "https://urlchart.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /chart"
+  ],
+  "tags": [
+    "charts",
+    "png",
+    "data visualization"
+  ]
+}

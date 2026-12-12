@@ -1,0 +1,23 @@
+{
+  "slug": "nhs-scotland-open-data",
+  "name": "Scottish Health and Social Care Open Data",
+  "provider": "Public Health Scotland",
+  "category": "health",
+  "description": "Find Scottish health and social care dataset descriptions and release dates.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public catalog",
+  "terms": "The portal publishes open data under the Open Government Licence. Credit the publisher and check each dataset for exceptions.",
+  "docs": "https://www.opendata.nhs.scot/",
+  "source": "https://www.opendata.nhs.scot/api/3/action/package_search?rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "scotland",
+    "nhs",
+    "ckan"
+  ]
+}

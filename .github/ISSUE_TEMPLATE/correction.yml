@@ -1,0 +1,25 @@
+name: Correct a listing
+description: Report changed access terms, a broken link or a retired API.
+title: "Correct listing – "
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Listing URL or API name
+      placeholder: GitHub REST API
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed?
+      description: Identify the inaccurate detail and its replacement, or explain why the listing should be removed. Keep credentials and private account details out of the report.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Supporting link
+      description: Share the provider’s current documentation, pricing or retirement notice. For a broken link, include the failing URL if no replacement is available.
+    validations:
+      required: true

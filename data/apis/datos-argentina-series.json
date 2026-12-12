@@ -1,0 +1,24 @@
+{
+  "slug": "datos-argentina-series",
+  "name": "Datos Argentina Time Series",
+  "provider": "Datos Argentina",
+  "category": "government",
+  "description": "Search Argentine economic and social indicators by keyword to find their series identifiers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open time-series search",
+  "terms": "Use the search endpoint to identify series before downloading observations. Limit result sizes and retain the publisher, period and units when presenting statistics.",
+  "docs": "https://datosgobar.github.io/series-tiempo-ar-api/referencia/operations/search/",
+  "source": "https://apis.datos.gob.ar/series/api/search/?q=ipc&limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /series/api/search/"
+  ],
+  "tags": [
+    "Argentina",
+    "time series",
+    "economic indicators",
+    "statistics"
+  ]
+}

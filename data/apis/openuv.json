@@ -1,0 +1,25 @@
+{
+  "slug": "openuv",
+  "name": "OpenUV",
+  "provider": "OpenUV",
+  "category": "weather",
+  "description": "Get the current ultraviolet index and daily peak UV estimates.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "The Free Forever tier includes up to 50 calls a day. Supply your API key in the x-access-token header. The public pricing table does not establish commercial rights.",
+  "docs": "https://www.openuv.io/",
+  "source": "https://www.openuv.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/uv"
+  ],
+  "tags": [
+    "UV index",
+    "ultraviolet",
+    "solar radiation"
+  ]
+}

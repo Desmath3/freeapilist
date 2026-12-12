@@ -1,0 +1,23 @@
+{
+  "slug": "webump-sandbox",
+  "name": "weBump Sandbox",
+  "provider": "weBump",
+  "category": "games",
+  "description": "Test how games read saved state for fictional players in a sandbox.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free one-hour sandbox sessions",
+  "terms": "Each development session uses a temporary sandbox token and expires after one hour. Use synthetic data only. The live API requires project approval and player consent.",
+  "docs": "https://developer.webump.app/",
+  "source": "https://developer.webump.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/me/state"
+  ],
+  "tags": [
+    "game development",
+    "sandbox",
+    "game saves"
+  ]
+}

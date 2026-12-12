@@ -1,0 +1,23 @@
+{
+  "category": "data-validation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "numlookupapi",
+  "name": "NumLookupAPI",
+  "provider": "NumLookupAPI",
+  "description": "Validate phone number formats and look up country and carrier details.",
+  "terms": "The no-card plan allows 250 checks monthly and 10 requests per minute for personal projects or testing. Calls stop once the quota is used. Only submit authorized data.",
+  "docs": "https://numlookupapi.com/docs/validate/",
+  "source": "https://numlookupapi.com/pricing/",
+  "endpoints": [
+    "GET /v1/validate/{number}"
+  ],
+  "tags": [
+    "phone validation",
+    "carrier",
+    "number format"
+  ],
+  "allowance": "250 phone checks per month"
+}

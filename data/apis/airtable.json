@@ -1,0 +1,26 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "slug": "airtable",
+  "name": "Airtable Web API",
+  "provider": "Airtable",
+  "description": "Read and update records in Airtable bases from your applications.",
+  "terms": "Free workspaces have 1,000 API calls a month across all bases. Each base also has a limit of five requests per second. Use a personal access token or OAuth.",
+  "docs": "https://support.airtable.com/docs/getting-started-with-airtables-web-api",
+  "source": "https://support.airtable.com/docs/managing-api-call-limits-in-airtable",
+  "endpoints": [
+    "GET /v0/{baseId}/{tableId}"
+  ],
+  "tags": [
+    "spreadsheets",
+    "databases",
+    "records",
+    "automation"
+  ]
+}

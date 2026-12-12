@@ -1,0 +1,25 @@
+{
+  "slug": "what3words-autosuggest",
+  "name": "what3words AutoSuggest",
+  "provider": "what3words",
+  "category": "geolocation",
+  "description": "Suggest valid three-word addresses from partial or mistyped input.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "second"
+  },
+  "terms": "The free plan supports collecting and validating three-word addresses with AutoSuggest. Coordinate conversions require another plan.",
+  "docs": "https://developer.what3words.com/public-api/docs",
+  "source": "https://accounts.what3words.com/select-plan",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/autosuggest"
+  ],
+  "tags": [
+    "what3words",
+    "autocomplete",
+    "address validation"
+  ]
+}

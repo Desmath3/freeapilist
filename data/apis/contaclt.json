@@ -1,0 +1,23 @@
+{
+  "slug": "contaclt",
+  "name": "ContaCLT",
+  "provider": "ContaCLT",
+  "category": "government",
+  "description": "Read the published Brazilian payroll and contribution tables for 2026.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free annual reference tables",
+  "terms": "Credit ContaCLT and link to the relevant calculator where possible. Responses are cached for an hour. Use the published data files for high volumes.",
+  "docs": "https://contaclt.com/dados/api/",
+  "source": "https://contaclt.com/dados/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/tabelas"
+  ],
+  "tags": [
+    "brazil",
+    "labor",
+    "payroll tables"
+  ]
+}

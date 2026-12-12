@@ -1,0 +1,23 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "editpdf-compress",
+  "name": "EditPDF Compress API",
+  "provider": "editpdf.tools",
+  "description": "Reduce the file size of unencrypted PDFs with a single HTTP request.",
+  "terms": "The free key covers 30 PDFs each month, resetting on the first in UTC. Each file can be up to 10 MB. Send at most one file per minute.",
+  "docs": "https://editpdf.tools/compress-pdf-api",
+  "source": "https://editpdf.tools/compress-pdf-api",
+  "endpoints": [
+    "POST /v1/compress"
+  ],
+  "tags": [
+    "pdf",
+    "compression",
+    "file size"
+  ],
+  "allowance": "30 PDFs per month"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "synonyms",
+  "name": "Synonyms.com",
+  "provider": "STANDS4",
+  "category": "dictionaries",
+  "description": "Look up synonyms and antonyms for a word and organize related terms by part of speech.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Free use covers up to 100 queries per day. Requests need a developer user ID and token. Contact STANDS4 for a commercial license.",
+  "docs": "https://www.synonyms.com/synonyms_api.php",
+  "source": "https://www.synonyms.com/synonyms_api.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /services/v2/syno.php"
+  ],
+  "tags": [
+    "thesaurus",
+    "antonyms",
+    "synonyms"
+  ]
+}

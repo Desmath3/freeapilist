@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "hirelayer",
+  "name": "HireLayer",
+  "provider": "HireLayer",
+  "description": "Extract structured skills and hiring criteria from job descriptions.",
+  "terms": "The no-card plan renews 50 shared credits monthly. Extracting criteria is free. Replacing a stored job can consume credits if scores must be recalculated.",
+  "docs": "https://hirelayer.co/api-docs/extract-criteria",
+  "source": "https://hirelayer.co/pricing",
+  "endpoints": [
+    "POST /api/v4/jobs/extract-criteria"
+  ],
+  "tags": [
+    "job descriptions",
+    "skills",
+    "criteria",
+    "recruiting"
+  ],
+  "allowance": "50 shared credits per month"
+}

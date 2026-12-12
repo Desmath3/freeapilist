@@ -1,0 +1,25 @@
+{
+  "slug": "gutendex",
+  "name": "Gutendex",
+  "provider": "Gareth Johnson",
+  "category": "books",
+  "description": "Find Project Gutenberg ebook metadata, subjects, authors and download formats.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public test queries",
+  "terms": "Use the hosted endpoint for occasional queries. The maintainer requests a self-hosted instance for long-term use. Check the copyright status of each ebook in your jurisdiction.",
+  "docs": "https://gutendex.com/",
+  "source": "https://gutendex.com/books/1342/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /books/",
+    "GET /books/{id}/"
+  ],
+  "tags": [
+    "project gutenberg",
+    "ebooks",
+    "metadata",
+    "authors"
+  ]
+}

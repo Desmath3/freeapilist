@@ -1,0 +1,27 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "slug": "kiprio-uk-postcode",
+  "name": "Kiprio UK Postcode",
+  "provider": "Kiprio",
+  "description": "Look up UK postcode districts, wards and nearby postcodes.",
+  "terms": "The public plan allows 500 requests per day without a key or signup. Bulk requests accept up to 100 postcodes at once.",
+  "docs": "https://kiprio.com/uk-postcode-api/",
+  "source": "https://kiprio.com/uk-postcode-api/",
+  "endpoints": [
+    "GET /v1/postcode/{postcode}",
+    "GET /v1/postcode/reverse"
+  ],
+  "tags": [
+    "uk",
+    "postcodes",
+    "wards",
+    "geocoding"
+  ]
+}

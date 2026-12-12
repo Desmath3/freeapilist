@@ -1,0 +1,23 @@
+{
+  "slug": "palimpsest",
+  "name": "Palimpsest Public Readings",
+  "provider": "Palimpsest",
+  "category": "open-data",
+  "description": "Browse published economic research datasets, source notes and update schedules.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public readings",
+  "terms": "The developer guide permits keyless public reads. Check each reading’s source rights and publication date before reusing it.",
+  "docs": "https://www.palimpsest.info/developers.html",
+  "source": "https://www.palimpsest.info/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /readings/catalog.json"
+  ],
+  "tags": [
+    "economics",
+    "catalog",
+    "publications"
+  ]
+}

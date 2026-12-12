@@ -1,0 +1,25 @@
+{
+  "slug": "tradingaihub",
+  "name": "TradingAIHub",
+  "provider": "TradingAIHub",
+  "category": "development",
+  "description": "Search a catalog of finance software and list available tool categories and package names.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "About 120 requests / minute per IP",
+  "terms": "Credit TradingAIHub under CC BY 4.0 when reusing directory data. The REST fair-use ceiling is approximate and varies across servers. The software listed in the catalog has its own licenses.",
+  "docs": "https://tradingaihub.com/developers/",
+  "source": "https://tradingaihub.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/categories",
+    "GET /api/v1/tools",
+    "GET /api/v1/search"
+  ],
+  "tags": [
+    "software directory",
+    "finance tools",
+    "metadata"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "shortcut",
+  "name": "Shortcut REST API",
+  "provider": "Shortcut",
+  "description": "Read team assignments and organize project work across iterations.",
+  "terms": "The Free plan is available separately from the paid trial. API tokens grant access according to their scopes and workspace membership. Use cursor pagination for lists.",
+  "docs": "https://developer.shortcut.com/api/rest/v4/",
+  "source": "https://www.shortcut.com/pricing",
+  "endpoints": [
+    "GET /api/v4/{workspace-slug}/iterations/{iteration-public-id}/associated-teams"
+  ],
+  "tags": [
+    "iterations",
+    "project management",
+    "teams",
+    "agile"
+  ]
+}

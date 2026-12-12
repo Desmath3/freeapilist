@@ -1,0 +1,25 @@
+{
+  "slug": "ipidb-blacklist",
+  "name": "IPIDB Blacklist",
+  "provider": "IPIDB",
+  "category": "security",
+  "description": "Check the reputation of an address from your application logs against IPIDB’s blacklist.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free plan includes up to 1,000 daily blacklist lookups for testing and personal projects, with no card required. Bulk requests and commercial use need a paid plan.",
+  "docs": "https://ipidb.com/docs/",
+  "source": "https://ipidb.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/blacklist/{ip}"
+  ],
+  "tags": [
+    "ipwhois.net",
+    "reputation",
+    "abuse prevention"
+  ]
+}

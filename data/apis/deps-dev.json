@@ -1,0 +1,24 @@
+{
+  "slug": "deps-dev",
+  "name": "deps.dev API",
+  "provider": "Google",
+  "category": "development",
+  "description": "Explore package versions, open-source licenses and dependency graphs.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Google provides public access without an API key. Its API terms apply, and the reference gives no fixed request quota. Encode slashes in scoped package names.",
+  "docs": "https://docs.deps.dev/api/v3/",
+  "source": "https://security.googleblog.com/2023/04/announcing-depsdev-api-critical.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/systems/{system}/packages/{name}",
+    "GET /v3/systems/{system}/packages/{name}/versions/{version}"
+  ],
+  "tags": [
+    "open source",
+    "dependencies",
+    "licenses",
+    "packages"
+  ]
+}

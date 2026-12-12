@@ -1,0 +1,26 @@
+{
+  "slug": "bluerate",
+  "name": "Bluerate",
+  "provider": "Bluerate",
+  "category": "finance",
+  "description": "Search the US mortgage directory by geography, language and loan type.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The keyless rate limit applies per IP address. Keep the supplied profile links and notices with each result and respect the retry interval. Coverage is limited to the provider’s directory.",
+  "docs": "https://www.bluerate.ai/developers",
+  "source": "https://www.bluerate.ai/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/loan-officers"
+  ],
+  "tags": [
+    "mortgages",
+    "directory",
+    "loans",
+    "United States"
+  ]
+}

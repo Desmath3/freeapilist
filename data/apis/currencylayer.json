@@ -1,0 +1,26 @@
+{
+  "slug": "currencylayer",
+  "name": "Currencylayer",
+  "provider": "APILayer",
+  "category": "finance",
+  "description": "Retrieve daily US dollar exchange quotes and historical rates for a specified date.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Free for non-commercial use up to 100 requests per month. Rates update daily. Changing the source currency requires an upgrade. The plan comparison excludes overages. The signup form reserves card details for paid plans.",
+  "docs": "https://docs.apilayer.com/currencylayer/docs/api-documentation",
+  "source": "https://currencylayer.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /live",
+    "GET /historical"
+  ],
+  "tags": [
+    "exchange rates",
+    "currency",
+    "historical rates"
+  ]
+}

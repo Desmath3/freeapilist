@@ -1,0 +1,24 @@
+{
+  "slug": "face-shape-guide",
+  "name": "Face Shape Guide Lookup",
+  "provider": "My Face Shape Chart",
+  "category": "art-design",
+  "description": "Find published guides to face shapes by keyword or retrieve a guide by ID.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public guide search",
+  "terms": "The public endpoint accepts one keyword query up to 120 characters or a known guide ID up to 80 characters. The specification does not state a fixed quota or commercial reuse rights.",
+  "docs": "https://myfaceshapechart.com/openapi.json",
+  "source": "https://myfaceshapechart.com/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/agent"
+  ],
+  "tags": [
+    "face shape",
+    "style guides",
+    "reference",
+    "guide search"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "coinranking",
+  "name": "Coinranking",
+  "provider": "Coinranking",
+  "description": "List cryptocurrencies and compare their prices, volume and market caps.",
+  "terms": "The free plan provides one API key, 20,000 monthly credits and up to five requests per second. Price history covers one year. REST and streaming share the balance.",
+  "docs": "https://coinranking.com/api/documentation/coins/coins",
+  "source": "https://coinranking.com/api/pricing",
+  "endpoints": [
+    "GET /v2/coins"
+  ],
+  "tags": [
+    "rankings",
+    "prices",
+    "market cap",
+    "historical data"
+  ],
+  "allowance": "20,000 credits per month"
+}

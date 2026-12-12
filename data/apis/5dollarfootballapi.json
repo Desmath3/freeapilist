@@ -1,0 +1,26 @@
+{
+  "slug": "5dollarfootballapi",
+  "name": "5DollarFootballAPI",
+  "provider": "5DollarFootballAPI",
+  "category": "sports",
+  "description": "Read match fixtures and standings across five major football leagues.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "hour"
+  },
+  "terms": "The free key covers the top five leagues with a 20-per-minute burst limit. Link back in public products. Commercial display is allowed but reselling the feed is prohibited.",
+  "docs": "https://5dollarfootballapi.com/docs",
+  "source": "https://5dollarfootballapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/fixtures",
+    "GET /v1/leagues"
+  ],
+  "tags": [
+    "soccer",
+    "fixtures",
+    "standings"
+  ]
+}

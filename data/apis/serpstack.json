@@ -1,0 +1,25 @@
+{
+  "slug": "serpstack",
+  "name": "serpstack",
+  "provider": "APILayer",
+  "category": "development",
+  "description": "Request search results as JSON for a given query and location.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free plan includes 100 searches per month for non-commercial use. It provides JSON results. The signup comparison excludes overages on Free. The signup form reserves card details for paid plans.",
+  "docs": "https://docs.apilayer.com/serpstack/docs/quickstart-guide",
+  "source": "https://serpstack.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search"
+  ],
+  "tags": [
+    "search results",
+    "serp",
+    "google search"
+  ]
+}

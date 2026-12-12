@@ -1,0 +1,23 @@
+{
+  "slug": "colorado-information-marketplace",
+  "name": "Colorado Information Marketplace",
+  "provider": "State of Colorado",
+  "category": "government",
+  "description": "Find Colorado public data sources and browse their dataset descriptions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog metadata",
+  "terms": "The state catalog is hosted on data.colorado.gov. Include the state’s required disclaimers in apps using its data. Anonymous queries may be throttled.",
+  "docs": "https://data.colorado.gov/",
+  "source": "https://data.colorado.gov/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/views/metadata/v1"
+  ],
+  "tags": [
+    "colorado",
+    "state government",
+    "socrata"
+  ]
+}

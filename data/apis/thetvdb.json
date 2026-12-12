@@ -1,0 +1,24 @@
+{
+  "slug": "thetvdb",
+  "name": "TheTVDB API",
+  "provider": "TheTVDB",
+  "category": "entertainment",
+  "description": "Search a community-maintained catalog of television series, films and cast members.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free below $50k annual revenue",
+  "terms": "The project license is free below $50,000 in annual company or project revenue. Register for a key and exchange it for a bearer token. Display the required attribution and link to TheTVDB. Higher revenue tiers are paid.",
+  "docs": "https://github.com/thetvdb/v4-api",
+  "source": "https://www.thetvdb.com/api-information/signup",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v4/search"
+  ],
+  "tags": [
+    "tv",
+    "movies",
+    "series",
+    "metadata"
+  ]
+}

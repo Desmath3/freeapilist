@@ -1,0 +1,26 @@
+{
+  "slug": "openrouter",
+  "name": "OpenRouter",
+  "provider": "OpenRouter",
+  "category": "ai",
+  "description": "Send chat requests to multiple model providers through one API.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "Free models allow 50 requests per UTC day and 20 per minute without a purchase. Failed attempts count toward the daily cap. A negative balance blocks access.",
+  "docs": "https://openrouter.ai/docs/api/api-reference/chat/create-a-chat-completion",
+  "source": "https://openrouter.ai/docs/api_reference/limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/chat/completions"
+  ],
+  "tags": [
+    "chat",
+    "llm",
+    "inference",
+    "model routing"
+  ]
+}

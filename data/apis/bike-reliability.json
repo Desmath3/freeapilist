@@ -1,0 +1,28 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "slug": "bike-reliability",
+  "name": "Bike Reliability",
+  "provider": "Bike Reliability",
+  "description": "Compare UK motorcycle MOT pass rates and common faults by make or model.",
+  "terms": "Anonymous access allows 50 daily calls per IP. A free key raises the daily limit. Cache results and give Bike Reliability visible credit with a followable link under CC BY 4.0.",
+  "docs": "https://bikereliability.co.uk/developers",
+  "source": "https://bikereliability.co.uk/developers",
+  "endpoints": [
+    "GET /api/v1/makes",
+    "GET /api/v1/makes/{slug}",
+    "GET /api/v1/models/{make}/{model}"
+  ],
+  "tags": [
+    "motorcycles",
+    "mot",
+    "reliability",
+    "uk"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "postproxy",
+  "name": "Postproxy",
+  "provider": "Postproxy",
+  "category": "social",
+  "description": "Review scheduled social posts and their delivery status across channels.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 posts / month",
+  "terms": "The free plan allows 10 posts per month through the API or dashboard with no card required. Postproxy and connected social platforms apply additional rate limits.",
+  "docs": "https://postproxy.dev/reference/posts/",
+  "source": "https://postproxy.dev/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/posts",
+    "GET /api/posts/{id}"
+  ],
+  "tags": [
+    "social publishing",
+    "post status",
+    "content calendar"
+  ]
+}

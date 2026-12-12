@@ -1,0 +1,22 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "vantaspec",
+  "name": "VantaSpec",
+  "provider": "VantaSpec",
+  "description": "Search UK computer hardware and compare retailer availability and prices.",
+  "terms": "Catalog searches work without a key, subject to per-IP limits. A free registered key includes 100 requests a day. Account-specific features have separate requirements.",
+  "docs": "https://vantaspec.com/api-docs",
+  "source": "https://vantaspec.com/api-docs",
+  "endpoints": [
+    "GET /api/products/search"
+  ],
+  "tags": [
+    "pc components",
+    "computer hardware",
+    "uk pricing"
+  ]
+}

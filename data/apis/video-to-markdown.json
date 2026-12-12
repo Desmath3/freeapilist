@@ -1,0 +1,23 @@
+{
+  "slug": "video-to-markdown",
+  "name": "Video to Markdown",
+  "provider": "Video to Markdown",
+  "category": "entertainment",
+  "description": "Turn a YouTube link into Markdown with a thumbnail that links back to the video.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public Markdown generator",
+  "terms": "The maintainer provides a public API without a key. Previously processed links can return cached results. Use only public URLs suitable for third-party processing.",
+  "docs": "https://github.com/mikecann/video-to-markdown",
+  "source": "https://github.com/mikecann/video-to-markdown",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/markdown"
+  ],
+  "tags": [
+    "youtube",
+    "markdown",
+    "thumbnails"
+  ]
+}

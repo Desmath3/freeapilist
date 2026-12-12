@@ -1,0 +1,23 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "vibeworker",
+  "name": "Vibeworker",
+  "provider": "Vibeworker",
+  "description": "Filter freelance job listings by budget, skills and project type.",
+  "terms": "Free accounts receive up to 100 job results each day. Listings are delayed by 24 hours. Newer jobs and webhook delivery require a paid plan.",
+  "docs": "https://tryvibeworker.com/docs",
+  "source": "https://tryvibeworker.com/pricing",
+  "endpoints": [
+    "GET /functions/v1/public-jobs"
+  ],
+  "tags": [
+    "freelance",
+    "upwork",
+    "project budget"
+  ],
+  "allowance": "100 job results per day"
+}

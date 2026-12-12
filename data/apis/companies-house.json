@@ -1,0 +1,25 @@
+{
+  "slug": "companies-house",
+  "name": "Companies House Public Data",
+  "provider": "Companies House",
+  "category": "open-data",
+  "description": "Look up a UK company’s registered details and status by company number.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 600,
+    "period": "5 minutes"
+  },
+  "terms": "Public register data is free with an API key. The standard limit is 600 requests in five minutes. Wait for the next window after a 429 response.",
+  "docs": "https://developer-specs.company-information.service.gov.uk/companies-house-public-data-api/reference/company-profile/company-profile",
+  "source": "https://developer.company-information.service.gov.uk/developer-guidelines/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /company/{companyNumber}"
+  ],
+  "tags": [
+    "united kingdom",
+    "business registry",
+    "company profiles"
+  ]
+}

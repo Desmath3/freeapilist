@@ -1,0 +1,26 @@
+{
+  "slug": "mathjs",
+  "name": "math.js Web Service",
+  "provider": "math.js",
+  "category": "science",
+  "description": "Evaluate mathematical expressions, matrices and unit conversions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "day"
+  },
+  "terms": "Each evaluation may run for up to ten seconds. Use GET for a single expression or POST for structured input. The public service does not require an API key.",
+  "docs": "https://api.mathjs.org/",
+  "source": "https://api.mathjs.org/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v4/",
+    "POST /v4/"
+  ],
+  "tags": [
+    "expressions",
+    "unit conversion",
+    "matrices"
+  ]
+}

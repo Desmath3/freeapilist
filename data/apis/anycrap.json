@@ -1,0 +1,27 @@
+{
+  "slug": "anycrap",
+  "name": "Anycrap",
+  "provider": "Anycrap",
+  "category": "entertainment",
+  "description": "Browse a fictional product catalog and choose random items to populate mock storefronts.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The free key allows 60 requests per minute. Results describe fictional products. Confirm rights before reusing product artwork.",
+  "docs": "https://anycrap.shop/developers",
+  "source": "https://anycrap.shop/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/products",
+    "GET /api/v1/products/random",
+    "GET /api/v1/categories"
+  ],
+  "tags": [
+    "mock products",
+    "fictional goods",
+    "humor"
+  ]
+}

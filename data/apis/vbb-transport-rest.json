@@ -1,0 +1,25 @@
+{
+  "slug": "vbb-transport-rest",
+  "name": "VBB transport.rest",
+  "provider": "transport.rest",
+  "category": "transport",
+  "description": "Find stations and other transit locations across Berlin and Brandenburg by name.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "terms": "The public v6 service requires no key. Its normal rate is 100 requests per minute with short bursts up to 200.",
+  "docs": "https://v6.vbb.transport.rest/api.html",
+  "source": "https://v6.vbb.transport.rest/api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /locations"
+  ],
+  "tags": [
+    "berlin",
+    "germany",
+    "public transport"
+  ]
+}

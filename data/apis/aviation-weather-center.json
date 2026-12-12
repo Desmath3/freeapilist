@@ -1,0 +1,27 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "slug": "aviation-weather-center",
+  "name": "Aviation Weather Center",
+  "provider": "NOAA",
+  "description": "Read airport weather observations, terminal forecasts and advisories.",
+  "terms": "Public access allows 100 calls a minute. Most queries return up to 400 records. Set a custom user agent and use the cache files for bulk data.",
+  "docs": "https://aviationweather.gov/data/api/",
+  "source": "https://aviationweather.gov/data/api/",
+  "endpoints": [
+    "GET /api/data/metar",
+    "GET /api/data/taf"
+  ],
+  "tags": [
+    "aviation",
+    "airports",
+    "metar",
+    "taf"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 200,
+    "period": "month"
+  },
+  "slug": "thisispaper",
+  "name": "Thisispaper Intelligence API",
+  "provider": "Thisispaper",
+  "description": "Search curated architecture and design projects and find similar work.",
+  "summary": "Design projects and visual similarity.",
+  "terms": "A free email-issued key covers 200 REST calls per month for personal use and evaluation. Calls stop when the quota runs out. Commercial projects require a paid plan. Anonymous MCP queries return up to five results.",
+  "docs": "https://www.thisispaper.com/intelligence/api-docs",
+  "source": "https://www.thisispaper.com/intelligence/api-docs",
+  "endpoints": [
+    "GET /intelligence/api/v1/search",
+    "GET /intelligence/api/v1/project/{slug}",
+    "GET /intelligence/api/v1/similar/{slug}"
+  ],
+  "tags": [
+    "architecture",
+    "interiors",
+    "design projects",
+    "similarity"
+  ]
+}

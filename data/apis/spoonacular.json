@@ -1,0 +1,25 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "spoonacular",
+  "name": "Spoonacular",
+  "provider": "Spoonacular",
+  "description": "Search for recipes by ingredient and filter results by dietary needs.",
+  "terms": "The direct free plan allows 50 points a day with variable request costs, a hard stop and one call per second. Link back and cache requested results for at most an hour.",
+  "docs": "https://spoonacular.com/food-api/docs",
+  "source": "https://spoonacular.com/food-api/pricing",
+  "endpoints": [
+    "GET /recipes/complexSearch",
+    "GET /recipes/findByIngredients"
+  ],
+  "tags": [
+    "recipes",
+    "nutrition",
+    "ingredients",
+    "cooking"
+  ],
+  "allowance": "50 points per day"
+}

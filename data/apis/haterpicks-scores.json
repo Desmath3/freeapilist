@@ -1,0 +1,25 @@
+{
+  "slug": "haterpicks-scores",
+  "name": "HaterPicks Scores",
+  "provider": "HaterPicks",
+  "category": "sports",
+  "description": "Find league identifiers and final scores for recent games across sports.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The permanent free key covers the scores endpoint. The monthly allowance resets on the first day in UTC. Box scores need Starter or higher.",
+  "docs": "https://www.haterpicks.app/haterpicks-api/docs/scores",
+  "source": "https://www.haterpicks.app/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/scores"
+  ],
+  "tags": [
+    "league directory",
+    "completed games",
+    "sports scores"
+  ]
+}

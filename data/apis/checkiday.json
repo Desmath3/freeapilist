@@ -1,0 +1,28 @@
+{
+  "slug": "checkiday",
+  "name": "Checkiday National Holiday API",
+  "provider": "Westy92 LLC",
+  "category": "calendar",
+  "description": "Search for national observances, themed days and their calendar dates.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Activate the free APILayer plan and pass its API key in a header. The provider’s basic plan requires attribution and excludes commercial use. The free subscription needs no card.",
+  "docs": "https://marketplace.apilayer.com/checkiday-api/tabs/api_docs",
+  "source": "https://marketplace.apilayer.com/checkiday-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /checkiday/events",
+    "GET /checkiday/event",
+    "GET /checkiday/search"
+  ],
+  "tags": [
+    "national days",
+    "observances",
+    "events",
+    "APILayer"
+  ]
+}

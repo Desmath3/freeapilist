@@ -1,0 +1,25 @@
+{
+  "slug": "shumi",
+  "name": "Shumi",
+  "provider": "Shumi",
+  "category": "cryptocurrency",
+  "description": "Look up cryptocurrency metadata and market trends by ticker symbol.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1,
+    "period": "day"
+  },
+  "terms": "The free account starts with 10 questions, then refreshes to one per day at midnight UTC. A data request uses one question. Additional requests can prompt for payment or return a rate-limit error.",
+  "docs": "https://docs.shumi.ai/api-reference/coins/look-up-a-coin-by-ticker",
+  "source": "https://docs.shumi.ai/api-reference/introduction",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/cli/coin/lookup"
+  ],
+  "tags": [
+    "ticker symbols",
+    "crypto metadata",
+    "market trends"
+  ]
+}

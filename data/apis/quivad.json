@@ -1,0 +1,26 @@
+{
+  "slug": "quivad",
+  "name": "QuiVad",
+  "provider": "QuiVad",
+  "category": "finance",
+  "description": "Browse public short-position disclosures and recent changes across markets.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "No account or key is required. Up to 120 uncached requests a minute are permitted per IP, and cached responses do not count. Each regulator’s reuse terms still apply to the underlying data.",
+  "docs": "https://www.quivad.com/api",
+  "source": "https://www.quivad.com/questions",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/isins",
+    "GET /api/moves"
+  ],
+  "tags": [
+    "short positions",
+    "regulatory filings",
+    "isin"
+  ]
+}

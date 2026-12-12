@@ -1,0 +1,27 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "the-color-api",
+  "name": "The Color API",
+  "provider": "The Color API",
+  "description": "Identify a color by name, convert its values or build a matching palette.",
+  "summary": "Color names, conversions and palettes.",
+  "allowance": "Public color lookups",
+  "terms": "Pass a color directly in the query without registration. The API returns JSON, HTML or SVG. Scheme requests take a color and a palette mode. The reference gives no fixed call limit.",
+  "docs": "https://www.thecolorapi.com/",
+  "source": "https://www.thecolorapi.com/",
+  "endpoints": [
+    "GET /id",
+    "GET /scheme"
+  ],
+  "tags": [
+    "color schemes",
+    "hex",
+    "rgb",
+    "palettes",
+    "color names"
+  ]
+}

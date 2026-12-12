@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "docspring",
+  "name": "DocSpring",
+  "provider": "DocSpring",
+  "description": "Populate PDF templates from structured data and combine documents.",
+  "terms": "The free plan includes API access and 200 credits every month without a card. That covers about 10 filled PDFs. Paid plan trials have separate terms.",
+  "docs": "https://docspring.com/docs/api/",
+  "source": "https://docspring.com/pricing/",
+  "endpoints": [
+    "POST /api/v1/templates/{template_id}/submissions"
+  ],
+  "tags": [
+    "templates",
+    "pdf",
+    "forms",
+    "automation"
+  ],
+  "allowance": "200 credits per month"
+}

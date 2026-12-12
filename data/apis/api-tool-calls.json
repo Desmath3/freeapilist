@@ -1,0 +1,26 @@
+{
+  "slug": "api-tool-calls",
+  "name": "API Tool Calls",
+  "provider": "Cowerx",
+  "category": "development",
+  "description": "Convert Unix timestamps and ISO dates using a public JSON utility API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "day"
+  },
+  "terms": "Free calls reset at midnight UTC. Each IP gets 20 calls per day, subject to a shared 2,000-call daily pool. Some tools have lower caps or require separate provider keys.",
+  "docs": "https://apitoolcalls.com/openapi.json",
+  "source": "https://apitoolcalls.com/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/epoch-convert"
+  ],
+  "tags": [
+    "timestamps",
+    "time zones",
+    "date conversion",
+    "utilities"
+  ]
+}

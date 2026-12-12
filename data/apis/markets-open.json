@@ -1,0 +1,25 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "markets-open",
+  "name": "Markets Open",
+  "provider": "Markets Open",
+  "description": "Check exchange holidays and trading days for a market on a given date.",
+  "terms": "The keyless API covers calendar dates, without real-time session status. Credit Markets Open under CC BY 4.0 and retain the data version. Coverage varies by exchange and year.",
+  "docs": "https://marketsopen.today/openapi.json",
+  "source": "https://marketsopen.today/datasets",
+  "endpoints": [
+    "GET /api/v1/markets/{id}/status",
+    "GET /api/v1/markets/{id}/holidays",
+    "GET /api/v1/trading-days"
+  ],
+  "tags": [
+    "exchanges",
+    "market holidays",
+    "trading days",
+    "schedules"
+  ]
+}

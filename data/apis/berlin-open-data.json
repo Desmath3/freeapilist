@@ -1,0 +1,23 @@
+{
+  "slug": "berlin-open-data",
+  "name": "Berlin Open Data",
+  "provider": "Berlin Open Data",
+  "category": "government",
+  "description": "Search Berlin’s public dataset descriptions and publishing organizations.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free registry search",
+  "terms": "Metadata from the Berlin registry is available under CC BY. Credit the source and check each dataset’s license separately. Some registry functions require an account.",
+  "docs": "https://daten.berlin.de/datensaetze/daten-berlin-de-metadaten",
+  "source": "https://datenregister.berlin.de/api/3/action/package_search?rows=0",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "berlin",
+    "germany",
+    "ckan"
+  ]
+}

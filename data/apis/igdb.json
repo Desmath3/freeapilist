@@ -1,0 +1,26 @@
+{
+  "slug": "igdb",
+  "name": "IGDB API",
+  "provider": "Twitch",
+  "category": "entertainment",
+  "description": "Query video games by platform, genre, release date or publisher.",
+  "auth": "oauth",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 4,
+    "period": "second"
+  },
+  "terms": "Free for noncommercial projects with a Twitch client ID and OAuth access token. Stay within four requests per second and eight simultaneous requests. Commercial projects need a partnership.",
+  "docs": "https://api-docs.igdb.com/",
+  "source": "https://api-docs.igdb.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v4/games"
+  ],
+  "tags": [
+    "video games",
+    "gaming",
+    "consoles",
+    "releases"
+  ]
+}

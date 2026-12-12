@@ -1,0 +1,26 @@
+{
+  "slug": "tomtom-search",
+  "name": "TomTom Search",
+  "provider": "TomTom",
+  "category": "geolocation",
+  "description": "Find addresses, landmarks and businesses using a partially typed search.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2500,
+    "period": "month"
+  },
+  "terms": "The standard Search API includes 2,500 monthly requests. TomTom prices its newer Places Search endpoints separately, each with its own allowance.",
+  "docs": "https://docs.tomtom.com/search-api/documentation/search-service/fuzzy-search",
+  "source": "https://docs.tomtom.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search/2/search/{query}.json"
+  ],
+  "tags": [
+    "fuzzy search",
+    "places",
+    "maps",
+    "addresses"
+  ]
+}

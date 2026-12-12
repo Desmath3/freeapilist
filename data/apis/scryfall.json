@@ -1,0 +1,26 @@
+{
+  "slug": "scryfall",
+  "name": "Scryfall",
+  "provider": "Scryfall",
+  "category": "games",
+  "description": "Search Magic: The Gathering cards by name and retrieve card details.",
+  "auth": "header",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 2,
+    "period": "second"
+  },
+  "terms": "Send an identifying User-Agent and an Accept header. Name, search, collection and random card requests are limited to two per second. Keep card data freely accessible to end users.",
+  "docs": "https://scryfall.com/docs/api",
+  "source": "https://scryfall.com/docs/api/rate-limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /cards/named",
+    "GET /cards/search"
+  ],
+  "tags": [
+    "magic the gathering",
+    "trading cards",
+    "card search"
+  ]
+}

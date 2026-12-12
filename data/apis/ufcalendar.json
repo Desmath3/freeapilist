@@ -1,0 +1,25 @@
+{
+  "slug": "ufcalendar",
+  "name": "UFCalendar Fight Data",
+  "provider": "UFCalendar",
+  "category": "sports",
+  "description": "Check MMA competition dates and completed event results by promotion.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "New free accounts receive 100 requests per month without a card or expiration. Commercial integration is permitted. Older account quotas may differ.",
+  "docs": "https://api.ufcalendar.com/docs",
+  "source": "https://www.ufcalendar.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/events"
+  ],
+  "tags": [
+    "MMA",
+    "events",
+    "sports schedules"
+  ]
+}

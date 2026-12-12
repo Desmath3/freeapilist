@@ -1,0 +1,23 @@
+{
+  "slug": "data-gov-tw",
+  "name": "Taiwan Open Data Metadata",
+  "provider": "Taiwan Government Open Data Platform",
+  "category": "government",
+  "description": "Retrieve publication details for a Taiwanese government dataset by ID.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public dataset metadata",
+  "terms": "Only the read operation is included. Publishing and modifying records requires agency credentials. Check the original dataset for its license and refresh cycle.",
+  "docs": "https://data.gov.tw/about/doc?chapter=27&doc=8",
+  "source": "https://data.gov.tw/api/v2/rest/dataset/6564",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/rest/dataset/{datasetId}"
+  ],
+  "tags": [
+    "Taiwan",
+    "open data",
+    "metadata"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "marketstack",
+  "name": "Marketstack",
+  "provider": "APILayer",
+  "category": "finance",
+  "description": "Retrieve closing stock prices and historical end-of-day data by ticker.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Non-commercial use only. The free plan includes up to one year of daily history. Each requested symbol consumes allowance. Intraday data requires a paid plan.",
+  "docs": "https://docs.apilayer.com/marketstack/docs/quickstart-guide",
+  "source": "https://marketstack.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/eod"
+  ],
+  "tags": [
+    "stocks",
+    "market data",
+    "historical prices",
+    "equities"
+  ]
+}

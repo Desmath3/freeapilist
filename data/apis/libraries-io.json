@@ -1,0 +1,28 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "slug": "libraries-io",
+  "name": "Libraries.io",
+  "provider": "Libraries.io",
+  "description": "Look up open-source packages, releases and dependency lists by ecosystem.",
+  "terms": "Registered users get a free API key. The limit is 60 requests a minute per key. Pages can contain up to 100 results.",
+  "docs": "https://libraries.io/api",
+  "source": "https://libraries.io/api",
+  "endpoints": [
+    "GET /api/platforms",
+    "GET /api/{platform}/{name}",
+    "GET /api/{platform}/{name}/{version}/dependencies"
+  ],
+  "tags": [
+    "dependencies",
+    "packages",
+    "open source",
+    "libraries"
+  ]
+}

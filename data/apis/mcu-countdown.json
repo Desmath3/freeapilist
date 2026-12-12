@@ -1,0 +1,23 @@
+{
+  "slug": "mcu-countdown",
+  "name": "MCU Countdown",
+  "provider": "DiljotSG",
+  "category": "entertainment",
+  "description": "Find the next release in the Marvel Cinematic Universe or a TMDB list.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public countdown feed",
+  "terms": "The default list covers Marvel productions. Responses are cached for one hour and underlying TMDB rate limits apply.",
+  "docs": "https://github.com/DiljotSG/MCU-Countdown/blob/main/docs/API.md",
+  "source": "https://github.com/DiljotSG/MCU-Countdown",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api"
+  ],
+  "tags": [
+    "marvel",
+    "release dates",
+    "tmdb"
+  ]
+}

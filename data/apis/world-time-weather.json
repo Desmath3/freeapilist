@@ -1,0 +1,24 @@
+{
+  "slug": "world-time-weather",
+  "name": "World Time & Weather",
+  "provider": "World Time & Weather",
+  "category": "weather",
+  "description": "Look up time zones, daylight saving and current weather for 400 cities.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The keyless static files have no published request cap. Commercial use is allowed and a source link is appreciated. Weather observations refresh about every two hours.",
+  "docs": "https://worldtimeweather.com/api.html",
+  "source": "https://worldtimeweather.com/api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/index.json",
+    "GET /api/v1/cities.json",
+    "GET /api/v1/city/{slug}.json"
+  ],
+  "tags": [
+    "time zones",
+    "city weather",
+    "daylight saving"
+  ]
+}

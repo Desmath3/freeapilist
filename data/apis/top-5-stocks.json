@@ -1,0 +1,25 @@
+{
+  "slug": "top-5-stocks",
+  "name": "Top 5 Stocks",
+  "provider": "Top 5 Stocks",
+  "category": "finance",
+  "description": "Read the provider’s historical model performance and benchmark comparisons.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The public performance feed requires no key and allows 10 calls a minute, up to 100 per day. Full research datasets have separate paid terms. The public figures describe historical model results.",
+  "docs": "https://top5stocks.netlify.app/developers",
+  "source": "https://top5stocks.netlify.app/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/performance/cumulative.json"
+  ],
+  "tags": [
+    "historical performance",
+    "benchmarks",
+    "market research"
+  ]
+}

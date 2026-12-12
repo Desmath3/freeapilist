@@ -1,0 +1,25 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "account",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3000000,
+    "period": "month"
+  },
+  "slug": "hasura-cloud",
+  "name": "Hasura Cloud",
+  "provider": "Hasura",
+  "description": "Expose a managed GraphQL API over your application’s data sources.",
+  "terms": "Cloud Free needs no card and covers up to three projects, two data connectors, 3 million requests and 100 MB of data passthrough per month. Database hosting is separate.",
+  "docs": "https://hasura.io/docs/2.0/api-reference/graphql-api/index/",
+  "source": "https://hasura.io/docs/2.0/hasura-cloud/plans/",
+  "endpoints": [
+    "POST /v1/graphql"
+  ],
+  "tags": [
+    "graphql",
+    "database",
+    "backend"
+  ]
+}

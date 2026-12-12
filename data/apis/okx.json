@@ -1,0 +1,24 @@
+{
+  "slug": "okx",
+  "name": "OKX Market Data",
+  "provider": "OKX",
+  "category": "cryptocurrency",
+  "description": "Read current spot prices and daily ticker statistics on OKX markets.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "20 requests / 2 seconds",
+  "terms": "The public market ticker endpoints allow 20 requests per two seconds per IP. Other market routes have their own rate limits. This listing covers public market data only.",
+  "docs": "https://www.okx.com/docs-v5/en/",
+  "source": "https://tr.okx.com/docs-v5/en/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v5/market/ticker",
+    "GET /api/v5/market/tickers"
+  ],
+  "tags": [
+    "OKEx",
+    "spot prices",
+    "market ticker"
+  ]
+}

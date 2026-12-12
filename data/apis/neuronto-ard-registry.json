@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "neuronto-ard-registry",
+  "name": "Neuronto ARD Registry",
+  "provider": "Neuronto",
+  "description": "Read aggregate statistics and recent changes from a catalog of public APIs.",
+  "terms": "Registry data feeds are free without a key or expiry. The statistics route covers 7 to 90 days. Local and federated searches have separate daily limits.",
+  "docs": "https://neuronto.com/api-docs",
+  "source": "https://neuronto.com/pricing",
+  "endpoints": [
+    "GET /stats",
+    "GET /feed/changes"
+  ],
+  "tags": [
+    "api catalog",
+    "service directory",
+    "registry statistics"
+  ]
+}

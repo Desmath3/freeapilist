@@ -1,0 +1,23 @@
+{
+  "slug": "treasury-fiscal-data",
+  "name": "Fiscal Data",
+  "provider": "US Department of the Treasury",
+  "category": "finance",
+  "description": "Explore US federal debt, revenue and Treasury reporting exchange rates.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Treasury permits free reuse and redistribution, including commercial use. Use filters and pagination for larger datasets. The guide lists no fixed call quota.",
+  "docs": "https://fiscaldata.treasury.gov/api-documentation/",
+  "source": "https://fiscaldata.treasury.gov/api-documentation/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /services/api/fiscal_service/v1/accounting/od/rates_of_exchange"
+  ],
+  "tags": [
+    "government finance",
+    "federal debt",
+    "revenue",
+    "exchange rates"
+  ]
+}

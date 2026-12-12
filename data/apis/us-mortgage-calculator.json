@@ -1,0 +1,26 @@
+{
+  "slug": "us-mortgage-calculator",
+  "name": "US Mortgage Calculator",
+  "provider": "US Mortgage Calculator",
+  "category": "finance",
+  "description": "Find state property tax rates and assumptions for mortgage estimates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "No account or key is required. The anonymous rate limit has no monthly cap. Calculations are estimates.",
+  "docs": "https://www.usmortgagecalc.com/developers/api",
+  "source": "https://www.usmortgagecalc.com/developers/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/states",
+    "GET /api/v1/assumptions"
+  ],
+  "tags": [
+    "mortgages",
+    "property tax",
+    "housing"
+  ]
+}

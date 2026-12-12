@@ -1,0 +1,27 @@
+{
+  "slug": "tvmaze",
+  "name": "TVmaze API",
+  "provider": "TVmaze",
+  "category": "entertainment",
+  "description": "Find TV series, cast details, episode lists and broadcast schedules.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 20,
+    "period": "10 seconds"
+  },
+  "terms": "Credit TVmaze and follow CC BY-SA when reusing data. The public API normally accepts at least 20 calls every 10 seconds per IP. Pause and retry on a 429 response.",
+  "docs": "https://www.tvmaze.com/api",
+  "source": "https://www.tvmaze.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search/shows",
+    "GET /shows/{id}/episodes"
+  ],
+  "tags": [
+    "television",
+    "episodes",
+    "cast",
+    "schedules"
+  ]
+}

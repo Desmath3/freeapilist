@@ -1,0 +1,23 @@
+{
+  "slug": "zenrows-fetch",
+  "name": "Zenrows Fetch",
+  "provider": "Zenrows",
+  "category": "development",
+  "description": "Convert authorized pages to Markdown for a documentation index or content archive.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5,000 credits / month",
+  "terms": "A free key includes 5,000 monthly credits and five concurrent requests without a payment card. Credits expire at the monthly reset. Request cost depends on the processing options.",
+  "docs": "https://docs.zenrows.com/fetch/api-reference",
+  "source": "https://www.zenrows.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/"
+  ],
+  "tags": [
+    "markdown",
+    "documentation",
+    "content conversion"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "arcmira",
+  "name": "Arcmira",
+  "provider": "Arcmira",
+  "category": "entertainment",
+  "description": "Find timestamped search results across indexed videos and podcasts.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 credits per month",
+  "terms": "The free account includes 1,000 credits a month shared by web and API use without a card. The newest 30 days are excluded. Search costs depend on how many results you retrieve.",
+  "docs": "https://arcmira.com/docs",
+  "source": "https://arcmira.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search"
+  ],
+  "tags": [
+    "podcast search",
+    "transcripts",
+    "video search",
+    "timestamps"
+  ]
+}

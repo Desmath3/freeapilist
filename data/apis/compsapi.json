@@ -1,0 +1,27 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "slug": "compsapi",
+  "name": "CompsAPI",
+  "provider": "CompsAPI",
+  "description": "Compare completed eBay sales and estimate price ranges for collectibles.",
+  "terms": "The free key includes 100 calls a month at 10 per minute, with up to 10 pages per search. Each page counts. Calls pause at the limit until the next UTC month.",
+  "docs": "https://compsapi.com/docs",
+  "source": "https://compsapi.com/pricing",
+  "endpoints": [
+    "GET /v1/sold",
+    "GET /v1/comps"
+  ],
+  "tags": [
+    "ebay",
+    "collectibles",
+    "resale",
+    "sold prices"
+  ]
+}

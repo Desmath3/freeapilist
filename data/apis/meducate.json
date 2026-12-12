@@ -1,0 +1,25 @@
+{
+  "slug": "meducate",
+  "name": "Meducate API",
+  "provider": "Meducate",
+  "category": "health",
+  "description": "Search patient education topics and retrieve their categories.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free organization plan includes up to five keys and daily updates. No card is required. Keep private keys on the server.",
+  "docs": "https://meducateapi.com/docs",
+  "source": "https://meducateapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/topics/search"
+  ],
+  "tags": [
+    "patient education",
+    "health topics",
+    "reference"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "dudelytics-dpmi",
+  "name": "Dudelytics DPMI",
+  "provider": "Dudelytics",
+  "description": "Read cryptocurrency index levels, historical series and constituent data.",
+  "terms": "Public JSON snapshots need no account or key. Credit Dudelytics DPMI when quoting individual levels. The provider does not grant permission to mirror, resell or redistribute the feed.",
+  "docs": "https://dudelytics.com/en/dpmi/data/",
+  "source": "https://dudelytics.com/en/dpmi/data/",
+  "endpoints": [
+    "GET /data/dpmi/current.json",
+    "GET /data/dpmi/history.json",
+    "GET /data/dpmi/composition.json"
+  ],
+  "tags": [
+    "DPMI",
+    "crypto index",
+    "historical data",
+    "benchmarks"
+  ]
+}

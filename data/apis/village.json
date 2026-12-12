@@ -1,0 +1,23 @@
+{
+  "slug": "village",
+  "name": "Village",
+  "provider": "Village",
+  "category": "business",
+  "description": "Search for companies matching a set of business criteria in a signed-in user’s workspace.",
+  "auth": "account",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 credits / month",
+  "terms": "The free workspace supplies 100 monthly credits. Company search costs two credits per ten results returned. The user signs in with Village. Calls stop when funds run out unless the user enables automatic top-ups.",
+  "docs": "https://docs.village.ai/api-reference/introduction",
+  "source": "https://village.ai/landing/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v2/companies/search"
+  ],
+  "tags": [
+    "company search",
+    "business directory",
+    "workspace"
+  ]
+}

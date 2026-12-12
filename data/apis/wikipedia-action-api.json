@@ -1,0 +1,23 @@
+{
+  "slug": "wikipedia-action-api",
+  "name": "Wikipedia Action API",
+  "provider": "Wikimedia Foundation",
+  "category": "open-data",
+  "description": "Search Wikipedia articles and retrieve page and site metadata in a chosen language.",
+  "auth": "header",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public reads",
+  "terms": "Send a descriptive User-Agent with contact details and cache results. Follow the source article’s attribution and share-alike requirements.",
+  "docs": "https://www.mediawiki.org/wiki/API:Main_page",
+  "source": "https://www.mediawiki.org/wiki/API%3AEtiquette/en",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /w/api.php"
+  ],
+  "tags": [
+    "articles",
+    "encyclopedia",
+    "mediawiki"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "an-api-of-ice-and-fire",
+  "name": "An API of Ice and Fire",
+  "provider": "Joakim Skoog",
+  "category": "entertainment",
+  "description": "Look up the books, houses and characters of A Song of Ice and Fire.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20000,
+    "period": "day"
+  },
+  "terms": "The public API allows 20,000 GET requests per day from each IP address. Cache repeated lookups to avoid hitting the daily limit.",
+  "docs": "https://github.com/joakimskoog/AnApiOfIceAndFire/wiki",
+  "source": "https://github.com/joakimskoog/AnApiOfIceAndFire/wiki/Rate-limiting",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/books/{id}",
+    "GET /api/characters/{id}",
+    "GET /api/houses/{id}"
+  ],
+  "tags": [
+    "game of thrones",
+    "fantasy",
+    "westeros",
+    "books"
+  ]
+}

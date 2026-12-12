@@ -1,0 +1,23 @@
+{
+  "slug": "btcturk",
+  "name": "BtcTurk Public Ticker",
+  "provider": "BtcTurk",
+  "category": "cryptocurrency",
+  "description": "Retrieve the latest price and volume for Turkish lira and other crypto pairs.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public v2 ticker data needs no account or key. Supply pairSymbol to narrow the result to one pair. Requests are rate limited and may return HTTP 429. The current numeric ceiling is unconfirmed.",
+  "docs": "https://github.com/BTCTrader/broker-api-docs/blob/master/README-pro.md",
+  "source": "https://github.com/BTCTrader/broker-api-docs/blob/master/README-pro.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/ticker"
+  ],
+  "tags": [
+    "turkish lira",
+    "turkey",
+    "ticker",
+    "market data"
+  ]
+}

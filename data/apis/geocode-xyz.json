@@ -1,0 +1,23 @@
+{
+  "slug": "geocode-xyz",
+  "name": "Geocode.xyz",
+  "provider": "Geocode.xyz",
+  "category": "geolocation",
+  "description": "Convert a text location to coordinates and return geographic details.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Shared rate of 1 request / second",
+  "terms": "All anonymous clients share a throttle of roughly one request per second. This is a service-wide limit, so an individual application cannot rely on receiving one request each second. Paid access is separate.",
+  "docs": "https://geocode.xyz/api",
+  "source": "https://geocode.xyz/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "geocoding",
+    "places",
+    "coordinates"
+  ]
+}

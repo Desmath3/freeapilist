@@ -1,0 +1,23 @@
+{
+  "slug": "itis",
+  "name": "ITIS Web Services",
+  "provider": "Integrated Taxonomic Information System",
+  "category": "science",
+  "description": "Match scientific names to their accepted taxonomy and serial numbers.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public JSON service requires no key. Credit ITIS when reusing public data and do not imply endorsement. The guide states no fixed quota.",
+  "docs": "https://itis.gov/web_service.html",
+  "source": "https://www.itis.gov/privacy.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /ITISWebService/jsonservice/getDescription",
+    "GET /ITISWebService/jsonservice/getFullRecordFromTSN"
+  ],
+  "tags": [
+    "taxonomy",
+    "scientific names",
+    "biodiversity"
+  ]
+}

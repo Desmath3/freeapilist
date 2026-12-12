@@ -1,0 +1,25 @@
+{
+  "slug": "stadiq",
+  "name": "Stadiq",
+  "provider": "Stadiq",
+  "category": "transport",
+  "description": "Find roadworks and disruptions affecting a location in the Antwerp area.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The free developer plan is for building and evaluation. It requires no card and excludes the historical archive.",
+  "docs": "https://stadiq.app/developers",
+  "source": "https://stadiq.app/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/disruptions"
+  ],
+  "tags": [
+    "belgium",
+    "antwerp",
+    "roadworks"
+  ]
+}

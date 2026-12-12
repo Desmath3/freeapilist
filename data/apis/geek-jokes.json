@@ -1,0 +1,23 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "geek-jokes",
+  "name": "Geek Jokes API",
+  "provider": "sameerkumar18",
+  "description": "Retrieve a random programming or technology joke in JSON format.",
+  "terms": "The public endpoint needs no key. Request JSON with the format parameter. The project publishes no fixed quota or content rating.",
+  "docs": "https://github.com/sameerkumar18/geek-joke-api",
+  "source": "https://github.com/sameerkumar18/geek-joke-api",
+  "endpoints": [
+    "GET /api"
+  ],
+  "tags": [
+    "jokes",
+    "programming",
+    "humor",
+    "json"
+  ]
+}

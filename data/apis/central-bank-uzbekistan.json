@@ -1,0 +1,25 @@
+{
+  "slug": "central-bank-uzbekistan",
+  "name": "Central Bank of Uzbekistan",
+  "provider": "Central Bank of the Republic of Uzbekistan",
+  "category": "finance",
+  "description": "Read the bank’s official exchange rates against the Uzbek som with multilingual currency names.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public JSON and XML rates",
+  "terms": "The archive links public JSON and XML formats without requiring an account. No fixed quota is given. Check the effective date and nominal quantity in each record.",
+  "docs": "https://cbu.uz/uz/arkhiv-kursov-valyut/",
+  "source": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /uz/arkhiv-kursov-valyut/json/",
+    "GET /uz/arkhiv-kursov-valyut/xml/"
+  ],
+  "tags": [
+    "uzbekistan",
+    "uzs",
+    "central bank",
+    "currency rates"
+  ]
+}

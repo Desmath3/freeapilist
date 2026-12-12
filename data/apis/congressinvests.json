@@ -1,0 +1,27 @@
+{
+  "slug": "congressinvests",
+  "name": "CongressInvests",
+  "provider": "CongressInvests",
+  "category": "finance",
+  "description": "Find recent publicly disclosed US congressional securities transactions by ticker.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Free access includes a year of House and Senate disclosures. Commercial solicitation and advertising uses are restricted. Disclosures can lag transaction dates. Webhooks require a subscription.",
+  "docs": "https://congressinvests.com/",
+  "source": "https://congressinvests.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /trades",
+    "GET /trades/{ticker}"
+  ],
+  "tags": [
+    "Congress",
+    "public disclosures",
+    "stocks",
+    "United States"
+  ]
+}

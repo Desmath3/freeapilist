@@ -1,0 +1,26 @@
+{
+  "slug": "mangadex",
+  "name": "MangaDex API",
+  "provider": "MangaDex",
+  "category": "anime",
+  "description": "Search manga titles and discover the tags used to organize the catalog.",
+  "summary": "Manga titles and catalog tags.",
+  "auth": "header",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "About 5 requests / second per IP",
+  "terms": "Credit MangaDex and send a truthful User-Agent. The general allowance is about five requests per second per IP. Ads and paid services are prohibited. Chapter readers must also credit translation groups and honor their removal requests.",
+  "docs": "https://api.mangadex.org/docs/redoc.html",
+  "source": "https://api.mangadex.org/docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /manga",
+    "GET /manga/tag"
+  ],
+  "tags": [
+    "manga",
+    "comics",
+    "catalog",
+    "tags"
+  ]
+}

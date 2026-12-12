@@ -1,0 +1,23 @@
+{
+  "slug": "wandbox",
+  "name": "Wandbox Compiler List",
+  "provider": "Wandbox",
+  "category": "development",
+  "description": "Browse compiler names, versions and language options available on Wandbox.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public compiler metadata",
+  "terms": "The read-only compiler list needs no key. Cache the list when building a language selector. This listing covers metadata only.",
+  "docs": "https://wandbox.org/api/list.json",
+  "source": "https://wandbox.org/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/list.json"
+  ],
+  "tags": [
+    "compiler versions",
+    "programming languages",
+    "metadata"
+  ]
+}

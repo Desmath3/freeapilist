@@ -1,0 +1,29 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "slug": "rafont",
+  "name": "raFont Fonts API",
+  "provider": "raFont",
+  "description": "Search a font catalog by keyword and browse typeface categories.",
+  "summary": "Font discovery and category metadata.",
+  "terms": "The read-only API allows 120 requests per minute per IP without a key. Credit raFont for metadata under CC BY 4.0. Check each font’s own license before using the font files.",
+  "docs": "https://rafont.com/api-docs",
+  "source": "https://rafont.com/.well-known/openapi.json",
+  "endpoints": [
+    "GET /api/v1/fonts",
+    "GET /api/v1/categories",
+    "GET /api/search_suggest.php"
+  ],
+  "tags": [
+    "fonts",
+    "typefaces",
+    "typography",
+    "font search"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "24-pull-requests",
+  "name": "24 Pull Requests",
+  "provider": "24 Pull Requests",
+  "category": "development",
+  "description": "Read annual contribution totals from the 24 Pull Requests open-source event.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public JSON results need no key. The annual metadata includes the number of contributions and pages. List routes default to 99 entries per page. No fixed request quota is stated.",
+  "docs": "https://24pullrequests.com/api",
+  "source": "https://24pullrequests.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /pull_requests/meta.json"
+  ],
+  "tags": [
+    "open source",
+    "pull requests",
+    "contribution statistics"
+  ]
+}

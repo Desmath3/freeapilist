@@ -1,0 +1,24 @@
+{
+  "slug": "nobel-prize",
+  "name": "Nobel Prize API",
+  "provider": "Nobel Prize Outreach",
+  "category": "open-data",
+  "description": "Browse Nobel Prizes by year and category and look up laureates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access",
+  "terms": "No key is required for the API. Follow Nobel Prize attribution and reuse terms and check media rights separately.",
+  "docs": "https://www.nobelprize.org/about/developer-zone-2/",
+  "source": "https://api.nobelprize.org/2.1/nobelPrizes?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /2.1/nobelPrizes",
+    "GET /2.1/laureates"
+  ],
+  "tags": [
+    "awards",
+    "laureates",
+    "history"
+  ]
+}

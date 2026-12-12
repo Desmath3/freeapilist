@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "wakatime",
+  "name": "WakaTime API",
+  "provider": "WakaTime",
+  "description": "Track coding activity and retrieve total logged time for your account.",
+  "terms": "Free accounts can read all-time coding totals and see one week of dashboard history. Use OAuth for reads and keep requests below 10 per second on a five-minute average.",
+  "docs": "https://wakatime.com/developers",
+  "source": "https://wakatime.com/pricing",
+  "endpoints": [
+    "GET /api/v1/users/current/all_time_since_today"
+  ],
+  "tags": [
+    "coding",
+    "time tracking",
+    "editor",
+    "activity"
+  ],
+  "allowance": "1 week of dashboard history"
+}

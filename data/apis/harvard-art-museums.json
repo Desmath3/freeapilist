@@ -1,0 +1,26 @@
+{
+  "slug": "harvard-art-museums",
+  "name": "Harvard Art Museums",
+  "provider": "Harvard Art Museums",
+  "category": "art-design",
+  "description": "Search museum objects, exhibitions and collection records by date or keyword.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 2500,
+    "period": "day"
+  },
+  "terms": "Request a key for noncommercial use and stay within 2,500 calls a day. Credit and link to the museum, use its image URLs and limit storage to two weeks unless you obtain written permission.",
+  "docs": "https://github.com/harvardartmuseums/api-docs",
+  "source": "https://github.com/harvardartmuseums/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /object"
+  ],
+  "tags": [
+    "museum",
+    "artwork",
+    "design",
+    "collection"
+  ]
+}

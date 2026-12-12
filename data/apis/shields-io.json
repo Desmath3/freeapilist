@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "shields-io",
+  "name": "Shields.io",
+  "provider": "Shields.io",
+  "description": "Generate SVG badges with custom text and colors for project documentation.",
+  "terms": "Public static badges require no account or key. Encode spaces and punctuation as documented. No fixed quota is published on the static badge page.",
+  "docs": "https://shields.io/badges",
+  "source": "https://shields.io/badges",
+  "endpoints": [
+    "GET /badge/{label}-{message}-{color}"
+  ],
+  "tags": [
+    "badges",
+    "svg",
+    "readme",
+    "status"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "scorebat",
+  "name": "ScoreBat Video API",
+  "provider": "ScoreBat",
+  "category": "sports",
+  "description": "Find official football highlight embeds for a selection of past matches.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Activate the free plan and supply a token. The free feed returns up to 50 selected matches at least seven days old without charging API credits. Use the supplied embeds.",
+  "docs": "https://www.scorebat.com/video-api/docs/",
+  "source": "https://www.scorebat.com/video-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /video-api/v3/free-feed/"
+  ],
+  "tags": [
+    "soccer",
+    "highlights",
+    "match archive"
+  ]
+}

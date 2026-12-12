@@ -1,0 +1,25 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "deep-blue-alpha",
+  "name": "Deep Blue Alpha",
+  "provider": "Deep Blue Alpha",
+  "description": "Read aggregate Ethereum transfer statistics, token flows and sentiment.",
+  "terms": "Three public aggregate endpoints need no key and cache results for 60 seconds. Credit Deep Blue Alpha with a link under CC BY 4.0. Detailed activity data uses a separate plan.",
+  "docs": "https://deepbluealpha.io/api-docs/public-stats",
+  "source": "https://deepbluealpha.io/api-docs/public-stats",
+  "endpoints": [
+    "GET /api/v1/public/stats",
+    "GET /api/v1/public/top-tokens",
+    "GET /api/v1/public/whale-index"
+  ],
+  "tags": [
+    "Ethereum",
+    "aggregate flows",
+    "sentiment",
+    "market data"
+  ]
+}

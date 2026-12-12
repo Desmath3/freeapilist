@@ -1,0 +1,24 @@
+{
+  "slug": "utah-ugrc",
+  "name": "UGRC API",
+  "provider": "Utah Geospatial Resource Center",
+  "category": "geolocation",
+  "description": "Explore Utah’s public map layers and the fields available in each table.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free with a developer key",
+  "terms": "Utah requires a free developer account and a separate key for each use case. The service overview gives no fixed monthly request quota.",
+  "docs": "https://api.mapserv.utah.gov/docs/v1/endpoints/feature-class-names/",
+  "source": "https://gis.utah.gov/products/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/info/featureClassNames",
+    "GET /api/v1/info/fieldnames/{tableName}"
+  ],
+  "tags": [
+    "utah",
+    "map layers",
+    "sgid"
+  ]
+}

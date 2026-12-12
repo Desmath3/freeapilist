@@ -1,0 +1,27 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "slug": "gamerpower",
+  "name": "GamerPower",
+  "provider": "GamerPower",
+  "description": "Track active game giveaways and filter them by platform or offer type.",
+  "terms": "Personal and commercial projects can use the public API with a working link to GamerPower. Keep requests to 10 per second or fewer.",
+  "docs": "https://www.gamerpower.com/api-read",
+  "source": "https://www.gamerpower.com/api-read",
+  "endpoints": [
+    "GET /api/giveaways",
+    "GET /api/worth"
+  ],
+  "tags": [
+    "giveaways",
+    "games",
+    "pc",
+    "platforms"
+  ]
+}

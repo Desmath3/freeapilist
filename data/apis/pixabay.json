@@ -1,0 +1,27 @@
+{
+  "slug": "pixabay",
+  "name": "Pixabay",
+  "provider": "Pixabay",
+  "category": "art-design",
+  "description": "Search a catalog of stock photos, illustrations, vectors and videos.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "terms": "The free API allows 100 requests per key per 60 seconds. Cache searches for 24 hours, show the Pixabay source and avoid permanent image hotlinks. The content license restricts standalone distribution.",
+  "docs": "https://pixabay.com/api/docs/",
+  "source": "https://pixabay.com/api/docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/",
+    "GET /api/videos/"
+  ],
+  "tags": [
+    "stock images",
+    "vectors",
+    "illustrations",
+    "videos"
+  ]
+}

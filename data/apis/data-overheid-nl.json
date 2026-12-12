@@ -1,0 +1,24 @@
+{
+  "slug": "data-overheid-nl",
+  "name": "Data.overheid.nl",
+  "provider": "Government of the Netherlands",
+  "category": "government",
+  "description": "Find Dutch government datasets, publishers and resource descriptions.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "CC0 catalog metadata",
+  "terms": "The portal’s catalog metadata is available under CC0. Check the license on each linked file separately. Use the /data prefix for CKAN calls.",
+  "docs": "https://data.overheid.nl/en/ondersteuning/data-publiceren/api",
+  "source": "https://data.overheid.nl/data/api/3/action/package_search?rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/api/3/action/package_search"
+  ],
+  "tags": [
+    "Netherlands",
+    "government metadata",
+    "CC0",
+    "CKAN"
+  ]
+}

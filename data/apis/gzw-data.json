@@ -1,0 +1,28 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "slug": "gzw-data",
+  "name": "GZW Data",
+  "provider": "GZW Data",
+  "description": "Browse Gray Zone Warfare game regions, factions and dataset versions.",
+  "terms": "The free API has a best-effort limit of 100 calls per minute per IP. Cache responses and check source licenses, attribution and share-alike requirements.",
+  "docs": "https://gzw-data.dev/docs/",
+  "source": "https://github.com/ZoniBoy00/gzw-data",
+  "endpoints": [
+    "GET /api/v1/regions",
+    "GET /api/v1/factions",
+    "GET /api/v1/version"
+  ],
+  "tags": [
+    "game data",
+    "regions",
+    "factions",
+    "gray zone warfare"
+  ]
+}

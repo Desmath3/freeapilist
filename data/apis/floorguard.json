@@ -1,0 +1,24 @@
+{
+  "slug": "floorguard",
+  "name": "FloorGuard Rules API",
+  "provider": "FloorGuard",
+  "category": "finance",
+  "description": "Look up published program rules and verification dates for trading firms.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "About 60 / minute",
+  "terms": "The free public directory needs no key. The provider describes a best-effort limit of about 60 requests per minute per IP. Check the source and verification date because program rules change.",
+  "docs": "https://floorguard-kappa.vercel.app/api/",
+  "source": "https://floorguard-kappa.vercel.app/api/v1/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/firms",
+    "GET /api/v1/rules"
+  ],
+  "tags": [
+    "trading firms",
+    "program rules",
+    "reference data"
+  ]
+}

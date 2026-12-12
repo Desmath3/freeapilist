@@ -1,0 +1,23 @@
+{
+  "slug": "kaggle-datasets",
+  "name": "Kaggle Datasets",
+  "provider": "Kaggle",
+  "category": "open-data",
+  "description": "Search public dataset descriptions by topic and compare available files and update dates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public search",
+  "terms": "Public listing metadata is accessible anonymously. Downloads, restricted competitions and private resources can require login and separate terms.",
+  "docs": "https://www.kaggle.com/docs/api",
+  "source": "https://www.kaggle.com/api/v1/datasets/list?page=1&search=weather",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/datasets/list"
+  ],
+  "tags": [
+    "datasets",
+    "research",
+    "metadata"
+  ]
+}

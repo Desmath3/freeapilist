@@ -1,0 +1,25 @@
+{
+  "slug": "postalcr",
+  "name": "PostalCR",
+  "provider": "PostalCR",
+  "category": "geolocation",
+  "description": "Browse Costa Rican provinces, cantons, districts and postal codes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free static JSON files",
+  "terms": "The provider lists no request limits or signup requirement. Field names are in Spanish. Check source terms before redistributing the official data.",
+  "docs": "https://postalcr.dev/en/api/",
+  "source": "https://postalcr.dev/en/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /provincias.json",
+    "GET /cantones.json",
+    "GET /distritos.json"
+  ],
+  "tags": [
+    "costa rica",
+    "postal codes",
+    "districts"
+  ]
+}

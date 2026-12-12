@@ -1,0 +1,25 @@
+{
+  "slug": "stanza-vat",
+  "name": "Stanza VAT Validator",
+  "provider": "StanzaAPI",
+  "category": "finance",
+  "description": "Explore VAT rate tables for EU countries and the UK in a test environment.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "The free sandbox includes 50 requests per month with no card. Production keys require a paid plan. The country endpoint returns published rates without a business identifier.",
+  "docs": "https://stanzaapi.com/tools/vat-validator",
+  "source": "https://stanzaapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /vat-validator/api/v1/vat/rates/{country}"
+  ],
+  "tags": [
+    "vat",
+    "tax rates",
+    "sandbox"
+  ]
+}

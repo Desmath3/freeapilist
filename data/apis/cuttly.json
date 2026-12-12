@@ -1,0 +1,25 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3,
+    "period": "minute"
+  },
+  "slug": "cuttly",
+  "name": "Cuttly",
+  "provider": "Cuttly",
+  "description": "Create short links on the shared Cuttly domain using a developer key.",
+  "terms": "The Regular API includes 30 short links per month on the free plan. The speed limit is three calls per minute per account. Branded API links need a paid plan.",
+  "docs": "https://cutt.ly/api-documentation/cuttly-links-api",
+  "source": "https://cutt.ly/resources/encyclopedia/api-rest/",
+  "endpoints": [
+    "GET /api/api.php"
+  ],
+  "tags": [
+    "url shortener",
+    "links",
+    "short urls"
+  ]
+}

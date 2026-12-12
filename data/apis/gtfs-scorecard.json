@@ -1,0 +1,24 @@
+{
+  "slug": "gtfs-scorecard",
+  "name": "GTFS Scorecard",
+  "provider": "GTFS Scorecard",
+  "category": "transport",
+  "description": "Compare public transit feed quality and see how many agencies the project evaluates.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free scorecards",
+  "terms": "Credit GTFS Scorecard and the underlying validator as requested under CC BY 4.0. Source transit feeds retain their individual licence terms.",
+  "docs": "https://github.com/ChelseaKR/gtfs-scorecard/blob/main/docs/api.md",
+  "source": "https://gtfsscorecard.org/api/v1/coverage.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/coverage.json",
+    "GET /api/v1/stats.json"
+  ],
+  "tags": [
+    "gtfs",
+    "transit",
+    "data quality"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "timezones-in",
+  "name": "Timezones.in",
+  "provider": "Timezones.in",
+  "category": "development",
+  "description": "Compare current times across up to 50 zones and look up daylight saving transitions.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Anonymous use allows 60 requests per minute per IP. A free key increases that to 600 per minute. Personal and commercial projects are allowed. Reselling raw access requires attribution.",
+  "docs": "https://timezones.in/api",
+  "source": "https://timezones.in/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/now",
+    "GET /v1/timezones",
+    "GET /v1/transitions/{zone}"
+  ],
+  "tags": [
+    "time zones",
+    "daylight saving",
+    "iana"
+  ]
+}

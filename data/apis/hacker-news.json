@@ -1,0 +1,26 @@
+{
+  "slug": "hacker-news",
+  "name": "Hacker News API",
+  "provider": "Y Combinator",
+  "category": "development",
+  "description": "Fetch ranked stories and follow comment threads down to individual replies.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public reads require no key. Hacker News currently sets no rate limit. The top stories feed returns up to 500 IDs, with item details fetched separately.",
+  "docs": "https://github.com/HackerNews/API",
+  "source": "https://github.com/HackerNews/API",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v0/topstories.json",
+    "GET /v0/item/{id}.json"
+  ],
+  "tags": [
+    "news",
+    "stories",
+    "comments",
+    "firebase"
+  ],
+  "allowance": "No fixed quota",
+  "summary": "Community stories and comments."
+}

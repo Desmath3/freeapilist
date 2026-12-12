@@ -1,0 +1,25 @@
+{
+  "slug": "tickerlayer",
+  "name": "TickerLayer",
+  "provider": "TickerLayer",
+  "category": "finance",
+  "description": "Explore supported symbols for equities, currencies and other market feeds.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "The free key allows 3,000 REST calls every 30 days and 10 requests per second for internal use. The complete catalog lists more symbols than the free data feeds cover. WebSocket streaming requires an upgrade.",
+  "docs": "https://tickerlayer.com/docs/rest/symbols#symbols-catalog",
+  "source": "https://tickerlayer.com/llms.txt",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /symbols/catalog"
+  ],
+  "tags": [
+    "symbols",
+    "equities",
+    "market catalog"
+  ]
+}

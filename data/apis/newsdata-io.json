@@ -1,0 +1,23 @@
+{
+  "slug": "newsdata-io",
+  "name": "NewsData.io",
+  "provider": "NewsData.io",
+  "category": "news",
+  "description": "Find recent news titles by country, language, keyword and publisher.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "200 credits per day",
+  "terms": "A free key provides up to ten articles per credit with a 12-hour delay. The latest news endpoint covers the past 48 hours. No payment card is required.",
+  "docs": "https://newsdata.io/documentation/v1/latest-news-api",
+  "source": "https://newsdata.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/1/latest"
+  ],
+  "tags": [
+    "news search",
+    "publishers",
+    "countries"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "webex-messaging",
+  "name": "Webex Messaging API",
+  "provider": "Cisco",
+  "category": "social",
+  "description": "List collaboration teams available in an authorized Webex workspace.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "A free Webex account includes access to developer tools for integrations and bots. Team metadata requires authorization. Some Webex capabilities have separate licensing and no fixed free team-list quota is published.",
+  "docs": "https://developer.webex.com/messaging/docs/api/v1/teams/list-teams",
+  "source": "https://developer.webex.com/signup",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/teams"
+  ],
+  "tags": [
+    "webex",
+    "cisco spark",
+    "collaboration",
+    "team metadata"
+  ]
+}

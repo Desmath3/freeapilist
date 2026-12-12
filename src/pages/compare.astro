@@ -1,0 +1,73 @@
+---
+import Layout from "../layouts/Layout.astro"
+import { apis } from "../lib/catalog"
+import { authLabels, useLabels, quotaText, reviewDate } from "../lib/schema"
+import Mark from "../components/Mark.astro"
+import Link from "../components/Link.astro"
+import { X } from "@lucide/astro"
+---
+
+<Layout
+  title="Compare APIs"
+  description="Compare free plans, access requirements, limits and usage restrictions."
+  noindex
+>
+  <div class="page-bar">
+    <h1>Compare APIs</h1>
+    <a class="btn" href="/">
+      Add APIs
+    </a>
+  </div>
+  <p class="lede" id="compare-text">
+    Select up to four APIs from the directory.
+  </p>
+  <section id="comparisons">
+    {apis.map((api) => (
+      <article data-column={api.slug} hidden>
+        <div class="card-head">
+          <a class="product" href={"/api/" + api.slug + "/"}>
+            <Mark api={api} />
+            <h3>{api.name}</h3>
+          </a>
+          <button data-remove={api.slug} aria-label={"Remove " + api.name}>
+            <X size={19} />
+          </button>
+        </div>
+        <div>
+          <small>Free allowance</small>
+          <strong>{quotaText(api)}</strong>
+        </div>
+        <div>
+          <small>Authentication</small>
+          {authLabels[api.auth]}
+        </div>
+        <div>
+          <small>Commercial use</small>
+          {useLabels[api.commercial]}
+        </div>
+        <div>
+          <small>Provider</small>
+          {api.provider}
+        </div>
+        <div>
+          <small>Free plan conditions</small>
+          {api.terms}
+        </div>
+        <div>
+          <small>Last reviewed</small>
+          {reviewDate(api.reviewed)}
+        </div>
+        <Link href={api.source} class="link">
+          Provider terms
+        </Link>
+      </article>
+    ))}
+  </section>
+  <div id="compare-empty" class="empty">
+    <h2>Choose APIs to compare</h2>
+    <p>Use the Compare checkbox on each API to see its limits here.</p>
+    <a href="/" class="btn dark">
+      Browse APIs
+    </a>
+  </div>
+</Layout>

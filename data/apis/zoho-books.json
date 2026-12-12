@@ -1,0 +1,25 @@
+{
+  "slug": "zoho-books",
+  "name": "Zoho Books API",
+  "provider": "Zoho",
+  "category": "finance",
+  "description": "Read organization details for a business using Zoho Books.",
+  "auth": "oauth",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free plan allows 100 requests per minute per organization. In the US, annual revenue must stay at or below $50,000 to qualify. Other editions may differ.",
+  "docs": "https://www.zoho.com/books/api/v3/organizations/",
+  "source": "https://www.zoho.com/books/api/v3/introduction/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /books/v3/organizations"
+  ],
+  "tags": [
+    "accounting",
+    "bookkeeping",
+    "organizations"
+  ]
+}

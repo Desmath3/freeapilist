@@ -1,0 +1,25 @@
+{
+  "slug": "cloudmersive-nlp",
+  "name": "Cloudmersive Natural Language Processing",
+  "provider": "Cloudmersive",
+  "category": "ai",
+  "description": "Estimate sentiment in a passage of text using a language analysis model.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 600,
+    "period": "month"
+  },
+  "terms": "The free tier includes 600 API calls each month with no expiration. It permits one request at a time and is intended for testing. Production usage requires a premium plan.",
+  "docs": "https://api.cloudmersive.com/docs/nlp.asp",
+  "source": "https://cloudmersive.com/nlp-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /nlp-v2/analytics/sentiment"
+  ],
+  "tags": [
+    "sentiment analysis",
+    "nlp",
+    "text analytics"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "data-validation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "veriphone",
+  "name": "Veriphone",
+  "provider": "Veriphone",
+  "description": "Validate phone numbers against national numbering plans and line types.",
+  "terms": "Accounts get 1,000 credits a month without a card. A standard check costs one credit and a current carrier check costs ten. Use only authorized numbers.",
+  "docs": "https://veriphone.io/docs/v3",
+  "source": "https://veriphone.io/pricing",
+  "endpoints": [
+    "GET /v3/verify"
+  ],
+  "tags": [
+    "phone validation",
+    "numbering plans",
+    "line type"
+  ],
+  "allowance": "1,000 credits per month"
+}

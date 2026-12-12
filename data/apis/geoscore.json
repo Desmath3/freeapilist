@@ -1,0 +1,24 @@
+{
+  "slug": "geoscore",
+  "name": "GeoScore API",
+  "provider": "GeoScore",
+  "category": "ai",
+  "description": "Assess article structure, readability and citations for AI search results.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 analyses / month",
+  "terms": "The free plan includes 50 analyses per month without a card. It scores eight structural factors and returns a summary with suggested improvements. Treat the score as a heuristic.",
+  "docs": "https://geoscoreapi.com/",
+  "source": "https://geoscoreapi.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/analyze"
+  ],
+  "tags": [
+    "readability",
+    "citations",
+    "article quality",
+    "search optimization"
+  ]
+}

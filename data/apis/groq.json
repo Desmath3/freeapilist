@@ -1,0 +1,25 @@
+{
+  "slug": "groq",
+  "name": "Groq API",
+  "provider": "Groq",
+  "category": "ai",
+  "description": "Run chat models and transcribe audio through an OpenAI-compatible API.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The Free plan sets separate limits for each model across your organization. Request, token and audio allowances can run out independently. Check the console for your exact limits.",
+  "docs": "https://console.groq.com/docs/api-reference",
+  "source": "https://console.groq.com/docs/rate-limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /openai/v1/chat/completions",
+    "POST /openai/v1/audio/transcriptions"
+  ],
+  "tags": [
+    "llm",
+    "speech to text",
+    "whisper",
+    "chat"
+  ],
+  "allowance": "Model-specific limits"
+}

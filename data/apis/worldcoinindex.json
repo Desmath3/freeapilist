@@ -1,0 +1,26 @@
+{
+  "slug": "worldcoinindex",
+  "name": "WorldCoinIndex",
+  "provider": "WorldCoinIndex",
+  "category": "cryptocurrency",
+  "description": "Compare digital asset tickers and market prices in a chosen currency.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 70,
+    "period": "hour"
+  },
+  "terms": "The provider allows one API key per IP and up to 70 requests per hour. Market data refreshes every five minutes. Use the current ticker or market list routes.",
+  "docs": "https://www.worldcoinindex.com/apiservice",
+  "source": "https://www.worldcoinindex.com/apiservice",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /apiservice/ticker",
+    "GET /apiservice/v2getmarkets"
+  ],
+  "tags": [
+    "crypto tickers",
+    "market prices",
+    "currency conversion"
+  ]
+}

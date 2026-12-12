@@ -1,0 +1,27 @@
+{
+  "slug": "neso-data-portal",
+  "name": "NESO Data Portal",
+  "provider": "National Energy System Operator",
+  "category": "environment",
+  "description": "Search Great Britain’s electricity system datasets and available data files.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Limits vary by operation",
+  "terms": "The public portal offers open data without a key. NESO recommends at most one CKAN request per second and two Datastore requests per minute. Each dataset has its own license, so check reuse rights before publishing.",
+  "docs": "https://www.neso.energy/data-portal/api-guidance",
+  "source": "https://www.neso.energy/data-portal",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_list",
+    "GET /api/3/action/package_search",
+    "GET /api/3/action/datastore_search"
+  ],
+  "tags": [
+    "great britain",
+    "electricity",
+    "national grid",
+    "neso",
+    "ckan"
+  ]
+}

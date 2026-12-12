@@ -1,0 +1,25 @@
+{
+  "slug": "line-messaging",
+  "name": "LINE Messaging API",
+  "provider": "LY Corporation",
+  "category": "social",
+  "description": "Check a LINE bot’s configuration and remaining monthly message allowance.",
+  "auth": "account",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Monthly messages vary by region",
+  "terms": "A free LINE Official Account plan includes a monthly message allowance that varies by country or region. Requests require a channel access token. Additional messages may incur charges on eligible paid plans.",
+  "docs": "https://developers.line.biz/en/reference/messaging-api/",
+  "source": "https://developers.line.biz/en/docs/messaging-api/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/bot/info",
+    "GET /v2/bot/message/quota",
+    "GET /v2/bot/message/quota/consumption"
+  ],
+  "tags": [
+    "line bots",
+    "message quota",
+    "official accounts"
+  ]
+}

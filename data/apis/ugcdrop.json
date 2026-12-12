@@ -1,0 +1,27 @@
+{
+  "slug": "ugcdrop",
+  "name": "UGCdrop Clip Search",
+  "provider": "UGCdrop",
+  "category": "entertainment",
+  "description": "Browse video clip tags and search a catalog of footage for creative projects.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The public catalog allows 60 requests a minute per IP without signup. Purchasing clips and obtaining the original media are separate paid steps. Search access grants no media license.",
+  "docs": "https://ugcdrop.com/api",
+  "source": "https://ugcdrop.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /tags",
+    "GET /search"
+  ],
+  "tags": [
+    "clips",
+    "video",
+    "tags",
+    "search"
+  ]
+}

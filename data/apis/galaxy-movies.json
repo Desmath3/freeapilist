@@ -1,0 +1,26 @@
+{
+  "slug": "galaxy-movies",
+  "name": "Galaxy Movies Streaming Changes",
+  "provider": "Galaxy Movies",
+  "category": "entertainment",
+  "description": "Track titles joining or leaving US streaming services each day.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "hour"
+  },
+  "terms": "Pass a provider filter to select a streaming service. The public feed updates daily, allows 120 requests per hour and requires a Powered by Galaxy Movies attribution link.",
+  "docs": "https://www.galaxymovies.app/widgets",
+  "source": "https://www.galaxymovies.app/widgets",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/streaming-changes"
+  ],
+  "tags": [
+    "streaming",
+    "movies",
+    "television",
+    "availability"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "sochain",
+  "name": "SoChain",
+  "provider": "SoChain",
+  "category": "cryptocurrency",
+  "description": "Read block height, network activity and pending transaction statistics.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2500,
+    "period": "day"
+  },
+  "terms": "Without a key, each IP gets 2,500 lookups a day. An optional free account provides 75,000 lookups a month with no card required. Streaming and webhook allowances are separate.",
+  "docs": "https://sochain.com/docs/network_info",
+  "source": "https://sochain.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v3/network_info/{network}"
+  ],
+  "tags": [
+    "Bitcoin",
+    "block height",
+    "mempool",
+    "network data"
+  ]
+}

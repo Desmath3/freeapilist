@@ -1,0 +1,35 @@
+---
+import Layout from "../../layouts/Layout.astro"
+import Card from "../../components/Card.astro"
+import { getApi } from "../../lib/catalog"
+import { collections } from "../../lib/collections"
+export function getStaticPaths() {
+  return collections.map((project) => ({ params: { slug: project.slug }, props: { project } }))
+}
+const { project } = Astro.props
+---
+
+<Layout
+  title={project.name}
+  description={project.description}
+  breadcrumbs={[{ name: "Collections", path: "/collections/" }, { name: project.name }]}
+>
+  <h1>{project.name}</h1>
+  <p class="lede">{project.description}</p>
+  {project.steps.map((s, i) => (
+    <section class="step">
+      <div>
+        <h2>
+          {i + 1}. {s.label}
+        </h2>
+        <p>{s.text}</p>
+      </div>
+      <Card api={getApi(s.slug)} />
+    </section>
+  ))}
+  <div class="sources">
+    <a href="/collections/" class="link">
+      All collections →
+    </a>
+  </div>
+</Layout>

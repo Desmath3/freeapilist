@@ -1,0 +1,24 @@
+{
+  "slug": "lucifer-quotes",
+  "name": "Lucifer Quotes API",
+  "provider": "shadowoff09",
+  "category": "entertainment",
+  "description": "Find random Lucifer quotes in English or French with speaker names.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public routes take a language code and an optional quote count without a key. The project lists no fixed request quota or commercial license for the dialogue.",
+  "docs": "https://github.com/shadowoff09/lucifer-quotes",
+  "source": "https://lucifer-quotes.vercel.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/quotes",
+    "GET /api/{lang}/quotes/{count}"
+  ],
+  "tags": [
+    "lucifer",
+    "series",
+    "quotes",
+    "french"
+  ]
+}

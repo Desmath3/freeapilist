@@ -1,0 +1,25 @@
+{
+  "slug": "boardgamegeek",
+  "name": "BoardGameGeek XML API",
+  "provider": "BoardGameGeek",
+  "category": "games",
+  "description": "Search the board game catalog and retrieve game details in XML.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Approved non-commercial projects",
+  "terms": "Apply for a non-commercial license and send your application token with requests. Approval is required for most uses. Commercial applications and projects that receive donations need separate licensing.",
+  "docs": "https://boardgamegeek.com/wiki/page/BGG_XML_API2",
+  "source": "https://boardgamegeek.com/using_the_xml_api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /xmlapi2/thing",
+    "GET /xmlapi2/search"
+  ],
+  "tags": [
+    "board games",
+    "XML",
+    "tabletop",
+    "catalog"
+  ]
+}

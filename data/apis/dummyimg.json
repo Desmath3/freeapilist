@@ -1,0 +1,25 @@
+{
+  "slug": "dummyimg",
+  "name": "DummyImg",
+  "provider": "DummyImg.in",
+  "category": "art-design",
+  "description": "Create test images with custom labels, fonts, colors and alignment.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free image URLs",
+  "terms": "Free public requests support sizes from 10 to 3,000 pixels on each side. Sign-in is optional for tracking usage. The provider lists no fixed call allowance or explicit commercial license.",
+  "docs": "https://www.dummyimg.in/",
+  "source": "https://www.dummyimg.in/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /placeholder",
+    "GET /download"
+  ],
+  "tags": [
+    "placeholder",
+    "test images",
+    "svg",
+    "webp"
+  ]
+}

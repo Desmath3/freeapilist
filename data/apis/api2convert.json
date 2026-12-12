@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "api2convert",
+  "name": "API2Convert",
+  "provider": "API2Convert",
+  "description": "Convert files between formats and check the status of conversion jobs.",
+  "terms": "A free account receives 30 credits every 24 hours. Costs vary by conversion. Once the credits run out, jobs stop until the next reset or an upgrade.",
+  "docs": "https://www.api2convert.com/documentation/guides/quickstart",
+  "source": "https://www.api2convert.com/documentation/guides/rate-limits",
+  "endpoints": [
+    "POST /v2/jobs",
+    "GET /v2/jobs/{jobId}"
+  ],
+  "tags": [
+    "file conversion",
+    "documents",
+    "media",
+    "jobs"
+  ],
+  "allowance": "30 credits every 24 hours"
+}

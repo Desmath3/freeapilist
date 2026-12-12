@@ -1,0 +1,24 @@
+{
+  "slug": "national-weather-service",
+  "name": "National Weather Service",
+  "provider": "NOAA",
+  "category": "weather",
+  "description": "Find local forecasts, observation stations and weather alerts across the US.",
+  "auth": "header",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Send a User-Agent that identifies your application. Public data is free for any purpose. The service throttles heavy traffic without publishing a fixed cap.",
+  "docs": "https://www.weather.gov/documentation/services-web-api",
+  "source": "https://www.weather.gov/documentation/services-web-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /points/{latitude},{longitude}",
+    "GET /gridpoints/{office}/{gridX},{gridY}/forecast"
+  ],
+  "tags": [
+    "US weather",
+    "forecast",
+    "alerts",
+    "stations"
+  ]
+}

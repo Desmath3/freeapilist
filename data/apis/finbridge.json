@@ -1,0 +1,26 @@
+{
+  "slug": "finbridge",
+  "name": "FinBridge",
+  "provider": "GRONOX",
+  "category": "finance",
+  "description": "Read company financials and compare reported figures across markets.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "terms": "Free accounts share 10 calls per day across REST and MCP, resetting at midnight UTC. Coverage includes four fiscal years of statements and 130 trading sessions. Live source lookups have their own daily cap of 20.",
+  "docs": "https://finbridge.gronox.kr/docs",
+  "source": "https://finbridge.gronox.kr/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/companies/kr/005930/financials"
+  ],
+  "tags": [
+    "financial statements",
+    "korea",
+    "dart",
+    "edgar"
+  ]
+}

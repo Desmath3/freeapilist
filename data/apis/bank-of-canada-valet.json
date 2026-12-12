@@ -1,0 +1,24 @@
+{
+  "slug": "bank-of-canada-valet",
+  "name": "Valet",
+  "provider": "Bank of Canada",
+  "category": "finance",
+  "description": "Download exchange rates and Canadian economic indicators by series.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Access is free without registration. Cache daily series and back off after failed requests. The how-to guide gives no fixed call allowance.",
+  "docs": "https://www.bankofcanada.ca/valet/docs",
+  "source": "https://www.bankofcanada.ca/valet-api-how-to/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /valet/observations/{seriesNames}/{format}",
+    "GET /valet/observations/group/{groupName}/{format}"
+  ],
+  "tags": [
+    "canada",
+    "exchange rates",
+    "economic statistics",
+    "central bank"
+  ]
+}

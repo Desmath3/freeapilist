@@ -1,0 +1,25 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "paint-color-hq",
+  "name": "Paint Color HQ",
+  "provider": "Paint Color HQ",
+  "description": "Find close paint matches across brands from a six-digit hex color.",
+  "summary": "Cross-brand paint matching.",
+  "allowance": "10 matches per lookup",
+  "terms": "The open endpoint returns ten paint matches without a key. Display a visible link to Paint Color HQ on each page showing the results, including commercial applications. Expanded results require a paid plan.",
+  "docs": "https://www.paintcolorhq.com/api",
+  "source": "https://www.paintcolorhq.com/blog/paint-color-matching-api",
+  "endpoints": [
+    "GET /api/color-match"
+  ],
+  "tags": [
+    "paint",
+    "color matching",
+    "hex",
+    "interior design"
+  ]
+}

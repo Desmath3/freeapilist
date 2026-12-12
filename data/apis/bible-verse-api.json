@@ -1,0 +1,28 @@
+{
+  "slug": "bible-verse-api",
+  "name": "Bible Verse API",
+  "provider": "Bible Verse API",
+  "category": "books",
+  "description": "Parse a Bible reference and retrieve passages or whole chapters in a chosen translation.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 6500,
+    "period": "day"
+  },
+  "terms": "Free keys allow 6,500 requests and 2,000 returned verses per day across eligible translations. Display the attribution included with each passage. Licensed translations can require a paid plan.",
+  "docs": "https://bibleverse-api.com/docs/",
+  "source": "https://bibleverse-api.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/bibles/{translation}/passages",
+    "GET /v1/bibles/{translation}/chapters/{chapter}",
+    "GET /v1/catalog"
+  ],
+  "tags": [
+    "bible",
+    "verse reference",
+    "passages",
+    "translations"
+  ]
+}

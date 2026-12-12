@@ -1,0 +1,23 @@
+{
+  "slug": "screenshotapi-net",
+  "name": "ScreenshotAPI.net",
+  "provider": "ScreenshotAPI.net",
+  "category": "development",
+  "description": "Render page previews at different viewport sizes for visual tests and documentation.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 credits / month",
+  "terms": "An account and token are required. The free balance renews monthly without a payment card. Check how many credits the selected output and options consume.",
+  "docs": "https://screenshotapi.net/",
+  "source": "https://screenshotapi.net/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /screenshot"
+  ],
+  "tags": [
+    "screenshots",
+    "visual testing",
+    "viewport"
+  ]
+}

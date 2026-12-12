@@ -1,0 +1,23 @@
+{
+  "slug": "seiche",
+  "name": "Seiche",
+  "provider": "Seiche",
+  "category": "finance",
+  "description": "Explore dated funding, repo and money market datasets with source details.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public research catalog",
+  "terms": "The published catalog links to a dated snapshot of Office of Financial Research data. Check observation dates and original data rights before reuse. The public catalog reference gives no fixed request quota.",
+  "docs": "https://seiche.info/developers",
+  "source": "https://agents.seiche.info/v1/research/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /datasets/direct-ofr/catalog.jsonld"
+  ],
+  "tags": [
+    "money markets",
+    "funding",
+    "research data"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "tanvo-catalog",
+  "name": "Tanvo Model Catalog",
+  "provider": "Tanvo",
+  "category": "ai",
+  "description": "Browse media generation models, supported options, prices and presets.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The model and app catalogs allow unauthenticated reads with no fixed quota specified. Generation uses separate credits or account allowances. The initial anonymous credit balance is excluded here.",
+  "docs": "https://tanvo.ai/developers/api",
+  "source": "https://tanvo.ai/developers/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/models",
+    "GET /api/v1/apps"
+  ],
+  "tags": [
+    "media models",
+    "presets",
+    "generation pricing",
+    "model metadata"
+  ]
+}

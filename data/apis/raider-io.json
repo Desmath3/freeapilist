@@ -1,0 +1,27 @@
+{
+  "slug": "raider-io",
+  "name": "Raider.IO",
+  "provider": "Raider.IO",
+  "category": "games",
+  "description": "Look up World of Warcraft raids, bosses and Mythic+ dungeon metadata.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 200,
+    "period": "minute"
+  },
+  "terms": "Anonymous community and personal use allows 200 requests per minute. Public apps must link back to Raider.IO. Competing services and resale are prohibited. Contact the provider for commercial licensing.",
+  "docs": "https://raider.io/api/",
+  "source": "https://forever.raider.io/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/raiding/static-data",
+    "GET /api/v1/mythic-plus/static-data"
+  ],
+  "tags": [
+    "warcraft",
+    "raids",
+    "mythic plus",
+    "dungeons"
+  ]
+}

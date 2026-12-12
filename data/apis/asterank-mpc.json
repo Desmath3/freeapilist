@@ -1,0 +1,22 @@
+{
+  "slug": "asterank-mpc",
+  "name": "Asterank Minor Planet Catalog",
+  "provider": "Asterank",
+  "category": "science",
+  "description": "Filter asteroid catalog metadata by orbital and physical properties.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Asterank exposes a keyless copy of the Minor Planet Center catalog. Limit result sizes. The documentation gives no fixed quota or refresh guarantee.",
+  "docs": "https://www.asterank.com/mpc",
+  "source": "https://www.asterank.com/mpc",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/mpc"
+  ],
+  "tags": [
+    "asteroids",
+    "minor planets",
+    "astronomy"
+  ]
+}

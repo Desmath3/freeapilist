@@ -1,0 +1,23 @@
+{
+  "slug": "wimsta-registry",
+  "name": "WIMSTA Formula Registry",
+  "provider": "WIMSTA",
+  "category": "health",
+  "description": "Browse references, provenance and version metadata for published body composition formulas.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free registry",
+  "terms": "The registry is available under CC BY 4.0. Credit WIMSTA and cite the relevant registry version.",
+  "docs": "https://wimsta.com/registry/",
+  "source": "https://wimsta.com/api/registry.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/registry.json"
+  ],
+  "tags": [
+    "metadata",
+    "registry",
+    "references"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "edgepedia",
+  "name": "Edgepedia",
+  "provider": "Edgepedia",
+  "category": "open-data",
+  "description": "Search encyclopedia articles and retrieve entries by topic or article slug.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 100000,
+    "period": "day"
+  },
+  "terms": "Credit Edgepedia for commercial or personal reuse. The API and MCP share limits of 600 requests a minute and 100,000 a day per IP.",
+  "docs": "https://www.edgechat.ai/developers",
+  "source": "https://www.edgepedia.org/api/v1/articles/koala",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/articles/{slug}"
+  ],
+  "tags": [
+    "encyclopedia",
+    "articles",
+    "reference"
+  ]
+}

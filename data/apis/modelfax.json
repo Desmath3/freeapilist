@@ -1,0 +1,25 @@
+{
+  "slug": "modelfax",
+  "name": "modelfax",
+  "provider": "bytebrujo",
+  "category": "ai",
+  "description": "Compare AI model prices, context windows and retirement dates.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The registry serves public JSON files with cross-origin access. The data uses CC BY 4.0 and requires credit and a link back to modelfax. A service-specific request quota is unspecified.",
+  "docs": "https://bytebrujo.github.io/modelfax/",
+  "source": "https://github.com/bytebrujo/modelfax",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /modelfax/data/openai.json",
+    "GET /modelfax/data/anthropic.json",
+    "GET /modelfax/data/google.json"
+  ],
+  "tags": [
+    "model lifecycle",
+    "pricing",
+    "context windows",
+    "llm"
+  ]
+}

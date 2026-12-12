@@ -1,0 +1,25 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "humor-api",
+  "name": "Humor API",
+  "provider": "Humor API",
+  "description": "Search jokes and memes or filter humor by topic and language.",
+  "terms": "Free keys get 10 points per day and one request per second. Costs vary by results. Usage stops until midnight UTC at the limit. A visible backlink is required.",
+  "docs": "https://humorapi.com/docs/",
+  "source": "https://humorapi.com/pricing/",
+  "endpoints": [
+    "GET /jokes/search",
+    "GET /jokes/random"
+  ],
+  "tags": [
+    "jokes",
+    "memes",
+    "humor",
+    "comedy"
+  ],
+  "allowance": "10 points per day"
+}

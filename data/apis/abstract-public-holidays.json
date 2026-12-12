@@ -1,0 +1,26 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "slug": "abstract-public-holidays",
+  "name": "Abstract Public Holidays",
+  "provider": "Abstract API",
+  "description": "Check a specific date for public, local and religious holidays by country.",
+  "terms": "Free access is for noncommercial projects and requires a key. Supply the full date and country code. Requests are limited to one per second. The API returns 422 when free credits run out.",
+  "docs": "https://docs.abstractapi.com/api/holidays",
+  "source": "https://www.abstractapi.com/api/holidays-api",
+  "endpoints": [
+    "GET /v1/"
+  ],
+  "tags": [
+    "public holidays",
+    "country codes",
+    "observances",
+    "religious holidays"
+  ]
+}

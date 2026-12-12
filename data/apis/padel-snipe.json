@@ -1,0 +1,22 @@
+{
+  "slug": "padel-snipe",
+  "name": "Padel Snipe",
+  "provider": "Padel Snipe",
+  "category": "sports",
+  "description": "Browse an international directory of padel clubs in a single data file.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Credit Padel Snipe with a link under CC BY 4.0. The public JSON file requires no key. Cache it and contact the project before very frequent use.",
+  "docs": "https://padelsnipe.com/fr/world/api",
+  "source": "https://padelsnipe.com/fr/world/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/world/clubs"
+  ],
+  "tags": [
+    "padel",
+    "clubs",
+    "sports directory"
+  ]
+}

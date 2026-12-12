@@ -1,0 +1,25 @@
+{
+  "slug": "tubepull-metadata",
+  "name": "TubePull Metadata",
+  "provider": "TubePull",
+  "category": "entertainment",
+  "description": "Read descriptive metadata for a public YouTube video from its URL.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "The no-card Sandbox plan includes 50 metadata requests per month and limits each key to 10 requests per rolling hour. Downloads and overages are disabled.",
+  "docs": "https://tubepull.com/developers/docs",
+  "source": "https://tubepull.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/video/metadata"
+  ],
+  "tags": [
+    "youtube",
+    "metadata",
+    "video"
+  ]
+}

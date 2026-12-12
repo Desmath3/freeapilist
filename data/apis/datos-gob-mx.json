@@ -1,0 +1,23 @@
+{
+  "slug": "datos-gob-mx",
+  "name": "Datos Abiertos México",
+  "provider": "Government of Mexico",
+  "category": "government",
+  "description": "Find datasets and publication details from participating Mexican public agencies.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open dataset catalog",
+  "terms": "Search the national catalog without a key. Follow each entry to verify the publisher, update date and reuse rules for the resource.",
+  "docs": "https://www.datos.gob.mx/dataset",
+  "source": "https://www.datos.gob.mx/api/3/action/package_search?rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "Mexico",
+    "open data",
+    "CKAN"
+  ]
+}

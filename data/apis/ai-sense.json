@@ -1,0 +1,26 @@
+{
+  "slug": "ai-sense",
+  "name": "AI SENSE Public APIs",
+  "provider": "AI SENSE",
+  "category": "development",
+  "description": "Read the current Unix time in UTC through a simple JSON utility endpoint.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "terms": "Free utility requests share a daily limit of 5,000 calls per IP. No account or key is needed. The timestamp endpoint returns whole seconds since the Unix epoch.",
+  "docs": "https://aisense.no/free-public-apis",
+  "source": "https://aisense.no/free-public-api-timestamp-api-endpoint",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /services/v1/timestamp"
+  ],
+  "tags": [
+    "Unix time",
+    "UTC",
+    "timestamps",
+    "utilities"
+  ]
+}

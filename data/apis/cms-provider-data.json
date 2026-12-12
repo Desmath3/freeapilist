@@ -1,0 +1,23 @@
+{
+  "slug": "cms-provider-data",
+  "name": "CMS Provider Data Catalog",
+  "provider": "Centers for Medicare & Medicaid Services",
+  "category": "health",
+  "description": "Find current Medicare provider datasets and compare their publication dates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public catalog",
+  "terms": "CMS allows keyless access to current datasets. Archived releases are separate ZIP downloads.",
+  "docs": "https://data.cms.gov/provider-data/docs",
+  "source": "https://data.cms.gov/provider-data/about",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /provider-data/api/1/metastore/schemas/dataset/items"
+  ],
+  "tags": [
+    "medicare",
+    "catalog",
+    "datasets"
+  ]
+}

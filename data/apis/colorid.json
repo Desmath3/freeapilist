@@ -1,0 +1,26 @@
+{
+  "slug": "colorid",
+  "name": "ColorID",
+  "provider": "ColorID",
+  "category": "art-design",
+  "description": "Match a hex color to nearby paint shades across brands or look up a code.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "About 60 / minute",
+  "terms": "Each IP shares roughly 60 requests per minute across REST and MCP. Show a visible ColorID link and link each displayed color to its page. Searches return up to 20 colors, and matches cover up to 10 brands.",
+  "docs": "https://colorid.org/api/",
+  "source": "https://colorid.org/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/brands",
+    "GET /api/v1/match",
+    "GET /api/v1/colors/{brand}/{code}"
+  ],
+  "tags": [
+    "paint",
+    "color matching",
+    "hex",
+    "ral"
+  ]
+}

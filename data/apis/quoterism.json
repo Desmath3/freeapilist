@@ -1,0 +1,26 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "day"
+  },
+  "slug": "quoterism",
+  "name": "Quoterism",
+  "provider": "Quoterism",
+  "description": "Retrieve a daily quote or choose a random quotation for a reading app.",
+  "terms": "The free API key permits 300 calls per day and 60 per minute. Dictum migrated to Quoterism. Check rights to individual quotes before reuse.",
+  "docs": "https://www.quoterism.com/developer",
+  "source": "https://www.quoterism.com/developer",
+  "endpoints": [
+    "GET /api/quotes/random",
+    "GET /api/quotes/quote-of-the-day"
+  ],
+  "tags": [
+    "dictum",
+    "daily quote",
+    "inspiration"
+  ]
+}

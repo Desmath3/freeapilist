@@ -1,0 +1,24 @@
+{
+  "slug": "tetrio-channel",
+  "name": "TETRA CHANNEL API",
+  "provider": "TETR.IO",
+  "category": "games",
+  "description": "Read overall server statistics and activity for the TETR.IO puzzle game.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public server statistics",
+  "terms": "The provider recommends about one request per second and asks clients to respect cache expiry. This access covers TETRA CHANNEL only.",
+  "docs": "https://tetr.io/about/api/",
+  "source": "https://tetr.io/about/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/general/stats",
+    "GET /api/general/activity"
+  ],
+  "tags": [
+    "tetris",
+    "puzzles",
+    "server statistics"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "camara-dados-abertos",
+  "name": "Câmara dos Deputados Open Data",
+  "provider": "Câmara dos Deputados",
+  "category": "government",
+  "description": "Browse legislative proposals and topic classifications in Brazil.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open legislative data",
+  "terms": "Lists default to 15 results and accept up to 100 per request. The Chamber offers separate bulk files for larger downloads.",
+  "docs": "https://dadosabertos.camara.leg.br/swagger/api.html",
+  "source": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/proposicoes",
+    "GET /api/v2/referencias/proposicoes/codTema"
+  ],
+  "tags": [
+    "brazil",
+    "legislation",
+    "parliament"
+  ]
+}

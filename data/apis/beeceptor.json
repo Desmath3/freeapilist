@@ -1,0 +1,24 @@
+{
+  "slug": "beeceptor",
+  "name": "Beeceptor",
+  "provider": "Beeceptor",
+  "category": "development",
+  "description": "Test application interfaces with hosted sample to-do lists and product data.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public sample APIs",
+  "terms": "Hosted sample datasets work without signup. Separately, custom free mock endpoints allow 50 requests per day each. They expire 30 days after creation, or 90 days if claimed.",
+  "docs": "https://beeceptor.com/docs/sample-api-for-testing/index.html",
+  "source": "https://beeceptor.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /todos",
+    "GET /products"
+  ],
+  "tags": [
+    "mock API",
+    "sample data",
+    "testing"
+  ]
+}

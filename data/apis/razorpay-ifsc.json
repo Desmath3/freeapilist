@@ -1,0 +1,22 @@
+{
+  "slug": "razorpay-ifsc",
+  "name": "Razorpay IFSC",
+  "provider": "Razorpay",
+  "category": "finance",
+  "description": "Look up Indian bank branch details using an IFSC routing code.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The standalone IFSC directory shows public GET requests with no account or key. The reference does not publish a fixed quota. The directory covers branch metadata only.",
+  "docs": "https://github.com/razorpay/ifsc/wiki/API",
+  "source": "https://ifsc.razorpay.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{ifsc}"
+  ],
+  "tags": [
+    "india",
+    "bank branches",
+    "ifsc"
+  ]
+}

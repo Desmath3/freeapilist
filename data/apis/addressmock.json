@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "addressmock",
+  "name": "AddressMock",
+  "provider": "AddressMock",
+  "description": "Generate synthetic US address records for form and integration tests.",
+  "terms": "The free API needs no key and returns up to 100 examples per request. Frequent requests may be throttled. Use the generated data only as test fixtures.",
+  "docs": "https://addressmock.com/api",
+  "source": "https://addressmock.com/api",
+  "endpoints": [
+    "GET /api/addresses"
+  ],
+  "tags": [
+    "test data",
+    "forms",
+    "sample addresses",
+    "fixtures"
+  ],
+  "allowance": "Up to 100 examples per request"
+}

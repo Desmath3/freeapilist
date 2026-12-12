@@ -1,0 +1,25 @@
+{
+  "slug": "ipapi-com",
+  "name": "ipapi.com",
+  "provider": "APILayer",
+  "category": "geolocation",
+  "description": "Look up approximate location information for an IP address over HTTPS.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free subscription includes core location data for non-commercial use. Sign up for a key. Paid plans have different usage limits and overage terms. This service is distinct from ipapi.co.",
+  "docs": "https://docs.apilayer.com/ipapi/docs/quickstart-guide",
+  "source": "https://ipapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/{ip}"
+  ],
+  "tags": [
+    "IP geolocation",
+    "region",
+    "country codes"
+  ]
+}

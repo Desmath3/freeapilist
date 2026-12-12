@@ -1,0 +1,24 @@
+{
+  "slug": "toolsfox-utils",
+  "name": "ToolsFox Utils",
+  "provider": "ToolsFox",
+  "category": "development",
+  "description": "Generate UUIDs, convert timestamps and check how a client handles JSON responses.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "No key or account is required. The API index does not publish a numeric allowance. Use synthetic values when trying the echo functionality.",
+  "docs": "https://cf-workers-demo.pianfox345.workers.dev/",
+  "source": "https://cf-workers-demo.pianfox345.workers.dev/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /timestamp",
+    "GET /timestamp/convert",
+    "GET /uuid"
+  ],
+  "tags": [
+    "timestamps",
+    "uuid",
+    "developer utilities"
+  ]
+}

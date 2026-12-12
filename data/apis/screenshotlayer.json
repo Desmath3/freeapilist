@@ -1,0 +1,25 @@
+{
+  "slug": "screenshotlayer",
+  "name": "Screenshotlayer",
+  "provider": "APILayer",
+  "category": "art-design",
+  "description": "Create screenshots of public web pages for previews and design reviews.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free noncommercial plan includes 100 captures each month without a card. APILayer lists no overage charges for this plan. Higher volumes and commercial projects require a paid tier.",
+  "docs": "https://apilayer.com/products/screenshotlayer/",
+  "source": "https://apilayer.com/products/screenshotlayer/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /screenshotlayer/api/capture"
+  ],
+  "tags": [
+    "website previews",
+    "screenshots",
+    "web design"
+  ]
+}

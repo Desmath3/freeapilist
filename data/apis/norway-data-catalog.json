@@ -1,0 +1,24 @@
+{
+  "slug": "norway-data-catalog",
+  "name": "Norway National Data Catalog",
+  "provider": "Norwegian Digitalisation Agency",
+  "category": "government",
+  "description": "Query Norway’s linked catalog of datasets and data services using SPARQL.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open catalog queries",
+  "terms": "Use the production query service for public catalog metadata. Limit result counts. Confirm access conditions and licenses with the original publisher for linked datasets.",
+  "docs": "https://data.norge.no/en/technical/api/sparql",
+  "source": "https://sparql.fellesdatakatalog.digdir.no/?query=SELECT%20%3Fs%20WHERE%20%7B%20%3Fs%20a%20%3Chttp%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset%3E%20%7D%20LIMIT%201&format=application%2Fsparql-results%2Bjson",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "Norway",
+    "SPARQL",
+    "DCAT",
+    "metadata"
+  ]
+}

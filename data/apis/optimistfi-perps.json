@@ -1,0 +1,24 @@
+{
+  "slug": "optimistfi-perps",
+  "name": "OptimistFi Perps",
+  "provider": "OptimistFi",
+  "category": "cryptocurrency",
+  "description": "Compare public futures market prices, funding and open interest by venue.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free live market data",
+  "terms": "The keyless live API refreshes every four seconds and has no published hard cap. The separate hourly historical dataset requires an API key.",
+  "docs": "https://optimistfi.com/perps/data",
+  "source": "https://optimistfi.com/perps/data/errors",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/perps/markets",
+    "GET /api/perps/assets"
+  ],
+  "tags": [
+    "perpetual futures",
+    "funding rates",
+    "open interest"
+  ]
+}

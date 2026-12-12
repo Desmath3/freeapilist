@@ -1,0 +1,24 @@
+{
+  "slug": "bluesky",
+  "name": "Bluesky Public API",
+  "provider": "Bluesky",
+  "category": "social",
+  "description": "Read public feed descriptions and discover custom feeds on Bluesky.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Bluesky’s public AppView supports unauthenticated feed reads. Use its cached public host for public-facing applications. The service does not publish a single fixed request quota for these reads.",
+  "docs": "https://docs.bsky.app/docs/api/app-bsky-feed-get-feed-generators",
+  "source": "https://docs.bsky.app/docs/api/app-bsky-feed-get-feed",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /xrpc/app.bsky.feed.getFeedGenerator",
+    "GET /xrpc/app.bsky.feed.getFeedGenerators"
+  ],
+  "tags": [
+    "at protocol",
+    "feeds",
+    "social network",
+    "discovery"
+  ]
+}

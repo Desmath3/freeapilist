@@ -1,0 +1,23 @@
+{
+  "slug": "barter-vg",
+  "name": "Barter.vg",
+  "provider": "Barter.vg",
+  "category": "games",
+  "description": "Look up how often games have appeared in bundles tracked by Barter.vg.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public bundle counts",
+  "terms": "The read-only bundle inventory is available without a key. Cache the response and review the site terms before reusing its data. Trading and account actions are outside this listing.",
+  "docs": "https://github.com/bartervg/barter.vg/wiki",
+  "source": "https://barter.vg/browse/bundles/json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /browse/bundles/json"
+  ],
+  "tags": [
+    "video games",
+    "bundles",
+    "game inventory"
+  ]
+}

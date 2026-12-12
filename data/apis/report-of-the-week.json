@@ -1,0 +1,24 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "report-of-the-week",
+  "name": "The Report of the Week API",
+  "provider": "TheReportOfTheWeek-API",
+  "description": "Filter food and drink reviews by rating, category or release date.",
+  "terms": "Public review metadata is available without a key. The project does not specify a fixed request quota or reuse rights for linked videos.",
+  "docs": "https://www.thereportoftheweekapi.com/docs",
+  "source": "https://github.com/andyklimczak/TheReportOfTheWeek-API",
+  "endpoints": [
+    "GET /api/v1/reports/",
+    "GET /api/v1/reports/{reportId}"
+  ],
+  "tags": [
+    "food reviews",
+    "ratings",
+    "drinks",
+    "videos"
+  ]
+}

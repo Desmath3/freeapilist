@@ -1,0 +1,25 @@
+{
+  "slug": "omophub",
+  "name": "OMOPHub",
+  "provider": "OMOPHub",
+  "category": "health",
+  "description": "Search standardized healthcare vocabulary entries across coding systems.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3000,
+    "period": "month"
+  },
+  "terms": "The free plan covers the current release. Check the licence of each underlying vocabulary before reusing its terms.",
+  "docs": "https://docs.omophub.com/",
+  "source": "https://omophub.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search/concepts"
+  ],
+  "tags": [
+    "terminology",
+    "omop",
+    "vocabularies"
+  ]
+}

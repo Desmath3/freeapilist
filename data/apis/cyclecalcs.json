@@ -1,0 +1,26 @@
+{
+  "slug": "cyclecalcs",
+  "name": "CycleCalcs",
+  "provider": "CycleCalcs LLC",
+  "category": "science",
+  "description": "Calculate lunar phases, daylight hours and solar events for a date.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "terms": "Also limit requests to 300 a minute and 2,000 an hour. Computed astronomical values may be reused without credit. Check separate terms for third-party data.",
+  "docs": "https://www.cyclecalcs.com/api.html",
+  "source": "https://www.cyclecalcs.com/api/terms.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/moon",
+    "GET /v2/sun"
+  ],
+  "tags": [
+    "astronomy",
+    "daylight",
+    "moon phases"
+  ]
+}

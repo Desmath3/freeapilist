@@ -1,0 +1,26 @@
+{
+  "slug": "mexc-spot",
+  "name": "MEXC Spot API",
+  "provider": "MEXC",
+  "category": "cryptocurrency",
+  "description": "Read spot market prices and exchange information for listed assets.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "second"
+  },
+  "terms": "The public ticker table lists 100 single-symbol requests per second by IP and five batch requests per second. Other endpoints have different limits. This listing covers public market data only.",
+  "docs": "https://www.mexc.com/api-docs",
+  "source": "https://www.mexc.com/pt-BR/announcements/article/term-definitions-17827791529303",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v3/ticker/price",
+    "GET /api/v3/exchangeInfo"
+  ],
+  "tags": [
+    "spot prices",
+    "ticker",
+    "market data"
+  ]
+}

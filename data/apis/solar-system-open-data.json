@@ -1,0 +1,23 @@
+{
+  "slug": "solar-system-open-data",
+  "name": "Solar System OpenData",
+  "provider": "Le Système solaire",
+  "category": "science",
+  "description": "Explore planets, moons and counts of known bodies in the solar system.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Request a free token with an email address. Identification is mandatory for API requests. The guide does not state a fixed allowance.",
+  "docs": "https://api.le-systeme-solaire.net/en/",
+  "source": "https://api.le-systeme-solaire.net/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /rest/bodies/",
+    "GET /rest/knowncount/"
+  ],
+  "tags": [
+    "planets",
+    "moons",
+    "solar system"
+  ]
+}

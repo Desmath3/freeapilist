@@ -1,0 +1,27 @@
+{
+  "slug": "revaddress",
+  "name": "RevAddress",
+  "provider": "RevAddress",
+  "category": "data-validation",
+  "description": "Standardize a US address against Census data or find the city and state for a ZIP code.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "10 seconds"
+  },
+  "terms": "Free traffic is limited to 30 requests per IP every ten seconds without a key. Census matching provides a standardized address. USPS delivery confirmation and shipping operations cost extra.",
+  "docs": "https://revaddress.com/docs/",
+  "source": "https://revaddress.com/docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/address/validate",
+    "GET /api/address/city-state"
+  ],
+  "tags": [
+    "us addresses",
+    "census",
+    "postal codes",
+    "address normalization"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "padel-api",
+  "name": "Padel API",
+  "provider": "Padel API",
+  "category": "sports",
+  "description": "Browse professional padel seasons, tournaments and recent match results.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 50000,
+    "period": "month"
+  },
+  "terms": "The free token allows ten requests per minute and six months of match results. Monetized apps are allowed. Raw data resale or redistribution is restricted.",
+  "docs": "https://padelapi.org/docs",
+  "source": "https://padelapi.org/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/seasons"
+  ],
+  "tags": [
+    "padel",
+    "tournaments",
+    "match results"
+  ]
+}

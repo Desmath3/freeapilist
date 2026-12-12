@@ -1,0 +1,23 @@
+{
+  "slug": "pc28-data",
+  "name": "PC28 Data API",
+  "provider": "PC28",
+  "category": "open-data",
+  "description": "Browse a draw history derived from published Canadian lottery results.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free draw archive",
+  "terms": "The provider makes historical JSON and XML public without registration or a fixed request cap. Check reuse rights on source records.",
+  "docs": "https://pc2f.cc/docs.html",
+  "source": "https://pc2f.cc/api/history?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/history"
+  ],
+  "tags": [
+    "canada",
+    "history",
+    "results"
+  ]
+}

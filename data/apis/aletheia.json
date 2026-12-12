@@ -1,0 +1,25 @@
+{
+  "slug": "aletheia",
+  "name": "Aletheia",
+  "provider": "Aletheia",
+  "category": "finance",
+  "description": "Request stock summaries and company statistics by symbol.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "Register for a free key and include it in the key header. The monthly allowance is shared across the API. Higher volumes require a custom agreement.",
+  "docs": "https://aletheiaapi.com/docs/",
+  "source": "https://aletheiaapi.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /StockData"
+  ],
+  "tags": [
+    "stocks",
+    "securities",
+    "company statistics"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "category": "data-validation",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "slug": "area-code-check",
+  "name": "AreaCodeCheck",
+  "provider": "AreaCodeCheck",
+  "description": "Map a phone prefix to its country or North American area code.",
+  "terms": "The keyless limit is 100 requests a day and 30 per minute per IP. Use a prefix alone where possible. Results describe public numbering ranges only.",
+  "docs": "https://areacodecheck.com/phone-api",
+  "source": "https://areacodecheck.com/phone-api",
+  "endpoints": [
+    "GET /api/phone/{number}"
+  ],
+  "tags": [
+    "area code",
+    "calling code",
+    "telephone prefix",
+    "numbering plan"
+  ]
+}

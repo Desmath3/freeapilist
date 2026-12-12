@@ -1,0 +1,23 @@
+{
+  "slug": "cito-ufc",
+  "name": "Cito UFC API",
+  "provider": "Cito API",
+  "category": "sports",
+  "description": "Read recent UFC event schedules and completed competition results.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "500 credits per month",
+  "terms": "Free testing covers 30 days of history. Keep below 30 calls per minute and 50 in five minutes. Commercial apps require a paid plan.",
+  "docs": "https://citoapi.com/ufc-api/",
+  "source": "https://www.citoapi.com/docs/rate-limits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/ufc/events"
+  ],
+  "tags": [
+    "UFC",
+    "event schedules",
+    "sports results"
+  ]
+}

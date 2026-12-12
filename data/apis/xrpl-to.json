@@ -1,0 +1,26 @@
+{
+  "slug": "xrpl-to",
+  "name": "XRPL.to",
+  "provider": "XRPL.to",
+  "category": "cryptocurrency",
+  "description": "Read public exchange rates and aggregate market data for the XRP Ledger.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 333,
+    "period": "day"
+  },
+  "terms": "Anonymous access is capped per IP at two requests per second, 30 per minute and 333 per day. Show a visible link to XRPL.to alongside the data. Storing and republishing it requires written permission.",
+  "docs": "https://xrpl.to/docs/token/get-stats-rates",
+  "source": "https://xrpl.to/insights/xrpl-api-guide",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/stats/rates"
+  ],
+  "tags": [
+    "XRP Ledger",
+    "exchange rates",
+    "XRP",
+    "market data"
+  ]
+}

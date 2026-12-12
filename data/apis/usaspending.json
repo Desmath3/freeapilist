@@ -1,0 +1,24 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "usaspending",
+  "name": "USAspending API",
+  "provider": "U.S. Department of the Treasury",
+  "description": "Explore US federal agency spending totals and award counts.",
+  "terms": "Agency summaries and aggregate spending data are public without a key. The endpoint reference gives no universal request allowance.",
+  "docs": "https://api.usaspending.gov/docs/endpoints",
+  "source": "https://api.usaspending.gov/",
+  "endpoints": [
+    "GET /api/v2/agency/{agency_code}/",
+    "GET /api/v2/agency/{agency_code}/awards/"
+  ],
+  "tags": [
+    "united states",
+    "federal agencies",
+    "spending",
+    "budgets"
+  ]
+}

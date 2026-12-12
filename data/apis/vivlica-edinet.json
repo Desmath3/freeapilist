@@ -1,0 +1,27 @@
+{
+  "slug": "vivlica-edinet",
+  "name": "Japan Alternative Data API",
+  "provider": "Vivlica",
+  "category": "finance",
+  "description": "Search Japanese EDINET filing metadata and published corporate figures.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3000,
+    "period": "month"
+  },
+  "terms": "The free RapidAPI plan provides 3,000 requests per month at up to 20 per minute without a card. It covers published filings and company data. Paid plans have a separate trial.",
+  "docs": "https://vivlica.vivlica.workers.dev/docs/api",
+  "source": "https://vivlica.vivlica.workers.dev/docs/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/filings",
+    "GET /v1/financials/{code}"
+  ],
+  "tags": [
+    "japan",
+    "edinet",
+    "financial statements",
+    "company filings"
+  ]
+}

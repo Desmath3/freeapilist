@@ -1,0 +1,24 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "nuvinty",
+  "name": "Nuvinty",
+  "provider": "Nuvinty",
+  "description": "Compare UK list prices and price histories for luxury goods.",
+  "terms": "The public API is read-only and free. Link to the supplied source for each quoted figure and cache results. Resale figures reflect asking prices.",
+  "docs": "https://nuvinty.com/api-docs",
+  "source": "https://nuvinty.com/api-docs",
+  "endpoints": [
+    "GET /api/v1/prices",
+    "GET /api/v1/places"
+  ],
+  "tags": [
+    "luxury goods",
+    "watches",
+    "handbags",
+    "uk prices"
+  ]
+}

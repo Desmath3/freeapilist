@@ -1,0 +1,26 @@
+{
+  "slug": "opencorporates",
+  "name": "OpenCorporates",
+  "provider": "OpenCorporates",
+  "category": "open-data",
+  "description": "Search company registration records and look up businesses by jurisdiction and number.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 200,
+    "period": "month"
+  },
+  "terms": "Free keys are for qualifying open-data projects under compatible open licensing. Default limits are 200 requests per month and 50 a day. Check the approved account limits.",
+  "docs": "https://api.opencorporates.com/documentation/API-Reference",
+  "source": "https://opencorporates.com/legal/licence",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v0.4/companies/search",
+    "GET /v0.4/companies/{jurisdiction_code}/{company_number}"
+  ],
+  "tags": [
+    "companies",
+    "registration",
+    "business"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "openstreetmap",
+  "name": "OpenStreetMap Editing API",
+  "provider": "OpenStreetMap Foundation",
+  "description": "Build map editors that read and update OpenStreetMap features.",
+  "terms": "For editing clients only. Writes require OAuth. Identify your app and version and use at most two download threads. Use data extracts for read-only or bulk projects.",
+  "docs": "https://wiki.openstreetmap.org/wiki/API_v0.6",
+  "source": "https://operations.osmfoundation.org/policies/api/",
+  "endpoints": [
+    "GET /api/0.6/capabilities",
+    "GET /api/0.6/map"
+  ],
+  "tags": [
+    "openstreetmap",
+    "maps",
+    "editing",
+    "geodata"
+  ]
+}

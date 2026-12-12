@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "cloudconvert",
+  "name": "CloudConvert",
+  "provider": "CloudConvert",
+  "description": "Create file conversion jobs and track the progress of each task.",
+  "terms": "Personal, testing and hobby projects get 10 conversion credits a day without a card. Credit costs vary by task. The free plan supports five concurrent tasks.",
+  "docs": "https://cloudconvert.com/docs/api-reference/jobs",
+  "source": "https://cloudconvert.com/pricing",
+  "endpoints": [
+    "POST /v2/jobs",
+    "GET /v2/jobs/{id}"
+  ],
+  "tags": [
+    "file conversion",
+    "pdf",
+    "media",
+    "jobs"
+  ],
+  "allowance": "10 conversion credits per day"
+}

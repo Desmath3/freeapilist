@@ -1,0 +1,26 @@
+{
+  "slug": "lottizen",
+  "name": "Lottizen",
+  "provider": "Lottizen",
+  "category": "open-data",
+  "description": "Browse supported lotteries and retrieve past results by game.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "Subscribe to Basic through RapidAPI and include the requested attribution. Check the marketplace’s billing requirements before subscribing.",
+  "docs": "https://lottizen.com/api",
+  "source": "https://lottizen.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/games",
+    "GET /api/v1/games/{slug}/draws"
+  ],
+  "tags": [
+    "lottery",
+    "history",
+    "results"
+  ]
+}

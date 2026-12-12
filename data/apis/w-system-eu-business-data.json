@@ -1,0 +1,27 @@
+{
+  "slug": "w-system-eu-business-data",
+  "name": "W System EU Business Data",
+  "provider": "W System",
+  "category": "business",
+  "description": "Check EU VAT service availability and inspect e-invoice sample formats.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "day"
+  },
+  "terms": "Each IP gets 20 shared calls a day on covered business checks, resetting at midnight UTC. VIES status and invoice samples are free separately. A free key adds a 500-unit monthly plan. Paid calls require a separate payment.",
+  "docs": "https://api.wsystem.dev/docs",
+  "source": "https://wsystem.dev/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /vies/status",
+    "GET /einvoice/sample"
+  ],
+  "tags": [
+    "European Union",
+    "VIES",
+    "VAT",
+    "e-invoicing"
+  ]
+}

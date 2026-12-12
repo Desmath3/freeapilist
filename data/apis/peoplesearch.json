@@ -1,0 +1,25 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "slug": "peoplesearch",
+  "name": "PeopleSearch.im",
+  "provider": "PeopleSearch.im",
+  "description": "Estimate how many professional profiles match a role, industry or location.",
+  "terms": "Without a key, each IP gets up to ten daily searches with a match count and up to three masked previews. A shared daily cap can cut that short. Revealing profiles costs credits.",
+  "docs": "https://peoplesearch.im/developers",
+  "source": "https://peoplesearch.im/developers",
+  "endpoints": [
+    "GET /api/v1/search"
+  ],
+  "tags": [
+    "professional profiles",
+    "market research",
+    "aggregate counts"
+  ]
+}

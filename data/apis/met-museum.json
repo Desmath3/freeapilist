@@ -1,0 +1,30 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 80,
+    "period": "second"
+  },
+  "slug": "met-museum",
+  "name": "The Met Collection API",
+  "provider": "The Metropolitan Museum of Art",
+  "description": "Search museum objects, browse departments and find open-access artwork.",
+  "summary": "Museum objects and open-access images.",
+  "terms": "The museum requests no more than 80 calls per second. Open Access data is available under CC0 for commercial and personal reuse. Check each artwork’s public-domain status before reusing images.",
+  "docs": "https://metmuseum.github.io/",
+  "source": "https://metmuseum.github.io/",
+  "endpoints": [
+    "GET /public/collection/v1/departments",
+    "GET /public/collection/v1/objects/{id}",
+    "GET /public/collection/v1.1/search"
+  ],
+  "tags": [
+    "museum",
+    "artwork",
+    "open access",
+    "collections",
+    "cc0"
+  ]
+}

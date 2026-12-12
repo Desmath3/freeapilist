@@ -1,0 +1,23 @@
+{
+  "slug": "telegram-bot",
+  "name": "Telegram Bot API",
+  "provider": "Telegram",
+  "category": "social",
+  "description": "Read the menu of commands configured for a Telegram bot.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The Bot API is free to use with a bot token. The command list can be read by scope and language. Telegram applies method-specific limits and paid high-volume broadcasts are separate.",
+  "docs": "https://core.telegram.org/bots/api#getmycommands",
+  "source": "https://core.telegram.org/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /bot{token}/getMyCommands"
+  ],
+  "tags": [
+    "bot commands",
+    "messaging",
+    "menus",
+    "localization"
+  ]
+}

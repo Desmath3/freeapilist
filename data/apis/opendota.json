@@ -1,0 +1,25 @@
+{
+  "slug": "opendota",
+  "name": "OpenDota",
+  "provider": "OpenDota",
+  "category": "games",
+  "description": "Retrieve the Dota 2 hero catalog with names, attributes and roles.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3000,
+    "period": "day"
+  },
+  "terms": "Use the keyless tier for free access. Respect the minute and daily counters in response headers. Premium keys have separate billing for higher usage.",
+  "docs": "https://docs.opendota.com/",
+  "source": "https://github.com/odota/core/blob/master/config.ts",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/heroes"
+  ],
+  "tags": [
+    "Dota 2",
+    "heroes",
+    "game statistics"
+  ]
+}

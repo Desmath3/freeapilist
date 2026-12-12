@@ -1,0 +1,26 @@
+{
+  "slug": "rustbuddy",
+  "name": "RustBuddy",
+  "provider": "RustBuddy",
+  "category": "games",
+  "description": "Compare Rust cosmetic item prices and their history across stores.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The limit applies per free key. Bulk price downloads are limited to two per minute. Prices refresh about every 15 minutes and uptime is not guaranteed.",
+  "docs": "https://rustbuddy.dev/developers",
+  "source": "https://rustbuddy.dev/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/items",
+    "GET /api/v1/items/{slug}/history"
+  ],
+  "tags": [
+    "rust",
+    "skins",
+    "price history"
+  ]
+}

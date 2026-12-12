@@ -1,0 +1,22 @@
+{
+  "slug": "rainviewer",
+  "name": "RainViewer",
+  "provider": "RainViewer",
+  "category": "weather",
+  "description": "Find recent weather radar frame times and available map tile metadata.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "The free public service covers personal, educational and small community projects. Credit and link to RainViewer visibly, cache responses and avoid heavy polling.",
+  "docs": "https://www.rainviewer.com/api/weather-maps-api.html",
+  "source": "https://www.rainviewer.com/api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /public/weather-maps.json"
+  ],
+  "tags": [
+    "radar",
+    "precipitation",
+    "map tiles"
+  ]
+}

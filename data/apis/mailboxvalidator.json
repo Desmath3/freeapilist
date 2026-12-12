@@ -1,0 +1,23 @@
+{
+  "slug": "mailboxvalidator",
+  "name": "MailboxValidator",
+  "provider": "MailboxValidator",
+  "category": "email",
+  "description": "Identify whether an email address uses a free webmail provider.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "300 queries / 30 days",
+  "terms": "The standard free API key includes 300 queries every 30 days. The plan renews without automatic paid recharges. This provider classification reports the type of email service and cannot confirm ownership.",
+  "docs": "https://www.mailboxvalidator.com/api-email-free",
+  "source": "https://www.mailboxvalidator.com/faqs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/email/free"
+  ],
+  "tags": [
+    "webmail",
+    "email providers",
+    "classification"
+  ]
+}

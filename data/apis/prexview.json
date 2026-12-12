@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "prexview",
+  "name": "PrexView",
+  "provider": "PrexView",
+  "description": "Turn JSON or XML into formatted PDFs and images using templates.",
+  "terms": "The Personal plan gives hobby projects 20 credits every month. Free output includes a watermark. Commercial use requires a paid plan.",
+  "docs": "https://prexview.com/docs/api/",
+  "source": "https://prexview.com/pricing/",
+  "endpoints": [
+    "POST /v1/transform"
+  ],
+  "tags": [
+    "xml",
+    "json",
+    "templates",
+    "pdf"
+  ],
+  "allowance": "20 credits per month"
+}

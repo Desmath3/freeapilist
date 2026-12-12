@@ -1,0 +1,28 @@
+{
+  "slug": "anibg",
+  "name": "AniBG",
+  "provider": "AniBG",
+  "category": "anime",
+  "description": "Search anime-style backgrounds by setting, time of day, tags and style.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 300,
+    "period": "minute"
+  },
+  "terms": "Search and read existing backgrounds for free. Commercial projects may use the images without attribution. The license excludes standalone redistribution, competing libraries and model training. New image generation costs credits.",
+  "docs": "https://anibg.com/developers/",
+  "source": "https://anibg.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/scenes/{id}",
+    "GET /api/v1/places"
+  ],
+  "tags": [
+    "anime backgrounds",
+    "illustrations",
+    "scene search",
+    "game assets"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 30,
+    "period": "day"
+  },
+  "slug": "generadordni-text",
+  "name": "GeneradorDNI Text",
+  "provider": "GeneradorDNI",
+  "description": "Generate sample words and paragraphs in multiple languages for UI tests.",
+  "terms": "The free plan allows 30 daily calls with up to 100 results each. The terms prohibit using generated output to provide a similar service.",
+  "docs": "https://api.generadordni.es/text",
+  "source": "https://api.generadordni.es/prices",
+  "endpoints": [
+    "GET /v2/text/languages",
+    "GET /v2/text/words",
+    "GET /v2/text/paragraphs"
+  ],
+  "tags": [
+    "placeholder text",
+    "mock data",
+    "localization"
+  ]
+}

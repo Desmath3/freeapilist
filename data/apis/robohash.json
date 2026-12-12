@@ -1,0 +1,22 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "robohash",
+  "name": "RoboHash",
+  "provider": "RoboHash",
+  "description": "Create repeatable robot avatars from a text seed for test interfaces.",
+  "terms": "Public image URLs need no key. Credit the artwork under CC BY when embedding images. Use a non-sensitive seed because it appears in the URL.",
+  "docs": "https://robohash.org/",
+  "source": "https://robohash.org/",
+  "endpoints": [
+    "GET /{seed}.png"
+  ],
+  "tags": [
+    "avatars",
+    "robot",
+    "placeholder images"
+  ]
+}

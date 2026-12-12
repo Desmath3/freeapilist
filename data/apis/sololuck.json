@@ -1,0 +1,27 @@
+{
+  "slug": "sololuck",
+  "name": "SoloLuck",
+  "provider": "SoloLuck",
+  "category": "cryptocurrency",
+  "description": "Read aggregate pool activity, network height and mining hashrate data.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "second"
+  },
+  "terms": "The public feeds allow five requests per second per IP with a burst allowance of 60 additional calls. Faster requests return HTTP 429. The pool status feed uses newline-delimited JSON.",
+  "docs": "https://sololuck.io/api",
+  "source": "https://sololuck.io/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/public",
+    "GET /pool/pool.status"
+  ],
+  "tags": [
+    "mining pool",
+    "hashrate",
+    "Bitcoin",
+    "network statistics"
+  ]
+}

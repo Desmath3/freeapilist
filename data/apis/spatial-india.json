@@ -1,0 +1,27 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 30,
+    "period": "day"
+  },
+  "slug": "spatial-india",
+  "name": "Spatial India",
+  "provider": "Spatial India",
+  "description": "Compare public census and survey indicators across Indian districts.",
+  "terms": "The keyless API allows 30 calls a day for noncommercial work with credit. Check the source license for each indicator. Commercial use requires a higher plan.",
+  "docs": "https://api.spatialindia.com/",
+  "source": "https://api.spatialindia.com/",
+  "endpoints": [
+    "GET /v1/indicators",
+    "GET /v1/districts"
+  ],
+  "tags": [
+    "india",
+    "districts",
+    "census",
+    "statistics"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "drupal-org",
+  "name": "Drupal.org",
+  "provider": "Drupal Association",
+  "description": "Read metadata about Drupal projects, releases and change notices.",
+  "terms": "Public queries return at most 50 items per page. Identify your client, send one request at a time and cache results. Drupal.org may block excessive use.",
+  "docs": "https://www.drupal.org/drupalorg/docs/apis/rest-and-other-apis",
+  "source": "https://www.drupal.org/drupalorg/docs/apis/rest-and-other-apis",
+  "endpoints": [
+    "GET /api-d7/node.json",
+    "GET /api-d7/file/{id}.json"
+  ],
+  "tags": [
+    "drupal",
+    "modules",
+    "releases",
+    "cms"
+  ]
+}

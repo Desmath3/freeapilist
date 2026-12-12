@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "pdfdispatch",
+  "name": "PDFDispatch",
+  "provider": "PDFDispatch",
+  "description": "Convert HTML and office documents to PDF files through one API.",
+  "terms": "Free accounts include 100 PDFs each month. Extra conversions use prepaid credits. With no credits left, requests stop until the next period. There is no automatic top-up.",
+  "docs": "https://docs.pdfdispatch.com/",
+  "source": "https://pdfdispatch.com/pricing",
+  "endpoints": [
+    "POST /v1/convert/html"
+  ],
+  "tags": [
+    "pdf",
+    "office",
+    "html",
+    "conversion"
+  ],
+  "allowance": "100 PDFs per month"
+}

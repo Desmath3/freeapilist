@@ -1,0 +1,24 @@
+{
+  "slug": "nasa-apod",
+  "name": "Astronomy Picture of the Day",
+  "provider": "NASA",
+  "category": "science",
+  "description": "Get NASA’s daily astronomy image or video with its scientific explanation.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public APOD Basic feed returns up to 25 posts per page. Use YYMMDD for a single date and review the credit and copyright on each image before reuse.",
+  "docs": "https://api.nasa.gov/assets/files/apod/APOD-APIs-and-RSS-info.pdf",
+  "source": "https://api.nasa.gov/assets/json/apis.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /wp-json/wp/v2/apod-basic",
+    "GET /wp-json/wp/v2/apod-basic/{YYMMDD}"
+  ],
+  "tags": [
+    "space",
+    "astronomy",
+    "apod",
+    "images"
+  ]
+}

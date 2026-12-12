@@ -1,0 +1,26 @@
+{
+  "slug": "alpaca-market-data",
+  "name": "Alpaca Market Data",
+  "provider": "Alpaca",
+  "category": "finance",
+  "description": "Fetch historical price and volume bars for US equities and ETFs.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "minute"
+  },
+  "terms": "The Basic plan for individual trading accounts covers 200 historical calls per minute. The consolidated feed excludes the latest 15 minutes. Real-time equities use IEX only. A free paper account can supply keys.",
+  "docs": "https://docs.alpaca.markets/us/reference/stockbars",
+  "source": "https://docs.alpaca.markets/us/docs/about-market-data-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/stocks/bars"
+  ],
+  "tags": [
+    "equities",
+    "ETFs",
+    "stock prices",
+    "historical bars"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "coinlayer",
+  "name": "Coinlayer",
+  "provider": "APILayer",
+  "category": "cryptocurrency",
+  "description": "Read hourly cryptocurrency prices and historical exchange rates in US dollars.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free plan allows 100 calls per month for non-commercial use. It covers USD rates with hourly updates and historical data. The plan comparison excludes overages. The signup form reserves card details for paid plans.",
+  "docs": "https://docs.apilayer.com/coinlayer/docs/api-documentation",
+  "source": "https://coinlayer.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /live"
+  ],
+  "tags": [
+    "crypto prices",
+    "usd",
+    "historical rates"
+  ]
+}

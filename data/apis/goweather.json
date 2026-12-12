@@ -1,0 +1,22 @@
+{
+  "slug": "goweather",
+  "name": "GoWeather",
+  "provider": "robertoduessmann",
+  "category": "weather",
+  "description": "Retrieve a short weather report for a city using a simple JSON endpoint.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The project documents a public keyless v2 service. It does not promise a fixed request limit or uptime. Commercial reuse rights for the weather data are unspecified.",
+  "docs": "https://github.com/robertoduessmann/weather-api",
+  "source": "https://github.com/robertoduessmann/weather-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/weather/{city}"
+  ],
+  "tags": [
+    "city weather",
+    "current conditions",
+    "forecast"
+  ]
+}

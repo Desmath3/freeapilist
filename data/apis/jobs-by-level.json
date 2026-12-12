@@ -1,0 +1,25 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "jobs-by-level",
+  "name": "Level",
+  "provider": "Jobs by Level",
+  "description": "Find job openings by required AI proficiency and seniority.",
+  "terms": "Public reads need no key. The service permits about 60 requests per minute per IP. Results point to Level’s own job pages and include a source field.",
+  "docs": "https://jobsbylevel.com/developers",
+  "source": "https://jobsbylevel.com/developers",
+  "endpoints": [
+    "GET /api/v1/jobs",
+    "GET /api/v1/jobs/{slug}"
+  ],
+  "tags": [
+    "ai proficiency",
+    "experience",
+    "seniority",
+    "job search"
+  ],
+  "allowance": "About 60 requests per minute per IP"
+}

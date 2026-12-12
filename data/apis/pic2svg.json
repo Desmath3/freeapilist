@@ -1,0 +1,27 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "slug": "pic2svg",
+  "name": "pic2svg Trace API",
+  "provider": "pic2svg",
+  "description": "Convert a raster image into SVG paths and inspect the canvas dimensions.",
+  "summary": "Raster images to SVG paths.",
+  "terms": "Personal use includes 50 traces per client per UTC day by default. All clients share a 500-trace daily pool. REST and MCP share the allowance, and excess calls stop with HTTP 429. Commercial use needs Pro.",
+  "docs": "https://pic2svg.com/mcp/",
+  "source": "https://pic2svg.com/mcp/",
+  "endpoints": [
+    "POST /api/v1/trace"
+  ],
+  "tags": [
+    "svg",
+    "vectorization",
+    "image tracing",
+    "raster"
+  ]
+}

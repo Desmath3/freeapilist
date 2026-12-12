@@ -1,0 +1,26 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "slug": "pandlens",
+  "name": "Pandlens",
+  "provider": "Pandlens",
+  "description": "Find Dutch building and neighborhood details by postcode and house number.",
+  "terms": "Free keys include 100 lookups a month with no payment details. The service stops at the quota and reports the per-minute rate in response headers.",
+  "docs": "https://pandlens.nl/docs",
+  "source": "https://pandlens.nl/en",
+  "endpoints": [
+    "GET /v1/address/{postcode}/{houseNumber}"
+  ],
+  "tags": [
+    "netherlands",
+    "addresses",
+    "buildings",
+    "neighborhoods"
+  ]
+}

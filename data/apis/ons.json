@@ -1,0 +1,26 @@
+{
+  "slug": "ons",
+  "name": "ONS Data",
+  "provider": "Office for National Statistics",
+  "category": "open-data",
+  "description": "Find UK census datasets and filter statistics down to individual observations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "minute"
+  },
+  "terms": "The open beta API needs no key. Site and API requests share a cap of 200 per minute and 120 per ten seconds. Some popular resources have lower limits.",
+  "docs": "https://developer.ons.gov.uk/tour/getting-started/",
+  "source": "https://developer.ons.gov.uk/bots/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/datasets"
+  ],
+  "tags": [
+    "united kingdom",
+    "statistics",
+    "census",
+    "population"
+  ]
+}

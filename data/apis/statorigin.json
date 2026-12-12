@@ -1,0 +1,25 @@
+{
+  "slug": "statorigin",
+  "name": "StatOrigin",
+  "provider": "StatOrigin",
+  "category": "open-data",
+  "description": "Search industry statistics by geography and year with a citation for each data point.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Anonymous reads are counted by IP. A free key raises the daily limit to 10,000. Credit StatOrigin under CC BY 4.0 and respect source rights.",
+  "docs": "https://statorigin.org/docs/api",
+  "source": "https://statorigin.org/api/v1/statistics?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/statistics"
+  ],
+  "tags": [
+    "industries",
+    "citations",
+    "statistics"
+  ]
+}

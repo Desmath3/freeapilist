@@ -1,0 +1,26 @@
+{
+  "slug": "cleartrace",
+  "name": "ClearTrace",
+  "provider": "ClearTrace",
+  "category": "blockchain",
+  "description": "Browse the decentralized exchange protocols covered by ClearTrace benchmarks.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The public API permits 60 requests per minute per IP address. An optional free key raises this to 600 per minute and provides the same data.",
+  "docs": "https://cleartracedata.com/docs/quickstart",
+  "source": "https://cleartracedata.com/docs/quickstart",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/protocols"
+  ],
+  "tags": [
+    "protocol directory",
+    "dex",
+    "benchmarks",
+    "decentralized exchanges"
+  ]
+}

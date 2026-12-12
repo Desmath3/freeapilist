@@ -1,0 +1,26 @@
+{
+  "slug": "brieftape",
+  "name": "BriefTape",
+  "provider": "BriefTape",
+  "category": "finance",
+  "description": "Fetch delayed US stock news and filing summaries by ticker or category.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "day"
+  },
+  "terms": "The keyless REST plan covers US stocks across 13 categories with a 15-minute delay. Real-time feeds and sentiment scores require a paid plan.",
+  "docs": "https://brieftape.com/",
+  "source": "https://brieftape.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/news"
+  ],
+  "tags": [
+    "news",
+    "stocks",
+    "SEC filings",
+    "US equities"
+  ]
+}

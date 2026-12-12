@@ -1,0 +1,24 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "euskalmet",
+  "name": "Euskalmet",
+  "provider": "Basque Government",
+  "description": "Find Basque Country weather stations and their current sensor details.",
+  "terms": "Registration is free. Use the issued key pair to sign requests with a JWT. Follow the reuse license attached to each dataset.",
+  "docs": "https://opendata.euskadi.eus/api-euskalmet/-/api-de-euskalmet/",
+  "source": "https://opendata.euskadi.eus/apis/-/apis-open-data/",
+  "endpoints": [
+    "GET /euskalmet/stations",
+    "GET /euskalmet/stations/{stationId}/current"
+  ],
+  "tags": [
+    "basque country",
+    "weather stations",
+    "spain",
+    "sensors"
+  ]
+}

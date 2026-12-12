@@ -1,0 +1,24 @@
+{
+  "slug": "europeana-search",
+  "name": "Europeana Search",
+  "provider": "Europeana",
+  "category": "art-design",
+  "description": "Find digitized paintings, photographs and other cultural heritage records.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free personal key",
+  "terms": "A free account supports one active personal key for exploration and testing. Apply for a project key for a live service. Metadata is CC0, but each linked media item has its own rights statement.",
+  "docs": "https://europeana.atlassian.net/wiki/spaces/EF/pages/2385739812/Search",
+  "source": "https://api.europeana.eu/en",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /record/v2/search.json"
+  ],
+  "tags": [
+    "cultural heritage",
+    "museum",
+    "artwork",
+    "photographs"
+  ]
+}

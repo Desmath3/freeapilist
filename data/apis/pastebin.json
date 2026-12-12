@@ -1,0 +1,23 @@
+{
+  "slug": "pastebin",
+  "name": "Pastebin API",
+  "provider": "Pastebin",
+  "category": "cloud-storage",
+  "description": "Store short text snippets and manage the pastes associated with a developer account.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "20 new pastes / 24 hours",
+  "terms": "A developer key alone creates guest pastes, limited to ten per 24 hours. Include the free member’s user key for up to 20 new pastes per 24 hours. Visibility and retention limits apply. Keep sensitive information out of pastes.",
+  "docs": "https://pastebin.com/doc_api",
+  "source": "https://pastebin.com/faq",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/api_post.php"
+  ],
+  "tags": [
+    "text sharing",
+    "code snippets",
+    "pastes"
+  ]
+}

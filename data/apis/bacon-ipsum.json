@@ -1,0 +1,22 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "bacon-ipsum",
+  "name": "Bacon Ipsum",
+  "provider": "Bacon Ipsum",
+  "description": "Generate meat-themed placeholder text for layouts and prototypes.",
+  "terms": "No key is required. Choose meat-only or mixed text, request sentences or paragraphs, and select JSON, HTML or plain text. No fixed rate limit is published.",
+  "docs": "https://baconipsum.com/json-api/",
+  "source": "https://baconipsum.com/json-api/",
+  "endpoints": [
+    "GET /api/"
+  ],
+  "tags": [
+    "placeholder",
+    "lorem ipsum",
+    "mock text"
+  ]
+}

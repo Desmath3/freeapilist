@@ -1,0 +1,27 @@
+{
+  "slug": "collins-dictionary",
+  "name": "Collins Dictionary",
+  "provider": "HarperCollins",
+  "category": "dictionaries",
+  "description": "Search monolingual and bilingual dictionary entries and retrieve a word of the day.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "Apply for a key and stay within the 5,000-call monthly free band. Personal non-commercial use requires the Collins copyright notice. Commercial projects need a separate license.",
+  "docs": "https://api.collinsdictionary.com/api/v1/documentation/html/",
+  "source": "https://www.collinsdictionary.com/collins-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/dictionaries",
+    "GET /api/v1/dictionaries/{dictCode}/search",
+    "GET /api/v1/dictionaries/{dictCode}/wordoftheday"
+  ],
+  "tags": [
+    "english",
+    "translations",
+    "definitions"
+  ]
+}

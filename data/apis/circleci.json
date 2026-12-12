@@ -1,0 +1,24 @@
+{
+  "slug": "circleci",
+  "name": "CircleCI",
+  "provider": "CircleCI",
+  "category": "continuous-integration",
+  "description": "List a project’s recent CI pipelines and check their status from a dashboard.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "30,000 build credits / month",
+  "terms": "The Free plan covers five active users and 30,000 monthly credits for personal use. No card is required. Build cost depends on the executor and resource size. Open-source projects have separate allowances.",
+  "docs": "https://circleci.com/docs/guides/toolkit/api-developers-guide/",
+  "source": "https://circleci.com/docs/guides/plans-pricing/credits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/project/{project-slug}/pipeline"
+  ],
+  "tags": [
+    "continuous integration",
+    "pipeline status",
+    "builds",
+    "ci cd"
+  ]
+}

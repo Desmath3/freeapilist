@@ -1,0 +1,23 @@
+{
+  "slug": "sequenzy",
+  "name": "Sequenzy",
+  "provider": "Sequenzy",
+  "category": "email",
+  "description": "Trigger transactional messages and manage opt-in email workflows.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "2,500 emails / month",
+  "terms": "The free plan includes 2,500 emails a month and requires a Sequenzy footer. There is no separate daily email limit. The monthly allowance covers both transactional messages and campaigns.",
+  "docs": "https://docs.sequenzy.com/concepts/transactional-emails",
+  "source": "https://www.sequenzy.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/transactional/send"
+  ],
+  "tags": [
+    "transactional email",
+    "subscriptions",
+    "notifications"
+  ]
+}

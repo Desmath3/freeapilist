@@ -1,0 +1,26 @@
+{
+  "slug": "aurastream",
+  "name": "Aurastream",
+  "provider": "Unbiased Alpha",
+  "category": "finance",
+  "description": "Request historical market and economic time series through a single interface.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "New accounts include 500 calls each month without a payment card. Some upstream sources require additional credentials and have their own licensing terms.",
+  "docs": "https://aurastream.unbiased-alpha.com/docs/getting-started/quickstart/",
+  "source": "https://aurastream.unbiased-alpha.com/docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /timeseries"
+  ],
+  "tags": [
+    "financial data",
+    "time series",
+    "market history",
+    "macroeconomics"
+  ]
+}

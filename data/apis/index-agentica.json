@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "index-agentica",
+  "name": "Index Agentica",
+  "provider": "Index Agentica",
+  "description": "Browse a directory of agent tools, MCP servers and development guides.",
+  "terms": "Public JSON files need no authentication. Cache results and use conditional requests to check for changes. There is no fixed request quota in the guide.",
+  "docs": "https://indexagentica.com/agents/",
+  "source": "https://indexagentica.com/agents/",
+  "endpoints": [
+    "GET /api/categories.json",
+    "GET /api/entries/{id}.json"
+  ],
+  "tags": [
+    "agents",
+    "mcp",
+    "directory",
+    "metadata"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "dino-markets",
+  "name": "dino.markets",
+  "provider": "dino.markets",
+  "category": "finance",
+  "description": "Look up sports leagues, scheduled games and scoring data by event.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "2,500 credits / month",
+  "terms": "The free plan needs no card and covers all sports. The event list costs one credit per game returned. Price requests also depend on the number of games returned. Historical odds require an upgrade.",
+  "docs": "https://dino.markets/docs/quickstart/",
+  "source": "https://dino.markets/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/leagues",
+    "GET /v2/events"
+  ],
+  "tags": [
+    "sports",
+    "league schedules",
+    "events",
+    "scores"
+  ]
+}

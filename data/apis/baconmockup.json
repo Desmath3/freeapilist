@@ -1,0 +1,24 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "baconmockup",
+  "name": "BaconMockup",
+  "provider": "BaconMockup",
+  "description": "Request meat-themed placeholder photos in the size a layout needs.",
+  "terms": "Public image URLs need no key. Supply the width and height, with an optional tag for a specific photo. Check the individual image credits before reuse.",
+  "docs": "https://baconmockup.com/",
+  "source": "https://baconmockup.com/attribution/",
+  "endpoints": [
+    "GET /{width}/{height}",
+    "GET /{width}/{height}/{tag}"
+  ],
+  "tags": [
+    "placeholder",
+    "photos",
+    "bacon",
+    "design"
+  ]
+}

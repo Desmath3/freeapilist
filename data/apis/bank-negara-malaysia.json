@@ -1,0 +1,23 @@
+{
+  "slug": "bank-negara-malaysia",
+  "name": "BNM Open API",
+  "provider": "Bank Negara Malaysia",
+  "category": "government",
+  "description": "Access Malaysian economic statistics and official currency conversion data.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free Open API token",
+  "terms": "Sign in to create a bearer token for the current API. The authentication guide allows up to ten active tokens and gives no fixed request quota.",
+  "docs": "https://data.bnm.gov.my/openapi/authentication",
+  "source": "https://apikijangportal.bnm.gov.my/faq",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/currency-converter"
+  ],
+  "tags": [
+    "malaysia",
+    "central bank",
+    "economic statistics"
+  ]
+}

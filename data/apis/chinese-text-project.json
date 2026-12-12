@@ -1,0 +1,24 @@
+{
+  "slug": "chinese-text-project",
+  "name": "Chinese Text Project",
+  "provider": "Chinese Text Project",
+  "category": "books",
+  "description": "Look up classical Chinese texts by resource identifier and check your current access level.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Limited anonymous text access",
+  "terms": "Anonymous readers have a limited text allowance. A signed-in account or institutional subscription provides more access. Some fields require a subscription or API key. Use the JSON API for authorized text requests.",
+  "docs": "https://ctext.org/tools/api",
+  "source": "https://ctext.org/tools/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /getstatus",
+    "GET /gettext"
+  ],
+  "tags": [
+    "classical chinese",
+    "literature",
+    "digital humanities"
+  ]
+}

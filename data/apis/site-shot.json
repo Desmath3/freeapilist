@@ -1,0 +1,23 @@
+{
+  "slug": "site-shot",
+  "name": "Site-Shot",
+  "provider": "Site-Shot",
+  "category": "development",
+  "description": "Create website thumbnails and full-page screenshots at a chosen browser size.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 captures / month",
+  "terms": "The free key allows one capture at a time. Every admitted capture counts, including unsuccessful attempts. Once the monthly quota is exhausted the service returns HTTP 403.",
+  "docs": "https://www.site-shot.com/start/",
+  "source": "https://www.site-shot.com/start/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "web previews",
+    "screenshot",
+    "thumbnails"
+  ]
+}

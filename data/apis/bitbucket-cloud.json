@@ -1,0 +1,25 @@
+{
+  "slug": "bitbucket-cloud",
+  "name": "Bitbucket Cloud",
+  "provider": "Atlassian",
+  "category": "development",
+  "description": "Read public repository metadata for projects hosted on Bitbucket Cloud.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "hour"
+  },
+  "terms": "Anonymous requests share a rolling one-hour allowance per IP across API resources. Public repository metadata is available without a key. Private repositories require authorization.",
+  "docs": "https://developer.atlassian.com/cloud/bitbucket/rest/api-group-repositories/",
+  "source": "https://support.atlassian.com/bitbucket-cloud/docs/api-request-limits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /2.0/repositories/{workspace}/{repo_slug}"
+  ],
+  "tags": [
+    "Git",
+    "repositories",
+    "source control"
+  ]
+}

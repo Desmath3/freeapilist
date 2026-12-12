@@ -1,0 +1,27 @@
+{
+  "slug": "apilayer-image-upload",
+  "name": "Image Upload API",
+  "provider": "APILayer",
+  "category": "cloud-storage",
+  "description": "Host an image from a file or URL and retrieve it at a chosen size.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The ongoing free marketplace plan includes 100 requests each month with no card. The service requires an API key and supports file uploads or imports from a URL.",
+  "docs": "https://marketplace.apilayer.com/image_upload-api/tabs/api_docs",
+  "source": "https://marketplace.apilayer.com/image_upload-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /upload",
+    "POST /url"
+  ],
+  "tags": [
+    "image hosting",
+    "image storage",
+    "uploads",
+    "resizing"
+  ]
+}

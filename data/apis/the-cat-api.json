@@ -1,0 +1,28 @@
+{
+  "slug": "the-cat-api",
+  "name": "TheCatAPI",
+  "provider": "TheCatAPI",
+  "category": "animals",
+  "description": "Search for cat photos and look up the traits of individual breeds.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "The free plan covers learning and hobby projects. Sign up without payment details and send the key in the x-api-key header. Commercial apps and the full breed dataset require a paid plan.",
+  "docs": "https://docs.thecatapi.com/docs/intro",
+  "source": "https://docs.thecatapi.com/docs/authorization",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/images/search",
+    "GET /v1/breeds",
+    "GET /v1/breeds/{breedId}"
+  ],
+  "tags": [
+    "cats",
+    "images",
+    "breeds",
+    "photos"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "freeqrly",
+  "name": "FreeQrly",
+  "provider": "FreeQrly",
+  "description": "Generate static QR codes as SVG with custom colors, size and margins.",
+  "terms": "Static QR codes need no key or signup and do not expire. Sizes range from 128 to 2,048 pixels. Cache repeated codes because per-IP rate limits apply.",
+  "docs": "https://freeqrly.com/developers/",
+  "source": "https://freeqrly.com/developers/",
+  "endpoints": [
+    "GET /api/qr"
+  ],
+  "tags": [
+    "QR code",
+    "SVG",
+    "generator"
+  ]
+}

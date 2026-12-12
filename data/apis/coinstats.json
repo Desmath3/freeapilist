@@ -1,0 +1,24 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "coinstats",
+  "name": "CoinStats",
+  "provider": "CoinStats",
+  "description": "Retrieve crypto prices, market caps, supply and price changes by coin.",
+  "terms": "The free account includes 20,000 credits per month and allows two requests per second. Costs vary by endpoint. Commercial use requires a paid plan.",
+  "docs": "https://coinstats.app/api-docs/openapi/get-coins",
+  "source": "https://coinstats.app/api/",
+  "endpoints": [
+    "GET /v1/coins"
+  ],
+  "tags": [
+    "cryptocurrency",
+    "prices",
+    "market data",
+    "market cap"
+  ],
+  "allowance": "20,000 credits per month"
+}

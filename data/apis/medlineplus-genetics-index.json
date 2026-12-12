@@ -1,0 +1,23 @@
+{
+  "slug": "medlineplus-genetics-index",
+  "name": "MedlinePlus Genetics Topic Index",
+  "provider": "US National Library of Medicine",
+  "category": "health",
+  "description": "Find titles and links to patient education articles in an XML topic index.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free topic index",
+  "terms": "The public topic index is downloadable without an account. Review MedlinePlus copyright guidance before reproducing any linked material.",
+  "docs": "https://medlineplus.gov/about/developers/geneticsdatafilesapi/",
+  "source": "https://medlineplus.gov/download/TopicIndex.xml",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /download/TopicIndex.xml"
+  ],
+  "tags": [
+    "patient education",
+    "topics",
+    "xml"
+  ]
+}

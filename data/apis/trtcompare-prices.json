@@ -1,0 +1,23 @@
+{
+  "slug": "trtcompare-prices",
+  "name": "TRTcompare Clinic Prices",
+  "provider": "TRTcompare",
+  "category": "health",
+  "description": "Compare published clinic fees and pricing dates from a downloadable JSON dataset.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free price data",
+  "terms": "Credit TRTcompare under CC BY 4.0. Prices can change and the site discloses referral links. Check the date on each record.",
+  "docs": "https://trtcompare.co/data",
+  "source": "https://trtcompare.co/data/trt-clinic-prices.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/trt-clinic-prices.json"
+  ],
+  "tags": [
+    "prices",
+    "clinics",
+    "cost comparison"
+  ]
+}

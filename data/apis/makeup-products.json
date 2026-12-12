@@ -1,0 +1,23 @@
+{
+  "slug": "makeup-products",
+  "name": "Makeup API",
+  "provider": "Makeup API",
+  "category": "health",
+  "description": "Filter cosmetics by brand and product type to compare colors and prices.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free product catalog",
+  "terms": "The catalog responds without credentials. Confirm prices and rights to product images with the original supplier.",
+  "docs": "https://makeup-api.herokuapp.com/",
+  "source": "https://makeup-api.herokuapp.com/api/v1/products.json?brand=maybelline",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/products.json"
+  ],
+  "tags": [
+    "cosmetics",
+    "makeup",
+    "brands"
+  ]
+}

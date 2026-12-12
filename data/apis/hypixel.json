@@ -1,0 +1,24 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "hypixel",
+  "name": "Hypixel Public API",
+  "provider": "Hypixel",
+  "description": "Read game mode definitions and achievement catalogs for Hypixel.",
+  "terms": "Public resource routes need no key or registration. Respect the project and monetization policies. Keyed routes require a registered application and have separate limits.",
+  "docs": "https://api.hypixel.net/",
+  "source": "https://developer.hypixel.net/policies/",
+  "endpoints": [
+    "GET /v2/resources/games",
+    "GET /v2/resources/achievements"
+  ],
+  "tags": [
+    "minecraft",
+    "hypixel",
+    "achievements",
+    "game modes"
+  ]
+}

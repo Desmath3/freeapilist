@@ -1,0 +1,24 @@
+{
+  "slug": "hathitrust",
+  "name": "HathiTrust Bibliographic API",
+  "provider": "HathiTrust Digital Library",
+  "category": "books",
+  "description": "Look up library volumes and access rights by ISBN, OCLC number or LCCN.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public lookups cover small groups of records. Use HathiFiles for bulk retrieval and check third-party restrictions on catalog records.",
+  "docs": "https://www.hathitrust.org/member-libraries/resources-for-librarians/data-resources/bibliographic-api/",
+  "source": "https://www.hathitrust.org/member-libraries/resources-for-librarians/data-resources/bibliographic-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/volumes/brief/oclc/{id}.json",
+    "GET /api/volumes/full/isbn/{isbn}.json"
+  ],
+  "tags": [
+    "isbn",
+    "oclc",
+    "library catalog",
+    "rights"
+  ]
+}

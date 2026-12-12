@@ -1,0 +1,24 @@
+{
+  "slug": "uk-carbon-intensity",
+  "name": "UK Carbon Intensity",
+  "provider": "National Energy System Operator",
+  "category": "environment",
+  "description": "Compare actual and forecast grid carbon intensity for Great Britain and its regions.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "No key is needed. Credit the data provider under CC BY 4.0 and indicate changes. Cache results for the reporting interval. A numeric call limit was not confirmed.",
+  "docs": "https://carbon-intensity.github.io/api-definitions/",
+  "source": "https://api.carbonintensity.org.uk/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /intensity",
+    "GET /intensity/date",
+    "GET /regional"
+  ],
+  "tags": [
+    "carbon emissions",
+    "great britain",
+    "electricity grid"
+  ]
+}

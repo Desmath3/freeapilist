@@ -1,0 +1,25 @@
+{
+  "slug": "unique-domains",
+  "name": "Unique Domains",
+  "provider": "Unique Domains",
+  "category": "development",
+  "description": "Read public domain marketplace listings and their reported prices by name.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The basic lookup permits 100 calls per day and 60 per hour from one address. Additional marketplace fields require a paid membership.",
+  "docs": "https://unique.domains/api",
+  "source": "https://unique.domains/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/names/{name}"
+  ],
+  "tags": [
+    "domain marketplace",
+    "listed prices",
+    "names"
+  ]
+}

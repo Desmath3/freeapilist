@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "lix-li",
+  "name": "Lix.li",
+  "provider": "Lix.li",
+  "description": "Create and list short links for personal projects with a REST API.",
+  "terms": "The free personal plan includes basic API access for testing. A key is required. Published limits vary by page, so use the current account allowance and response headers.",
+  "docs": "https://lix.li/api/",
+  "source": "https://lix.li/api-acortador-url",
+  "endpoints": [
+    "GET /api/1.0/links",
+    "POST /api/1.0/links"
+  ],
+  "tags": [
+    "short links",
+    "urls",
+    "developer tools"
+  ]
+}

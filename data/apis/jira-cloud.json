@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "jira-cloud",
+  "name": "Jira Cloud REST API",
+  "provider": "Atlassian",
+  "description": "Find Jira projects and read their details by project ID or key.",
+  "terms": "Jira Cloud is free for teams of up to 10 users. Project visibility follows the caller’s permissions. Atlassian may deactivate inactive free sites.",
+  "docs": "https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-projects/",
+  "source": "https://www.atlassian.com/en/software/jira/pricing",
+  "endpoints": [
+    "GET /rest/api/3/project/search",
+    "GET /rest/api/3/project/{projectIdOrKey}"
+  ],
+  "tags": [
+    "jira",
+    "issues",
+    "projects",
+    "atlassian"
+  ],
+  "allowance": "Up to 10 users"
+}

@@ -1,0 +1,24 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "htx-market-data",
+  "name": "HTX Market Data",
+  "provider": "HTX",
+  "description": "Read public spot market tickers, bid and ask prices and 24-hour volume.",
+  "terms": "Public market data needs no authentication. One route returns a single pair and another returns all pairs. Rate limits depend on the interface. Account operations use separate credentials.",
+  "docs": "https://huobiapi.github.io/docs/spot/v1/en/",
+  "source": "https://huobiapi.github.io/docs/spot/v1/en/",
+  "endpoints": [
+    "GET /market/detail/merged",
+    "GET /market/tickers"
+  ],
+  "tags": [
+    "Huobi",
+    "HTX",
+    "tickers",
+    "market data"
+  ]
+}

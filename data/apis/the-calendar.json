@@ -1,0 +1,25 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "the-calendar",
+  "name": "The Calendar",
+  "provider": "the-calendar.net",
+  "description": "Find US state office closures, federal holidays and international holidays.",
+  "terms": "The static files require no key and have no stated rate limit. Cache responses and link to the-calendar.net under CC BY 4.0. The available years vary by dataset.",
+  "docs": "https://the-calendar.net/api/",
+  "source": "https://the-calendar.net/api/",
+  "endpoints": [
+    "GET /api/holidays/by-state/{state}/{year}.json",
+    "GET /api/holidays/us-federal/{year}.json",
+    "GET /api/holidays/by-country/{country}/{year}.json"
+  ],
+  "tags": [
+    "state holidays",
+    "US holidays",
+    "observed dates",
+    "office closures"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "wok-steam",
+  "name": "WOK Steam API",
+  "provider": "WOK",
+  "category": "games",
+  "description": "Search a Steam game catalog and browse public item price information.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 units every 30 days",
+  "terms": "The free key requires membership in the WOK API Discord server. Limits are 100 units per day and 30 per minute. Batches may consume multiple units.",
+  "docs": "https://woksteamapi.com/docs",
+  "source": "https://woksteamapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/apps/search",
+    "GET /v1/items",
+    "GET /v1/price"
+  ],
+  "tags": [
+    "steam",
+    "game catalog",
+    "item prices"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "slopcheck",
+  "name": "SlopCheck",
+  "provider": "SlopCheck",
+  "category": "ai",
+  "description": "Score a draft post for generic phrasing and low-information writing.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 posts / day per IP",
+  "terms": "The public scoring method allows 50 posts per day per IP without a key. Text can contain up to 25,000 characters. Detailed revision feedback requires Premium.",
+  "docs": "https://slopcheck.io/developers",
+  "source": "https://slopcheck.io/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/check"
+  ],
+  "tags": [
+    "writing quality",
+    "text scoring",
+    "editorial review"
+  ]
+}

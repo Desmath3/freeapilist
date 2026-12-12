@@ -1,0 +1,26 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "docmint",
+  "name": "DocMint",
+  "provider": "Mint APIs",
+  "description": "Fill Word, Excel and PowerPoint templates with JSON and export PDFs.",
+  "terms": "The free plan includes 30 documents each calendar month without a card. The quota resets on the first of the month. Failed renders do not consume the allowance.",
+  "docs": "https://docmint.app.mintapis.com/docs",
+  "source": "https://docmint.app.mintapis.com/",
+  "endpoints": [
+    "POST /v1/render",
+    "POST /v1/inspect"
+  ],
+  "tags": [
+    "office",
+    "templates",
+    "word",
+    "excel",
+    "pdf"
+  ],
+  "allowance": "30 documents per month"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "arcnautical-ports",
+  "name": "ArcNautical Port Directory",
+  "provider": "ArcNautical",
+  "category": "transport",
+  "description": "Match port names to standardized UN location codes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "hour"
+  },
+  "terms": "The public port directory is available without an account. The hourly cap applies per IP, and rapid bursts may be throttled. Other services have separate access terms.",
+  "docs": "https://arcnautical.com/developers/",
+  "source": "https://arcnautical.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/ports"
+  ],
+  "tags": [
+    "ports",
+    "un locode",
+    "geography"
+  ]
+}

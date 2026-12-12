@@ -1,0 +1,23 @@
+{
+  "slug": "namedesk-stats",
+  "name": "Namedesk Stats",
+  "provider": "Namedesk",
+  "category": "open-data",
+  "description": "Compare monthly counts of top-level domains, registrars and registry operators.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free aggregate statistics",
+  "terms": "The statistics routes are free without a key. Credit Namedesk and the sources listed in the response metadata.",
+  "docs": "https://namedesk.app/docs/api/stats",
+  "source": "https://api.namedesk.app/v1/stats/summary",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/stats/summary"
+  ],
+  "tags": [
+    "statistics",
+    "registrars",
+    "domains"
+  ]
+}

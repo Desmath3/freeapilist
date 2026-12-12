@@ -1,0 +1,23 @@
+{
+  "slug": "semantic-scholar",
+  "name": "Semantic Scholar Academic Graph",
+  "provider": "Allen Institute for AI",
+  "category": "science",
+  "description": "Search academic paper metadata and explore citation relationships.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Follow the API license for qualifying internal noncommercial research or education. Public clients share 1,000 requests per second. Other uses need an expanded license.",
+  "docs": "https://api.semanticscholar.org/api-docs/",
+  "source": "https://www.semanticscholar.org/product/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /graph/v1/paper/search",
+    "GET /graph/v1/paper/search/match"
+  ],
+  "tags": [
+    "research papers",
+    "citation graph",
+    "academic search"
+  ]
+}

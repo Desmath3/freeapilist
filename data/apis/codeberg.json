@@ -1,0 +1,22 @@
+{
+  "slug": "codeberg",
+  "name": "Codeberg",
+  "provider": "Codeberg",
+  "category": "development",
+  "description": "Read public software project metadata from Codeberg’s Forgejo service.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public server metadata is available without authentication. Private or write operations need separate access. Codeberg focuses on free and open source software and does not specify a fixed quota for this read.",
+  "docs": "https://codeberg.org/api/swagger",
+  "source": "https://codeberg.org/swagger.v1.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/version"
+  ],
+  "tags": [
+    "forgejo",
+    "git",
+    "open source"
+  ]
+}

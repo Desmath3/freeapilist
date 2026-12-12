@@ -1,0 +1,26 @@
+{
+  "slug": "statistics-of-the-world",
+  "name": "Statistics of the World",
+  "provider": "Statistics of the World",
+  "category": "open-data",
+  "description": "Discover economic indicators and check reporting coverage by country.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Anonymous use is limited per IP. The Pro plan adds bulk data and other features. Check each underlying source licence.",
+  "docs": "https://statisticsoftheworld.com/api-docs",
+  "source": "https://statisticsoftheworld.com/api/v1/discover?q=gdp&kind=economic",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/discover",
+    "GET /api/v1/data-status"
+  ],
+  "tags": [
+    "macroeconomics",
+    "indicators",
+    "countries"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "amlichvietnam",
+  "name": "AmLichVietnam",
+  "provider": "AmLichVietnam.vn",
+  "category": "calendar",
+  "description": "Convert dates between the Vietnamese lunar and Gregorian calendars.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "terms": "The free tier returns a subset of fields with a source link. The limit applies per IP without a key, or per account with a free key. It resets at midnight in Vietnam. Credit AmLichVietnam.vn.",
+  "docs": "https://amlichvietnam.vn/developers",
+  "source": "https://amlichvietnam.vn/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/public/v1/lunar/today",
+    "GET /api/public/v1/lunar/convert",
+    "GET /api/public/v1/lunar/month"
+  ],
+  "tags": [
+    "Vietnam",
+    "lunar calendar",
+    "date conversion",
+    "Tet"
+  ]
+}

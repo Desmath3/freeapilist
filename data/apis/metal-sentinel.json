@@ -1,0 +1,26 @@
+{
+  "slug": "metal-sentinel",
+  "name": "Metal Sentinel",
+  "provider": "Metal Sentinel",
+  "category": "finance",
+  "description": "Read spot quotes and historical prices for precious and industrial metals.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 7500,
+    "period": "month"
+  },
+  "terms": "The free RapidAPI plan allows 7,500 requests per month, 1,500 per day and 60 per minute. No card is needed and requests stop at the cap. Commercial displays need a visible followed link to Metal Sentinel on each screen.",
+  "docs": "https://metal-sentinel.com/endpoints",
+  "source": "https://metal-sentinel.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/metal-quote"
+  ],
+  "tags": [
+    "metals",
+    "gold",
+    "silver",
+    "commodities"
+  ]
+}

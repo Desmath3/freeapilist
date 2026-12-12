@@ -1,0 +1,23 @@
+{
+  "slug": "quickchart",
+  "name": "QuickChart",
+  "provider": "QuickChart",
+  "category": "development",
+  "description": "Render Chart.js configurations as images for dashboards, emails and reports.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The free Community tier generates charts and QR codes without a watermark. QuickChart permits use of generated images for any purpose. Rate limits apply, but a fixed chart quota is not listed. The server software is AGPLv3.",
+  "docs": "https://quickchart.io/",
+  "source": "https://quickchart.io/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /chart"
+  ],
+  "tags": [
+    "charts",
+    "chart.js",
+    "data visualization",
+    "images"
+  ]
+}

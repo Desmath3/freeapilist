@@ -1,0 +1,27 @@
+{
+  "slug": "trello",
+  "name": "Trello REST API",
+  "provider": "Atlassian",
+  "category": "business",
+  "description": "Connect Trello boards, lists and cards with project management tools.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "10 seconds"
+  },
+  "terms": "Use an API key and an authorized user token. Trello allows 100 requests per token and 300 per key every 10 seconds. Member requests have a separate limit of 100 per 900 seconds.",
+  "docs": "https://developer.atlassian.com/cloud/trello/",
+  "source": "https://developer.atlassian.com/cloud/trello/guides/rest-api/rate-limits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /1/boards/{id}",
+    "GET /1/emoji"
+  ],
+  "tags": [
+    "kanban",
+    "project management",
+    "boards",
+    "cards"
+  ]
+}

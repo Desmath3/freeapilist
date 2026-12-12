@@ -1,0 +1,26 @@
+{
+  "slug": "ip-api",
+  "name": "IP-API",
+  "provider": "IP-API.com",
+  "category": "geolocation",
+  "description": "Look up the city, region and network associated with an IP address.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 45,
+    "period": "minute"
+  },
+  "terms": "Each client IP can make 45 requests per minute for noncommercial use. The free endpoint only supports unencrypted HTTP. HTTPS requires a paid plan.",
+  "docs": "https://ip-api.com/docs/api:json",
+  "source": "https://ip-api.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /json/{query}"
+  ],
+  "tags": [
+    "ip geolocation",
+    "isp",
+    "network",
+    "city"
+  ]
+}

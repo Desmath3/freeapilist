@@ -1,0 +1,25 @@
+{
+  "slug": "kickoffapi",
+  "name": "KickoffAPI",
+  "provider": "KickoffAPI",
+  "category": "sports",
+  "description": "Browse football leagues, scheduled matches and competition standings.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Choose the permanent Hobby plan. It allows 30 requests per minute with a 100-call daily limit and requires no card. Advanced metrics need a paid plan.",
+  "docs": "https://docs.kickoffapi.com/",
+  "source": "https://kickoffapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/leagues"
+  ],
+  "tags": [
+    "soccer",
+    "leagues",
+    "standings"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "urlscan",
+  "name": "urlscan.io",
+  "provider": "urlscan.io",
+  "category": "security",
+  "description": "Monitor the API allowance remaining for your team’s website safety checks.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free quotas vary by action",
+  "terms": "The free API has separate limits per action. Read the account quota to see usage and remaining calls. Submissions can be public, so keep private links out of the service. Commercial terms are separate.",
+  "docs": "https://docs.urlscan.io/apis/urlscan-openapi/generic/getquotas",
+  "source": "https://urlscan.io/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/quotas"
+  ],
+  "tags": [
+    "website safety",
+    "usage monitoring",
+    "quotas"
+  ]
+}

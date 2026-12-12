@@ -1,0 +1,26 @@
+{
+  "slug": "sports-data-platform",
+  "name": "Sports Data Platform",
+  "provider": "Sports Data Platform",
+  "category": "sports",
+  "description": "Test football match schedules and standings for two selected leagues.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "A free sandbox key covers the most recent season in two leagues with five requests per minute. No card is needed. Commercial products require a paid plan.",
+  "docs": "https://sportsdataplatform.me/openapi.yaml",
+  "source": "https://sportsdataplatform.me/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/events",
+    "GET /v1/standings"
+  ],
+  "tags": [
+    "football",
+    "sandbox",
+    "league tables"
+  ]
+}

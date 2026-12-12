@@ -1,0 +1,26 @@
+{
+  "slug": "mangaupdates",
+  "name": "MangaUpdates API",
+  "provider": "MangaUpdates",
+  "category": "anime",
+  "description": "Look up manga series and explore genre details and demographic labels.",
+  "summary": "Series metadata and genre definitions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog lookups",
+  "terms": "Most catalog reads need no account. Credit MangaUpdates, cache responses and space requests apart. The policy gives no fixed request rate. User-specific actions require an account.",
+  "docs": "https://api.mangaupdates.com/",
+  "source": "https://api.mangaupdates.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/series/{id}",
+    "GET /v1/genres/{id}"
+  ],
+  "tags": [
+    "manga",
+    "genres",
+    "series",
+    "catalog"
+  ]
+}

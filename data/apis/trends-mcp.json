@@ -1,0 +1,24 @@
+{
+  "slug": "trends-mcp",
+  "name": "Trends MCP",
+  "provider": "Trends MCP",
+  "category": "social",
+  "description": "Compare keyword interest and growth over time across social platforms.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 request units / month",
+  "terms": "The no-card free plan provides 100 request units per calendar month. Time series and growth calls count once per source, so one query can use several units. Usage pauses at the allowance until renewal or upgrade.",
+  "docs": "https://www.trendsmcp.ai/docs",
+  "source": "https://www.trendsmcp.ai/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api"
+  ],
+  "tags": [
+    "trend analysis",
+    "time series",
+    "keyword research",
+    "mcp"
+  ]
+}

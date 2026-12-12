@@ -1,0 +1,27 @@
+{
+  "slug": "potter-db",
+  "name": "Potter DB",
+  "provider": "Potter DB",
+  "category": "entertainment",
+  "description": "Browse structured records for books, characters, movies and spells from the Harry Potter series.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 900,
+    "period": "hour"
+  },
+  "terms": "Anonymous requests share an IP limit of 900 per hour and 15 per minute. Respect HTTP 429 and verify rights before reusing franchise material.",
+  "docs": "https://docs.potterdb.com/",
+  "source": "https://docs.potterdb.com/getting-started",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/books",
+    "GET /v1/characters",
+    "GET /v1/spells"
+  ],
+  "tags": [
+    "harry potter",
+    "characters",
+    "books"
+  ]
+}

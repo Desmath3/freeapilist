@@ -1,0 +1,25 @@
+{
+  "slug": "apizone",
+  "name": "APIzone",
+  "provider": "APIzone",
+  "category": "development",
+  "description": "Read service incidents, availability and latency from a public status board.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "All status data is available without a key. The allowance applies per IP. Responses are cached for 60 seconds, so faster polling may repeat the same measurements.",
+  "docs": "https://apizone.io/api-docs",
+  "source": "https://apizone.io/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/status"
+  ],
+  "tags": [
+    "status pages",
+    "latency",
+    "uptime"
+  ]
+}

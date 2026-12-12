@@ -1,0 +1,25 @@
+{
+  "slug": "freesound",
+  "name": "Freesound API",
+  "provider": "Freesound",
+  "category": "music",
+  "description": "Search sound descriptions, tags and automatically extracted audio features.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 2000,
+    "period": "day"
+  },
+  "terms": "Free noncommercial access also has a 60-request-per-minute cap. Commercial applications need a separate agreement. Each recording carries its own license.",
+  "docs": "https://freesound.org/docs/api/resources_apiv2.html",
+  "source": "https://freesound.org/help/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /apiv2/search/"
+  ],
+  "tags": [
+    "sound effects",
+    "audio metadata",
+    "tags"
+  ]
+}

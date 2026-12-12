@@ -1,0 +1,25 @@
+{
+  "slug": "binance",
+  "name": "Binance Public Market Data",
+  "provider": "Binance",
+  "category": "cryptocurrency",
+  "description": "Read spot market prices and public symbol metadata from Binance.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "IP limits by request weight",
+  "terms": "Use data-api.binance.vision for public spot market data without an API key. Each method consumes IP-based request weight. Check the current limits in exchangeInfo before polling.",
+  "docs": "https://github.com/binance/binance-spot-api-docs/blob/master/faqs/market_data_only.md",
+  "source": "https://github.com/binance/binance-spot-api-docs/blob/master/faqs/market_data_only.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v3/ticker/price",
+    "GET /api/v3/exchangeInfo"
+  ],
+  "tags": [
+    "ticker",
+    "spot prices",
+    "symbols",
+    "market data"
+  ]
+}

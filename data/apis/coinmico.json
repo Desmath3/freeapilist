@@ -1,0 +1,27 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 600,
+    "period": "hour"
+  },
+  "slug": "coinmico",
+  "name": "Coinmico",
+  "provider": "Coinmico",
+  "description": "Fetch crypto prices, exchange volume and price candles from market trades.",
+  "terms": "A free key allows 600 requests per UTC clock hour. Shorter limits vary by endpoint. Credit Coinmico when displaying the data.",
+  "docs": "https://docs.coinmico.com/",
+  "source": "https://api.coinmico.com/",
+  "endpoints": [
+    "GET /v1/coins",
+    "GET /v1/prices"
+  ],
+  "tags": [
+    "market data",
+    "crypto prices",
+    "candlesticks",
+    "exchanges"
+  ]
+}

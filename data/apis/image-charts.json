@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "image-charts",
+  "name": "Image-Charts",
+  "provider": "Image-Charts",
+  "description": "Build embeddable chart images from data and display options in a URL.",
+  "terms": "The ongoing Individual plan includes unlimited charts with a visible Image-Charts watermark. Removing the watermark or using a custom domain requires a paid plan.",
+  "docs": "https://documentation.image-charts.com/",
+  "source": "https://www.image-charts.com/pricing",
+  "endpoints": [
+    "GET /chart"
+  ],
+  "tags": [
+    "charts",
+    "visualization",
+    "graphs",
+    "images"
+  ],
+  "allowance": "Unlimited watermarked charts"
+}

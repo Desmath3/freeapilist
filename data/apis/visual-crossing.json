@@ -1,0 +1,23 @@
+{
+  "slug": "visual-crossing",
+  "name": "Visual Crossing Timeline",
+  "provider": "Visual Crossing",
+  "category": "weather",
+  "description": "Combine historical weather, current conditions and forecasts in one request.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Credit Visual Crossing alongside displayed weather. Keyless usage limits cover the whole app and vary with request frequency and processing cost. Use a shared backend for multiple users.",
+  "docs": "https://www.visualcrossing.com/resources/documentation/weather-api/timeline-weather-api/",
+  "source": "https://www.visualcrossing.com/resources/documentation/weather-api/free-weather-api-no-key/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /VisualCrossingWebServices/rest/services/timeline/{location}"
+  ],
+  "tags": [
+    "forecast",
+    "historical weather",
+    "climate",
+    "timeline"
+  ]
+}

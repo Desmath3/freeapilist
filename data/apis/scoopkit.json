@@ -1,0 +1,25 @@
+{
+  "slug": "scoopkit",
+  "name": "Scoopkit",
+  "provider": "Scoopkit",
+  "category": "news",
+  "description": "Group related news headlines into events across multiple publishers.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The free key covers 45 days of events and permits production use. Search and webhooks require Pro. You may not resell the raw data as a competing dataset.",
+  "docs": "https://scoopkit.dev/start",
+  "source": "https://scoopkit.dev/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/events"
+  ],
+  "tags": [
+    "news events",
+    "headlines",
+    "deduplication"
+  ]
+}

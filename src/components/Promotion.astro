@@ -1,0 +1,52 @@
+---
+import { KeyRound, LockKeyholeOpen } from "@lucide/astro"
+import { authLabels, quotaText } from "../lib/schema"
+import type { Placement } from "../lib/sponsor-inventory"
+import Mark from "./Mark.astro"
+import Link from "./Link.astro"
+
+interface Props {
+  placement: Placement
+}
+const { placement } = Astro.props
+const { api, house, tier, key, tagline } = placement
+const featured = tier === "featured"
+const path = "/api/" + api.slug + "/"
+const pitch = tagline || api.summary || api.description
+const rel = house ? undefined : "sponsored"
+---
+
+{tier === "sidebar" ? (
+  <section class="partner" data-placement={key}>
+    <small>{house ? "House pick" : "Sponsored partner"}</small>
+    <a class="product" href={path}>
+      <Mark api={api} context={tier} />
+      <span>{api.name}</span>
+    </a>
+    <p>{pitch}</p>
+    <Link class="link" href={api.docs} rel={rel}>
+      {quotaText(api)}
+    </Link>
+  </section>
+) : (
+  <div class="feat-item" data-placement={key}>
+    <a class="feat-name" href={path}>
+      <Mark api={api} context={tier} />
+      <div>
+        <strong>{api.name}</strong>
+        {featured && <small>{house ? "House pick" : "Sponsored"}</small>}
+      </div>
+    </a>
+    <span class="feat-copy">{pitch}</span>
+    <span class="feat-quota">{quotaText(api)}</span>
+    {featured && (
+      <span class="feat-auth">
+        {api.auth === "none" ? <LockKeyholeOpen size={14} /> : <KeyRound size={14} />}
+        {authLabels[api.auth]}
+      </span>
+    )}
+    <Link class="link feat-docs" href={api.docs} rel={rel} aria-label={"Docs for " + api.name}>
+      Docs
+    </Link>
+  </div>
+)}

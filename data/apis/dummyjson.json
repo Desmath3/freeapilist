@@ -1,0 +1,24 @@
+{
+  "slug": "dummyjson",
+  "name": "DummyJSON",
+  "provider": "DummyJSON",
+  "category": "development",
+  "description": "Build storefront prototypes with sample products, carts and customers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Read sample collections without a key. Product updates and deletions are simulated, so later reads still return the original data.",
+  "docs": "https://dummyjson.com/docs/products",
+  "source": "https://dummyjson.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /products",
+    "GET /users"
+  ],
+  "tags": [
+    "mock data",
+    "ecommerce",
+    "testing",
+    "products"
+  ]
+}

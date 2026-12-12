@@ -1,0 +1,26 @@
+{
+  "slug": "comic-vine",
+  "name": "Comic Vine",
+  "provider": "Comic Vine",
+  "category": "games",
+  "description": "Look up comic book characters, issues and publication histories.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 200,
+    "period": "hour"
+  },
+  "terms": "Each resource has a separate hourly allowance. Register for a key, use the service only for non-commercial projects and space calls out to avoid temporary blocks.",
+  "docs": "https://comicvine.gamespot.com/api/documentation",
+  "source": "https://comicvine.gamespot.com/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/characters/",
+    "GET /api/issues/"
+  ],
+  "tags": [
+    "comics",
+    "comic books",
+    "characters"
+  ]
+}

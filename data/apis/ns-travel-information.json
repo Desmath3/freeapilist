@@ -1,0 +1,23 @@
+{
+  "slug": "ns-travel-information",
+  "name": "NS Travel Information",
+  "provider": "Nederlandse Spoorwegen",
+  "category": "transport",
+  "description": "Look up Dutch railway stations for a trip planner or station directory.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Product-specific limits",
+  "terms": "Register with the NS portal and request a product subscription. Keys are free and may require approval. Limits vary by product and can change.",
+  "docs": "https://apiportal.ns.nl/",
+  "source": "https://apiportal.ns.nl/content/html_widgets/f0ki6.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /reisinformatie-api/api/v2/stations"
+  ],
+  "tags": [
+    "netherlands",
+    "stations",
+    "rail"
+  ]
+}

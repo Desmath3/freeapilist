@@ -1,0 +1,26 @@
+{
+  "slug": "realuptime",
+  "name": "RealUptime API",
+  "provider": "RealUptime",
+  "category": "development",
+  "description": "Read service check results, status pages and incident history.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The free plan allows 60 requests a minute per account across keys and integrations. It includes 20 monitors checked every three minutes, without a payment card. Read-only keys are available.",
+  "docs": "https://docs.realuptime.io/api",
+  "source": "https://docs.realuptime.io/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/status-pages",
+    "GET /api/v1/incidents"
+  ],
+  "tags": [
+    "uptime",
+    "service health",
+    "incident history"
+  ]
+}

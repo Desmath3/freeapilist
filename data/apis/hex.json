@@ -1,0 +1,26 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "slug": "hex",
+  "name": "Hex API",
+  "provider": "Hex.pm",
+  "description": "Look up Erlang and Elixir packages, versions and release metadata.",
+  "terms": "Public reads allow 100 requests per minute per IP. Include your client name and version in the User-Agent header. Private packages require authentication.",
+  "docs": "https://hexpm.github.io/hexpm/",
+  "source": "https://hexpm.github.io/hexpm/",
+  "endpoints": [
+    "GET /api/packages/{name}"
+  ],
+  "tags": [
+    "elixir",
+    "erlang",
+    "hex.pm",
+    "packages"
+  ]
+}

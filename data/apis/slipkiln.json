@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "slipkiln",
+  "name": "SlipKiln",
+  "provider": "SlipKiln",
+  "description": "Render PDF documents from inline HTML or template data.",
+  "terms": "The free plan allows 50 documents a month and one account per email. Inline HTML can be up to 2 MB. Embed assets directly because external URLs are blocked.",
+  "docs": "https://slipkiln.com/docs/",
+  "source": "https://slipkiln.com/docs/",
+  "endpoints": [
+    "POST /v1/render/html",
+    "POST /v1/render/template"
+  ],
+  "tags": [
+    "pdf",
+    "html",
+    "templates"
+  ],
+  "allowance": "50 documents per month"
+}

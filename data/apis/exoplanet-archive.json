@@ -1,0 +1,23 @@
+{
+  "slug": "exoplanet-archive",
+  "name": "NASA Exoplanet Archive",
+  "provider": "NASA Exoplanet Science Institute",
+  "category": "science",
+  "description": "Compare measurements of planets orbiting other stars and their host systems.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public Table Access Protocol service accepts ADQL queries. Select only the columns you need and request JSON, CSV, TSV or VOTable output.",
+  "docs": "https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html",
+  "source": "https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /TAP/sync"
+  ],
+  "tags": [
+    "astronomy",
+    "exoplanets",
+    "stars",
+    "adql"
+  ]
+}

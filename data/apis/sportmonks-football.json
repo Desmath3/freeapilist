@@ -1,0 +1,23 @@
+{
+  "slug": "sportmonks-football",
+  "name": "Sportmonks Football",
+  "provider": "Sportmonks",
+  "category": "sports",
+  "description": "Explore fixtures and results for the Danish and Scottish top divisions.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "2 leagues with no expiry",
+  "terms": "The no-card free plan covers the Danish Superliga and Scottish Premiership. Limits depend on entity and plan. Check response metadata for the remaining allowance.",
+  "docs": "https://docs.sportmonks.com/v3/endpoints-and-entities/endpoints/leagues/get-all-leagues",
+  "source": "https://www.sportmonks.com/football-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/football/leagues"
+  ],
+  "tags": [
+    "football",
+    "Denmark",
+    "Scotland"
+  ]
+}

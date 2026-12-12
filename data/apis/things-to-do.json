@@ -1,0 +1,26 @@
+{
+  "slug": "things-to-do",
+  "name": "Things To Do",
+  "provider": "Things To Do API",
+  "category": "events",
+  "description": "Search for events and activities using a natural-language query and fetch details by event ID.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "Keyless usage is capped at ten calls per minute and 50 per day. An optional free key allows 1,000 calls a month and 60 per minute. Pay-as-you-go has separate billing.",
+  "docs": "https://thingstodoapi.com/docs/",
+  "source": "https://thingstodoapi.com/docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search",
+    "GET /v1/events/{id}"
+  ],
+  "tags": [
+    "things to do",
+    "activities",
+    "event search"
+  ]
+}

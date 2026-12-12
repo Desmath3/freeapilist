@@ -1,0 +1,23 @@
+{
+  "slug": "discogs",
+  "name": "Discogs API",
+  "provider": "Discogs",
+  "category": "music",
+  "description": "Find album release dates, formats, track lists and catalog identifiers.",
+  "auth": "header",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free public release metadata",
+  "terms": "Send an identifying User-Agent and display the required linked Discogs credit. Restrictions differ for marketplace data, media and charging users for access.",
+  "docs": "https://www.discogs.com/developers/",
+  "source": "https://support.discogs.com/hc/en-us/articles/360009334593-API-Terms-of-Use",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /releases/{id}"
+  ],
+  "tags": [
+    "discographies",
+    "albums",
+    "release metadata"
+  ]
+}

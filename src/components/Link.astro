@@ -1,0 +1,20 @@
+---
+import type { HTMLAttributes } from "astro/types"
+import { externalLinkAttributes } from "../lib/links"
+import ExternalArrow from "./ExternalArrow.astro"
+
+type Props = HTMLAttributes<"a"> & { href: string | URL }
+const { href, rel } = Astro.props
+const url = new URL(href, Astro.url)
+const attributes = externalLinkAttributes(
+  url,
+  Astro.url.origin,
+  rel,
+  Astro.props["aria-describedby"],
+)
+---
+
+<a {...Astro.props} {...attributes}>
+  <slot />
+  {attributes && <ExternalArrow />}
+</a>

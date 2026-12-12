@@ -1,0 +1,26 @@
+{
+  "slug": "lexifina-global-law",
+  "name": "Lexifina Global Law",
+  "provider": "Lexifina",
+  "category": "government",
+  "description": "Discover jurisdictions covered by the public legal text collection.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The public law browser’s REST interface allows 100 calls daily at up to 10 per minute without an account. The index and tools use CC0. Individual countries’ legal texts have separate source and license notices.",
+  "docs": "https://lexifina.com/law",
+  "source": "https://lexifina.com/law",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/list_jurisdictions"
+  ],
+  "tags": [
+    "law",
+    "legislation",
+    "jurisdictions",
+    "legal metadata"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "go-module-index",
+  "name": "Go Module Index",
+  "provider": "Go team",
+  "description": "Follow newly indexed Go module versions and their first cache times.",
+  "terms": "The public feed returns up to 2,000 versions per request in chronological order. Use the last timestamp to resume. The Go team publishes no fixed request quota here.",
+  "docs": "https://proxy.golang.org/",
+  "source": "https://proxy.golang.org/",
+  "endpoints": [
+    "GET /index"
+  ],
+  "tags": [
+    "golang",
+    "modules",
+    "versions",
+    "package registry"
+  ],
+  "allowance": "2,000 versions per response"
+}

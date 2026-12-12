@@ -1,0 +1,25 @@
+{
+  "slug": "improvmx",
+  "name": "ImprovMX",
+  "provider": "ImprovMX",
+  "category": "email",
+  "description": "Manage email forwarding rules and aliases for a domain you own.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "The free API limit applies per endpoint. Free accounts support one domain, 25 aliases, 500 forwarded emails per day and seven days of logs. Outbound SMTP sending requires a paid plan.",
+  "docs": "https://improvmx.com/api",
+  "source": "https://improvmx.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v4/domains"
+  ],
+  "tags": [
+    "forwarding",
+    "aliases",
+    "custom domain"
+  ]
+}

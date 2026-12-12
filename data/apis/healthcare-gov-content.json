@@ -1,0 +1,23 @@
+{
+  "slug": "healthcare-gov-content",
+  "name": "HealthCare.gov Content",
+  "provider": "Centers for Medicare & Medicaid Services",
+  "category": "health",
+  "description": "Read Health Insurance Marketplace definitions and public information in JSON.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free content feeds",
+  "terms": "These feeds expose public website content. Check the Marketplace reuse terms for trademarks and third-party material.",
+  "docs": "https://www.healthcare.gov/developers/",
+  "source": "https://www.healthcare.gov/api/glossary.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/glossary.json"
+  ],
+  "tags": [
+    "insurance",
+    "glossary",
+    "marketplace"
+  ]
+}

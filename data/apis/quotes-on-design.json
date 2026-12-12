@@ -1,0 +1,22 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "quotes-on-design",
+  "name": "Quotes on Design",
+  "provider": "Quotes on Design",
+  "description": "Browse quotations about design or request them in random order.",
+  "terms": "The free site uses the public WordPress REST API. Set orderby to rand to randomize results. Previous versions are retired. Reuse rights for quotes may vary.",
+  "docs": "https://quotesondesign.com/api/",
+  "source": "https://quotesondesign.com/api/",
+  "endpoints": [
+    "GET /wp-json/wp/v2/posts/"
+  ],
+  "tags": [
+    "design",
+    "quotes",
+    "wordpress"
+  ]
+}

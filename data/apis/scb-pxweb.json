@@ -1,0 +1,26 @@
+{
+  "slug": "scb-pxweb",
+  "name": "Statistics Sweden PxWebApi",
+  "provider": "Statistics Sweden",
+  "category": "government",
+  "description": "Browse the Swedish Statistical Database and identify tables for further analysis.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "10 seconds"
+  },
+  "terms": "All clients sharing an IP address share the request limit. Table extracts are restricted to 150,000 cells. Use version 2 for new projects.",
+  "docs": "https://www.scb.se/en/services/open-data-api/pxwebapi/",
+  "source": "https://statistikdatabasen.scb.se/api/v2/tables?lang=en&pageSize=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/tables"
+  ],
+  "tags": [
+    "Sweden",
+    "SCB",
+    "PxWeb",
+    "statistics"
+  ]
+}

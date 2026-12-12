@@ -1,0 +1,26 @@
+{
+  "slug": "the-board-game-database",
+  "name": "The Board Game Database",
+  "provider": "The Board Game Database",
+  "category": "games",
+  "description": "Browse tabletop games, editions, rules, mechanics and awards.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 250,
+    "period": "week"
+  },
+  "terms": "Anonymous access allows up to 60 requests per minute per address. A free token allows 90 per minute and 1,500 per week. The catalog uses CC BY-NC 4.0.",
+  "docs": "https://theboardgamedb.com/developers",
+  "source": "https://theboardgamedb.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search",
+    "GET /v1/games/{slug}"
+  ],
+  "tags": [
+    "board games",
+    "tabletop",
+    "awards"
+  ]
+}

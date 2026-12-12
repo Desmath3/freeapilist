@@ -1,0 +1,24 @@
+{
+  "slug": "cityalert-regions",
+  "name": "CityAlert",
+  "provider": "CityAlert.live",
+  "category": "open-data",
+  "description": "Find regions covered by a public alert service and browse historical regional trends.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public reads",
+  "terms": "Credit CityAlert.live for public reads. The archive and history beyond seven days require a paid key.",
+  "docs": "https://cityalert.live/developers",
+  "source": "https://cityalert.live/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/regions",
+    "GET /api/trends"
+  ],
+  "tags": [
+    "cities",
+    "regions",
+    "statistics"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "slug": "network-data-labs",
+  "name": "Network Data Labs",
+  "provider": "Network Data Labs",
+  "description": "Estimate country and region for an IP address with an accuracy radius.",
+  "terms": "The free key allows 1,000 single lookups per UTC month and one per second for personal, noncommercial use. The API returns 429 when the quota is exhausted.",
+  "docs": "https://www.networkdatalabs.com/docs",
+  "source": "https://www.networkdatalabs.com/docs",
+  "endpoints": [
+    "GET /v0/ip/{ip}"
+  ],
+  "tags": [
+    "geolocation",
+    "accuracy",
+    "ip addresses",
+    "regions"
+  ]
+}

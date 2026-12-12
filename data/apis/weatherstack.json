@@ -1,0 +1,25 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "slug": "weatherstack",
+  "name": "Weatherstack",
+  "provider": "APILayer",
+  "description": "Get live weather conditions, wind and visibility for cities worldwide.",
+  "terms": "Free includes 100 real-time calls a month for noncommercial use. Signup shows billing fields and marks overages as excluded for this plan.",
+  "docs": "https://docs.apilayer.com/weatherstack/docs/api-documentation",
+  "source": "https://weatherstack.com/pricing",
+  "endpoints": [
+    "GET /current"
+  ],
+  "tags": [
+    "current weather",
+    "wind",
+    "temperature"
+  ]
+}

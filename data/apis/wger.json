@@ -1,0 +1,23 @@
+{
+  "slug": "wger",
+  "name": "wger",
+  "provider": "wger",
+  "category": "sports",
+  "description": "Browse a public exercise catalog and translated exercise descriptions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The exercise catalog allows anonymous reads. User-owned routines and logs require separate authentication. The public guide gives no fixed general exercise read quota.",
+  "docs": "https://wger.readthedocs.io/en/latest/api/api.html",
+  "source": "https://wger.de/en/software/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/exercise/",
+    "GET /api/v2/exercise-translation/"
+  ],
+  "tags": [
+    "fitness",
+    "exercise catalog",
+    "translations"
+  ]
+}

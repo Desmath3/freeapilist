@@ -1,0 +1,24 @@
+{
+  "slug": "rendlet",
+  "name": "Rendlet PDF API",
+  "provider": "Rendlet",
+  "category": "development",
+  "description": "Render HTML or reusable document templates into unwatermarked PDF files.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 documents / month",
+  "terms": "The free plan includes 100 successful renders per month, each up to ten pages, without a watermark. The account stops at its cap unless it has optional prepaid credits. Limits reset on the first of the month UTC.",
+  "docs": "https://rendlet.com/docs.md",
+  "source": "https://rendlet.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/pdf",
+    "GET /v1/templates"
+  ],
+  "tags": [
+    "html to pdf",
+    "templates",
+    "document rendering"
+  ]
+}

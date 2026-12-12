@@ -1,0 +1,23 @@
+{
+  "slug": "shotlane",
+  "name": "Shotlane",
+  "provider": "Shotlane",
+  "category": "development",
+  "description": "Render browser screenshots of a page, selected element or supplied HTML.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 render credits / month",
+  "terms": "A free account gets 100 credits a month and ten requests per minute. Each successful screenshot uses one credit per device. Scrolling videos require an upgrade.",
+  "docs": "https://shotlane.dev/docs",
+  "source": "https://shotlane.dev/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/screenshot"
+  ],
+  "tags": [
+    "screenshots",
+    "html",
+    "browser rendering"
+  ]
+}

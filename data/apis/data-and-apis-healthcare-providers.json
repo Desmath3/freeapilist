@@ -1,0 +1,24 @@
+{
+  "slug": "data-and-apis-healthcare-providers",
+  "name": "Healthcare Providers API",
+  "provider": "Data and APIs",
+  "category": "health",
+  "description": "Browse US healthcare provider specialty classifications and the source datasets behind them.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 tokens / month",
+  "terms": "A free key includes 500 tokens each month without a card. The provider prices these lookups at one token per call.",
+  "docs": "https://dataandapis.com/apis/healthcare-providers",
+  "source": "https://dataandapis.com/apis/healthcare-providers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/taxonomies",
+    "GET /v1/sources"
+  ],
+  "tags": [
+    "taxonomy",
+    "specialties",
+    "npi"
+  ]
+}

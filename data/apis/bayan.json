@@ -1,0 +1,28 @@
+{
+  "slug": "bayan",
+  "name": "Bayan",
+  "provider": "Alwa7i",
+  "category": "books",
+  "description": "Connect Quran verses, commentary and hadith to the articles that discuss them.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "terms": "Each IP can make 120 requests a minute and 5,000 a day. Display the source and link. OpenITI books require non-commercial, share-alike reuse. Keep Tanzil text unchanged and credit the source.",
+  "docs": "https://bayan.alwa7i.com/api",
+  "source": "https://bayan.alwa7i.com/api/quran/2/255",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/articles",
+    "GET /api/quran/{surah}/{ayah}",
+    "GET /api/hadith/{book}"
+  ],
+  "tags": [
+    "arabic",
+    "quran",
+    "commentary",
+    "hadith"
+  ]
+}

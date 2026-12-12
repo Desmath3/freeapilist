@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "pdfmint",
+  "name": "PDFMint",
+  "provider": "Mint APIs",
+  "description": "Generate PDFs from HTML or Markdown and combine existing documents.",
+  "terms": "The free account comes with 10 documents a month and requires no card. The separate keyless demo accepts HTML only and has fewer options.",
+  "docs": "https://pdf.mintapis.com/docs",
+  "source": "https://pdf.mintapis.com/docs",
+  "endpoints": [
+    "POST /v1/pdf",
+    "POST /v1/merge"
+  ],
+  "tags": [
+    "pdf",
+    "html",
+    "markdown",
+    "merge"
+  ],
+  "allowance": "10 documents per month"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "weatherbit",
+  "name": "Weatherbit",
+  "provider": "Weatherbit",
+  "category": "weather",
+  "description": "Check current conditions and daily forecasts for the next seven days.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "The ongoing free plan covers current weather and seven-day forecasts for noncommercial use. Keep traffic to one request per second.",
+  "docs": "https://www.weatherbit.io/api/weather-current",
+  "source": "https://www.weatherbit.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2.0/current"
+  ],
+  "tags": [
+    "daily forecast",
+    "current weather",
+    "temperature"
+  ]
+}

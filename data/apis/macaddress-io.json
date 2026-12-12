@@ -1,0 +1,25 @@
+{
+  "slug": "macaddress-io",
+  "name": "MAC Address Vendor Lookup",
+  "provider": "macaddress.io",
+  "category": "development",
+  "description": "Find the organization registered to an IEEE manufacturer prefix.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The developer plan includes 100 free registry queries each day and requires no card. An API key is required, and an OUI prefix is sufficient for a manufacturer lookup.",
+  "docs": "https://macaddress.io/api/documentation/making-requests",
+  "source": "https://macaddress.io/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1"
+  ],
+  "tags": [
+    "ieee registry",
+    "manufacturer",
+    "oui"
+  ]
+}

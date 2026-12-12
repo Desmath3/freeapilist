@@ -1,0 +1,24 @@
+{
+  "slug": "countdownshq",
+  "name": "CountdownsHQ",
+  "provider": "CountdownsHQ",
+  "category": "calendar",
+  "description": "Find holiday dates and time-zone-aware countdowns for upcoming events.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "No key or signup is required. Cache list and detail responses, poll countdowns at most about once a minute per visitor, and include a visible credit link when displaying the data.",
+  "docs": "https://countdownshq.com/developers",
+  "source": "https://countdownshq.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/holidays",
+    "GET /api/v1/holidays/{slug}/countdown",
+    "GET /api/v1/countries"
+  ],
+  "tags": [
+    "countdown",
+    "holidays",
+    "time zones"
+  ]
+}

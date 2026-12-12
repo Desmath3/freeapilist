@@ -1,0 +1,23 @@
+{
+  "slug": "giggletime",
+  "name": "GiggleTime",
+  "provider": "GiggleTime",
+  "category": "entertainment",
+  "description": "Get a daily joke with language-specific labels for a website or app widget.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Daily joke feed",
+  "terms": "The JSON endpoint is free without an API key. Cache the daily result for each language. Keep the attribution line when embedding the widget.",
+  "docs": "https://www.giggletime.app/en/widget",
+  "source": "https://www.giggletime.app/en/widget",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /embed/today"
+  ],
+  "tags": [
+    "jokes",
+    "localization",
+    "daily content"
+  ]
+}

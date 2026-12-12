@@ -1,0 +1,26 @@
+{
+  "slug": "playerelo",
+  "name": "PlayerElo",
+  "provider": "PlayerElo",
+  "category": "sports",
+  "description": "Compare football league strength tables and aggregate Elo distributions.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "Free accounts can use the aggregate league methods without a payment card. The allowance is shared across endpoints. Commercial use requires a paid plan.",
+  "docs": "https://playerelo.football/api-access",
+  "source": "https://playerelo.football/api-access",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/leagues",
+    "GET /v1/leagues/{id}"
+  ],
+  "tags": [
+    "football",
+    "league strength",
+    "Elo ratings"
+  ]
+}

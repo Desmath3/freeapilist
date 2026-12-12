@@ -1,0 +1,24 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "probative-legal-marketing",
+  "name": "Probative Legal Marketing Data",
+  "provider": "Probative Growth",
+  "description": "Compare US state lawyer advertising rules and read change histories.",
+  "terms": "Static JSON and CSV files require no key and have no published usage cap. Commercial reuse under CC BY 4.0 requires the file’s credit line and a link.",
+  "docs": "https://probativegrowth.com/resources/rules-api/reference/",
+  "source": "https://probativegrowth.com/resources/rules-api/",
+  "endpoints": [
+    "GET /data/v1/rules/index.json",
+    "GET /data/v1/rules/changes.json"
+  ],
+  "tags": [
+    "united states",
+    "advertising",
+    "legal rules",
+    "compliance"
+  ]
+}

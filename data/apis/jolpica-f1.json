@@ -1,0 +1,26 @@
+{
+  "slug": "jolpica-f1",
+  "name": "Jolpica F1",
+  "provider": "Jolpica",
+  "category": "sports",
+  "description": "Find Formula One circuits, seasons and historical race results.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 500,
+    "period": "hour"
+  },
+  "terms": "The community successor to Ergast allows four requests per second and 500 per hour. Data use requires attribution, noncommercial use and share-alike licensing.",
+  "docs": "https://github.com/jolpica/jolpica-f1/blob/main/docs/README.md",
+  "source": "https://github.com/jolpica/jolpica-f1/blob/main/docs/rate_limits.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /ergast/f1/circuits/",
+    "GET /ergast/f1/results/"
+  ],
+  "tags": [
+    "Formula One",
+    "race results",
+    "circuits"
+  ]
+}

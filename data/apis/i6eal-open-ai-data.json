@@ -1,0 +1,23 @@
+{
+  "slug": "i6eal-open-ai-data",
+  "name": "i6eal Open AI Data",
+  "provider": "i6eal",
+  "category": "open-data",
+  "description": "Explore the timeline and sources behind public AI procurement records in Germany.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free dataset",
+  "terms": "Credit i6eal under CC BY 4.0 for its own compilation and descriptions. Underlying documents retain their own rights.",
+  "docs": "https://i6eal.de/en/tools/data/",
+  "source": "https://i6eal.de/data/ki-auftragschronik/index.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/ki-auftragschronik/index.json"
+  ],
+  "tags": [
+    "procurement",
+    "germany",
+    "artificial intelligence"
+  ]
+}

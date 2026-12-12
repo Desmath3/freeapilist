@@ -1,0 +1,23 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "pourwire",
+  "name": "PourWire",
+  "provider": "PourWire",
+  "description": "Find newly filed restaurant and bar license applications by US metro.",
+  "terms": "The public JSON feed needs no key. Choose a covered metro and request up to 200 results at a time. Reuse requires credit to PourWire under CC BY 4.0.",
+  "docs": "https://github.com/Tintin-Intellegence-Limited/us-liquor-license-applications",
+  "source": "https://github.com/Tintin-Intellegence-Limited/us-liquor-license-applications",
+  "endpoints": [
+    "GET /api/public/openings"
+  ],
+  "tags": [
+    "licensing",
+    "restaurants",
+    "openings",
+    "united states"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "eosl-ai",
+  "name": "EOSL.ai",
+  "provider": "EOSL.ai",
+  "category": "open-data",
+  "description": "Check vendor support dates and source bulletins for individual hardware families.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "terms": "Send a descriptive User-Agent, cache responses and credit EOSL.ai. The anonymous single-product quota applies per address. Bulk routes have separate terms.",
+  "docs": "https://eosl.ai/api/",
+  "source": "https://eosl.ai/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/family/{slug}.json"
+  ],
+  "tags": [
+    "hardware",
+    "support dates",
+    "product lifecycle"
+  ]
+}

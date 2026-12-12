@@ -1,0 +1,24 @@
+{
+  "slug": "eu-vat-commodity-code",
+  "name": "EU VAT by Commodity Code",
+  "provider": "humora2504",
+  "category": "government",
+  "description": "Find European VAT rates by member state and commodity classification.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Public JSON files are rebuilt daily from the European Commission’s tax database. CC BY 4.0 permits commercial reuse with credit to the European Union and DG TAXUD TEDB. Check the effective date in each file.",
+  "docs": "https://github.com/humora2504/eu-vat-by-commodity-code",
+  "source": "https://github.com/humora2504/eu-vat-by-commodity-code",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /eu-vat-by-commodity-code/data/by-code/{code}.json",
+    "GET /eu-vat-by-commodity-code/data/by-country/{country}.json"
+  ],
+  "tags": [
+    "vat",
+    "european union",
+    "commodity codes",
+    "tax rates"
+  ]
+}

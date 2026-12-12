@@ -1,0 +1,26 @@
+{
+  "slug": "al-quran-cloud",
+  "name": "Al Quran Cloud",
+  "provider": "Al Quran Cloud",
+  "category": "books",
+  "description": "Retrieve a surah or verse and browse text and audio editions in multiple languages.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open chapter and verse lookups",
+  "terms": "Public Quran reads work without signup. No fixed allowance was confirmed. Review the rights for each translation and recording separately.",
+  "docs": "https://alquran.cloud/api",
+  "source": "https://api.alquran.cloud/v1/surah/1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/surah/{number}",
+    "GET /v1/ayah/{reference}",
+    "GET /v1/edition"
+  ],
+  "tags": [
+    "quran",
+    "surah",
+    "ayah",
+    "audio"
+  ]
+}

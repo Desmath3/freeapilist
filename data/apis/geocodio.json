@@ -1,0 +1,26 @@
+{
+  "slug": "geocodio",
+  "name": "Geocodio",
+  "provider": "Geocodio",
+  "category": "geolocation",
+  "description": "Geocode addresses in North America, the UK, Australia and New Zealand.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2500,
+    "period": "day"
+  },
+  "terms": "Use up to 2,500 lookups per day without a payment method. Higher volumes require paid credits. Storage and redistribution rights vary by country.",
+  "docs": "https://www.geocod.io/docs/",
+  "source": "https://www.geocod.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2.2/geocode"
+  ],
+  "tags": [
+    "street addresses",
+    "geocoding",
+    "canada",
+    "united states"
+  ]
+}

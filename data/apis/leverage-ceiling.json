@@ -1,0 +1,23 @@
+{
+  "slug": "leverage-ceiling",
+  "name": "Leverage Ceiling",
+  "provider": "Signal Checker HQ",
+  "category": "cryptocurrency",
+  "description": "Read twice-daily historical crypto price risk statistics by asset.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public JSON feed",
+  "terms": "The feed is updated twice daily. Attribution is required under CC BY 4.0. The figures describe past price movements and make no claims about future outcomes. No fixed request cap is published.",
+  "docs": "https://signalcheckerhq.org/leverage-ceiling/",
+  "source": "https://signalcheckerhq.org/leverage-ceiling/data.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /leverage-ceiling/data.json"
+  ],
+  "tags": [
+    "historical data",
+    "price volatility",
+    "market statistics"
+  ]
+}

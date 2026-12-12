@@ -1,0 +1,23 @@
+{
+  "slug": "bcb-open-data",
+  "name": "Banco Central do Brasil Open Data",
+  "provider": "Banco Central do Brasil",
+  "category": "government",
+  "description": "Search Brazil’s central bank catalog for statistics and dataset descriptions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog metadata",
+  "terms": "The public CKAN catalog lists datasets and links to their resources. Each source has its own format and license. The catalog overview gives no fixed rate cap.",
+  "docs": "https://dadosabertos.bcb.gov.br/",
+  "source": "https://dadosabertos.bcb.gov.br/pages/perguntas-frequentes",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "brazil",
+    "central bank",
+    "ckan"
+  ]
+}

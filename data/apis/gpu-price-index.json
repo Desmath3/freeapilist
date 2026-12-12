@@ -1,0 +1,23 @@
+{
+  "slug": "gpu-price-index",
+  "name": "GPU Price Index",
+  "provider": "BestNeoclouds",
+  "category": "open-data",
+  "description": "Compare hourly cloud GPU rental prices and see when the provider quotes were checked.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free weekly data",
+  "terms": "Credit the bestneoclouds.com GPU Price Index and link to it under CC BY 4.0. Prices reflect the last weekly check.",
+  "docs": "https://bestneoclouds.com/gpu-price-index/",
+  "source": "https://bestneoclouds.com/data/gpu-prices.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/gpu-prices.json"
+  ],
+  "tags": [
+    "cloud",
+    "gpu",
+    "prices"
+  ]
+}

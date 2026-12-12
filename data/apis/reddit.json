@@ -1,0 +1,25 @@
+{
+  "slug": "reddit",
+  "name": "Reddit Data API",
+  "provider": "Reddit",
+  "category": "social",
+  "description": "Browse the public community directory in approved Reddit applications.",
+  "auth": "oauth",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "terms": "Reddit requires explicit approval for API access. Eligible free applications receive 100 queries per minute per OAuth client, averaged over 10 minutes. Commercial usage requires separate written approval.",
+  "docs": "https://www.reddit.com/dev/api/#GET_subreddits_popular",
+  "source": "https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /subreddits/popular"
+  ],
+  "tags": [
+    "subreddits",
+    "community discovery",
+    "discussion forums"
+  ]
+}

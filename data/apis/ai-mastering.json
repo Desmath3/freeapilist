@@ -1,0 +1,23 @@
+{
+  "slug": "ai-mastering",
+  "name": "AI Mastering",
+  "provider": "AI Mastering",
+  "category": "music",
+  "description": "Prepare audio mastering jobs with adjustable loudness targets.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free mastering service",
+  "terms": "The API uses a bearer credential for mastering jobs. The FAQ lists no paid tier, and the developer page says future work will focus on the offline app.",
+  "docs": "https://aimastering.com/api_docs/",
+  "source": "https://aimastering.com/faq/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /masterings"
+  ],
+  "tags": [
+    "audio",
+    "mastering",
+    "loudness"
+  ]
+}

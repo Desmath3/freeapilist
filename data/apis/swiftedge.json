@@ -1,0 +1,27 @@
+{
+  "slug": "swiftedge",
+  "name": "Swiftedge",
+  "provider": "Swiftedge",
+  "category": "cryptocurrency",
+  "description": "View supported markets and summaries of prices, funding and open interest.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Keyless access is limited per IP. A free API key raises the allowance to 1,000 calls per day. Responses are cached for 15 seconds.",
+  "docs": "https://swiftedge.uk/developers",
+  "source": "https://swiftedge.uk/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/markets",
+    "GET /api/v1/markets-overview"
+  ],
+  "tags": [
+    "order flow",
+    "prices",
+    "market data",
+    "open interest"
+  ]
+}

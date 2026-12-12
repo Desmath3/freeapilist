@@ -1,0 +1,27 @@
+{
+  "slug": "noaa-climate-data",
+  "name": "Climate Data Online",
+  "provider": "NOAA National Centers for Environmental Information",
+  "category": "weather",
+  "description": "Explore historical weather observations by station, date and climate dataset.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "day"
+  },
+  "terms": "Request a free token by email and send it in the token header. Each token also has a five-request-per-second limit.",
+  "docs": "https://www.ncei.noaa.gov/cdo-web/webservices/v2",
+  "source": "https://www.ncei.noaa.gov/cdo-web/webservices/v2",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /cdo-web/api/v2/datasets",
+    "GET /cdo-web/api/v2/data"
+  ],
+  "tags": [
+    "climate",
+    "weather stations",
+    "historical weather",
+    "precipitation"
+  ]
+}

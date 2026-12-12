@@ -1,0 +1,27 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "slug": "school-api",
+  "name": "School API",
+  "provider": "School API",
+  "description": "Search US public, private and charter schools and school districts.",
+  "terms": "One free server-side key covers building and testing with 100 requests per month and 10 per minute. History and demographic data require a paid plan.",
+  "docs": "https://schoolapi.org/docs",
+  "source": "https://schoolapi.org/pricing",
+  "endpoints": [
+    "GET /v1/schools/search",
+    "GET /v1/districts"
+  ],
+  "tags": [
+    "education",
+    "schools",
+    "districts",
+    "united states"
+  ]
+}

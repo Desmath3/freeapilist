@@ -1,0 +1,26 @@
+{
+  "slug": "qr-code-crafter",
+  "name": "QR Code Crafter API",
+  "provider": "QR Code Crafter",
+  "category": "development",
+  "description": "Render static QR codes in web and print formats, including PDF and EPS.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Up to 50 rows per bulk request",
+  "terms": "The public endpoint is free without an account. Optional keys are supported. Bulk requests accept up to 50 rows. Respect Retry-After on HTTP 429 or 503. The guide states no fixed request rate.",
+  "docs": "https://qrcodecrafter.com/qr-code-api",
+  "source": "https://qrcodecrafter.com/qr-code-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /.netlify/functions/generate-qr",
+    "POST /.netlify/functions/generate-qr-bulk"
+  ],
+  "tags": [
+    "qr code",
+    "bulk generation",
+    "pdf",
+    "svg",
+    "eps"
+  ]
+}

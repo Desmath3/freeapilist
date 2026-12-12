@@ -1,0 +1,26 @@
+{
+  "slug": "bitculator",
+  "name": "Bitculator Data API",
+  "provider": "Bitculator",
+  "category": "cryptocurrency",
+  "description": "Retrieve cryptocurrency prices, coin metadata and market statistics.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The free non-commercial plan includes 10,000 requests a month, 30 per minute, two API keys and up to 100 records per page. A card is not required. MCP and embedded chart quotas are separate.",
+  "docs": "https://bitculator.com/en/documentation/crypto-api/v1",
+  "source": "https://bitculator.com/en/crypto-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/prices/{slug}",
+    "GET /api/v1/coins"
+  ],
+  "tags": [
+    "crypto prices",
+    "market statistics",
+    "coin metadata"
+  ]
+}

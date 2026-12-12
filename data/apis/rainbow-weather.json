@@ -1,0 +1,26 @@
+{
+  "slug": "rainbow-weather",
+  "name": "Rainbow Weather",
+  "provider": "Rainbow.ai",
+  "category": "weather",
+  "description": "Read short-term precipitation estimates and hourly weather forecasts.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The free plan counts each call once across tiles, nowcasts and forecasts. It pauses at the limit with no payment card needed. Give Rainbow.ai prominent credit.",
+  "docs": "https://doc.rainbow.ai/api-ref/scalar?spec=weather",
+  "source": "https://developer.rainbow.ai/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /nowcast/v1/precip-global/{longitude}/{latitude}",
+    "GET /weather/v1/forecast/{longitude}/{latitude}"
+  ],
+  "tags": [
+    "rain radar",
+    "nowcast",
+    "precipitation"
+  ]
+}

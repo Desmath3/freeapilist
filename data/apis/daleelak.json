@@ -1,0 +1,24 @@
+{
+  "slug": "daleelak",
+  "name": "Daleelak",
+  "provider": "Daleelak",
+  "category": "finance",
+  "description": "Compare Egyptian pound exchange rates and gold prices from a public price feed.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "About 1,000 requests / day",
+  "terms": "Each IP should stay near 1,000 requests per day, with brief bursts up to 240 per minute. Prices change roughly hourly. Cache results and show a visible link to Daleelak, including in commercial apps.",
+  "docs": "https://getdaleelak.com/en/api",
+  "source": "https://getdaleelak.com/api/v1/feed.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/feed.json"
+  ],
+  "tags": [
+    "egypt",
+    "egp",
+    "gold",
+    "foreign exchange"
+  ]
+}

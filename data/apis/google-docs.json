@@ -1,0 +1,25 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "google-docs",
+  "name": "Google Docs API",
+  "provider": "Google",
+  "description": "Read document structure and apply batches of edits to Google Docs.",
+  "terms": "The API is free. Each user can make 300 reads and 60 writes per minute per project. The project caps are 3,000 reads and 600 writes per minute.",
+  "docs": "https://developers.google.com/workspace/docs/api/reference/rest",
+  "source": "https://developers.google.com/workspace/docs/api/limits",
+  "endpoints": [
+    "GET /v1/documents/{documentId}",
+    "POST /v1/documents/{documentId}:batchUpdate"
+  ],
+  "tags": [
+    "documents",
+    "text",
+    "workspace",
+    "editing"
+  ],
+  "allowance": "300 reads per minute per user"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "spaceflight-news",
+  "name": "Spaceflight News API",
+  "provider": "The Space Devs",
+  "category": "news",
+  "description": "Discover spaceflight news, blogs and reports linked to launch events.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public API is free to use. Cache results where possible. The provider encourages voluntary support from commercial users and gives no fixed SNAPI quota.",
+  "docs": "https://api.spaceflightnewsapi.net/v4/docs/",
+  "source": "https://github.com/TheSpaceDevs/Tutorials/blob/main/faqs/faq_SNAPI.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v4/info/",
+    "GET /v4/articles/",
+    "GET /v4/reports/"
+  ],
+  "tags": [
+    "spaceflight",
+    "launches",
+    "science news"
+  ]
+}

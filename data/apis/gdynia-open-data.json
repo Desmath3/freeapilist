@@ -1,0 +1,23 @@
+{
+  "slug": "gdynia-open-data",
+  "name": "Gdynia Open Data",
+  "provider": "City of Gdynia",
+  "category": "government",
+  "description": "Find Gdynia municipal datasets and their available file formats.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free catalog access",
+  "terms": "The city exposes catalog metadata via CKAN and offers JSON and CSV resources. Reuse terms depend on the selected dataset.",
+  "docs": "https://otwartedane.gdynia.pl/en/api_doc.html",
+  "source": "https://otwartedane.gdynia.pl/api/3/action/package_search?rows=0",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "poland",
+    "gdynia",
+    "ckan"
+  ]
+}

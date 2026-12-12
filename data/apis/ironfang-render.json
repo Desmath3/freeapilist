@@ -1,0 +1,25 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "ironfang-render",
+  "name": "Ironfang Render",
+  "provider": "Ironfang",
+  "description": "Render PDFs and template-based images for documents and applications.",
+  "terms": "A free key includes 100 PDFs and 250 templated images each UTC month. No card is needed. Rendering stops at each cap unless you enable paid usage.",
+  "docs": "https://ironfang.com/render/docs",
+  "source": "https://ironfang.com/render",
+  "endpoints": [
+    "POST /render/v1/pdf",
+    "POST /render/v1/image/{id}"
+  ],
+  "tags": [
+    "pdf",
+    "templates",
+    "rendering",
+    "images"
+  ],
+  "allowance": "100 PDFs and 250 templated images per month"
+}

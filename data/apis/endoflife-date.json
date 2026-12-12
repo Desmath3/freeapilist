@@ -1,0 +1,23 @@
+{
+  "slug": "endoflife-date",
+  "name": "endoflife.date",
+  "provider": "endoflife.date",
+  "category": "development",
+  "description": "Look up release dates and support deadlines for software and platforms.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public lifecycle data is available without a key. The API documents caching and HTTP 429 responses with an optional Retry-After header. The reference specifies no fixed request count.",
+  "docs": "https://endoflife.date/docs/api/v1/",
+  "source": "https://raw.githubusercontent.com/endoflife-date/endoflife.date/master/api_v1/openapi.yml",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/products/{product}",
+    "GET /api/v1/products/{product}/releases/latest"
+  ],
+  "tags": [
+    "software versions",
+    "end of life",
+    "release dates"
+  ]
+}

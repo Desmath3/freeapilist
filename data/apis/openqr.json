@@ -1,0 +1,25 @@
+{
+  "slug": "openqr",
+  "name": "OpenQR API",
+  "provider": "OpenQR",
+  "category": "development",
+  "description": "Generate static QR images in PNG or SVG with custom colors and margins.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Static QR images",
+  "terms": "Free accounts can render static images with an API key. Rendering falls outside the limit for dynamic-code creation. Editable dynamic codes require Starter or above. No separate rendering quota is stated.",
+  "docs": "https://openqr.uk/api",
+  "source": "https://openqr.uk/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/qr",
+    "POST /v1/qr"
+  ],
+  "tags": [
+    "static qr",
+    "png",
+    "svg",
+    "code images"
+  ]
+}

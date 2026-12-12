@@ -1,0 +1,27 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "slug": "revcardata",
+  "name": "RevCarData",
+  "provider": "RevCarData",
+  "description": "Test vehicle search features using make, model and trim data.",
+  "terms": "The free developer sandbox includes 100 requests per month without a card. Use the issued API key. Confirm licensing before production use or redistribution.",
+  "docs": "https://api.revcardata.com/docs",
+  "source": "https://revcardata.com/contact-page/",
+  "endpoints": [
+    "GET /api/v1/makes",
+    "GET /api/v1/vehicles"
+  ],
+  "tags": [
+    "car specs",
+    "trims",
+    "sandbox",
+    "vehicle catalog"
+  ]
+}

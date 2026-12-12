@@ -1,0 +1,25 @@
+{
+  "slug": "disify",
+  "name": "DISIFY",
+  "provider": "DISIFY",
+  "category": "email",
+  "description": "Flag disposable email providers and malformed domains on signup forms.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Anonymous access permits 30 requests a minute and 1,000 validation entries a day per IP. The daily allowance counts submitted entries. A domain check cannot establish ownership of an individual mailbox.",
+  "docs": "https://docs.disify.com/api/domain.html",
+  "source": "https://docs.disify.com/guide/rate-limits.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/domain/{domain}"
+  ],
+  "tags": [
+    "email providers",
+    "form validation",
+    "disposable domains"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "data-gov-catalog",
+  "name": "Data.gov Catalog API",
+  "provider": "U.S. General Services Administration",
+  "category": "government",
+  "description": "Search dataset descriptions from US federal, state, local and tribal agencies.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "Use a free personal key for automation. The shared demo key allows 30 requests per hour and 50 per day per IP. Catalog records link to the source datasets.",
+  "docs": "https://resources.data.gov/catalog-api/",
+  "source": "https://api.data.gov/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /technology/datagov/v4/search",
+    "GET /technology/datagov/v4/organizations"
+  ],
+  "tags": [
+    "data.gov",
+    "united states",
+    "public datasets"
+  ]
+}

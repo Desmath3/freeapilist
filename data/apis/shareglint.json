@@ -1,0 +1,24 @@
+{
+  "slug": "shareglint",
+  "name": "Shareglint",
+  "provider": "Shareglint",
+  "category": "art-design",
+  "description": "Generate social preview images from templates with custom titles, images and text.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 images / month",
+  "terms": "One user can generate 100 images a month with no card. Keep the watermark and required link back on every image. Download results within 30 days.",
+  "docs": "https://shareglint.com/en/docs",
+  "source": "https://shareglint.com/en/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/images",
+    "GET /v1/images/{id}"
+  ],
+  "tags": [
+    "og images",
+    "templates",
+    "social previews"
+  ]
+}

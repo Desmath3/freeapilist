@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "testingapis",
+  "name": "TestingAPIs",
+  "provider": "TestingAPIs",
+  "description": "Test HTTP clients with mock products, books and server health checks.",
+  "terms": "The public test resources are free and keyless. Other examples have specific authentication requirements. Avoid submitting sensitive data to shared test services.",
+  "docs": "https://testingapis.com/docs/",
+  "source": "https://testingapis.com/docs/",
+  "endpoints": [
+    "GET /api/Products",
+    "GET /api/health"
+  ],
+  "tags": [
+    "mock data",
+    "http clients",
+    "testing",
+    "products"
+  ]
+}

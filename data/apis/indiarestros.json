@@ -1,0 +1,27 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "slug": "indiarestros",
+  "name": "IndiaRestros",
+  "provider": "IndiaRestros",
+  "description": "Find Indian restaurants and dishes by city, cuisine or menu.",
+  "terms": "Public JSON and CSV results allow 120 calls per minute per IP. Credit IndiaRestros and link to the relevant restaurant page when showing a place.",
+  "docs": "https://indiarestros.com/api/docs",
+  "source": "https://indiarestros.com/blog/indiarestros-api-key",
+  "endpoints": [
+    "GET /api/v1/restaurants",
+    "GET /api/v1/dishes"
+  ],
+  "tags": [
+    "india",
+    "restaurants",
+    "menus",
+    "cuisine"
+  ]
+}

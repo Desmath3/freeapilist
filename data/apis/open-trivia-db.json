@@ -1,0 +1,27 @@
+{
+  "slug": "open-trivia-db",
+  "name": "Open Trivia DB",
+  "provider": "Open Trivia Database",
+  "category": "entertainment",
+  "description": "Build quizzes from community questions by topic and difficulty.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1,
+    "period": "5 seconds"
+  },
+  "terms": "Request up to 50 questions from one category or all categories. Wait five seconds between requests from the same IP. The questions use CC BY-SA 4.0, which requires attribution and share-alike.",
+  "docs": "https://opentdb.com/api_config.php",
+  "source": "https://opentdb.com/api_config.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api.php",
+    "GET /api_category.php"
+  ],
+  "tags": [
+    "trivia",
+    "questions",
+    "quiz",
+    "games"
+  ]
+}

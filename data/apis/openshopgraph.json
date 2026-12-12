@@ -1,0 +1,23 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "openshopgraph",
+  "name": "OpenShopGraph",
+  "provider": "OpenShopGraph",
+  "description": "Find online stores and browse retail categories and coupon data.",
+  "terms": "Suggestions and most read operations need no key within fair use. The trust lookup and higher quotas require a token. No fixed limit is given for suggestions.",
+  "docs": "https://openshopgraph.com/en/developers/",
+  "source": "https://openshopgraph.com/en/developers/",
+  "endpoints": [
+    "GET /suggest",
+    "POST /tool/list_coupons"
+  ],
+  "tags": [
+    "shop directory",
+    "coupons",
+    "product categories"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "rxnorm",
+  "name": "RxNorm API",
+  "provider": "US National Library of Medicine",
+  "category": "health",
+  "description": "Check release versions for the RxNorm medication terminology and API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "second"
+  },
+  "terms": "RxNav shares a limit of 20 requests per second per IP address across its APIs. Review source vocabulary licences before reuse.",
+  "docs": "https://lhncbc.nlm.nih.gov/RxNav/APIs/api-RxNorm.getRxNormVersion.html",
+  "source": "https://lhncbc.nlm.nih.gov/RxNav/TermsofService.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /REST/version.json"
+  ],
+  "tags": [
+    "terminology",
+    "release metadata",
+    "rxnorm"
+  ]
+}

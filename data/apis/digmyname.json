@@ -1,0 +1,25 @@
+{
+  "slug": "digmyname",
+  "name": "DigMyName",
+  "provider": "DigMyName",
+  "category": "development",
+  "description": "Compare standard registration and renewal prices by domain extension.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The free API allows 60 requests per minute per IP. The provider asks for a link back when displaying results and prohibits reselling the feed. Prices cover standard registrations.",
+  "docs": "https://digmyname.com/api",
+  "source": "https://digmyname.com/llms.txt",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /functions/v1/public-api/registrars"
+  ],
+  "tags": [
+    "registrars",
+    "domain extensions",
+    "renewal prices"
+  ]
+}

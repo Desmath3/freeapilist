@@ -1,0 +1,23 @@
+{
+  "slug": "dane-gov-pl",
+  "name": "Dane.gov.pl",
+  "provider": "Government of Poland",
+  "category": "government",
+  "description": "Search Poland’s open data catalog and retrieve dataset descriptions and links.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public dataset directory",
+  "terms": "Use the versioned listing endpoint and follow pagination links. Availability and reuse rights for individual resources are specified by their publishers.",
+  "docs": "https://api.dane.gov.pl/media/resources/20230621/Open_Data_-_Dokumentacja_techniczna_-_API_endpoints.pdf#page=11",
+  "source": "https://api.dane.gov.pl/1.4/datasets/?page=1&per_page=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /1.4/datasets/"
+  ],
+  "tags": [
+    "Poland",
+    "JSON API",
+    "dataset directory"
+  ]
+}

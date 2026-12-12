@@ -1,0 +1,25 @@
+{
+  "slug": "petrolcast",
+  "name": "PetrolCast",
+  "provider": "PetrolCast",
+  "category": "open-data",
+  "description": "Compare reported fuel prices across countries and inspect the sources for each region.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free rate-limited key",
+  "terms": "Sign in to create a free key. The service enforces per-minute, hourly and daily limits for each key.",
+  "docs": "https://petrolcast.com/developers",
+  "source": "https://api.petrolcast.com/v1/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/countries",
+    "GET /v1/prices/current",
+    "GET /v1/sources"
+  ],
+  "tags": [
+    "fuel",
+    "prices",
+    "countries"
+  ]
+}

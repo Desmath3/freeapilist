@@ -1,0 +1,27 @@
+{
+  "slug": "open-meteo",
+  "name": "Open-Meteo",
+  "provider": "Open-Meteo",
+  "category": "weather",
+  "description": "Get hourly forecasts for temperature, rain, wind and sunlight worldwide.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10000,
+    "period": "day"
+  },
+  "terms": "Free access is for noncommercial use with attribution. Limits also apply at 600 calls per minute, 5,000 per hour and 300,000 per month.",
+  "docs": "https://open-meteo.com/en/docs",
+  "source": "https://open-meteo.com/en/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/forecast"
+  ],
+  "tags": [
+    "forecast",
+    "temperature",
+    "wind",
+    "precipitation"
+  ],
+  "summary": "Forecasts for noncommercial use."
+}

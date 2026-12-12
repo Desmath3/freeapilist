@@ -1,0 +1,26 @@
+{
+  "slug": "wolfram-alpha",
+  "name": "Wolfram|Alpha",
+  "provider": "Wolfram Research",
+  "category": "ai",
+  "description": "Get short computational answers to math, science and factual questions.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 2000,
+    "period": "month"
+  },
+  "terms": "The free developer allowance covers up to 2,000 noncommercial API calls per month. Requests use an AppID. Commercial applications require separate licensing.",
+  "docs": "https://products.wolframalpha.com/short-answers-api/documentation/",
+  "source": "https://products.wolframalpha.com/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/result"
+  ],
+  "tags": [
+    "computational knowledge",
+    "mathematics",
+    "short answers",
+    "science"
+  ]
+}

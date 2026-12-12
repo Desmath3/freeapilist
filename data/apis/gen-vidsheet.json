@@ -1,0 +1,24 @@
+{
+  "slug": "gen-vidsheet",
+  "name": "GEN Vidsheet API",
+  "provider": "GEN",
+  "category": "ai",
+  "description": "Organize video projects in sheets of scenes, layers and media assets.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Free accounts can create, read and rename Vidsheets without funding or a payment card. AI drafts require credits and media generation has additional paid requirements. No fixed free request limit is stated.",
+  "docs": "https://api.gen.pro/guides/vidsheet-actions/",
+  "source": "https://gen.pro/docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/vidsheet/action_schema",
+    "POST /v1/vidsheet/actions"
+  ],
+  "tags": [
+    "video planning",
+    "storyboards",
+    "media",
+    "vidsheet"
+  ]
+}

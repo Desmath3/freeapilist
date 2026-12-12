@@ -1,0 +1,26 @@
+{
+  "category": "open-data",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "slug": "patentref",
+  "name": "PatentRef",
+  "provider": "PatentRef",
+  "description": "Filter US patent records using a PatentsView-compatible query format.",
+  "terms": "The free beta renews 1,000 requests monthly and allows 45 a minute. A key is required, with no card. Credit the data sources under CC BY 4.0. Beta terms may change.",
+  "docs": "https://patentref.io/docs/",
+  "source": "https://patentref.io/docs/legal/terms",
+  "endpoints": [
+    "GET /api/v1/patent/"
+  ],
+  "tags": [
+    "patents",
+    "patentsview",
+    "uspto",
+    "inventions"
+  ]
+}

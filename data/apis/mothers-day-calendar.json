@@ -1,0 +1,25 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "mothers-day-calendar",
+  "name": "Mother’s Day Calendar",
+  "provider": "Mother’s Day Calendar",
+  "description": "Find Mother’s Day dates, local observance rules and exceptions by country.",
+  "terms": "JSON and CSV snapshots need no key. Credit Mother’s Day Calendar, link to the site and relevant country page, and note any changes. Check the confidence field before using projected dates.",
+  "docs": "https://mothersdaycalendar.com/en/api/",
+  "source": "https://mothersdaycalendar.com/en/api/",
+  "endpoints": [
+    "GET /api/v1/countries.json",
+    "GET /api/v1/countries/{id}.json",
+    "GET /api/v1/dates/{year}.json"
+  ],
+  "tags": [
+    "Mother’s Day",
+    "observances",
+    "countries",
+    "CSV"
+  ]
+}

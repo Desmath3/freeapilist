@@ -1,0 +1,22 @@
+{
+  "slug": "squiggle",
+  "name": "Squiggle",
+  "provider": "Squiggle",
+  "category": "sports",
+  "description": "Read Australian Football League fixtures, scores and ladder positions.",
+  "auth": "header",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Identify your app with a contact email in User-Agent. Cache server-side, fetch only what you need and avoid concurrent requests or direct browser polling. Commercial use is allowed.",
+  "docs": "https://api.squiggle.com.au/",
+  "source": "https://api.squiggle.com.au/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "AFL",
+    "Australian football",
+    "standings"
+  ]
+}

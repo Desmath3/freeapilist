@@ -1,0 +1,27 @@
+{
+  "slug": "mortgagecalculator-me",
+  "name": "MortgageCalculator.me",
+  "provider": "MortgageCalculator.me",
+  "category": "finance",
+  "description": "Explore mortgage calculator inputs and compare hypothetical loan costs.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "The public JSON API is free without a key. Each visitor IP can make 120 requests per minute across the calculator catalog and calculation routes. Wait a minute after a rate-limit response.",
+  "docs": "https://mortgagecalculator.me/developers",
+  "source": "https://mortgagecalculator.me/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/calculators",
+    "GET /api/v1/calculators/{slug}",
+    "GET /api/v1/calculators/{slug}/calculate"
+  ],
+  "tags": [
+    "mortgage",
+    "loan calculator",
+    "amortization"
+  ]
+}

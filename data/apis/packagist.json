@@ -1,0 +1,25 @@
+{
+  "slug": "packagist",
+  "name": "Packagist API",
+  "provider": "Packagist",
+  "category": "development",
+  "description": "List public PHP packages and inspect Composer release metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 concurrent requests, 20 for static files",
+  "terms": "Public package metadata is available anonymously. Identify your client and provide a contact in User-Agent. Limit parallel requests to ten, or twenty for static files only. Cache release data using If-Modified-Since.",
+  "docs": "https://packagist.org/apidoc",
+  "source": "https://packagist.org/apidoc",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /packages/list.json",
+    "GET /p2/{vendor}/{package}.json"
+  ],
+  "tags": [
+    "php",
+    "composer",
+    "package registry",
+    "versions"
+  ]
+}

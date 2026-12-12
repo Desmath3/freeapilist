@@ -1,0 +1,26 @@
+{
+  "slug": "vatlayer",
+  "name": "VATlayer",
+  "provider": "APILayer",
+  "category": "data-validation",
+  "description": "Validate European VAT registration numbers and retrieve standard and reduced rates by country.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free plan covers VAT validation and EU rate queries for non-commercial use. The monthly allowance is shared across endpoints. The signup comparison excludes overages on Free. The signup form reserves card details for paid plans.",
+  "docs": "https://docs.apilayer.com/vatlayer/docs/quickstart-guide",
+  "source": "https://vatlayer.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/validate",
+    "GET /api/rate_list"
+  ],
+  "tags": [
+    "eu vat",
+    "tax rates",
+    "registration"
+  ]
+}

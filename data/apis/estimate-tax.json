@@ -1,0 +1,27 @@
+{
+  "slug": "estimate-tax",
+  "name": "EstimateTax",
+  "provider": "EstimateTax",
+  "category": "finance",
+  "description": "Estimate US federal, state and local wage taxes for an example income.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The open calculator limits each address to 60 requests per minute. It carries no uptime commitment. Check with the provider for commercial arrangements or higher limits. Results are estimates for the supported tax year.",
+  "docs": "https://estimatetax.net/api/",
+  "source": "https://estimatetax.net/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/calculate",
+    "POST /api/v1/calculate"
+  ],
+  "tags": [
+    "US taxes",
+    "income",
+    "wages",
+    "salary"
+  ]
+}

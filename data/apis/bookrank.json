@@ -1,0 +1,26 @@
+{
+  "slug": "bookrank",
+  "name": "BookRank",
+  "provider": "BookRank",
+  "category": "books",
+  "description": "Compare a book’s score and rating confidence with other titles in its category or series.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free JSON snapshots",
+  "terms": "Scores, ranks and confidence are CC BY 4.0. Credit BookRank and link to openbookrank.com. Identifier mappings are CC0. Ratings from other sources retain their own terms.",
+  "docs": "https://openbookrank.com/en/open-data",
+  "source": "https://openbookrank.com/api/v1/index.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/books/{slug}.json",
+    "GET /api/v1/rankings/{category}.json",
+    "GET /api/v1/series/{slug}.json"
+  ],
+  "tags": [
+    "ratings",
+    "book rankings",
+    "isbn",
+    "series"
+  ]
+}

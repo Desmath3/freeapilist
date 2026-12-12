@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "tryhired-career-data",
+  "name": "TryHired Career Data",
+  "provider": "TryHired",
+  "description": "Compare pay, education requirements and outlook for US occupations.",
+  "terms": "Public searches need no key. Credit TryHired and link to the data source. BLS data is public domain and O*NET fields require CC BY 4.0 attribution.",
+  "docs": "https://tryhired.co/data/",
+  "source": "https://tryhired.co/data/",
+  "endpoints": [
+    "GET /api/v1/careers/search",
+    "GET /api/v1/careers/{slug}"
+  ],
+  "tags": [
+    "occupations",
+    "salary",
+    "labor statistics",
+    "career planning"
+  ]
+}

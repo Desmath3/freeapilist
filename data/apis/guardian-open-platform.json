@@ -1,0 +1,25 @@
+{
+  "slug": "guardian-open-platform",
+  "name": "Guardian Open Platform",
+  "provider": "The Guardian",
+  "category": "news",
+  "description": "Find Guardian headlines by section, publication date, tag or keyword.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "The developer key is for noncommercial use only. Stay within one call per second and 500 per day. Commercial uses need a separate agreement.",
+  "docs": "https://open-platform.theguardian.com/documentation/",
+  "source": "https://open-platform.theguardian.com/access/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search"
+  ],
+  "tags": [
+    "news archive",
+    "journalism",
+    "headlines"
+  ]
+}

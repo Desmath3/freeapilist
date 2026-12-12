@@ -1,0 +1,25 @@
+{
+  "slug": "gnews",
+  "name": "GNews API",
+  "provider": "GNews",
+  "category": "news",
+  "description": "Search international news headlines by keyword, language and country.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Noncommercial projects get ten results per request with a 12-hour delay and 30 days of history. Browser requests are limited to localhost.",
+  "docs": "https://docs.gnews.io/endpoints/search-endpoint",
+  "source": "https://gnews.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v4/search"
+  ],
+  "tags": [
+    "world news",
+    "headline search",
+    "languages"
+  ]
+}

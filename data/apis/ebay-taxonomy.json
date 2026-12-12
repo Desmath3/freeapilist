@@ -1,0 +1,27 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "slug": "ebay-taxonomy",
+  "name": "eBay Taxonomy",
+  "provider": "eBay",
+  "description": "Browse eBay marketplace categories and required product attributes.",
+  "terms": "Join the free developer program and register an app for an OAuth token. The Taxonomy API has a default daily cap. Other eBay APIs have separate quotas and approvals.",
+  "docs": "https://developer.ebay.com/api-docs/buy/static/buy-categories.html",
+  "source": "https://developer.ebay.com/grow/application-growth-check",
+  "endpoints": [
+    "GET /commerce/taxonomy/v1/get_default_category_tree_id",
+    "GET /commerce/taxonomy/v1/category_tree/{category_tree_id}"
+  ],
+  "tags": [
+    "ebay",
+    "marketplace",
+    "categories",
+    "product attributes"
+  ]
+}

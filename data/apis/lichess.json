@@ -1,0 +1,23 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "lichess",
+  "name": "Lichess API",
+  "provider": "Lichess",
+  "description": "Fetch the daily chess puzzle or retrieve a puzzle by its ID.",
+  "terms": "Public puzzle reads need no key. Identify your application in User-Agent, send one request at a time and pause for a full minute after HTTP 429.",
+  "docs": "https://lichess.org/api",
+  "source": "https://lichess.org/page/api-tips",
+  "endpoints": [
+    "GET /api/puzzle/daily",
+    "GET /api/puzzle/{id}"
+  ],
+  "tags": [
+    "chess",
+    "puzzles",
+    "lichess"
+  ]
+}

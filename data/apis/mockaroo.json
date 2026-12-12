@@ -1,0 +1,27 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "day"
+  },
+  "slug": "mockaroo",
+  "name": "Mockaroo",
+  "provider": "Mockaroo",
+  "description": "Generate JSON, CSV and SQL test data from a custom schema.",
+  "terms": "Free registered accounts can make 200 requests per day with an API key. The free plan limits exports to 1,000 rows per file.",
+  "docs": "https://www.mockaroo.com/docs",
+  "source": "https://www.mockaroo.com/pricing",
+  "endpoints": [
+    "GET /api/types",
+    "POST /api/generate.json"
+  ],
+  "tags": [
+    "fixtures",
+    "test data",
+    "schema",
+    "csv"
+  ]
+}

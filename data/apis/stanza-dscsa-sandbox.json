@@ -1,0 +1,25 @@
+{
+  "slug": "stanza-dscsa-sandbox",
+  "name": "Stanza DSCSA Sandbox",
+  "provider": "StanzaAPI",
+  "category": "health",
+  "description": "Test pharmaceutical packaging barcode formats with sample data in a developer sandbox.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "Only sandbox requests are free. Use sample codes for testing. Production keys require a paid subscription.",
+  "docs": "https://stanzaapi.com/tools/pharma-dscsa",
+  "source": "https://stanzaapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /pharma-dscsa/api/v1/dscsa/validate-barcode"
+  ],
+  "tags": [
+    "sandbox",
+    "barcodes",
+    "packaging"
+  ]
+}

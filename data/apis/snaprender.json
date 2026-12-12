@@ -1,0 +1,24 @@
+{
+  "slug": "snaprender",
+  "name": "SnapRender",
+  "provider": "SnapRender",
+  "category": "development",
+  "description": "Create PNG, JPEG, WebP and PDF page previews for a range of device sizes.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "200 screenshots / month",
+  "terms": "The account-based free plan includes 200 screenshots per month and ten requests per minute, with no payment card. The short agent trial has separate limits.",
+  "docs": "https://snap-render.com/docs",
+  "source": "https://snap-render.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/screenshot",
+    "POST /v1/screenshot"
+  ],
+  "tags": [
+    "screenshots",
+    "document rendering",
+    "pdf"
+  ]
+}

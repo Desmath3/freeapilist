@@ -1,0 +1,25 @@
+{
+  "slug": "tradestie-wallstreetbets",
+  "name": "WallStreetBets Sentiment API",
+  "provider": "Tradestie",
+  "category": "finance",
+  "description": "Read aggregate stock mentions and sentiment from WallStreetBets.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 20,
+    "period": "minute"
+  },
+  "terms": "The anonymous limit applies per IP. A free key raises it to 200 requests per minute. Commercial apps must link to Tradestie and may not resell the raw feed on its own.",
+  "docs": "https://tradestie.com/apps/reddit/api/",
+  "source": "https://dashboard.nbshare.io/apps/reddit/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/apps/reddit"
+  ],
+  "tags": [
+    "sentiment",
+    "stocks",
+    "reddit"
+  ]
+}

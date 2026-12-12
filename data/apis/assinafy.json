@@ -1,0 +1,23 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "assinafy",
+  "name": "Assinafy",
+  "provider": "Assinafy",
+  "description": "Prepare documents for electronic signatures and track signing progress.",
+  "terms": "The ongoing Basic plan includes API access and 10 documents a month without a card. Email verification is included. Additional delivery options can cost extra.",
+  "docs": "https://api.assinafy.com.br/v1/docs",
+  "source": "https://www.assinafy.com.br/",
+  "endpoints": [
+    "POST /v1/accounts/{account_id}/documents"
+  ],
+  "tags": [
+    "electronic signatures",
+    "documents",
+    "brazil"
+  ],
+  "allowance": "10 documents per month"
+}

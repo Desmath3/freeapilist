@@ -1,0 +1,24 @@
+{
+  "slug": "postman-echo",
+  "name": "Postman Echo",
+  "provider": "Postman",
+  "category": "development",
+  "description": "Test how an HTTP client sends query parameters, headers and request bodies.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public HTTP testing",
+  "terms": "Use the public echo service for small test requests. No API key is needed. Only send dummy values because the service echoes request details. No fixed quota was verified.",
+  "docs": "https://learning.postman.com/docs/developer/echo-api/",
+  "source": "https://postman-echo.com/get",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /get",
+    "POST /post"
+  ],
+  "tags": [
+    "http testing",
+    "request debugging",
+    "echo service"
+  ]
+}

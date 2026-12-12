@@ -1,0 +1,26 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "slug": "sukuudata",
+  "name": "SukuuData",
+  "provider": "SukuuData",
+  "description": "Search Ghanaian secondary schools by program and boarding options.",
+  "terms": "A free key includes 1,000 requests per month. Use the key in a request header. The quickstart does not state a universal per-minute limit.",
+  "docs": "https://sukuudata.com/quickstart",
+  "source": "https://sukuudata.com/",
+  "endpoints": [
+    "GET /api/v1/secondary-schools"
+  ],
+  "tags": [
+    "ghana",
+    "education",
+    "schools",
+    "programs"
+  ]
+}

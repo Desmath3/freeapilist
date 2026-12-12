@@ -1,0 +1,24 @@
+{
+  "slug": "band-atlas",
+  "name": "Band Atlas",
+  "provider": "Hyper Nexus",
+  "category": "open-data",
+  "description": "Look up cellular network bands by country and compare supported device models.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public files",
+  "terms": "The static JSON files are free under CC BY 4.0. Credit Hyper Nexus · Band Atlas.",
+  "docs": "https://www.aiotrf.com/en/ai/band-atlas/developers/",
+  "source": "https://www.aiotrf.com/ai/band-atlas/api/v1/index.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /ai/band-atlas/api/v1/index.json",
+    "GET /ai/band-atlas/api/v1/countries/{cc}.json"
+  ],
+  "tags": [
+    "mobile",
+    "connectivity",
+    "network bands"
+  ]
+}

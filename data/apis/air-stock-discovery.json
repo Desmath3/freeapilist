@@ -1,0 +1,27 @@
+{
+  "slug": "air-stock-discovery",
+  "name": "AIR Stock Discovery",
+  "provider": "AIStockRadars",
+  "category": "finance",
+  "description": "Find company research and SEC filing summaries by ticker.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "Use one key for personal, non-commercial projects. Show the required attribution and link for public use. The limit resets at midnight UTC and requests are capped at 10 per second. Stock prices are excluded.",
+  "docs": "https://www.aistockradars.com/developers",
+  "source": "https://www.aistockradars.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/companies",
+    "GET /api/v1/companies/{ticker}"
+  ],
+  "tags": [
+    "company filings",
+    "SEC",
+    "stocks",
+    "research"
+  ]
+}

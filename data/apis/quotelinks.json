@@ -1,0 +1,26 @@
+{
+  "slug": "quotelinks",
+  "name": "Quotelinks Exchange Rates",
+  "provider": "Quotelinks",
+  "category": "finance",
+  "description": "Read European Central Bank reference rates for a chosen base currency and date.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 2,
+    "period": "second"
+  },
+  "terms": "Personal, non-commercial projects can make two requests a second per IP or ten with a free key. Credit the ECB and Quotelinks when displaying rates, cache daily updates and avoid redistributing the dataset.",
+  "docs": "https://www.quotelinks.com/api/exchange-rates/",
+  "source": "https://api.quotelinks.com/v1/fx/latest?base=USD",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/fx/latest",
+    "GET /v1/fx/{date}"
+  ],
+  "tags": [
+    "ecb",
+    "exchange rates",
+    "euro"
+  ]
+}

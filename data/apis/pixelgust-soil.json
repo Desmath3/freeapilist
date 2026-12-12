@@ -1,0 +1,25 @@
+{
+  "slug": "pixelgust-soil",
+  "name": "PixelGust Soil",
+  "provider": "PixelGust",
+  "category": "environment",
+  "description": "Read SoilGrids properties such as clay and organic carbon estimates for a location.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "day"
+  },
+  "terms": "Keyless soil calls allow 20 per day and five per minute per network address. An optional free key includes 50 calls a day across services. Credit ISRIC and preserve the SoilGrids CC BY 4.0 attribution.",
+  "docs": "https://pixelgust.com/docs",
+  "source": "https://pixelgust.com/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/soil"
+  ],
+  "tags": [
+    "soilgrids",
+    "soil properties",
+    "geography"
+  ]
+}

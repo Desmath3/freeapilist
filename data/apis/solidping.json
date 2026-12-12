@@ -1,0 +1,23 @@
+{
+  "slug": "solidping",
+  "name": "SolidPing Cloud",
+  "provider": "SolidPing",
+  "category": "development",
+  "description": "List uptime checks configured in your own monitoring workspace.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 monitors · 5 team members",
+  "terms": "The hosted free plan permits six check executions per minute across the organization. This is a monitoring budget, separate from requests to the REST API. Public status pages display SolidPing branding.",
+  "docs": "https://docs.solidping.io/docs/api/list-checks",
+  "source": "https://www.solidping.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/orgs/{org}/checks"
+  ],
+  "tags": [
+    "uptime",
+    "availability",
+    "monitoring"
+  ]
+}

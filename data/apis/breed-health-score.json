@@ -1,0 +1,25 @@
+{
+  "slug": "breed-health-score",
+  "name": "Breed Health Score",
+  "provider": "Breed Health Score",
+  "category": "animals",
+  "description": "Compare dog breeds by lifespan, inherited conditions and health scores.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No hard request cap",
+  "terms": "The breed data is free under CC BY 4.0. Credit Breed Health Score with a visible link and retain the source attribution for lifespan data. Cache responses for repeated use. Image rights are separate.",
+  "docs": "https://breedhealthscore.com/developers/",
+  "source": "https://breedhealthscore.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/breeds.json",
+    "GET /api/v1/breeds/{slug}.json"
+  ],
+  "tags": [
+    "dogs",
+    "breeds",
+    "lifespan",
+    "animal health"
+  ]
+}

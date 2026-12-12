@@ -1,0 +1,26 @@
+{
+  "slug": "agent-flight-recorder",
+  "name": "Agent Flight Recorder",
+  "provider": "GetIngeniousAI",
+  "category": "security",
+  "description": "Review your own AI agent’s action log and check monthly workspace usage.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The free workspace includes one agent and 1,000 logged actions per month. The API separately meters successful calls. No card is required.",
+  "docs": "https://flightrecorder.getingeniousai.com/openapi.json",
+  "source": "https://flightrecorder.getingeniousai.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/actions",
+    "GET /api/v1/usage"
+  ],
+  "tags": [
+    "audit logs",
+    "ai agents",
+    "usage"
+  ]
+}

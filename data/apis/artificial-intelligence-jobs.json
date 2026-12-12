@@ -1,0 +1,23 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "artificial-intelligence-jobs",
+  "name": "Artificial Intelligence Jobs",
+  "provider": "Artificial Intelligence Jobs",
+  "description": "Search AI vacancies by experience level, salary and remote status.",
+  "terms": "The public feed is free without a key. Use limit and offset to page through results, with a maximum of 200 jobs a call. No fixed request rate is stated.",
+  "docs": "https://artificialintelligencejobs.co/developers",
+  "source": "https://artificialintelligencejobs.co/developers",
+  "endpoints": [
+    "GET /api/jobs"
+  ],
+  "tags": [
+    "artificial intelligence",
+    "remote work",
+    "salaries",
+    "jobs"
+  ]
+}

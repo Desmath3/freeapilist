@@ -1,0 +1,25 @@
+{
+  "slug": "sugra",
+  "name": "Sugra Data API",
+  "provider": "Sugra Systems",
+  "category": "finance",
+  "description": "Browse SEC-registered US stocks and financial datasets from public sources.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "Free prototyping includes 50 requests each day. The service returns HTTP 429 until the limit resets and does not charge overages. Check the original publisher’s terms before redistributing data.",
+  "docs": "https://docs.sugra.ai/api-34626079",
+  "source": "https://sugra.systems/api/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/market/catalog/stocks"
+  ],
+  "tags": [
+    "stock directory",
+    "sec",
+    "market data"
+  ]
+}

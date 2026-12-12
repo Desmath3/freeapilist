@@ -1,0 +1,26 @@
+{
+  "slug": "quotelinks-sec-fundamentals",
+  "name": "Quotelinks SEC Fundamentals",
+  "provider": "Quotelinks",
+  "category": "finance",
+  "description": "Read standardized company statements and ratios drawn from US SEC filings.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 2,
+    "period": "second"
+  },
+  "terms": "Personal, noncommercial use only. Redistribution is prohibited. Keyless requests are capped at two per second per IP. A free key raises that to ten. Cache responses because the data updates daily.",
+  "docs": "https://www.quotelinks.com/api/sec-fundamentals/",
+  "source": "https://www.quotelinks.com/api/sec-fundamentals/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/financials/{id}",
+    "GET /v1/ratios/{id}"
+  ],
+  "tags": [
+    "sec",
+    "financial statements",
+    "company ratios"
+  ]
+}

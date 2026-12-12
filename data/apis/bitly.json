@@ -1,0 +1,25 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "slug": "bitly",
+  "name": "Bitly",
+  "provider": "Bitly",
+  "description": "Create short links and manage a small personal link collection.",
+  "terms": "The free account allows 1,000 API calls a month, including at most five new short links. An access token is required. Other actions draw on the same API allowance.",
+  "docs": "https://dev.bitly.com/",
+  "source": "https://bitly.com/blog/bitly-free-plan/",
+  "endpoints": [
+    "POST /v4/shorten"
+  ],
+  "tags": [
+    "short links",
+    "urls",
+    "link management"
+  ]
+}

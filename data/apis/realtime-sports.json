@@ -1,0 +1,26 @@
+{
+  "slug": "realtime-sports",
+  "name": "Realtime Sports API",
+  "provider": "Realtime Sports",
+  "category": "sports",
+  "description": "Find league schedules, team directories and final scores across sports.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 125,
+    "period": "month"
+  },
+  "terms": "The first month includes 1,000 calls and subsequent months include 125. Keep to one call per second. Live data is limited to the trial on the free plan.",
+  "docs": "https://www.realtimesportsapi.com/docs",
+  "source": "https://www.realtimesportsapi.com/apis/endpoints/events",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/sports",
+    "GET /api/v1/sports/{sport}/leagues"
+  ],
+  "tags": [
+    "teams",
+    "fixtures",
+    "results"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "unicum",
+  "name": "Unicum API",
+  "provider": "unicum.gg",
+  "category": "games",
+  "description": "Find World of Tanks game maps and the modes available in each region.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free regional map catalog",
+  "terms": "Public map metadata includes display names, minimaps and supported modes. The map reference gives no fixed request limit.",
+  "docs": "https://unicum.gg/docs/maps/get-region-maps",
+  "source": "https://unicum.gg/api/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/{region}/maps"
+  ],
+  "tags": [
+    "world of tanks",
+    "game maps",
+    "game modes"
+  ]
+}

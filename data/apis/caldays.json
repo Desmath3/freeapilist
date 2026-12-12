@@ -1,0 +1,25 @@
+{
+  "slug": "caldays",
+  "name": "caldays",
+  "provider": "caldays",
+  "category": "calendar",
+  "description": "Look up public holidays and long weekends across 206 countries.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "10,000/day with a free key",
+  "terms": "Anonymous requests are subject to fair use. The free key plan covers 10,000 successful requests per day. Holiday data uses CC BY 4.0 and requires a visible credit link to caldays.",
+  "docs": "https://caldays.com/api",
+  "source": "https://caldays.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/holidays",
+    "GET /api/long-weekends/{cc}"
+  ],
+  "tags": [
+    "public holidays",
+    "long weekends",
+    "world clock",
+    "country codes"
+  ]
+}

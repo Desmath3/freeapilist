@@ -1,0 +1,27 @@
+{
+  "slug": "library-of-congress",
+  "name": "Library of Congress",
+  "provider": "Library of Congress",
+  "category": "books",
+  "description": "Find digitized books, manuscripts and images in US library collections.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "minute"
+  },
+  "terms": "Public JSON and YAML requests need no key. Heavy demand can lower the limit. Going over it can trigger a one-hour block. Check rights for each item.",
+  "docs": "https://www.loc.gov/apis/json-and-yaml/",
+  "source": "https://www.loc.gov/apis/json-and-yaml/working-within-limits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search/",
+    "GET /item/{id}/"
+  ],
+  "tags": [
+    "archives",
+    "manuscripts",
+    "digitized books",
+    "collections"
+  ]
+}

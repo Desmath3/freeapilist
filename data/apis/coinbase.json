@@ -1,0 +1,23 @@
+{
+  "slug": "coinbase",
+  "name": "Coinbase Data API",
+  "provider": "Coinbase",
+  "category": "cryptocurrency",
+  "description": "Retrieve spot prices and currency conversion rates for supported assets.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Spot prices and current exchange rates require no login or API key. The price route accepts a date for historical values. The endpoint references do not specify an anonymous request ceiling.",
+  "docs": "https://docs.cdp.coinbase.com/coinbase-business/track-apis/prices",
+  "source": "https://docs.cdp.coinbase.com/coinbase-business/track-apis/prices",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/prices/{currency_pair}/spot",
+    "GET /v2/exchange-rates"
+  ],
+  "tags": [
+    "spot price",
+    "currency rates",
+    "crypto prices"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "tilth-price-index",
+  "name": "Tilth Price Index",
+  "provider": "Tilth",
+  "category": "open-data",
+  "description": "Follow estimated UK agricultural input costs and historical market prices.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free market data",
+  "terms": "Keyless access covers modeled price estimates. Attribute Tilth under CC BY 4.0, retain the estimate date and pace requests.",
+  "docs": "https://www.tilth.uk/api-docs/",
+  "source": "https://www.tilth.uk/data",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/fertiliser"
+  ],
+  "tags": [
+    "uk",
+    "agricultural economics",
+    "price index"
+  ]
+}

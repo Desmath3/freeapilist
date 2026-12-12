@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "slug": "pdflayer",
+  "name": "pdflayer",
+  "provider": "APILayer",
+  "description": "Convert HTML into PDFs with custom page sizes, margins and headers.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free plan covers 100 requests a month for noncommercial use and has no time limit. Signup requires no card and the plan excludes paid overages.",
+  "docs": "https://pdflayer.com/faq",
+  "source": "https://pdflayer.com/pricing/",
+  "endpoints": [
+    "GET /api/convert"
+  ],
+  "tags": [
+    "pdf",
+    "html",
+    "conversion"
+  ]
+}

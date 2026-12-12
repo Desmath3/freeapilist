@@ -1,0 +1,26 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 180,
+    "period": "minute"
+  },
+  "slug": "notion",
+  "name": "Notion API",
+  "provider": "Notion",
+  "description": "Read page properties and connect applications to a Notion workspace.",
+  "terms": "Free workspaces allow 180 requests per minute per connection. A separate workspace limit applies across connections. Access is limited by the granted permissions.",
+  "docs": "https://developers.notion.com/reference/retrieve-a-page",
+  "source": "https://developers.notion.com/reference/request-limits",
+  "endpoints": [
+    "GET /v1/pages/{page_id}"
+  ],
+  "tags": [
+    "notes",
+    "pages",
+    "workspace",
+    "collaboration"
+  ]
+}

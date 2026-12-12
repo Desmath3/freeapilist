@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "renderly",
+  "name": "Renderly",
+  "provider": "Renderly",
+  "description": "Generate PDF reports from styled HTML and specify page layouts.",
+  "terms": "A free API key covers 50 PDFs every month with no credit card. You can choose paper size, margins and orientation for each request.",
+  "docs": "https://renderlyapi.com/",
+  "source": "https://renderlyapi.com/",
+  "endpoints": [
+    "POST /v1/pdf/from-html"
+  ],
+  "tags": [
+    "html",
+    "pdf",
+    "printing",
+    "reports"
+  ],
+  "allowance": "50 PDFs per month"
+}

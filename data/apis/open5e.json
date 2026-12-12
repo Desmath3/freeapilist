@@ -1,0 +1,25 @@
+{
+  "slug": "open5e",
+  "name": "Open5e",
+  "provider": "Open5e",
+  "category": "games",
+  "description": "Explore tabletop role-playing reference documents, spells and game rules.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public rules catalog",
+  "terms": "Use the document metadata to identify the source of each record. Attribution and reuse requirements vary among the included publishers. Follow pagination links and cache frequently used records.",
+  "docs": "https://api.open5e.com/",
+  "source": "https://api.open5e.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/documents/",
+    "GET /v1/spells/"
+  ],
+  "tags": [
+    "tabletop",
+    "role playing",
+    "fantasy",
+    "reference"
+  ]
+}

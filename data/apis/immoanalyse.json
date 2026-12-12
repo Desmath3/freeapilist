@@ -1,0 +1,24 @@
+{
+  "slug": "immoanalyse",
+  "name": "ImmoAnalyse",
+  "provider": "ImmoAnalyse.Pro",
+  "category": "open-data",
+  "description": "Request German property valuations and compare asking rents across districts.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 valuations / month",
+  "terms": "The free key includes ten valuations per month without payment details. The quota counts valuations. Check access for additional datasets.",
+  "docs": "https://immoanalyse.pro/api-docs",
+  "source": "https://immoanalyse.pro/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/valuation",
+    "GET /v1/angebotsmieten"
+  ],
+  "tags": [
+    "germany",
+    "housing",
+    "rents"
+  ]
+}

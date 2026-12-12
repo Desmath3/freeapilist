@@ -1,0 +1,22 @@
+{
+  "slug": "last-fm",
+  "name": "Last.fm",
+  "provider": "Last.fm",
+  "category": "music",
+  "description": "Read ranked artist charts and listening statistics from Last.fm.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Register an API key and pass chart.getTopArtists as the method. Follow Last.fm’s credit and linking rules. Commercial use needs separate permission.",
+  "docs": "https://www.last.fm/api/show/chart.getTopArtists",
+  "source": "https://www.last.fm/tr/api/tos",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /2.0/"
+  ],
+  "tags": [
+    "music charts",
+    "artists",
+    "listening statistics"
+  ]
+}

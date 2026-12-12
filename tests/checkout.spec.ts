@@ -1,0 +1,110 @@
+import { expect, test, type Page } from "@playwright/test"
+
+// Enable only the test page's checkout. All billing and PayPal traffic stays intercepted.
+// Even a configured local build must never create an actual subscription during this suite.
+async function stubBilling(page: Page) {
+  await page.addInitScript(() => {
+    document.addEventListener("readystatechange", () => {
+      if (document.readyState !== "interactive") return
+      const root = document.querySelector<HTMLElement>("#booking-grid, #receipt")
+      if (!root) return
+      root.dataset.worker = location.origin
+      if (root.dataset.inventory) {
+        const inventory = JSON.parse(root.dataset.inventory)
+        inventory.enabled = true
+        root.dataset.inventory = JSON.stringify(inventory)
+      }
+    })
+  })
+  await page.route("**/checkout", (route) => route.abort())
+  await page.route("**/status", (route) => route.abort())
+  await page.route("https://*.paypal.com/**", (route) => route.abort())
+}
+const link = "https://www.sandbox.paypal.com/webapps/billing/subscriptions?ba_token=fixture"
+const approval = { approvalUrl: link, reference: "test-reference" }
+
+test("a paid receipt requires confirmation from the service, then reflects review and refund status", async ({
+  page,
+  baseURL,
+}) => {
+  await stubBilling(page)
+  let order, reference
+  let status = "pending"
+  await page.route("**/checkout", (route) => {
+    order = route.request().postDataJSON()
+    return route.fulfill({ json: approval })
+  })
+  await page.route(link, (route) =>
+    route.fulfill({
+      status: 302,
+      headers: { Location: baseURL + "/sponsor/return/?result=success&token=provider-token" },
+    }),
+  )
+  await page.route("**/status", (route) => {
+    reference = route.request().postDataJSON()
+    return route.fulfill({ json: { status, until: "2027-02-10" } })
+  })
+  await page.goto("/sponsor/book/?tier=category&cat=weather")
+  await page.locator("#product").selectOption("open-meteo")
+  await page.locator("#tagline").fill(" Forecast by location ")
+  await page.locator("#continue").click()
+  await expect(page.locator("#receipt h1")).toHaveText("Payment received")
+  expect(order).toEqual({
+    tier: "category",
+    category: "weather",
+    slug: "open-meteo",
+    tagline: "Forecast by location",
+  })
+  expect(reference).toEqual({ reference: approval.reference })
+  await expect(page).toHaveURL(/\/sponsor\/return\/$/)
+  await expect(page.locator("#receipt-message")).toContainText("Pending review")
+  status = "active"
+  await page.locator("#retry").click()
+  await expect(page.locator("#receipt-message")).toContainText("2027-02-10 UTC")
+  status = "refund_pending"
+  await page.reload()
+  await expect(page.locator("#receipt h1")).toHaveText("Refund pending")
+  status = "refunded"
+  await page.locator("#retry").click()
+  await expect(page.locator("#receipt h1")).toHaveText("Payment refunded")
+})
+test("canceling PayPal preserves the selected API and its pitch for a retry", async ({
+  page,
+  baseURL,
+}) => {
+  await stubBilling(page)
+  await page.route("**/checkout", (route) => route.fulfill({ json: approval }))
+  await page.route(link, (route) =>
+    route.fulfill({
+      status: 302,
+      headers: { Location: baseURL + "/sponsor/return/?result=cancel" },
+    }),
+  )
+  await page.goto("/sponsor/book/?tier=sidebar")
+  await page.locator("#product").selectOption("open-meteo")
+  await page.locator("#tagline").fill("Forecast by location")
+  await expect(page.locator("#due")).toHaveText("$10 USD")
+  await page.locator("#continue").click()
+  await page.locator("#resume").click()
+  await expect(page.locator("#booking-tier")).toHaveValue("sidebar")
+  await expect(page.locator("#product")).toHaveValue("open-meteo")
+  await expect(page.locator("#tagline")).toHaveValue("Forecast by location")
+})
+test("a last-slot race and an unexpected approval destination both keep the buyer on site", async ({
+  page,
+}) => {
+  await stubBilling(page)
+  await page.goto("/sponsor/book/?tier=featured")
+  await page.locator("#product").selectOption("open-meteo")
+  await expect(page.locator("#due")).toHaveText("$5 USD")
+  await page.route("**/checkout", (route) => route.fulfill({ status: 409 }))
+  await page.locator("#continue").click()
+  await expect(page.locator("#checkout-status")).toContainText("no longer available")
+  await page.route("**/checkout", (route) =>
+    route.fulfill({ json: { ...approval, approvalUrl: "https://www.paypal.com.example.org/" } }),
+  )
+  await page.locator("#continue").click()
+  await expect(page.locator("#checkout-status")).toContainText("Couldn’t open PayPal")
+  await expect(page.locator("#product")).toBeEnabled()
+  await expect(page).toHaveURL(/\/sponsor\/book\//)
+})

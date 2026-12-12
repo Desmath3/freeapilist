@@ -1,0 +1,23 @@
+{
+  "slug": "stapi",
+  "name": "STAPI",
+  "provider": "STAPI",
+  "category": "entertainment",
+  "description": "Browse Star Trek seasons and explore links between series and episodes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public Star Trek catalog currently enforces no request limit. The maintainer asks clients to keep traffic modest and use pagination for long lists.",
+  "docs": "https://stapi.co/api-overview",
+  "source": "https://stapi.co/api-overview",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/rest/season/search"
+  ],
+  "tags": [
+    "star trek",
+    "science fiction",
+    "television",
+    "seasons"
+  ]
+}

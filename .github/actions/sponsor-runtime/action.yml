@@ -1,0 +1,11 @@
+name: Sponsor runtime
+description: Prepare trusted default branch code without npm install scripts or shared caches.
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version: '24.21.0'
+        package-manager-cache: false
+    - shell: bash
+      run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund

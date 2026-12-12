@@ -1,0 +1,23 @@
+{
+  "slug": "rush-hour-planner",
+  "name": "Rush Hour Planner",
+  "provider": "Rush Hour Planner",
+  "category": "transport",
+  "description": "Estimate how driving time varies by departure hour in the US, UK and Canada.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "About 20 lookups / rolling hour",
+  "terms": "Space anonymous requests at least 20 seconds apart. The provider also applies a rolling hourly allowance and a shared daily server budget.",
+  "docs": "https://rushhourplanner.com/openapi.json",
+  "source": "https://rushhourplanner.com/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/forecast"
+  ],
+  "tags": [
+    "driving",
+    "commuting",
+    "forecasts"
+  ]
+}

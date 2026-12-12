@@ -1,0 +1,26 @@
+{
+  "slug": "fixer",
+  "name": "Fixer",
+  "provider": "APILayer",
+  "category": "finance",
+  "description": "Look up the latest euro exchange rates and retrieve past rates for selected symbols.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Free for non-commercial use up to 100 requests per month. The free key includes hourly updates and historical data with EUR as the base currency. The plan comparison excludes overages. The signup form reserves card details for paid plans.",
+  "docs": "https://docs.apilayer.com/fixer/docs/api-documentation",
+  "source": "https://fixer.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/latest",
+    "GET /api/{date}"
+  ],
+  "tags": [
+    "exchange rates",
+    "currency",
+    "historical rates"
+  ]
+}

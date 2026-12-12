@@ -1,0 +1,26 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "slug": "open-topo-data",
+  "name": "Open Topo Data",
+  "provider": "Open Topo Data",
+  "description": "Look up terrain elevation across public digital elevation datasets.",
+  "terms": "The free public host allows 1,000 calls daily, one per second and up to 100 locations in a request. Check reuse terms for the selected dataset.",
+  "docs": "https://www.opentopodata.org/",
+  "source": "https://www.opentopodata.org/",
+  "endpoints": [
+    "GET /v1/{dataset}"
+  ],
+  "tags": [
+    "elevation",
+    "terrain",
+    "topography",
+    "maps"
+  ]
+}

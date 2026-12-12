@@ -1,0 +1,26 @@
+{
+  "slug": "postali",
+  "name": "Postali",
+  "provider": "Postali",
+  "category": "geolocation",
+  "description": "Find postal codes and municipalities in Mexico, Colombia and Spain.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "No monthly quota",
+  "terms": "The service throttles search and bulk requests per IP. A link to Postali is appreciated for public projects.",
+  "docs": "https://postali.app/api/docs",
+  "source": "https://postali.app/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/{country}/estados",
+    "GET /api/v1/{country}/estado/{slug}/municipios",
+    "GET /api/v1/{country}/cp/{code}"
+  ],
+  "tags": [
+    "mexico",
+    "colombia",
+    "spain",
+    "postal codes"
+  ]
+}

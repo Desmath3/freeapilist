@@ -1,0 +1,26 @@
+{
+  "slug": "rubygems",
+  "name": "RubyGems.org API",
+  "provider": "RubyGems.org",
+  "category": "development",
+  "description": "Find a Ruby gem’s current version, dependencies and download counts.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "Public gem metadata needs no key. The general API guideline is 10 requests per second. Account operations have additional limits and authentication requirements.",
+  "docs": "https://guides.rubygems.org/rubygems-org-api/",
+  "source": "https://guides.rubygems.org/rubygems-org-rate-limits/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/gems/{name}.json"
+  ],
+  "tags": [
+    "ruby",
+    "gems",
+    "packages",
+    "dependencies"
+  ]
+}

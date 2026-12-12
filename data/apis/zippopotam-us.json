@@ -1,0 +1,24 @@
+{
+  "slug": "zippopotam-us",
+  "name": "Zippopotam.us",
+  "provider": "Zippopotam.us",
+  "category": "geolocation",
+  "description": "Find places by postal code or retrieve the codes for a city and state.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free postal code lookups",
+  "terms": "Coverage follows GeoNames and varies by country. For example, only major postal codes are available for Brazil.",
+  "docs": "https://docs.zippopotam.us/docs/getting-started/",
+  "source": "https://www.zippopotam.us/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{country}/{postalCode}",
+    "GET /{country}/{state}/{city}"
+  ],
+  "tags": [
+    "postal codes",
+    "zip codes",
+    "geonames"
+  ]
+}

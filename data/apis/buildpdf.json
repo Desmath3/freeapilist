@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "buildpdf",
+  "name": "BuildPDF",
+  "provider": "BuildPDF",
+  "description": "Convert HTML, images and office documents into PDF files.",
+  "terms": "The free key includes 100 conversions per month without a card. Output is watermarked. Files can be up to 5 MB, with 10 requests per minute.",
+  "docs": "https://buildpdf.co/api/docs",
+  "source": "https://buildpdf.co/api/docs",
+  "endpoints": [
+    "POST /api/v1/convert"
+  ],
+  "tags": [
+    "pdf",
+    "conversion",
+    "html",
+    "images"
+  ],
+  "allowance": "100 conversions per month"
+}

@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "fair-draw",
+  "name": "Fair Draw",
+  "provider": "BetTip",
+  "description": "Run verifiable random selections using a public randomness beacon.",
+  "terms": "The hosted endpoints are free for any use without registration. Heavy traffic can be slowed. The service retains no submitted draw data.",
+  "docs": "https://bettip.co.za/fair-draw/api/",
+  "source": "https://bettip.co.za/fair-draw/api/",
+  "endpoints": [
+    "GET /api/v1/fair-draw/round",
+    "POST /api/v1/fair-draw/verify"
+  ],
+  "tags": [
+    "randomness",
+    "beacon",
+    "draw verification"
+  ]
+}

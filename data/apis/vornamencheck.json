@@ -1,0 +1,25 @@
+{
+  "slug": "vornamencheck",
+  "name": "Vornamencheck",
+  "provider": "Vornamencheck",
+  "category": "development",
+  "description": "Explore how usage of a given name varies by country using model-generated gender estimates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "terms": "The keyless service allows one query per second per IP with short bursts up to five. Unfamiliar names may be sent to a model and cached. Estimates cannot establish a person’s gender.",
+  "docs": "https://vornamencheck.de/",
+  "source": "https://vornamencheck.de/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/names/{name}/gender"
+  ],
+  "tags": [
+    "first names",
+    "given names",
+    "localization"
+  ]
+}

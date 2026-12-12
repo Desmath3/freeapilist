@@ -1,0 +1,26 @@
+{
+  "slug": "devlifecheck",
+  "name": "DevLifeCheck",
+  "provider": "DevLifeCheck",
+  "category": "open-data",
+  "description": "Look up supported device models and review the evidence for each support date.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "minute"
+  },
+  "terms": "Credit DevLifeCheck and link to the device record when reusing factual fields. Source pages retain their own rights. The limit applies per client.",
+  "docs": "https://devlifecheck.com/developers",
+  "source": "https://devlifecheck.com/api/v1/devices?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/devices",
+    "GET /api/v1/devices/{slug}"
+  ],
+  "tags": [
+    "devices",
+    "lifecycle",
+    "support dates"
+  ]
+}

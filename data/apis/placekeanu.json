@@ -1,0 +1,24 @@
+{
+  "slug": "placekeanu",
+  "name": "PlaceKeanu",
+  "provider": "PlaceKeanu",
+  "category": "art-design",
+  "description": "Fill sample layouts with Keanu Reeves photo placeholders at a chosen size.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public placeholder service takes the width and an optional height and style in the image URL. No key is required. A fixed quota and commercial image rights are unspecified.",
+  "docs": "https://placekeanu.com/",
+  "source": "https://placekeanu.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{width}/{height}",
+    "GET /{width}/{height}/g"
+  ],
+  "tags": [
+    "placeholder images",
+    "mockups",
+    "grayscale",
+    "svg"
+  ]
+}

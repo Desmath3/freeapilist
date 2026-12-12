@@ -1,0 +1,26 @@
+{
+  "slug": "foursquare-places",
+  "name": "Foursquare Places",
+  "provider": "Foursquare",
+  "category": "geolocation",
+  "description": "Search public venues and business locations by name and category.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The first 500 Places Pro calls each month are free. Premium fields and other endpoint classes use separate rates. Higher volumes are metered, so check field selection and billing before scaling.",
+  "docs": "https://docs.foursquare.com/fsq-developers-places/reference/place-search",
+  "source": "https://foursquare.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /places/search"
+  ],
+  "tags": [
+    "venues",
+    "places",
+    "points of interest",
+    "business locations"
+  ]
+}

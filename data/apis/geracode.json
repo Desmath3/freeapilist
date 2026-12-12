@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "geracode",
+  "name": "GeraCode",
+  "provider": "GeraCode",
+  "description": "Generate barcodes and QR codes in PNG or SVG for labels and web pages.",
+  "terms": "No account or key is required. Only new images count toward the minute and daily limits. Daily limits reset at midnight UTC and repeated images come from cache.",
+  "docs": "https://www.geracodigo.com.br/api-codigo-de-barras",
+  "source": "https://www.geracodigo.com.br/api-codigo-de-barras",
+  "endpoints": [
+    "GET /api/v1/barcode",
+    "GET /api/v1/qr"
+  ],
+  "tags": [
+    "barcode",
+    "qr code",
+    "svg",
+    "ean-13"
+  ]
+}

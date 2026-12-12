@@ -1,0 +1,25 @@
+{
+  "slug": "codeforces",
+  "name": "Codeforces",
+  "provider": "Codeforces",
+  "category": "development",
+  "description": "List public programming contests and browse practice problems by tag.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1 request / 2 seconds",
+  "terms": "Public contest and problem listings can be read anonymously. The official limit is one request every two seconds. Faster requests may return a call-limit error.",
+  "docs": "https://codeforces.com/apiHelp/methods",
+  "source": "https://codeforces.com/apiHelp",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/contest.list",
+    "GET /api/problemset.problems"
+  ],
+  "tags": [
+    "programming contests",
+    "practice problems",
+    "algorithms",
+    "contest calendar"
+  ]
+}

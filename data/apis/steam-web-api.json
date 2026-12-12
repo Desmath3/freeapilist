@@ -1,0 +1,26 @@
+{
+  "slug": "steam-web-api",
+  "name": "Steam Web API",
+  "provider": "Valve",
+  "category": "games",
+  "description": "Read game-wide achievement percentages and active player counts.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100000,
+    "period": "day"
+  },
+  "terms": "The aggregate methods use a game or app ID on the public host. Other methods can require a key. Valve limits distribution of Steam data to personal use by end users.",
+  "docs": "https://partner.steamgames.com/doc/webapi/ISteamUserStats",
+  "source": "https://steamcommunity.com/dev/apiterms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/",
+    "GET /ISteamUserStats/GetNumberOfCurrentPlayers/v1/"
+  ],
+  "tags": [
+    "steam",
+    "achievements",
+    "game statistics"
+  ]
+}

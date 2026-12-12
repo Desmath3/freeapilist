@@ -1,0 +1,27 @@
+{
+  "slug": "conversor-iae-cnae",
+  "name": "Conversor IAE CNAE",
+  "provider": "Conversor IAE CNAE",
+  "category": "government",
+  "description": "Read Spain’s IAE and CNAE business activity classifications by code.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 250,
+    "period": "day"
+  },
+  "terms": "The free plan also caps use at 7,500 requests per month. Daily limits reset at midnight in Madrid. Detailed crosswalks and enrichment require a higher tier after the trial.",
+  "docs": "https://www.conversoriaecnae.es/api/v1/docs",
+  "source": "https://www.conversoriaecnae.es/api/v1/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/iae/{code}",
+    "GET /api/v1/cnae/{code}"
+  ],
+  "tags": [
+    "spain",
+    "classification",
+    "iae",
+    "cnae"
+  ]
+}

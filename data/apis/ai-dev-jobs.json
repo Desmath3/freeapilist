@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "ai-dev-jobs",
+  "name": "AI Dev Jobs",
+  "provider": "AI Dev Board",
+  "description": "Search AI and machine learning vacancies and compare salary statistics.",
+  "terms": "Public listing and statistics reads are free without a key. Hourly throttles apply. A free optional key identifies repeat clients.",
+  "docs": "https://aidevboard.com/openapi.yaml",
+  "source": "https://aidevboard.com/openapi.yaml",
+  "endpoints": [
+    "GET /api/v1/jobs",
+    "GET /api/v1/stats"
+  ],
+  "tags": [
+    "artificial intelligence",
+    "engineering",
+    "machine learning",
+    "salaries"
+  ]
+}

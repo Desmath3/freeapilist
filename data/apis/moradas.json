@@ -1,0 +1,26 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "moradas",
+  "name": "Moradas",
+  "provider": "Moradas",
+  "description": "Autocomplete Portuguese addresses and resolve seven-digit postcodes.",
+  "terms": "Public lookups need no key or registration. Throttling begins around 50 requests per 10 seconds per IP. Follow Retry-After when the service returns 429.",
+  "docs": "https://moradas.dev/docs",
+  "source": "https://moradas.dev/docs",
+  "endpoints": [
+    "GET /suggest",
+    "GET /resolve",
+    "GET /cp/{cp7}"
+  ],
+  "tags": [
+    "portugal",
+    "addresses",
+    "postcodes",
+    "autocomplete"
+  ],
+  "allowance": "About 50 calls per 10 seconds per IP"
+}

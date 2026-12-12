@@ -1,0 +1,23 @@
+{
+  "slug": "social-casino-index",
+  "name": "Social Casino Index",
+  "provider": "Sweeps Brief LLC",
+  "category": "games",
+  "description": "Read dated social casino policy summaries and their original sources.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free JSON feed",
+  "terms": "The dataset uses CC BY 4.0. Credit Social Casino Index and link to the data page. Published policies can change after the observation date.",
+  "docs": "https://socialcasinoindex.com/data/",
+  "source": "https://socialcasinoindex.com/data/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/toplist.json"
+  ],
+  "tags": [
+    "social games",
+    "policies",
+    "public data"
+  ]
+}

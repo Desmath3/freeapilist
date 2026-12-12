@@ -1,0 +1,26 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "slug": "kaijuconverter",
+  "name": "KaijuConverter",
+  "provider": "KaijuConverter",
+  "description": "Convert files and find the output formats available for each extension.",
+  "terms": "A free API key allows 100 requests per month and 10 per minute, with files up to 25 MB. Format lookups work without a key.",
+  "docs": "https://kaijuconverter.com/api-docs",
+  "source": "https://kaijuconverter.com/api-docs",
+  "endpoints": [
+    "POST /api/v1/jobs",
+    "GET /api/v1/formats/{ext}/targets"
+  ],
+  "tags": [
+    "files",
+    "conversion",
+    "formats"
+  ]
+}

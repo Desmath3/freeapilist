@@ -1,0 +1,24 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "fiberup",
+  "name": "FiberUp Fiber Database",
+  "provider": "FiberUp",
+  "description": "Compare fiber per serving and per 100 grams across common foods.",
+  "terms": "Static JSON is available without a key. CC BY 4.0 permits commercial reuse with credit and a link to FiberUp. Soluble and insoluble fiber splits are estimates.",
+  "docs": "https://fiberup.app/data/",
+  "source": "https://fiberup.app/data/",
+  "endpoints": [
+    "GET /api/v1/foods/{slug}.json",
+    "GET /api/v1/foods.json"
+  ],
+  "tags": [
+    "fiber",
+    "nutrition",
+    "servings",
+    "foods"
+  ]
+}

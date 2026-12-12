@@ -1,0 +1,23 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "coffee-api",
+  "name": "Coffee API",
+  "provider": "AlexFlipnote",
+  "description": "Get a random coffee photo URL as JSON for a site or prototype.",
+  "terms": "The public JSON route needs no account or key. The provider gives no fixed request allowance. Check usage rights before reusing the photos.",
+  "docs": "https://coffee.alexflipnote.dev/",
+  "source": "https://coffee.alexflipnote.dev/",
+  "endpoints": [
+    "GET /random.json"
+  ],
+  "tags": [
+    "coffee",
+    "photos",
+    "random",
+    "drinks"
+  ]
+}

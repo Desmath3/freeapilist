@@ -1,0 +1,27 @@
+{
+  "slug": "districtapi",
+  "name": "DistrictAPI",
+  "provider": "DistrictAPI",
+  "category": "government",
+  "description": "Browse US school districts and the schools associated with each district.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The free plan includes 500 monthly requests at 10 per minute, shared across the provider’s three civic APIs. No card is required. The quota resets on the first of each calendar month.",
+  "docs": "https://districtapi.dev/docs",
+  "source": "https://app.districtapi.dev/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/districts/{id}",
+    "GET /v1/districts/{id}/schools"
+  ],
+  "tags": [
+    "school districts",
+    "education",
+    "nces",
+    "united states"
+  ]
+}

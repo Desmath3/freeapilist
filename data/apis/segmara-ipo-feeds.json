@@ -1,0 +1,25 @@
+{
+  "slug": "segmara-ipo-feeds",
+  "name": "Segmara IPO Feeds",
+  "provider": "Segmara",
+  "category": "finance",
+  "description": "Read US IPO calendars, recent listings and public registration filings.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Public research feeds",
+  "terms": "Cite Segmara and link to the relevant source page when sharing the feeds. The data is offered for research. Expected offering dates can change and quotes may be delayed or missing.",
+  "docs": "https://segmara.com/syndicate",
+  "source": "https://segmara.com/syndicate",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /feeds/ipo-calendar.json",
+    "GET /feeds/recent-ipos.json",
+    "GET /feeds/s-1-filings.json"
+  ],
+  "tags": [
+    "ipos",
+    "listing dates",
+    "filings"
+  ]
+}

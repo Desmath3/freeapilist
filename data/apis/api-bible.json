@@ -1,0 +1,26 @@
+{
+  "slug": "api-bible",
+  "name": "API.Bible",
+  "provider": "API.Bible",
+  "category": "books",
+  "description": "List the Bible editions available to an application and find books and passages by identifier.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "Starter offers 5,000 calls each month for non-commercial projects and up to three copyrighted Bibles. Each translation has its own licensing and attribution rules. Commercial use requires an upgrade.",
+  "docs": "https://docs.api.bible/guides/bibles/",
+  "source": "https://docs.api.bible/quick-start/create-your-account/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/bibles"
+  ],
+  "tags": [
+    "bible",
+    "editions",
+    "scripture",
+    "translations"
+  ]
+}

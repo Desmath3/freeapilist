@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "latestat",
+  "name": "latest@",
+  "provider": "latest@",
+  "description": "Find current software versions, branch support windows and end dates.",
+  "terms": "Public JSON feeds require no key and allow browser requests. Cache results for at least a few minutes because the data changes only every few hours.",
+  "docs": "https://latestat.com/api",
+  "source": "https://latestat.com/api",
+  "endpoints": [
+    "GET /api/products.json",
+    "GET /api/{product}.json"
+  ],
+  "tags": [
+    "releases",
+    "software versions",
+    "end of life",
+    "support"
+  ]
+}

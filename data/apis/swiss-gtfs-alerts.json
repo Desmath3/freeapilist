@@ -1,0 +1,25 @@
+{
+  "slug": "swiss-gtfs-alerts",
+  "name": "Swiss GTFS Service Alerts",
+  "provider": "Open Data Platform Mobility Switzerland",
+  "category": "transport",
+  "description": "Retrieve nationwide Swiss public transport service disruptions in GTFS Realtime format.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "minute"
+  },
+  "terms": "Register for an API key and subscribe to the alerts feed. The free service permits five requests per minute per key. Follow the platform’s usage and attribution rules.",
+  "docs": "https://api-manager.opentransportdata.swiss/portal/catalogue-products/tedp_gtfs_sa-1",
+  "source": "https://opentransportdata.swiss/en/limits-and-costs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /la/gtfs-sa"
+  ],
+  "tags": [
+    "switzerland",
+    "service alerts",
+    "gtfs"
+  ]
+}

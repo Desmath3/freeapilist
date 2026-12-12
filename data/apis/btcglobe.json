@@ -1,0 +1,25 @@
+{
+  "slug": "btcglobe",
+  "name": "BTCGlobe",
+  "provider": "BTCGlobe",
+  "category": "cryptocurrency",
+  "description": "Read Bitcoin block height, network fees and recent mempool statistics.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Poll once a minute or less",
+  "terms": "No signup or key is required. The small community server caches responses for 10–60 seconds. The operator recommends polling at most once a minute and does not state a hard numeric limit.",
+  "docs": "https://btcglobe.live/join",
+  "source": "https://btcglobe.live/join",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/meta",
+    "GET /api/history"
+  ],
+  "tags": [
+    "bitcoin",
+    "mempool",
+    "network fees",
+    "block height"
+  ]
+}

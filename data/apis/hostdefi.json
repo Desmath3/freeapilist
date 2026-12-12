@@ -1,0 +1,27 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "slug": "hostdefi",
+  "name": "HostDeFi Token Risk",
+  "provider": "HostDeFi",
+  "description": "Retrieve a token’s risk indicators and the factors behind its rating.",
+  "terms": "The single-token endpoint is free without a key for up to 100 requests a day per IP. Batch checks and some additional indicators require a paid plan.",
+  "docs": "https://hostdefi.com/docs/api/",
+  "source": "https://hostdefi.com/docs/api/",
+  "endpoints": [
+    "GET /api/v1/token-risk/{chain}/{address}",
+    "POST /api/v1/token-risk"
+  ],
+  "tags": [
+    "token ratings",
+    "risk indicators",
+    "Solana",
+    "Ethereum"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "aviationstack",
+  "name": "aviationstack",
+  "provider": "APILayer",
+  "category": "transport",
+  "description": "Find airport and airline reference data for travel applications.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The Free plan covers personal, noncommercial use. It includes HTTPS and excludes support. Check paid feature restrictions before choosing additional endpoints.",
+  "docs": "https://aviationstack.com/",
+  "source": "https://aviationstack.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/airports",
+    "GET /v1/airlines"
+  ],
+  "tags": [
+    "travel",
+    "airports",
+    "airlines"
+  ]
+}

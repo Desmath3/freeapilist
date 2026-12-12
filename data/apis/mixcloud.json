@@ -1,0 +1,23 @@
+{
+  "slug": "mixcloud",
+  "name": "Mixcloud",
+  "provider": "Mixcloud",
+  "category": "music",
+  "description": "Find popular radio shows, DJ mixes and tags in Mixcloud’s catalog.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public search and discovery need no token. Rate limits vary by action. Follow the server’s retry guidance after a 429 response.",
+  "docs": "https://www.mixcloud.com/developers/",
+  "source": "https://www.mixcloud.com/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /popular/hot/",
+    "GET /search/"
+  ],
+  "tags": [
+    "radio shows",
+    "mixes",
+    "discovery"
+  ]
+}

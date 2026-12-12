@@ -1,0 +1,23 @@
+{
+  "slug": "share-trove-search",
+  "name": "SHARE Trove Search",
+  "provider": "Center for Open Science",
+  "category": "science",
+  "description": "Find indexed scholarly metadata and linked research resources on SHARE.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public search index is open without a key and focuses on OSF metadata. Use the current Trove interface. The documentation gives no fixed quota.",
+  "docs": "https://share.osf.io/trove/docs/openapi.html",
+  "source": "https://share.osf.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /trove/index-card-search",
+    "GET /trove/browse"
+  ],
+  "tags": [
+    "research metadata",
+    "open science",
+    "academic search"
+  ]
+}

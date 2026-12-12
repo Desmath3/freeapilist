@@ -1,0 +1,27 @@
+{
+  "slug": "veriport",
+  "name": "Veriport",
+  "provider": "Veriport",
+  "category": "data-validation",
+  "description": "Read VAT rates by EU country and check when the provider last reviewed each record.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "day"
+  },
+  "terms": "Anonymous access includes 20 calls a day. A separate free key includes 100 calls per month without a card. The rates table costs one call. Check the source dates before relying on the figures.",
+  "docs": "https://veriport.io/docs/vat-rates",
+  "source": "https://veriport.io/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/vat/rates",
+    "GET /api/v1/vat/rates/{country}"
+  ],
+  "tags": [
+    "eu vat",
+    "tax rates",
+    "e-invoicing",
+    "country codes"
+  ]
+}

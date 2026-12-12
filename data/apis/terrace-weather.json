@@ -1,0 +1,26 @@
+{
+  "slug": "terrace-weather",
+  "name": "Terrace Weather",
+  "provider": "Terrace Weather",
+  "category": "weather",
+  "description": "Review weather thresholds for outdoor restaurant seating and service.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The service permits 60 requests per minute per IP. Its specification credits Open-Meteo weather data under CC BY 4.0. Check the relevant source terms for reuse.",
+  "docs": "https://terrace.javiermateo.dev/v3/api-docs",
+  "source": "https://terrace.javiermateo.dev/swagger-ui.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/terrace/profiles",
+    "GET /api/v1/terrace/forecast"
+  ],
+  "tags": [
+    "restaurants",
+    "outdoor seating",
+    "forecast"
+  ]
+}

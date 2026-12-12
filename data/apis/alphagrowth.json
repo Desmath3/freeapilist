@@ -1,0 +1,27 @@
+{
+  "slug": "alphagrowth",
+  "name": "AlphaGrowth API",
+  "provider": "AlphaGrowth",
+  "category": "cryptocurrency",
+  "description": "Read crypto project categories, network metrics and market capitalization.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The limit is 60 requests per minute per IP on each server. You can use reasonable portions in commercial products with credit to AlphaGrowth and a link to alphagrowth.io. Standalone resale and competing data products are excluded.",
+  "docs": "https://alphagrowth.io/openapi.json",
+  "source": "https://alphagrowth.io/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/categories",
+    "GET /api/v1/projects/metrics"
+  ],
+  "tags": [
+    "crypto projects",
+    "market capitalization",
+    "tvl",
+    "network metrics"
+  ]
+}

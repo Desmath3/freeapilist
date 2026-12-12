@@ -1,0 +1,28 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "pickshade",
+  "name": "PickShade API",
+  "provider": "PickShade",
+  "description": "Convert colors, check accessible contrast and export design tokens.",
+  "summary": "Color conversion, contrast and tokens.",
+  "allowance": "About 10 requests / second per IP",
+  "terms": "Use the public API without registering. PickShade allows about ten requests per second per IP with short bursts. Follow the Retry-After header when a request returns HTTP 429.",
+  "docs": "https://pickshade.com/api",
+  "source": "https://pickshade.com/api",
+  "endpoints": [
+    "GET /api/v1/parse-color",
+    "GET /api/v1/convert-color",
+    "POST /api/v1/export-tokens"
+  ],
+  "tags": [
+    "colors",
+    "contrast",
+    "accessibility",
+    "design tokens",
+    "palettes"
+  ]
+}

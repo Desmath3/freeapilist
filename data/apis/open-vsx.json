@@ -1,0 +1,27 @@
+{
+  "slug": "open-vsx",
+  "name": "Open VSX Registry",
+  "provider": "Eclipse Foundation",
+  "category": "development",
+  "description": "Discover editor extensions and retrieve release metadata by namespace.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 3,
+    "period": "second"
+  },
+  "terms": "Free individual and non-commercial access supports three requests per second sustained, about 10,800 per hour. Approved open-source projects can receive more. Commercial offerings use managed plans.",
+  "docs": "https://open-vsx.org/swagger-ui/index.html",
+  "source": "https://managed.open-vsx.org/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/{namespace}/{extension}",
+    "GET /api/{namespace}/{extension}/{version}"
+  ],
+  "tags": [
+    "editor extensions",
+    "vscode",
+    "registry",
+    "version metadata"
+  ]
+}

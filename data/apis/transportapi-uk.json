@@ -1,0 +1,23 @@
+{
+  "slug": "transportapi-uk",
+  "name": "TransportAPI",
+  "provider": "TransportAPI",
+  "category": "transport",
+  "description": "Find UK bus stops, railway stations and other transport access points for a map.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "30 hits / day",
+  "terms": "The ongoing Free plan includes 30 hits a day. Register an app for its app ID and key. Different operations can consume different numbers of hits.",
+  "docs": "https://docs.transportapi.com/raml/transportapi.raml",
+  "source": "https://developer.transportapi.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/uk/places.json"
+  ],
+  "tags": [
+    "uk",
+    "transit",
+    "stations"
+  ]
+}

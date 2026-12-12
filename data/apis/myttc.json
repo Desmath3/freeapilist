@@ -1,0 +1,22 @@
+{
+  "slug": "myttc",
+  "name": "MyTTC",
+  "provider": "MyTTC",
+  "category": "transport",
+  "description": "Read Toronto transit stop names and station information as structured JSON.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "This community service needs no key. Cache station data and use the bulk download for heavy use. Confirm current schedules directly with the transit operator.",
+  "docs": "https://myttc.ca/developers",
+  "source": "https://myttc.ca/finch_station.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{station}.json"
+  ],
+  "tags": [
+    "toronto",
+    "canada",
+    "stations"
+  ]
+}

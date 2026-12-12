@@ -1,0 +1,24 @@
+{
+  "slug": "itunes-search",
+  "name": "iTunes Search API",
+  "provider": "Apple",
+  "category": "entertainment",
+  "description": "Search Apple’s catalog of songs, podcasts, films, books and apps.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Apple documents about 20 calls per minute and recommends caching. Previews and artwork may only promote the relevant store content and must appear near a store badge.",
+  "docs": "https://performance-partners.apple.com/search-api",
+  "source": "https://performance-partners.apple.com/search-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search"
+  ],
+  "tags": [
+    "music",
+    "podcasts",
+    "movies",
+    "app store"
+  ],
+  "allowance": "About 20 / minute"
+}

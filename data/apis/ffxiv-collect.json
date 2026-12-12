@@ -1,0 +1,23 @@
+{
+  "slug": "ffxiv-collect",
+  "name": "FFXIV Collect",
+  "provider": "FFXIV Collect",
+  "category": "games",
+  "description": "Look up Final Fantasy XIV collectibles such as mounts and read their descriptions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public collectible reference",
+  "terms": "The public reference API requires no key for mount details. Cache results and check the game publisher’s terms before displaying copyrighted text or images.",
+  "docs": "https://ffxivcollect.com/",
+  "source": "https://ffxivcollect.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/mounts/{id}"
+  ],
+  "tags": [
+    "Final Fantasy XIV",
+    "mounts",
+    "collectibles"
+  ]
+}

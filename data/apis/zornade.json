@@ -1,0 +1,27 @@
+{
+  "slug": "zornade",
+  "name": "Zornade",
+  "provider": "Zornade",
+  "category": "geolocation",
+  "description": "Browse the Italian regions, provinces and municipalities in Zornade.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "hour"
+  },
+  "terms": "Generate a free account token with administrative data read access. The hourly limit applies to authenticated requests. Check individual source licenses before reusing data.",
+  "docs": "https://app.zornade.com/api/",
+  "source": "https://app.zornade.com/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/admin/regions",
+    "GET /api/v2/admin/provinces",
+    "GET /api/v2/admin/municipalities"
+  ],
+  "tags": [
+    "italy",
+    "regions",
+    "municipalities"
+  ]
+}

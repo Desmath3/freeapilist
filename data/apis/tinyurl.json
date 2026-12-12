@@ -1,0 +1,22 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "tinyurl",
+  "name": "TinyURL",
+  "provider": "TinyURL",
+  "description": "Create short URLs with optional custom aliases on the TinyURL domain.",
+  "terms": "Free accounts can create links through the API with a token that permits creation. A fixed request quota is not specified in the free access guide.",
+  "docs": "https://tinyurl.com/blog/create-tinyurl-links-google-sheets/",
+  "source": "https://tinyurl.com/blog/can-use-api-shorten-links-tinyurl-free/",
+  "endpoints": [
+    "POST /create"
+  ],
+  "tags": [
+    "url shortener",
+    "custom links",
+    "aliases"
+  ]
+}

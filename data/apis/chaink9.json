@@ -1,0 +1,25 @@
+{
+  "slug": "chaink9",
+  "name": "ChainK9 Markets",
+  "provider": "ChainK9",
+  "category": "cryptocurrency",
+  "description": "List newly observed token markets by network and time window.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "The free public markets feed allows 30 calls per minute per IP. It includes previously stored labels where available. Other tools can require payment, and first-time checks have separate daily limits.",
+  "docs": "https://api.chaink9.com/",
+  "source": "https://api.chaink9.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /markets"
+  ],
+  "tags": [
+    "market metadata",
+    "token listings",
+    "new markets"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "uk-legislation-changes",
+  "name": "UK Legislation Changes",
+  "provider": "UK Legislation Changes",
+  "description": "Trace changes to UK legislation and compare versions of provisions.",
+  "terms": "Public JSON needs no signup or key. No fixed rate limit is published. Commercial reuse under the Open Government Licence v3.0 requires source attribution.",
+  "docs": "https://uk-legal-changes.pages.dev/docs",
+  "source": "https://uk-legal-changes.pages.dev/docs",
+  "endpoints": [
+    "GET /api/provisions",
+    "GET /api/changes",
+    "GET /api/most-amended"
+  ],
+  "tags": [
+    "united kingdom",
+    "legislation",
+    "amendments",
+    "legal history"
+  ]
+}

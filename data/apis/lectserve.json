@@ -1,0 +1,25 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "lectserve",
+  "name": "LectServe",
+  "provider": "LectServe",
+  "description": "Find Anglican daily readings and Sunday lectionary references by date.",
+  "terms": "Use the public JSON routes without a key. Relative dates follow US Central time. The Sunday readings support both ACNA and Revised Common Lectionary schedules. No numeric quota is published.",
+  "docs": "https://lectserve.com/html/about",
+  "source": "https://lectserve.com/html/about",
+  "endpoints": [
+    "GET /today",
+    "GET /sunday",
+    "GET /date/{yyyy-mm-dd}"
+  ],
+  "tags": [
+    "lectionary",
+    "Anglican",
+    "readings",
+    "church calendar"
+  ]
+}

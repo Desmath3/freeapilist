@@ -1,0 +1,23 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "arbeitnow",
+  "name": "Arbeitnow",
+  "provider": "Arbeitnow",
+  "description": "Find jobs in Germany and filter openings by visa sponsorship.",
+  "terms": "The job board feed requires no key for personal projects. Commercial use requires an agreement with Arbeitnow. No fixed quota is published.",
+  "docs": "https://documenter.getpostman.com/view/18545278/UVJbJdKh",
+  "source": "https://www.arbeitnow.com/blog/job-board-api",
+  "endpoints": [
+    "GET /api/job-board-api"
+  ],
+  "tags": [
+    "germany",
+    "visa sponsorship",
+    "job board",
+    "technology"
+  ]
+}

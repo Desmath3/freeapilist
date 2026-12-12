@@ -1,0 +1,25 @@
+{
+  "slug": "disqus",
+  "name": "Disqus API",
+  "provider": "Disqus",
+  "category": "social",
+  "description": "List discussion categories available in a public comment forum.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "terms": "Basic includes 1,000 API requests per hour. The free plan requires an advertising placement and eligible sites. Public categories can be read with the application key without signing a visitor in.",
+  "docs": "https://disqus.com/api/docs/categories/list/",
+  "source": "https://help.disqus.com/en/articles/1717110-comments-pricing-and-plans",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3.0/categories/list.json"
+  ],
+  "tags": [
+    "comments",
+    "forum categories",
+    "discussions"
+  ]
+}

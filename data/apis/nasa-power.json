@@ -1,0 +1,22 @@
+{
+  "slug": "nasa-power",
+  "name": "NASA POWER",
+  "provider": "NASA Langley Research Center",
+  "category": "weather",
+  "description": "Read daily solar energy, temperature and wind data for climate analysis.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public daily service supports up to 20 variables per point or one per regional request. NASA asks clients to keep concurrent downloads to five or fewer.",
+  "docs": "https://power.larc.nasa.gov/docs/services/api/temporal/daily/",
+  "source": "https://power.larc.nasa.gov/docs/tutorials/service-data-request/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/temporal/daily/point"
+  ],
+  "tags": [
+    "solar energy",
+    "climate",
+    "weather history"
+  ]
+}

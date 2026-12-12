@@ -1,0 +1,23 @@
+{
+  "slug": "renfe-open-data",
+  "name": "Renfe Open Data",
+  "provider": "Renfe",
+  "category": "transport",
+  "description": "Search the Spanish rail operator’s catalog for datasets and their downloadable resources.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog",
+  "terms": "Public catalog searches need no credentials. Check each dataset’s license for reuse and its refresh date for timetable coverage.",
+  "docs": "https://data.renfe.com/",
+  "source": "https://data.renfe.com/api/3/action/package_search?rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "spain",
+    "rail",
+    "ckan"
+  ]
+}

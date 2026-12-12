@@ -1,0 +1,23 @@
+{
+  "slug": "datos-gob-es",
+  "name": "Datos.gob.es",
+  "provider": "Government of Spain",
+  "category": "government",
+  "description": "Search the Spanish national open data catalog for datasets and distribution formats.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Open catalog API",
+  "terms": "Request the JSON format and paginate results. Verify the terms on each distribution, including attribution to the original public body.",
+  "docs": "https://datos.gob.es/es/accessible-apidata",
+  "source": "https://datos.gob.es/apidata/catalog/dataset.json?_pageSize=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /apidata/catalog/dataset.json"
+  ],
+  "tags": [
+    "Spain",
+    "open datasets",
+    "data distribution"
+  ]
+}

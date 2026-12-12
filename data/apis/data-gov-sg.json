@@ -1,0 +1,23 @@
+{
+  "slug": "data-gov-sg",
+  "name": "Data.gov.sg",
+  "provider": "Government of Singapore",
+  "category": "government",
+  "description": "Browse Singapore’s public dataset directory to find available identifiers and descriptions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public dataset discovery",
+  "terms": "Anonymous use is intended for exploration. Rate limits vary by operation. Development and production keys increase capacity. Follow the terms of the selected dataset before reusing it.",
+  "docs": "https://guide.data.gov.sg/developer-guide/api-overview",
+  "source": "https://guide.data.gov.sg/developer-guide/api-overview/api-rate-limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/public/api/datasets"
+  ],
+  "tags": [
+    "Singapore",
+    "public datasets",
+    "government"
+  ]
+}

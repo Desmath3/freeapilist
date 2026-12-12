@@ -1,0 +1,26 @@
+{
+  "slug": "korean-sports-standings",
+  "name": "Korean Sports Standings",
+  "provider": "GOLMUN TV",
+  "category": "sports",
+  "description": "Read Korean baseball, football, basketball and volleyball league tables.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 600,
+    "period": "minute"
+  },
+  "terms": "Cache tables for several minutes. Keep within the per-IP limit and display the supplied GOLMUN TV standings link beside the data, including in commercial products.",
+  "docs": "https://thesportswave.net/developers",
+  "source": "https://thesportswave.net/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/public/v1/standings",
+    "GET /api/public/v1/standings/{league}"
+  ],
+  "tags": [
+    "Korea",
+    "KBO",
+    "league tables"
+  ]
+}

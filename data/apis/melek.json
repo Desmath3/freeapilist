@@ -1,0 +1,23 @@
+{
+  "slug": "melek",
+  "name": "MELEK",
+  "provider": "MELEK",
+  "category": "blockchain",
+  "description": "Read the current block height and network status of the MELEK social chain.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public reads use the JSON-RPC endpoint without a key. The provider documents a method for current chain properties and gives no fixed request allowance.",
+  "docs": "https://witness.melek.salon/dev/melek",
+  "source": "https://witness.melek.salon/dev/melek",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /rpc"
+  ],
+  "tags": [
+    "social blockchain",
+    "json-rpc",
+    "network metadata",
+    "block height"
+  ]
+}

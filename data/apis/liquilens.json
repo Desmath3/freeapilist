@@ -1,0 +1,26 @@
+{
+  "slug": "liquilens",
+  "name": "LiquiLens",
+  "provider": "LiquiLens",
+  "category": "finance",
+  "description": "Find Indian financial institutions and trace quarterly figures to filings.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "day"
+  },
+  "terms": "The free view includes the most recent filed quarter and comparisons. Without a key the limits are 200 daily requests and 60 per minute. Free keys raise those to 2,000 and 120. Underlying publisher terms govern reuse.",
+  "docs": "https://liquilens.in/developers/",
+  "source": "https://liquilens.in/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/experimental/v1/ontology/resolve",
+    "GET /api/experimental/v1/ontology/objects/{id}/context"
+  ],
+  "tags": [
+    "india",
+    "bank filings",
+    "financial institutions"
+  ]
+}

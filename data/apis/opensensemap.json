@@ -1,0 +1,22 @@
+{
+  "slug": "opensensemap",
+  "name": "openSenseMap",
+  "provider": "senseBox",
+  "category": "weather",
+  "description": "Browse aggregate statistics for an open environmental sensor network.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Public measurements are released under the Open Data Commons Public Domain Dedication and License 1.0. The API guide states no guaranteed request quota.",
+  "docs": "https://docs.opensensemap.org/",
+  "source": "https://github.com/sensebox/openSenseMap-API/blob/master/apidoc/introduction.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /stats"
+  ],
+  "tags": [
+    "environmental sensors",
+    "open measurements",
+    "network statistics"
+  ]
+}

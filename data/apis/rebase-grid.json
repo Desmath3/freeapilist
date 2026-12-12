@@ -1,0 +1,23 @@
+{
+  "slug": "rebase-grid",
+  "name": "Rebase Grid",
+  "provider": "Rebase Energy",
+  "category": "environment",
+  "description": "Read European electricity generation, demand and day-ahead price series from system operators.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "20 time series / minute",
+  "terms": "The open-access guide allows 20 series per minute without a key. A free key raises access to 240 requests per minute. Premium forecast updates and revision history are separate.",
+  "docs": "https://grid.rebase.energy/docs/v1/guides/open-access/",
+  "source": "https://www.rebase.energy/grid-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/entities/{entity}/timeseries/{series}/values"
+  ],
+  "tags": [
+    "european grid",
+    "electricity",
+    "demand"
+  ]
+}

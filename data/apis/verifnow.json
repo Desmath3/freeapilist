@@ -1,0 +1,25 @@
+{
+  "slug": "verifnow",
+  "name": "VerifNow",
+  "provider": "VerifNow",
+  "category": "data-validation",
+  "description": "Validate form fields such as VAT numbers and check the status of each country’s VIES service.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "250 validations / month",
+  "terms": "The free integration plan shares 250 validations per month across seven validators and stops without overage charges. VAT results can come from cache during an outage. The VIES status endpoint works without a key.",
+  "docs": "https://docs.verifnow.io/",
+  "source": "https://verifnow.io/en/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/validate/vat",
+    "GET /api/v1/status/vies"
+  ],
+  "tags": [
+    "form validation",
+    "eu vat",
+    "vies",
+    "service availability"
+  ]
+}

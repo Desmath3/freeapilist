@@ -1,0 +1,24 @@
+{
+  "slug": "azure-translator",
+  "name": "Azure Translator",
+  "provider": "Microsoft",
+  "category": "ai",
+  "description": "Translate text into several target languages in a single request.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The free F0 tier covers two million characters per month across standard translation and custom translation training. Use an Azure subscription key and pass api-version and to in the query.",
+  "docs": "https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/quickstart/rest-api",
+  "source": "https://azure.microsoft.com/en-us/pricing/details/translator/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /translate"
+  ],
+  "tags": [
+    "translation",
+    "languages",
+    "localization",
+    "nlp"
+  ],
+  "allowance": "2M characters / month"
+}

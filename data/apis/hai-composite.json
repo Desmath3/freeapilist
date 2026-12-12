@@ -1,0 +1,26 @@
+{
+  "slug": "hai-composite",
+  "name": "HAI Composite",
+  "provider": "HAI Terminal",
+  "category": "finance",
+  "description": "Get daily index levels and price histories for AI-related stocks.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "5 minutes"
+  },
+  "terms": "Without a key, each IP address can make 10 requests every five minutes. The read-only history is informational, with no guarantee of accuracy or availability.",
+  "docs": "https://happyai.today/developers/",
+  "source": "https://happyai.today/developers/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/index/history",
+    "GET /api/v1/constituents/history"
+  ],
+  "tags": [
+    "ai stocks",
+    "index history",
+    "equities"
+  ]
+}

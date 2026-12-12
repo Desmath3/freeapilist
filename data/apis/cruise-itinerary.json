@@ -1,0 +1,26 @@
+{
+  "slug": "cruise-itinerary",
+  "name": "Cruise Itinerary",
+  "provider": "Cruise Itinerary",
+  "category": "transport",
+  "description": "Look up cruise ship and port names and match them to consistent catalog identifiers.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The recurring free account includes reference endpoints with a ten-call-per-minute ceiling. Some calendar and itinerary features require paid access.",
+  "docs": "https://cruise-itinerary.com/docs",
+  "source": "https://cruise-itinerary.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/ships",
+    "GET /v1/resolve"
+  ],
+  "tags": [
+    "cruises",
+    "ports",
+    "reference data"
+  ]
+}

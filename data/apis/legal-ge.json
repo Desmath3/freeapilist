@@ -1,0 +1,26 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "legal-ge",
+  "name": "Legal.Ge",
+  "provider": "Legal.Ge",
+  "description": "Search Georgian legislation and look up individual articles and legal terms.",
+  "allowance": "200 searches per day",
+  "terms": "Keyless access allows 200 searches, 200 article reads and 200 term lookups daily per IP. Historical versions have a lower cap. Burst and shared network limits apply. Cite the canonical link and credit Matsne.",
+  "docs": "https://legal.ge/en/developers",
+  "source": "https://legal.ge/api/openapi.json",
+  "endpoints": [
+    "GET /api/law/search",
+    "GET /api/law/article",
+    "GET /api/law/term"
+  ],
+  "tags": [
+    "Georgia",
+    "legislation",
+    "statutes",
+    "legal dictionary"
+  ]
+}

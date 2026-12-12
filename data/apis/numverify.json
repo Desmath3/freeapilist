@@ -1,0 +1,25 @@
+{
+  "category": "data-validation",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "slug": "numverify",
+  "name": "Numverify",
+  "provider": "APILayer",
+  "description": "Check phone numbering formats, countries, carriers and line types.",
+  "terms": "For noncommercial testing, 100 monthly checks renew without a time limit. The free signup shows card fields and excludes overage. Use only authorized numbers.",
+  "docs": "https://numverify.com/",
+  "source": "https://numverify.com/signup/free",
+  "endpoints": [
+    "GET /api/validate"
+  ],
+  "tags": [
+    "phone validation",
+    "line type",
+    "country code"
+  ]
+}

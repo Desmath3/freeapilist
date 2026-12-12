@@ -1,0 +1,26 @@
+{
+  "slug": "irail",
+  "name": "iRail",
+  "provider": "Open Knowledge Belgium",
+  "category": "transport",
+  "description": "Check train connections, station departures and delays across Belgium.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3,
+    "period": "second"
+  },
+  "terms": "The free service allows five extra burst requests per IP. Cache results, avoid frequent polling and include a contact in User-Agent when possible.",
+  "docs": "https://docs.irail.be/",
+  "source": "https://docs.irail.be/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/stations"
+  ],
+  "tags": [
+    "belgium",
+    "rail",
+    "trains",
+    "timetables"
+  ]
+}

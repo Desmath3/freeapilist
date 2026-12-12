@@ -1,0 +1,25 @@
+{
+  "slug": "allratestoday",
+  "name": "AllRatesToday",
+  "provider": "AllRatesToday",
+  "category": "finance",
+  "description": "Look up the latest official exchange rates published by a specific central bank.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "The free key allows ten requests per minute for personal, non-commercial use and testing. The plan covers the latest bank tables. Historical records and commercial access require a paid plan.",
+  "docs": "https://allratestoday.com/central-bank-rates-api/",
+  "source": "https://allratestoday.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/central-bank/{bank}/latest"
+  ],
+  "tags": [
+    "official exchange rates",
+    "central bank",
+    "foreign exchange"
+  ]
+}

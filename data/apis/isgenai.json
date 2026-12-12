@@ -1,0 +1,24 @@
+{
+  "slug": "isgenai",
+  "name": "isGenAI",
+  "provider": "isGenAI",
+  "category": "art-design",
+  "description": "Estimate whether images or text were AI-generated and review supporting evidence.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "3 AI-likelihood scans / day",
+  "terms": "The keyless API allows three AI-likelihood scans per IP each day. Detection is an estimate. Public URL submissions may create public records, so check the privacy defaults before use.",
+  "docs": "https://isgenai.com/api",
+  "source": "https://isgenai.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/check"
+  ],
+  "tags": [
+    "content provenance",
+    "ai detection",
+    "images",
+    "text analysis"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "dwellir",
+  "name": "Dwellir",
+  "provider": "Dwellir",
+  "category": "blockchain",
+  "description": "Look up supported networks, chain IDs and which network services need a key.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public network catalog",
+  "terms": "The JSON directory needs no account. Some networks also allow keyless reads. A free RPC key includes 100,000 responses a day and up to 20 per second, with no paid extra credits on that plan.",
+  "docs": "https://www.dwellir.com/public-rpc-endpoints",
+  "source": "https://www.dwellir.com/docs/getting-started/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /public-rpc-endpoints.json"
+  ],
+  "tags": [
+    "network directory",
+    "chain ids",
+    "blockchain nodes",
+    "rpc"
+  ]
+}

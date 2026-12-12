@@ -1,0 +1,26 @@
+{
+  "slug": "poloniex",
+  "name": "Poloniex Spot API",
+  "provider": "Poloniex",
+  "category": "cryptocurrency",
+  "description": "List spot trading pairs and read market details for individual symbols.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "second"
+  },
+  "terms": "The market list allows 30 requests per second per IP. Individual symbol information has a separate limit of 200 per second. Public reads require no credentials.",
+  "docs": "https://api-docs.poloniex.com/spot/api/public/reference-data",
+  "source": "https://api-docs.poloniex.com/spot/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /markets",
+    "GET /markets/{symbol}"
+  ],
+  "tags": [
+    "spot markets",
+    "trading pairs",
+    "symbols"
+  ]
+}

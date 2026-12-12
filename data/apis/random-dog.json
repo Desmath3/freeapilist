@@ -1,0 +1,24 @@
+{
+  "slug": "random-dog",
+  "name": "Random.dog",
+  "provider": "Random.dog",
+  "category": "animals",
+  "description": "Get a random dog media link and its file size before downloading it.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public JSON endpoint returns a link and a byte count. Use /woof for a filename. Check reuse rights before republishing the media.",
+  "docs": "https://random.dog/",
+  "source": "https://random.dog/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /woof.json",
+    "GET /woof"
+  ],
+  "tags": [
+    "dogs",
+    "random",
+    "photos",
+    "media"
+  ]
+}

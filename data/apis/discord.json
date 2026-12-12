@@ -1,0 +1,22 @@
+{
+  "slug": "discord",
+  "name": "Discord Application Commands",
+  "provider": "Discord",
+  "category": "social",
+  "description": "Inspect the global slash commands registered for a Discord application.",
+  "auth": "account",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Registered applications can read their own global command definitions with a bot token or an authorized application token. Discord applies route-specific and global rate limits. Follow the limits returned with each response.",
+  "docs": "https://docs.discord.com/developers/interactions/application-commands",
+  "source": "https://docs.discord.com/developers/interactions/application-commands",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /applications/{application.id}/commands"
+  ],
+  "tags": [
+    "discord bots",
+    "slash commands",
+    "application metadata"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "slack",
+  "name": "Slack Web API",
+  "provider": "Slack",
+  "category": "social",
+  "description": "List custom emoji available to an app in an authorized Slack workspace.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "20+ emoji requests / minute",
+  "terms": "Free Slack workspaces can install up to 10 third-party or custom apps. The emoji list needs emoji read permission and uses Tier 2 limits of at least 20 calls per minute. Other methods have different limits.",
+  "docs": "https://docs.slack.dev/reference/methods/emoji.list/",
+  "source": "https://slack.com/help/articles/115002422943-Usage-limits-for-free-workspaces",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/emoji.list"
+  ],
+  "tags": [
+    "workspace apps",
+    "custom emoji",
+    "slack integrations"
+  ]
+}

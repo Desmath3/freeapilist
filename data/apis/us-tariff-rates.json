@@ -1,0 +1,25 @@
+{
+  "slug": "us-tariff-rates",
+  "name": "USTariffRates",
+  "provider": "USTariffRates",
+  "category": "finance",
+  "description": "Find US tariff schedule codes by keyword, exact code or prefix.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "Anonymous access is metered per IP address. The allowance resets on the first day of each month.",
+  "docs": "https://www.ustariffrates.com/docs",
+  "source": "https://ustariffrates.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search"
+  ],
+  "tags": [
+    "tariffs",
+    "imports",
+    "hts"
+  ]
+}

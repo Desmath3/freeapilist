@@ -1,0 +1,23 @@
+{
+  "slug": "whatsapp-rate-cards",
+  "name": "WhatsApp Rate Cards",
+  "provider": "Tobachat",
+  "category": "open-data",
+  "description": "Compare WhatsApp Business messaging tariffs by country, currency and effective date.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free rate data",
+  "terms": "Credit Tobachat under CC BY 4.0. Rate files are free to download. Sending messages is a separate service with its own fees.",
+  "docs": "https://github.com/tobachat/whatsapp-api-rates",
+  "source": "https://raw.githubusercontent.com/tobachat/whatsapp-api-rates/main/data/latest/USD.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /tobachat/whatsapp-api-rates/main/data/latest/{currency}.json"
+  ],
+  "tags": [
+    "tariffs",
+    "messaging",
+    "whatsapp"
+  ]
+}

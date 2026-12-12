@@ -1,0 +1,25 @@
+{
+  "slug": "monitly",
+  "name": "Monitly",
+  "provider": "Monitly",
+  "category": "open-data",
+  "description": "Search a combined catalog of economic and statistical datasets from national and international sources.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 3,
+    "period": "day"
+  },
+  "terms": "The anonymous allowance resets daily. Check source terms on each dataset and review account pricing for higher limits.",
+  "docs": "https://monit.ly/api-docs",
+  "source": "https://monit.ly/api/datasets?country=PL",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/datasets"
+  ],
+  "tags": [
+    "catalog",
+    "economics",
+    "indicators"
+  ]
+}

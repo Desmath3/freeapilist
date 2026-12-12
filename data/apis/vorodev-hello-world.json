@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "vorodev-hello-world",
+  "name": "VoroDev Hello World",
+  "provider": "VoroDev",
+  "description": "List supported languages and fetch a localized Hello World greeting.",
+  "terms": "The language index and greeting examples are public and need no key. The service does not state a request quota or commercial terms.",
+  "docs": "https://vorodev.com/api/helloworld/",
+  "source": "https://vorodev.com/api/helloworld/",
+  "endpoints": [
+    "GET /api/helloworld/languages",
+    "GET /api/helloworld/{languageCode}"
+  ],
+  "tags": [
+    "hello world",
+    "localization",
+    "languages",
+    "test api"
+  ]
+}

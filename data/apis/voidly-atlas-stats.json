@@ -1,0 +1,23 @@
+{
+  "slug": "voidly-atlas-stats",
+  "name": "Voidly Atlas",
+  "provider": "Voidly",
+  "category": "open-data",
+  "description": "Read aggregate counts of documented internet access disruptions by reporting status.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free aggregate statistics",
+  "terms": "Public summary counts need no key. Read the reporting caveats before interpreting the coverage of an incident or region.",
+  "docs": "https://voidly.ai/api-docs",
+  "source": "https://api.voidly.ai/data/incidents/stats",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/incidents/stats"
+  ],
+  "tags": [
+    "internet access",
+    "statistics",
+    "research"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "vetto",
+  "name": "Vetto",
+  "provider": "Vetto",
+  "category": "email",
+  "description": "Identify disposable email providers when validating signup forms.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "day"
+  },
+  "terms": "The public classification route accepts up to 50 email domains per call and 300 calls per day per IP. The free browser widget has a separate signup allowance. Full server-side address checks require Pro.",
+  "docs": "https://usevetto.com/docs",
+  "source": "https://usevetto.com/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/audit"
+  ],
+  "tags": [
+    "email providers",
+    "signup forms",
+    "input validation"
+  ]
+}

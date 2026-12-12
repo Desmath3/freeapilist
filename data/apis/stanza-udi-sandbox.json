@@ -1,0 +1,25 @@
+{
+  "slug": "stanza-udi-sandbox",
+  "name": "Stanza UDI Decoder Sandbox",
+  "provider": "StanzaAPI",
+  "category": "health",
+  "description": "Test how a medical device barcode splits into identifier fields.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "The recurring free quota applies to sandbox keys only. Use sample identifiers for testing. Production keys are paid.",
+  "docs": "https://stanzaapi.com/tools/udi-decoder",
+  "source": "https://stanzaapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /udi-decoder/api/v1/udi/decode"
+  ],
+  "tags": [
+    "sandbox",
+    "device identifiers",
+    "udi"
+  ]
+}

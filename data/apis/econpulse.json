@@ -1,0 +1,25 @@
+{
+  "slug": "econpulse",
+  "name": "EconPulse",
+  "provider": "EconPulse",
+  "category": "finance",
+  "description": "Read the latest cached macroeconomic indicators for a dashboard.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The free key includes cached current values and the release calendar. Exact probability estimates, full history, uncached responses and webhooks require a paid subscription.",
+  "docs": "https://econpulse.io/",
+  "source": "https://api.econpulse.io/badges",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/macro"
+  ],
+  "tags": [
+    "macroeconomics",
+    "indicators",
+    "releases"
+  ]
+}

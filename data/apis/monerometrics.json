@@ -1,0 +1,24 @@
+{
+  "slug": "monerometrics",
+  "name": "monerometrics",
+  "provider": "monerometrics",
+  "category": "cryptocurrency",
+  "description": "Explore Monero network statistics and historical chain reorganizations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public observatory serves read-only data without registration. Its FAQ lists no rate-limit tiers and gives no fixed request cap or commercial reuse terms.",
+  "docs": "https://api.monerometrics.net/openapi.json",
+  "source": "https://monerometrics.net/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /reorgs/stats",
+    "GET /pools/distribution"
+  ],
+  "tags": [
+    "Monero",
+    "XMR",
+    "network statistics",
+    "blockchain"
+  ]
+}

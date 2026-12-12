@@ -1,0 +1,26 @@
+{
+  "slug": "ipstack",
+  "name": "IPstack",
+  "provider": "APILayer",
+  "category": "geolocation",
+  "description": "Get approximate country, region and city data for an IP address.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "For personal projects and prototypes. No payment card is needed. The Free feature table lists HTTP only, despite an HTTPS example. Confirm encrypted access before sending a key or sensitive data. Production use requires an upgrade.",
+  "docs": "https://docs.apilayer.com/ipstack/docs/quickstart-guide",
+  "source": "https://ipstack.com/free-ip-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{ip}"
+  ],
+  "tags": [
+    "IP geolocation",
+    "country",
+    "region",
+    "city"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "findip",
+  "name": "FindIP",
+  "provider": "FindIP",
+  "category": "geolocation",
+  "description": "Read approximate country and regional information for an IPv4 or IPv6 address.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free subject to fair use",
+  "terms": "The provider requires a token and does not guarantee uptime. Respect service limits and privacy obligations. Resale of access and bulk redistribution require written consent.",
+  "docs": "https://www.findip.net/Docs/api-response",
+  "source": "https://findip.net/Docs/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{ip}/"
+  ],
+  "tags": [
+    "IP geolocation",
+    "countries",
+    "regions"
+  ]
+}

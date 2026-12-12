@@ -1,0 +1,25 @@
+{
+  "slug": "jsonplaceholder",
+  "name": "JSONPlaceholder",
+  "provider": "Typicode",
+  "category": "development",
+  "description": "Test REST clients with sample posts, comments and simulated writes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Anyone can send requests without registering. Create, update and delete operations simulate success without saving changes on the server.",
+  "docs": "https://jsonplaceholder.typicode.com/",
+  "source": "https://jsonplaceholder.typicode.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /posts/{id}",
+    "POST /posts",
+    "PATCH /posts/{id}"
+  ],
+  "tags": [
+    "mock data",
+    "testing",
+    "prototyping",
+    "rest"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "proweblook-geoip",
+  "name": "ProWebLook GeoIP",
+  "provider": "ProWebLook",
+  "category": "geolocation",
+  "description": "Find the location, ISP, network and time zone of an IPv4 or IPv6 address.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20000,
+    "period": "month"
+  },
+  "terms": "Sign up for a free key to run 20,000 IP checks each month. Results include geographic details, network identifiers and the local time zone.",
+  "docs": "https://proweblook.com/ipapi",
+  "source": "https://proweblook.com/ipapi",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/ip"
+  ],
+  "tags": [
+    "ip geolocation",
+    "geoip",
+    "asn",
+    "isp",
+    "ipv6"
+  ],
+  "summary": "IP location, network and time zone."
+}

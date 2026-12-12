@@ -1,0 +1,25 @@
+{
+  "slug": "chess-com",
+  "name": "Chess.com Published Data API",
+  "provider": "Chess.com",
+  "category": "entertainment",
+  "description": "Read public player profiles, tournament information and game archives.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The read-only API permits serial requests without a fixed cap. Wait for each response before sending the next call because parallel requests may be throttled.",
+  "docs": "https://www.chess.com/news/view/published-data-api",
+  "source": "https://www.chess.com/news/view/published-data-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /pub/player/{username}",
+    "GET /pub/player/{username}/games/archives"
+  ],
+  "tags": [
+    "chess",
+    "players",
+    "tournaments",
+    "games"
+  ],
+  "allowance": "Serial calls only"
+}

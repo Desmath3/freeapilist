@@ -1,0 +1,24 @@
+{
+  "slug": "disney",
+  "name": "Disney API",
+  "provider": "Disney API community",
+  "category": "entertainment",
+  "description": "Find Disney characters and the films, TV shows and games they appear in.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public REST API accepts GET requests without authentication. Lists return 50 characters per page by default. The documentation gives no fixed call limit.",
+  "docs": "https://disneyapi.dev/docs/",
+  "source": "https://disneyapi.dev/docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /character",
+    "GET /character/{id}"
+  ],
+  "tags": [
+    "disney",
+    "animation",
+    "films",
+    "characters"
+  ]
+}

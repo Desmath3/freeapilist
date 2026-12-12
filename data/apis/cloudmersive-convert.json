@@ -1,0 +1,25 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "cloudmersive-convert",
+  "name": "Cloudmersive Convert API",
+  "provider": "Cloudmersive",
+  "description": "Convert office documents to PDF and extract text from PDF files.",
+  "terms": "The free tier includes 600 calls a month without a card or expiration date. It permits one request at a time. Some operations consume more than one call.",
+  "docs": "https://api.cloudmersive.com/convert/docs/index",
+  "source": "https://cloudmersive.com/convert-api",
+  "endpoints": [
+    "POST /convert/docx/to/pdf",
+    "POST /convert/pdf/to/txt"
+  ],
+  "tags": [
+    "office",
+    "word",
+    "pdf",
+    "conversion"
+  ],
+  "allowance": "600 call units per month"
+}

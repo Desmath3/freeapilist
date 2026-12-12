@@ -1,0 +1,24 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "sepomex",
+  "name": "Sepomex",
+  "provider": "Icalia Labs",
+  "description": "Look up Mexican postcodes, municipalities and settlements.",
+  "terms": "The free community host allows about 300 calls per five minutes per IP. It is intended for prototypes. The project recommends self-hosting for production.",
+  "docs": "https://github.com/IcaliaLabs/sepomex",
+  "source": "https://github.com/IcaliaLabs/sepomex",
+  "endpoints": [
+    "GET /api/v1/zip_codes"
+  ],
+  "tags": [
+    "mexico",
+    "postcodes",
+    "municipalities",
+    "settlements"
+  ],
+  "allowance": "About 300 calls per 5 minutes per IP"
+}

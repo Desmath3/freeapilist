@@ -1,0 +1,22 @@
+{
+  "slug": "paribu",
+  "name": "Paribu Market Data",
+  "provider": "Paribu",
+  "category": "cryptocurrency",
+  "description": "Read daily price changes and trading volumes for markets listed on Paribu.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Request one market by its identifier or omit the filter for all listed markets. Paribu uses weighted limits and returns HTTP 429 when a limit is exceeded. A separate anonymous allowance is unclear.",
+  "docs": "https://docs.paribu.com/api/market-data/ticker",
+  "source": "https://docs.paribu.com/api/error-handling/rate-limiting",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /market/ticker"
+  ],
+  "tags": [
+    "market ticker",
+    "Turkey",
+    "price changes"
+  ]
+}

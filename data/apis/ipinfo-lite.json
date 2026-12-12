@@ -1,0 +1,25 @@
+{
+  "slug": "ipinfo-lite",
+  "name": "IPinfo Lite",
+  "provider": "IPinfo",
+  "category": "geolocation",
+  "description": "Identify the country, continent and network operator behind an IP address.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "A free account token unlocks unlimited country and basic ASN lookups. Credit IPinfo when displaying results publicly. City data requires a different plan.",
+  "docs": "https://ipinfo.io/developers/lite-api",
+  "source": "https://support.ipinfo.io/hc/en-us/articles/34121895556242-Legacy-Free-API-vs-IPinfo-Lite",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /lite/{ip}",
+    "GET /lite/me"
+  ],
+  "tags": [
+    "ip geolocation",
+    "asn",
+    "country",
+    "continent"
+  ],
+  "allowance": "Unlimited Lite lookups"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "lemmy",
+  "name": "Lemmy API",
+  "provider": "Lemmy",
+  "category": "social",
+  "description": "Browse public community directories on federated discussion servers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public Lemmy instances can expose community listings without a key. Choose the API version supported by the instance. Access rules, available data and rate limits vary by server.",
+  "docs": "https://join-lemmy.org/docs/contributors/04-api.html",
+  "source": "https://join-lemmy.org/docs/contributors/04-api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/{version}/community/list"
+  ],
+  "tags": [
+    "fediverse",
+    "communities",
+    "forums",
+    "federation"
+  ]
+}

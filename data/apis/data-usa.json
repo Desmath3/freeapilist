@@ -1,0 +1,24 @@
+{
+  "slug": "data-usa",
+  "name": "Data USA",
+  "provider": "Data USA",
+  "category": "government",
+  "description": "Browse US statistical datasets and the dimensions available in each.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Public dataset catalog",
+  "terms": "The public API guide gives no fixed request quota. Credit Data USA and its sources. The provider directs commercial reuse requests to its licensing contact.",
+  "docs": "https://datausa.io/about/api",
+  "source": "https://datausa.io/about/usage/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /tesseract/cubes",
+    "GET /tesseract/cubes/{cube}"
+  ],
+  "tags": [
+    "united states",
+    "statistics",
+    "data cubes"
+  ]
+}

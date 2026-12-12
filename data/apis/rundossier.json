@@ -1,0 +1,24 @@
+{
+  "slug": "rundossier",
+  "name": "RunDossier",
+  "provider": "RunDossier",
+  "category": "business",
+  "description": "Manage a meeting preparation workflow and check the remaining allowance for briefings.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5 briefings / month",
+  "terms": "The current free plan includes five briefings per month without a card. Each briefing costs one credit. New requests stop at a zero balance. Check your allowance before relying on a scheduled briefing.",
+  "docs": "https://rundossier.com/docs/api",
+  "source": "https://rundossier.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/credits",
+    "GET /api/v1/dossiers/{id}"
+  ],
+  "tags": [
+    "meeting preparation",
+    "briefings",
+    "credit balance"
+  ]
+}

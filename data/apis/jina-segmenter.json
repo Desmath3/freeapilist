@@ -1,0 +1,23 @@
+{
+  "slug": "jina-segmenter",
+  "name": "Jina Segmenter",
+  "provider": "Jina AI",
+  "category": "ai",
+  "description": "Split long passages into smaller chunks and count text tokens.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The Segmenter API is free without a key. An optional API key increases the rate limit without using paid credits. Request and token limits both apply.",
+  "docs": "https://jina.ai/tokenizer/",
+  "source": "https://jina.ai/tokenizer/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /"
+  ],
+  "tags": [
+    "text splitting",
+    "tokenizer",
+    "chunks",
+    "nlp"
+  ]
+}

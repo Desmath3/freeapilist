@@ -1,0 +1,15 @@
+.private/
+.env
+.env.*
+.superpowers/
+docs/refresh/
+.railway/
+test-results/
+playwright-report/
+node_modules/
+dist/
+.astro/
+.git/
+__pycache__/
+**/.dev.vars*
+**/.wrangler/

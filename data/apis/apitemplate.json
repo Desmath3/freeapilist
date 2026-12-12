@@ -1,0 +1,25 @@
+{
+  "slug": "apitemplate",
+  "name": "APITemplate.io",
+  "provider": "APITemplate.io",
+  "category": "art-design",
+  "description": "Generate branded images and PDF documents from reusable templates.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 generations / month",
+  "terms": "The free plan includes 50 image and PDF generations per month combined. No card is required. The quota counts generated outputs across both formats.",
+  "docs": "https://apitemplate.io/docs/getting-started/first-api-request/",
+  "source": "https://apitemplate.io/docs/getting-started/create-account/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v2/create-image",
+    "POST /v2/create-pdf"
+  ],
+  "tags": [
+    "templates",
+    "images",
+    "pdf",
+    "document generation"
+  ]
+}

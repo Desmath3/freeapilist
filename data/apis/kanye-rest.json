@@ -1,0 +1,23 @@
+{
+  "category": "entertainment",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "kanye-rest",
+  "name": "kanye.rest",
+  "provider": "kanye.rest",
+  "description": "Retrieve random Kanye West quotes as JSON or plain text.",
+  "terms": "The hosted quote API is free and keyless. There is no stated request allowance. Check quotation rights and content suitability before displaying results.",
+  "docs": "https://github.com/ajzbc/kanye.rest",
+  "source": "https://github.com/ajzbc/kanye.rest",
+  "endpoints": [
+    "GET /",
+    "GET /text"
+  ],
+  "tags": [
+    "quotes",
+    "music",
+    "pop culture"
+  ]
+}

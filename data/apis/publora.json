@@ -1,0 +1,24 @@
+{
+  "slug": "publora",
+  "name": "Publora",
+  "provider": "Publora",
+  "category": "social",
+  "description": "List scheduled posts and drafts from a connected publishing workspace.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "15 posts / month",
+  "terms": "The free Starter plan includes REST access, three social accounts and 15 posts per month shared across the account. No payment card is needed. X is excluded from the free plan.",
+  "docs": "https://docs.publora.com/endpoints/list-posts",
+  "source": "https://www.publora.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/list-posts"
+  ],
+  "tags": [
+    "content calendar",
+    "scheduling",
+    "social publishing",
+    "drafts"
+  ]
+}

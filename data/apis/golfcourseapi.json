@@ -1,0 +1,26 @@
+{
+  "slug": "golfcourseapi",
+  "name": "GolfCourseAPI",
+  "provider": "GolfCourseAPI",
+  "category": "sports",
+  "description": "Search a golf course directory by name and look up individual courses.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 35,
+    "period": "day"
+  },
+  "terms": "Send a free key to search the directory or read a course by ID. Bulk course listing and proximity queries need a paid subscription.",
+  "docs": "https://api.golfcourseapi.com/docs/api/openapi.yml",
+  "source": "https://golfcourseapi.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search",
+    "GET /v1/courses/{id}"
+  ],
+  "tags": [
+    "golf",
+    "courses",
+    "directory"
+  ]
+}

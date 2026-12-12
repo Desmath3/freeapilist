@@ -1,0 +1,25 @@
+{
+  "slug": "newsmesh",
+  "name": "NewsMesh",
+  "provider": "NewsMesh",
+  "category": "news",
+  "description": "Explore trending headlines and test news feeds in local development.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 25,
+    "period": "day"
+  },
+  "terms": "Free keys cover local testing with a 24-hour delay, seven days of history and ten results per request. Automation, production and commercial use require a paid plan.",
+  "docs": "https://newsmesh.co/docs",
+  "source": "https://newsmesh.co/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/trending"
+  ],
+  "tags": [
+    "trending news",
+    "headlines",
+    "development testing"
+  ]
+}

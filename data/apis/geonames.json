@@ -1,0 +1,24 @@
+{
+  "slug": "geonames",
+  "name": "GeoNames",
+  "provider": "GeoNames",
+  "category": "geolocation",
+  "description": "Search for cities, regions and other named geographic features worldwide.",
+  "auth": "account",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Pass a registered username and credit GeoNames. The free service allows 10,000 credits per day and 1,000 per hour. Most requests cost one credit.",
+  "docs": "https://www.geonames.org/export/geonames-search.html",
+  "source": "https://www.geonames.org/export/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search"
+  ],
+  "tags": [
+    "gazetteer",
+    "cities",
+    "place names",
+    "geography"
+  ],
+  "allowance": "10,000 credits / day"
+}

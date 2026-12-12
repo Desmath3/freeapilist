@@ -1,0 +1,27 @@
+{
+  "slug": "holidayexplore",
+  "name": "HolidayExplore",
+  "provider": "HolidayExplore",
+  "category": "calendar",
+  "description": "List public holidays and count working days between two calendar dates.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The public REST API requires no signup. Requests are limited per IP and responses are cached for an hour. The CC BY 4.0 policy requires a visible link back to HolidayExplore.",
+  "docs": "https://holidayexplore.com/api-docs/",
+  "source": "https://holidayexplore.com/api-docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/holidays",
+    "GET /api/v1/working-days",
+    "GET /api/v1/countries"
+  ],
+  "tags": [
+    "public holidays",
+    "working days",
+    "country calendars"
+  ]
+}

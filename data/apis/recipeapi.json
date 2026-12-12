@@ -1,0 +1,26 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "slug": "recipeapi",
+  "name": "RecipeAPI",
+  "provider": "RecipeAPI",
+  "description": "Search recipes and retrieve cooking instructions and nutrition details.",
+  "terms": "The free key includes 500 requests each month with up to 10 results per page. No card is required. The separate paid trial is optional.",
+  "docs": "https://recipeapi.io/",
+  "source": "https://recipeapi.io/",
+  "endpoints": [
+    "GET /api/v1/recipes",
+    "GET /api/v1/recipes/{id}"
+  ],
+  "tags": [
+    "recipes",
+    "cooking",
+    "nutrition"
+  ]
+}

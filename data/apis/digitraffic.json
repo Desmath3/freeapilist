@@ -1,0 +1,27 @@
+{
+  "slug": "digitraffic",
+  "name": "Digitraffic Railway Traffic",
+  "provider": "Fintraffic",
+  "category": "transport",
+  "description": "Follow Finnish passenger trains with schedules, live positions and trip updates.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The general limit applies per IP. An optional Digitraffic-User header can raise it. Credit the source when reusing rail data under CC BY 4.0.",
+  "docs": "https://www.digitraffic.fi/en/railway-traffic/",
+  "source": "https://www.digitraffic.fi/en/support/instructions/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/trains/gtfs-passenger.zip",
+    "GET /api/v1/trains/gtfs-rt-locations"
+  ],
+  "tags": [
+    "finland",
+    "gtfs",
+    "trains",
+    "rail"
+  ]
+}

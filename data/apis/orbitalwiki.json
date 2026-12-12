@@ -1,0 +1,26 @@
+{
+  "slug": "orbitalwiki",
+  "name": "OrbitalWiki",
+  "provider": "OrbitalWiki",
+  "category": "science",
+  "description": "Read aggregate satellite catalog coverage and source license metadata.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "A free account supports one active key and ten requests a second for noncommercial evaluation. Recurring jobs and commercial products need a paid tier.",
+  "docs": "https://www.orbitalwiki.com/developers",
+  "source": "https://www.orbitalwiki.com/developers/quickstart",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/stats",
+    "GET /api/v1/sources"
+  ],
+  "tags": [
+    "space science",
+    "catalog statistics",
+    "data sources"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "open-data-dc",
+  "name": "Open Data DC Search",
+  "provider": "District of Columbia",
+  "category": "government",
+  "description": "Discover Washington, DC datasets and browse their collection metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public catalog and collections can be read without an ArcGIS token. Check each dataset’s license before reusing its contents. The catalog reference gives no fixed request quota.",
+  "docs": "https://opendata.dc.gov/api/search/definition/",
+  "source": "https://opendata.dc.gov/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/search/v1/catalog",
+    "GET /api/search/v1/collections"
+  ],
+  "tags": [
+    "washington dc",
+    "open data",
+    "catalog",
+    "district of columbia"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "apilayer-bank-data",
+  "name": "Bank Data API",
+  "provider": "APILayer",
+  "category": "finance",
+  "description": "Check an IBAN’s format and identify its country and banking scheme.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The marketplace offers a no-card free plan. Use a registered API key and supply only information you are authorized to process. Format checks cannot confirm account ownership.",
+  "docs": "https://marketplace.apilayer.com/bank_data-api",
+  "source": "https://marketplace.apilayer.com/bank_data-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /bank_data/iban_validate"
+  ],
+  "tags": [
+    "IBAN",
+    "bank identifiers",
+    "validation"
+  ]
+}

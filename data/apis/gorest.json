@@ -1,0 +1,27 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "slug": "gorest",
+  "name": "GoRest",
+  "provider": "GoRest",
+  "description": "Prototype REST clients with sample resources, filters and pagination.",
+  "terms": "Public reads allow 120 requests per minute per IP. Writes need a free token and use account-specific test data. No card is required.",
+  "docs": "https://www.gorest.co.in/reference/countries",
+  "source": "https://www.gorest.co.in/",
+  "endpoints": [
+    "GET /public/v3/countries",
+    "GET /public/v3/countries/{code}"
+  ],
+  "tags": [
+    "mock data",
+    "prototyping",
+    "testing",
+    "rest"
+  ]
+}

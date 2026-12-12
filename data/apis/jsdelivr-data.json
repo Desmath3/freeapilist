@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "jsdelivr-data",
+  "name": "jsDelivr Data API",
+  "provider": "jsDelivr",
+  "description": "Resolve npm package versions and explore file lists and CDN statistics.",
+  "terms": "The public API is free with no fixed rate limit. Contact jsDelivr before sustaining 100 or more requests per minute. Usage statistics lag by 48 hours.",
+  "docs": "https://www.jsdelivr.com/docs/data.jsdelivr.com",
+  "source": "https://github.com/jsdelivr/data.jsdelivr.com",
+  "endpoints": [
+    "GET /v1/packages/npm/{package}/resolved"
+  ],
+  "tags": [
+    "npm",
+    "cdn",
+    "packages",
+    "versions"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "neosatoshi-card-recognition",
+  "name": "NeoSatoshi Card Recognition",
+  "provider": "NeoSatoshi",
+  "category": "games",
+  "description": "Identify trading cards from photos and return their sets and rarity.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50 card scans / month",
+  "terms": "A free account includes 50 card scans per month shared with the app. Each detected card counts against that balance, so one photo can use multiple scans. Successful repeat detections count again.",
+  "docs": "https://neosatoshi.com/developers/detection-api",
+  "source": "https://neosatoshi.com/developers/detection-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /detectApi"
+  ],
+  "tags": [
+    "trading cards",
+    "pokemon",
+    "image recognition"
+  ]
+}

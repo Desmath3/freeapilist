@@ -1,0 +1,25 @@
+{
+  "slug": "apiip",
+  "name": "apiip",
+  "provider": "apiip.net",
+  "category": "geolocation",
+  "description": "Test IP-based country, city and time zone lookup in a development project.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The Free plan is for testing in non-production applications. Register for an access key. The FAQ and pricing page differ on encryption availability, so confirm HTTPS support before sending a key.",
+  "docs": "https://apiip.net/documentation",
+  "source": "https://apiip.net/get-started",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/check"
+  ],
+  "tags": [
+    "testing",
+    "geolocation",
+    "IP address"
+  ]
+}

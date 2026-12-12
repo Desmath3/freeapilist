@@ -1,0 +1,23 @@
+{
+  "slug": "compliapi",
+  "name": "CompliAPI",
+  "provider": "CompliAPI",
+  "category": "security",
+  "description": "Review the sources and refresh status of the compliance lists covered by CompliAPI.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 screenings / month",
+  "terms": "The free key covers 100 screening requests a month without a card. The source catalog identifies active lists. Check source terms for reuse.",
+  "docs": "https://docs.compliapi.com/",
+  "source": "https://compliapi.com/tools",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/screen/lists"
+  ],
+  "tags": [
+    "source metadata",
+    "coverage",
+    "compliance"
+  ]
+}

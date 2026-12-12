@@ -1,0 +1,24 @@
+{
+  "slug": "goqr",
+  "name": "goQR.me API",
+  "provider": "goQR.me",
+  "category": "development",
+  "description": "Create QR images with custom colors, dimensions and file formats.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No fixed request limit",
+  "terms": "The public API has no fixed request limit. The provider asks for notice above 10,000 requests a day and may reject abusive traffic. Generated graphics can be used commercially without a fee.",
+  "docs": "https://goqr.me/api/",
+  "source": "https://goqr.me/api/doc/create-qr-code/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/create-qr-code/"
+  ],
+  "tags": [
+    "qr code",
+    "svg",
+    "vector graphics",
+    "qrserver"
+  ]
+}

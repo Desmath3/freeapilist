@@ -1,0 +1,26 @@
+{
+  "slug": "drint",
+  "name": "Drint",
+  "provider": "Drint",
+  "category": "art-design",
+  "description": "Search packaging mockups and create SVG dielines for custom box dimensions.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The free plan includes mockup search, three SVG dielines and ten watermarked renders up to 1024 px each month. Each key allows 60 requests per minute. Exhausted quotas return HTTP 402 without automatic charges.",
+  "docs": "https://drint.io/developers",
+  "source": "https://drint.io/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/mockups",
+    "GET /api/v1/dielines",
+    "POST /api/v1/dielines"
+  ],
+  "tags": [
+    "packaging",
+    "svg",
+    "dielines",
+    "mockups"
+  ],
+  "allowance": "3 dielines and 10 renders / month"
+}

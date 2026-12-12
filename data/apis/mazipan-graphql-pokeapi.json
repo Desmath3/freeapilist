@@ -1,0 +1,23 @@
+{
+  "slug": "mazipan-graphql-pokeapi",
+  "name": "GraphQL PokeApi",
+  "provider": "Mazipan",
+  "category": "games",
+  "description": "Query Pokémon species, types and abilities together with GraphQL.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The independently hosted GraphQL service is free without a key or signup. Its edge endpoint caches repeated queries. No fixed request limit is published.",
+  "docs": "https://github.com/mazipan/graphql-pokeapi",
+  "source": "https://github.com/mazipan/graphql-pokeapi",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/graphql"
+  ],
+  "tags": [
+    "pokemon",
+    "graphql",
+    "pokedex",
+    "abilities"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 15,
+    "period": "minute"
+  },
+  "slug": "open-food-facts",
+  "name": "Open Food Facts",
+  "provider": "Open Food Facts",
+  "description": "Look up packaged foods by barcode for ingredients and nutrition.",
+  "terms": "Identify your app with a custom User-Agent and follow ODbL attribution and share-alike rules. Per IP, product reads allow 15 calls per minute and searches allow 10.",
+  "docs": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/v2/products/get-product-by-code/",
+  "source": "https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/",
+  "endpoints": [
+    "GET /api/v2/product/{code}"
+  ],
+  "tags": [
+    "barcodes",
+    "groceries",
+    "ingredients",
+    "nutrition"
+  ]
+}

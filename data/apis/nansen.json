@@ -1,0 +1,23 @@
+{
+  "slug": "nansen",
+  "name": "Nansen API",
+  "provider": "Nansen",
+  "category": "cryptocurrency",
+  "description": "Explore token sectors and categories for comparing blockchain markets.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Daily refill up to 10 credits",
+  "terms": "Free accounts start with 100 credits. Each day, a balance below 10 credits is restored to 10. Costs vary by endpoint. The sector list is limited to 60 requests per minute. Paid top-ups are optional.",
+  "docs": "https://docs.nansen.ai/api/search",
+  "source": "https://docs.nansen.ai/getting-started/credits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/search/token-sectors"
+  ],
+  "tags": [
+    "token sectors",
+    "market categories",
+    "blockchain analytics"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "hong-kong-location-search",
+  "name": "Hong Kong Location Search",
+  "provider": "Hong Kong Lands Department",
+  "category": "geolocation",
+  "description": "Find Hong Kong places and map coordinates by name or address.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public service is available under Hong Kong’s open data terms for commercial and noncommercial use. Credit the government, Lands Department and DATA.GOV.HK. The API guide gives no fixed quota.",
+  "docs": "https://portal.csdi.gov.hk/csdi-webpage/apidoc/LocationSearchAPI",
+  "source": "https://data.gov.hk/en/terms-and-conditions",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /gs/api/v1.0.0/locationSearch"
+  ],
+  "tags": [
+    "hong kong",
+    "places",
+    "geocoding",
+    "open data"
+  ]
+}

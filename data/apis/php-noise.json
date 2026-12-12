@@ -1,0 +1,25 @@
+{
+  "category": "art-design",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "php-noise",
+  "name": "PHP-Noise",
+  "provider": "RundesBalli",
+  "description": "Generate a tiled noise background from a hex color or RGB values.",
+  "summary": "Custom noise textures and backgrounds.",
+  "allowance": "Public generator",
+  "terms": "The free endpoint accepts color and tile settings without a key. Generated files stay on the server for ten minutes. Request JSON with base64 to receive the image data directly.",
+  "docs": "https://php-noise.com/",
+  "source": "https://php-noise.com/",
+  "endpoints": [
+    "GET /noise.php"
+  ],
+  "tags": [
+    "backgrounds",
+    "noise",
+    "textures",
+    "image generation"
+  ]
+}

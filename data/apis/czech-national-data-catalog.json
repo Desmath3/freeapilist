@@ -1,0 +1,24 @@
+{
+  "slug": "czech-national-data-catalog",
+  "name": "Czech National Data Catalog",
+  "provider": "Czech Data Portal",
+  "category": "government",
+  "description": "Query the Czech national catalog for linked dataset identifiers and metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public SPARQL queries",
+  "terms": "Use the public query interface for metadata and keep results bounded. Check each publisher’s distribution license before reusing the underlying records.",
+  "docs": "https://data.gov.cz/sparql",
+  "source": "https://data.gov.cz/english/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /sparql"
+  ],
+  "tags": [
+    "Czechia",
+    "SPARQL",
+    "linked data",
+    "DCAT"
+  ]
+}

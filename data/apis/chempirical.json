@@ -1,0 +1,22 @@
+{
+  "slug": "chempirical",
+  "name": "Chempirical",
+  "provider": "Chempirical",
+  "category": "science",
+  "description": "Find matching compound names for educational chemistry search boxes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public name suggestion route returns up to eight matches. The publisher asks clients to keep traffic to a few requests per second. No registration is needed.",
+  "docs": "https://chempirical.com/api/",
+  "source": "https://chempirical.com/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/molecules/suggest"
+  ],
+  "tags": [
+    "chemistry",
+    "autocomplete",
+    "education"
+  ]
+}

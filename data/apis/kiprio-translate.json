@@ -1,0 +1,23 @@
+{
+  "slug": "kiprio-translate",
+  "name": "Kiprio Translate",
+  "provider": "Kiprio",
+  "category": "ai",
+  "description": "Translate plain text between source and target languages.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100–500 calls / day by API",
+  "terms": "The free plan covers all APIs without a card or expiration. Kiprio lists a range of 100 to 500 calls per API each day. The amount specific to translation is unconfirmed.",
+  "docs": "https://kiprio.com/blog/best-free-translation-api/",
+  "source": "https://kiprio.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/translate/"
+  ],
+  "tags": [
+    "language translation",
+    "localization",
+    "multilingual"
+  ]
+}

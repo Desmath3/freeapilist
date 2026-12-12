@@ -1,0 +1,23 @@
+{
+  "slug": "steem",
+  "name": "Steem",
+  "provider": "Steem",
+  "category": "blockchain",
+  "description": "Read Steem’s current block number, timestamp and network properties.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public Steem node accepts read-only JSON-RPC calls without account credentials. The reference gives no fixed request allowance for the public node.",
+  "docs": "https://developers.steem.io/api/condenser_api/get_dynamic_global_properties.html",
+  "source": "https://developers.steem.io/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /"
+  ],
+  "tags": [
+    "social blockchain",
+    "network metadata",
+    "json-rpc",
+    "block height"
+  ]
+}

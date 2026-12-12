@@ -1,0 +1,26 @@
+{
+  "slug": "greek-mythology-sparta",
+  "name": "Greek Mythology & Sparta",
+  "provider": "Acenes of Sparta",
+  "category": "books",
+  "description": "Look up Greek gods, heroes and monsters and see which ancient sources mention them.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free JSON lexicon",
+  "terms": "No signup or key is required. Entries use CC BY 4.0. Include the attribution supplied in each response and link to the lexicon, including for commercial use.",
+  "docs": "https://acenes-of-sparta.pages.dev/api/",
+  "source": "https://acenes-of-sparta.pages.dev/api/v1/entries/medusa.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/entries.json",
+    "GET /api/v1/entries/{id}.json",
+    "GET /api/v1/categories/{category}.json"
+  ],
+  "tags": [
+    "greek mythology",
+    "classics",
+    "sparta",
+    "lexicon"
+  ]
+}

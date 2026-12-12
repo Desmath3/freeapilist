@@ -1,0 +1,26 @@
+{
+  "slug": "ipdata",
+  "name": "ipdata.free",
+  "provider": "ipdata",
+  "category": "geolocation",
+  "description": "Retrieve country, network and city details for a visitor’s IP address.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Each calling IP gets 1,000 city-level lookups a day. Country and ASN results remain available without a cap. Commercial projects must credit ipdata.",
+  "docs": "https://ipdata.co/free",
+  "source": "https://ipdata.co/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{ip}"
+  ],
+  "tags": [
+    "ip lookup",
+    "asn",
+    "country",
+    "geoip"
+  ]
+}

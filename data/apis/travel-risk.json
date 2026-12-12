@@ -1,0 +1,26 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "slug": "travel-risk",
+  "name": "Travel Risk API",
+  "provider": "Travel Risk API",
+  "description": "Browse country risk indicators and government travel advisories.",
+  "terms": "The free key covers 100 risk calls daily and 3,000 aviation calls monthly. No card is required. Commercial use is a paid feature. Consult official advisories for travel.",
+  "docs": "https://travelriskapi.com/docs",
+  "source": "https://travelriskapi.com/pricing",
+  "endpoints": [
+    "GET /api/v1/countries/codes"
+  ],
+  "tags": [
+    "travel",
+    "advisories",
+    "countries",
+    "risk"
+  ]
+}

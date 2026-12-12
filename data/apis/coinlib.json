@@ -1,0 +1,25 @@
+{
+  "slug": "coinlib",
+  "name": "Coinlib Editorial API",
+  "provider": "Coinlib",
+  "category": "cryptocurrency",
+  "description": "Find cryptocurrency explainers, coin FAQs and editorial coverage.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No hard rate limit",
+  "terms": "Coinlib allows commercial use of its editorial feed, with attribution and a source link when quoting. Avoid full-article republication. There is no hard rate cap. Live prices and market figures are excluded from this API.",
+  "docs": "https://coinlib.io/for-agents",
+  "source": "https://coinlib.io/for-agents",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/analysis",
+    "GET /api/v1/coins/{slug}/faqs"
+  ],
+  "tags": [
+    "coin guides",
+    "crypto news",
+    "editorial",
+    "coin facts"
+  ]
+}

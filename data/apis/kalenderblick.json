@@ -1,0 +1,25 @@
+{
+  "category": "calendar",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "kalenderblick",
+  "name": "Kalenderblick",
+  "provider": "Kalenderblick",
+  "description": "Look up regional holidays and school breaks in German-speaking Europe.",
+  "terms": "Read static JSON without a key. Credit kalenderblick.de when reusing the data, including in commercial projects. School vacation coverage varies by region and year.",
+  "docs": "https://kalenderblick.de/api/",
+  "source": "https://kalenderblick.de/api/",
+  "endpoints": [
+    "GET /api/feiertage/{land}/{gebiet}/{jahr}.json",
+    "GET /api/schulferien/{land}/{gebiet}/{jahr}.json",
+    "GET /api/index.json"
+  ],
+  "tags": [
+    "Germany",
+    "Austria",
+    "Switzerland",
+    "school holidays"
+  ]
+}

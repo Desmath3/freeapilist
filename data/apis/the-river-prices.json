@@ -1,0 +1,25 @@
+{
+  "slug": "the-river-prices",
+  "name": "The River Prices",
+  "provider": "The River",
+  "category": "cryptocurrency",
+  "description": "Read current tokenized stock prices and their daily percentage changes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The public price feed allows 60 requests per minute per IP for this endpoint. Follow Retry-After on busy responses. Trading and network fees fall outside this free market-data feed.",
+  "docs": "https://app.theriver.markets/docs",
+  "source": "https://app.theriver.markets/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/public/prices"
+  ],
+  "tags": [
+    "tokenized stocks",
+    "market prices",
+    "daily change"
+  ]
+}

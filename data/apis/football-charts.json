@@ -1,0 +1,26 @@
+{
+  "slug": "football-charts",
+  "name": "Football Charts",
+  "provider": "Football Charts",
+  "category": "sports",
+  "description": "Look up league tables, fixtures and results across 98 soccer leagues.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 200,
+    "period": "day"
+  },
+  "terms": "Confirm your email to raise the free key from 100 to 200 daily requests. All keys on one email share the cap. Personal use covers two seasons and requires attribution.",
+  "docs": "https://www.football-charts.com/developers",
+  "source": "https://www.football-charts.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/leagues/{slug}/table/",
+    "GET /api/v1/leagues/{slug}/results/"
+  ],
+  "tags": [
+    "soccer",
+    "fixtures",
+    "standings"
+  ]
+}

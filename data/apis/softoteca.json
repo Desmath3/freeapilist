@@ -1,0 +1,27 @@
+{
+  "slug": "softoteca",
+  "name": "Softoteca",
+  "provider": "Softoteca",
+  "category": "business",
+  "description": "Compare software sold in Brazil by features, category and prices in reais.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "The public catalog is read-only. Each IP shares the 120-request minute limit across the API and MCP server. Product details identify their sources.",
+  "docs": "https://softoteca.com.br/v1",
+  "source": "https://softoteca.com.br/v1/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/software",
+    "GET /v1/software/{slug}"
+  ],
+  "tags": [
+    "Brazil",
+    "software catalog",
+    "pricing",
+    "SaaS"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "hebcal",
+  "name": "Hebcal",
+  "provider": "Hebcal",
+  "category": "calendar",
+  "description": "Convert Hebrew and Gregorian dates and find Jewish holidays and readings.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 90,
+    "period": "10 seconds"
+  },
+  "terms": "Credit Hebcal.com when using the calendar data under CC BY 4.0. Requests above 90 in a 10-second window may be throttled. Space out batch requests.",
+  "docs": "https://www.hebcal.com/home/developer-apis",
+  "source": "https://www.hebcal.com/home/219/hebrew-date-converter-rest-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /converter",
+    "GET /hebcal"
+  ],
+  "tags": [
+    "Hebrew dates",
+    "Jewish holidays",
+    "Gregorian calendar",
+    "date conversion"
+  ]
+}

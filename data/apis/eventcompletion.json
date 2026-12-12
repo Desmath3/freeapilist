@@ -1,0 +1,24 @@
+{
+  "slug": "eventcompletion",
+  "name": "EventCompletion",
+  "provider": "EventCompletion",
+  "category": "calendar",
+  "description": "Find dates and progress for sports events, festivals and trade shows.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public event list supports status, category and language filters. Return up to 100 events per page and cite the relevant event page when sharing results. No separate REST rate cap is documented.",
+  "docs": "https://eventcompletion.com/openapi.json",
+  "source": "https://eventcompletion.com/agents",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/events",
+    "GET /calendar/{slug}.ics"
+  ],
+  "tags": [
+    "festivals",
+    "sports events",
+    "trade shows",
+    "iCalendar"
+  ]
+}

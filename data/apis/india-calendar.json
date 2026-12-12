@@ -1,0 +1,26 @@
+{
+  "slug": "india-calendar",
+  "name": "India Calendar API",
+  "provider": "India Calendar API",
+  "category": "calendar",
+  "description": "Find gazetted and restricted holidays for India’s central and state governments.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Each IP can make 100 requests per 15 minutes. Date ranges can span up to five calendar years. The server may take about a minute to respond after a period of inactivity.",
+  "docs": "https://calendar-api-web.vercel.app/docs",
+  "source": "https://calendar-api-web.vercel.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/holidays",
+    "GET /v1/date/is-holiday",
+    "GET /v1/holidays/range"
+  ],
+  "tags": [
+    "India",
+    "public holidays",
+    "gazetted holidays",
+    "state calendars"
+  ]
+}

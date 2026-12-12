@@ -1,0 +1,24 @@
+{
+  "slug": "spotwave",
+  "name": "SpotWave",
+  "provider": "SpotWave",
+  "category": "environment",
+  "description": "List supported electricity markets and retrieve spot prices over a time range.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public market data",
+  "terms": "Keyless reads are rate limited. Back off on rejected requests and avoid polling more often than every 15 minutes. Credit SpotWave with a link when publishing results.",
+  "docs": "https://spotwave.eu/api-docs",
+  "source": "https://spotwave.eu/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/meta/markets",
+    "GET /api/spotprice"
+  ],
+  "tags": [
+    "electricity",
+    "energy markets",
+    "bidding zones"
+  ]
+}

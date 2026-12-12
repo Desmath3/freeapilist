@@ -1,0 +1,27 @@
+{
+  "slug": "universalis",
+  "name": "Universalis",
+  "provider": "Universalis",
+  "category": "games",
+  "description": "Look up Final Fantasy XIV worlds and aggregated in-game item prices.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25,
+    "period": "second"
+  },
+  "terms": "The API permits bursts of 50 requests per second and limits each IP to eight simultaneous connections. World and item identifiers are game-specific.",
+  "docs": "https://docs.universalis.app/index",
+  "source": "https://github.com/Universalis-FFXIV/Universalis",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/worlds",
+    "GET /api/v2/data-centers",
+    "GET /api/v2/aggregated/{worldDcRegion}/{itemIds}"
+  ],
+  "tags": [
+    "final fantasy xiv",
+    "market board",
+    "items"
+  ]
+}

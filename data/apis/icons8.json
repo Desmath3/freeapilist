@@ -1,0 +1,25 @@
+{
+  "slug": "icons8",
+  "name": "Icons8 Image URLs",
+  "provider": "Icons8",
+  "category": "art-design",
+  "description": "Embed a PNG icon by specifying its name, style, color and size in a URL.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "PNG icons up to 100 × 100 px",
+  "terms": "The free license covers PNG icons up to 100 × 100 px with a visible Icons8 link, including commercial projects. Redistribution is prohibited. Ads, merchandise and templates need written consent. App integrations have separate terms.",
+  "docs": "https://img.icons8.com/",
+  "source": "https://icons8.com/license",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{name}",
+    "GET /{style}/{name}/{size}"
+  ],
+  "tags": [
+    "icons",
+    "png",
+    "interface design",
+    "cdn"
+  ]
+}

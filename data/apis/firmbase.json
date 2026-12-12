@@ -1,0 +1,28 @@
+{
+  "slug": "firmbase",
+  "name": "Firmbase KBO API",
+  "provider": "Firmbase",
+  "category": "business",
+  "description": "Search Belgian companies, check VAT numbers and read Gazette notices.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "A key without a subscription allows 100 calls a day and five a minute. No card is required. Annual accounts and the change feed require a paid plan.",
+  "docs": "https://firmbase.be/en/api/docs",
+  "source": "https://firmbase.be/en/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/companies",
+    "GET /v1/companies/{number}/publications"
+  ],
+  "tags": [
+    "belgium",
+    "kbo",
+    "company register",
+    "vat",
+    "gazette"
+  ]
+}

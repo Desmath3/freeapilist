@@ -1,0 +1,26 @@
+{
+  "slug": "tourneyradar",
+  "name": "TourneyRadar",
+  "provider": "TourneyRadar",
+  "category": "sports",
+  "description": "Discover over-the-board chess tournaments by country or search term.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "terms": "The public tournament index is free without signup. An optional key raises the rate limit. The project updates event coverage weekly.",
+  "docs": "https://github.com/AnayDhawan/tourneyradar-api/blob/main/README.md",
+  "source": "https://tourneyradar-api.vercel.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/tournaments",
+    "GET /v1/countries"
+  ],
+  "tags": [
+    "chess",
+    "tournaments",
+    "events"
+  ]
+}

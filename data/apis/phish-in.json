@@ -1,0 +1,23 @@
+{
+  "slug": "phish-in",
+  "name": "Phish.in",
+  "provider": "Phish.in",
+  "category": "music",
+  "description": "Explore the Phish concert archive by tour and tour identifier.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The v2 catalog is free to read without a key. The archive requests considerate use and gives no fixed quota or service guarantee.",
+  "docs": "https://phish.in/api/v2/swagger_doc",
+  "source": "https://phish.in/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/tours",
+    "GET /api/v2/tours/{slug}"
+  ],
+  "tags": [
+    "concerts",
+    "tours",
+    "setlists"
+  ]
+}

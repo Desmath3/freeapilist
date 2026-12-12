@@ -1,0 +1,49 @@
+name: Directory checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24.21.0'
+          cache: npm
+      - name: Check sponsorship edit permissions
+        if: github.event_name == 'pull_request'
+        shell: bash
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          SPONSOR_GUARD: 'true'
+          SPONSOR_MAINTAINERS: ${{ vars.SPONSOR_MAINTAINERS }}
+          SPONSOR_APP_LOGIN: ${{ vars.SPONSOR_APP_LOGIN }}
+        run: |
+          # Compare GitHub's merge commit with its base. A rename or removal counts too.
+          if git diff --quiet --no-renames "$BASE" HEAD -- data/sponsors.json; then
+            exit 0
+          else
+            test "$?" -eq 1
+          fi
+          git show "$BASE:scripts/sponsor-guard.mjs" | node --input-type=module
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm test
+      - run: npm run check
+      - run: npm run build
+      - run: npm run test:sponsor-build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e

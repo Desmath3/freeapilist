@@ -1,0 +1,27 @@
+{
+  "slug": "openfootapi",
+  "name": "OpenFoot API",
+  "provider": "OpenFoot API",
+  "category": "sports",
+  "description": "Find football competitions, fixtures, results and league standings.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "Starter keys allow 60 requests per minute. Preserve source attribution and follow each competition’s license. Live events and lineups require a paid tier.",
+  "docs": "https://openfootapi.com/docs",
+  "source": "https://openfootapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/competitions",
+    "GET /v1/standings",
+    "GET /v1/matches"
+  ],
+  "tags": [
+    "football",
+    "soccer",
+    "standings"
+  ]
+}

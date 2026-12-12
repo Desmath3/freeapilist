@@ -1,0 +1,24 @@
+{
+  "slug": "la-metro-gtfs",
+  "name": "LA Metro Schedule Feed",
+  "provider": "Los Angeles County Metropolitan Transportation Authority",
+  "category": "transport",
+  "description": "Load scheduled Los Angeles Metro bus service from the agency’s published GTFS archive.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public GTFS schedule",
+  "terms": "The public schedule archive needs no key. Check the dates in each release. Access to the agency’s separate real-time partner APIs is outside this listing.",
+  "docs": "https://developer.metro.net/gtfs-schedule-data/",
+  "source": "https://gitlab.com/LACMTA/gtfs_bus/-/raw/master/gtfs_bus.zip",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /LACMTA/gtfs_bus/-/raw/master/gtfs_bus.zip"
+  ],
+  "tags": [
+    "los angeles",
+    "california",
+    "bus",
+    "gtfs"
+  ]
+}

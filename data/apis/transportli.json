@@ -1,0 +1,23 @@
+{
+  "slug": "transportli",
+  "name": "Transportli Estimates",
+  "provider": "Transportli",
+  "category": "transport",
+  "description": "Estimate a range of vehicle shipping prices for a route and trailer type.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public estimates",
+  "terms": "The estimate operation needs no API key and returns indicative ranges. Live carrier bids and booking use a separate authenticated workflow.",
+  "docs": "https://transportli.com/auto-transport/car-shipping-api/",
+  "source": "https://transportli.com/auto-transport/car-shipping-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/estimates"
+  ],
+  "tags": [
+    "shipping",
+    "vehicles",
+    "estimates"
+  ]
+}

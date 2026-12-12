@@ -1,0 +1,28 @@
+{
+  "slug": "art-institute-chicago",
+  "name": "Art Institute of Chicago",
+  "provider": "Art Institute of Chicago",
+  "category": "art-design",
+  "description": "Search the museum’s collection by title, artist and public-domain status.",
+  "auth": "header",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Anonymous reads allow 60 requests per minute. The museum asks for the project name and a contact email in AIC-User-Agent. Check the rights of each image and field before reuse. A local request without the header returned HTTP 403.",
+  "docs": "https://api.artic.edu/docs/",
+  "source": "https://api.artic.edu/api/v1/artworks/129884",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/artworks",
+    "GET /api/v1/artworks/{id}",
+    "GET /api/v1/artworks/search"
+  ],
+  "tags": [
+    "museum",
+    "collection",
+    "artwork",
+    "open access"
+  ]
+}

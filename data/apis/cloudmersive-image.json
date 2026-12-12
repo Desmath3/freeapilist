@@ -1,0 +1,25 @@
+{
+  "slug": "cloudmersive-image",
+  "name": "Cloudmersive Image Recognition",
+  "provider": "Cloudmersive",
+  "category": "ai",
+  "description": "Generate text descriptions of images for catalogs and media libraries.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 600,
+    "period": "month"
+  },
+  "terms": "The free tier includes 600 API calls per month with one request at a time and no expiration. Cloudmersive directs production uses to a premium subscription.",
+  "docs": "https://api.cloudmersive.com/docs/image.asp",
+  "source": "https://cloudmersive.com/faq",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /image/recognize/describe"
+  ],
+  "tags": [
+    "image captions",
+    "alt text",
+    "computer vision"
+  ]
+}

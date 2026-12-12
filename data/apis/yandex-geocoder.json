@@ -1,0 +1,25 @@
+{
+  "slug": "yandex-geocoder",
+  "name": "Yandex Maps Geocoder",
+  "provider": "Yandex",
+  "category": "geolocation",
+  "description": "Convert place names to coordinates for display on Yandex maps.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Under the Russian regional terms, eligible sites and apps must be freely accessible to the public. Display results only with the Yandex Maps JavaScript API. International pricing differs.",
+  "docs": "https://yandex.ru/maps-api/docs/geocoder-api/request.html",
+  "source": "https://yandex.ru/legal/maps_api/ru",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1"
+  ],
+  "tags": [
+    "yandex maps",
+    "geocoding",
+    "russia"
+  ]
+}

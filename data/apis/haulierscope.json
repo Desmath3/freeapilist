@@ -1,0 +1,24 @@
+{
+  "slug": "haulierscope",
+  "name": "HaulierScope",
+  "provider": "HaulierScope",
+  "category": "transport",
+  "description": "Compare UK traffic areas by operator licence and vehicle counts.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "1 / second after initial burst",
+  "terms": "Each connection allows an initial burst of 60 requests and replenishes one per second. Retain the Open Government Licence credit, file date and canonical link.",
+  "docs": "https://haulierscope.co.uk/developers",
+  "source": "https://haulierscope.co.uk/api/v1/areas",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/areas",
+    "GET /api/v1/areas/{area}"
+  ],
+  "tags": [
+    "freight",
+    "united kingdom",
+    "statistics"
+  ]
+}

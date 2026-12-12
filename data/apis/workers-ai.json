@@ -1,0 +1,24 @@
+{
+  "slug": "workers-ai",
+  "name": "Workers AI",
+  "provider": "Cloudflare",
+  "category": "ai",
+  "description": "Run hosted models for text generation, embeddings and image analysis.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Workers Free includes 10,000 Neurons per day, resetting at midnight UTC. Models consume different amounts of this compute allowance. Further calls fail until reset or upgrade.",
+  "docs": "https://developers.cloudflare.com/workers-ai/get-started/rest-api/",
+  "source": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /client/v4/accounts/{account_id}/ai/run/@cf/meta/llama-3.1-8b-instruct"
+  ],
+  "tags": [
+    "inference",
+    "llama",
+    "embeddings",
+    "serverless"
+  ],
+  "allowance": "10k Neurons / day"
+}

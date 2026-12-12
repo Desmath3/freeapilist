@@ -1,0 +1,24 @@
+{
+  "slug": "alchemy-ethereum",
+  "name": "Alchemy Ethereum API",
+  "provider": "Alchemy",
+  "category": "cryptocurrency",
+  "description": "Read the current Ethereum block height and other public chain metadata.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "30 million compute units / month",
+  "terms": "The free tier includes 30 million compute units a month with throughput of 300 units per second. Each JSON-RPC method has a compute cost. Use eth_blockNumber to read the latest block height.",
+  "docs": "https://www.alchemy.com/docs/chains/ethereum/ethereum-api-endpoints/eth-block-number",
+  "source": "https://www.alchemy.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v2/{apiKey}"
+  ],
+  "tags": [
+    "ethereum",
+    "rpc",
+    "block height",
+    "network data"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "immanuel-key-value",
+  "name": "Immanuel Key Value Store",
+  "provider": "Immanuel",
+  "description": "Store and retrieve short text values using a key for each application.",
+  "terms": "The service is free and requires an app key. Item keys can have up to 64 characters and values up to 1,024. Keep secrets out of stored data because values travel in URLs.",
+  "docs": "https://keyvalue.immanuel.co/",
+  "source": "https://keyvalue.immanuel.co/",
+  "endpoints": [
+    "GET /api/KeyVal/GetValue/{appKey}/{itemKey}"
+  ],
+  "tags": [
+    "key value",
+    "persistence",
+    "prototyping"
+  ],
+  "allowance": "1,024 characters per value"
+}

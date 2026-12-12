@@ -1,0 +1,26 @@
+{
+  "slug": "opentaxrate",
+  "name": "OpenTaxRate",
+  "provider": "OpenTaxRate",
+  "category": "finance",
+  "description": "Look up US sales tax rates and see which jurisdictions the service covers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "day"
+  },
+  "terms": "Keyless use is free for 10 lookups per minute and 300 per day per IP. It uses the provider’s own geocoders, so some addresses may not resolve. A paid key adds coverage and features.",
+  "docs": "https://opentaxrate.com/docs",
+  "source": "https://opentaxrate.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/coverage",
+    "GET /v1/rate"
+  ],
+  "tags": [
+    "sales tax",
+    "united states",
+    "jurisdictions"
+  ]
+}

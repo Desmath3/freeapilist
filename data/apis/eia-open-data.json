@@ -1,0 +1,25 @@
+{
+  "slug": "eia-open-data",
+  "name": "EIA Open Data",
+  "provider": "U.S. Energy Information Administration",
+  "category": "environment",
+  "description": "Query US electricity sales, fuel consumption and energy time series.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Variable request limits",
+  "terms": "Free registration provides an API key. EIA recommends staying below about 9,000 requests per hour and five per second under ideal conditions. Actual limits vary by route, demand and IP. Credit EIA as the source.",
+  "docs": "https://www.eia.gov/opendata/documentation.php",
+  "source": "https://www.eia.gov/opendata/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/electricity/retail-sales/data/",
+    "GET /v2/electricity/facility-fuel"
+  ],
+  "tags": [
+    "electricity",
+    "energy data",
+    "united states",
+    "fuel"
+  ]
+}

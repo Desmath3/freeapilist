@@ -1,0 +1,24 @@
+{
+  "slug": "browshot",
+  "name": "Browshot",
+  "provider": "Browshot",
+  "category": "development",
+  "description": "Capture web page screenshots at a chosen browser size or image width.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 free screenshots / month",
+  "terms": "A free account supplies the API key. The monthly allowance applies to the default free browser instance, number 12. Premium browser instances use paid credits.",
+  "docs": "https://browshot.com/api/documentation",
+  "source": "https://app.browshot.com/api/documentation",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/simple",
+    "GET /api/v1/instance/list"
+  ],
+  "tags": [
+    "screenshots",
+    "browser",
+    "thumbnails"
+  ]
+}

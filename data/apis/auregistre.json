@@ -1,0 +1,26 @@
+{
+  "slug": "auregistre",
+  "name": "Auregistre",
+  "provider": "Auregistre",
+  "category": "open-data",
+  "description": "Read the history of company filings published in the French official gazette.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Requests share an IP allowance. A changes query consumes one unit for each group of up to five companies. Retain the required source credits.",
+  "docs": "https://auregistre.fr/api",
+  "source": "https://auregistre.fr/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/company/{siren}/timeline",
+    "GET /api/changes"
+  ],
+  "tags": [
+    "france",
+    "companies",
+    "filings"
+  ]
+}

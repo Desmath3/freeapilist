@@ -1,0 +1,24 @@
+{
+  "slug": "seller-fee",
+  "name": "Seller Fee API",
+  "provider": "Narwhal APIs",
+  "category": "business",
+  "description": "Compare published seller fees for Etsy, Gumroad, PayPal and Stripe.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Free for reasonable request volumes. The provider gives no fixed request cap and recommends batching bulk work. Fee estimates link to the platform sources and include a rate date.",
+  "docs": "https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api",
+  "source": "https://seller-fee-api.narwhalapis.workers.dev/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/platforms"
+  ],
+  "tags": [
+    "marketplace fees",
+    "Gumroad",
+    "Etsy",
+    "PayPal",
+    "Stripe"
+  ]
+}

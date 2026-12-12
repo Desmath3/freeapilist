@@ -1,0 +1,24 @@
+{
+  "slug": "poststack",
+  "name": "PostStack",
+  "provider": "PostStack",
+  "category": "email",
+  "description": "List and reuse transactional email templates for your application.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "3,000 emails / month",
+  "terms": "Free accounts include one sending domain, five API keys and 14 days of logs. The monthly quota is a hard cap. External sends are limited to 10 in the first hour and 50 per 24 hours thereafter.",
+  "docs": "https://poststack.dev/docs/templates",
+  "source": "https://poststack.dev/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /templates",
+    "GET /templates/presets"
+  ],
+  "tags": [
+    "transactional email",
+    "templates",
+    "presets"
+  ]
+}

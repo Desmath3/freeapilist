@@ -1,0 +1,25 @@
+{
+  "slug": "bidledger",
+  "name": "Bidledger",
+  "provider": "Bidledger",
+  "category": "government",
+  "description": "Compare open European procurement notices by country and sector.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free daily JSON files",
+  "terms": "Fetch and cache the daily snapshot for local filtering. Expired tenders drop out of the feed. Data follows the European Commission’s open data policy.",
+  "docs": "https://jaydemks.github.io/bidledger/api.html",
+  "source": "https://jaydemks.github.io/bidledger/api.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /bidledger/api/countries.json",
+    "GET /bidledger/api/sectors.json",
+    "GET /bidledger/api/stats.json"
+  ],
+  "tags": [
+    "eu",
+    "procurement",
+    "tenders"
+  ]
+}

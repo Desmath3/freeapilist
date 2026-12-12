@@ -1,0 +1,25 @@
+{
+  "slug": "tickerz",
+  "name": "Tickerz",
+  "provider": "Tickerz",
+  "category": "open-data",
+  "description": "Read an employment index and inspect sources behind economic statistics.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Public reads share one per-IP limit. The provider permits personal and noncommercial use with attribution.",
+  "docs": "https://tickerz.com/docs",
+  "source": "https://tickerz.com/api/v1/indices/jobs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/indices/jobs"
+  ],
+  "tags": [
+    "employment",
+    "indicators",
+    "jobs"
+  ]
+}

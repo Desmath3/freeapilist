@@ -1,0 +1,26 @@
+{
+  "slug": "sirv",
+  "name": "Sirv",
+  "provider": "Sirv",
+  "category": "art-design",
+  "description": "Read image dimensions, file types and sizes for hosted media assets.",
+  "auth": "account",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "hour"
+  },
+  "terms": "Sirv’s free account includes 500 REST requests an hour and 0.5 GB of storage. API calls use a bearer token obtained with a client ID and secret. Image processing has separate limits.",
+  "docs": "https://sirv.com/help/rest-api/reference/files/file-info/",
+  "source": "https://sirv.com/help/rest-api/reference/rate-limits-and-errors/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/files/stat"
+  ],
+  "tags": [
+    "image hosting",
+    "metadata",
+    "dimensions",
+    "media storage"
+  ]
+}

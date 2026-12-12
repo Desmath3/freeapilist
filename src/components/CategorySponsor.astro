@@ -1,0 +1,30 @@
+---
+import { ArrowRight, Heart } from "@lucide/astro"
+import { sponsors } from "../lib/sponsors"
+import Promotion from "./Promotion.astro"
+interface Props {
+  category: { slug: string; name: string }
+}
+const { category } = Astro.props
+const placement = sponsors.categories[category.slug]
+---
+
+{placement ? (
+  <section class="feature-strip" id="category-promo">
+    <div class="feat-label">{placement.house ? "House pick" : "Sponsored"}</div>
+    <Promotion placement={placement} />
+    <a class="link" href={"/api/" + placement.slug + "/"}>
+      Details <ArrowRight size={15} />
+    </a>
+  </section>
+) : (
+  sponsors.inventoryKnown &&
+  sponsors.openCategories.includes(category.slug) && (
+    <div id="category-promo" class="category-call">
+      <Heart size={16} />
+      <a class="link" href={"/sponsor/book/?tier=category&cat=" + category.slug}>
+        Sponsor the {category.name} category <ArrowRight size={16} />
+      </a>
+    </div>
+  )
+)}

@@ -1,0 +1,26 @@
+{
+  "slug": "sports-jedi",
+  "name": "Sports Jedi",
+  "provider": "Sports Jedi",
+  "category": "sports",
+  "description": "List supported sports leagues and look up completed game scores.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "The free developer plan includes two keys and ten requests per minute. The league directory also works without a key. The daily allowance applies to keyed game requests.",
+  "docs": "https://api.sportsjedi.com/v1/docs",
+  "source": "https://api.sportsjedi.com/v1/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/leagues",
+    "GET /v1/games"
+  ],
+  "tags": [
+    "leagues",
+    "scoreboard",
+    "game results"
+  ]
+}

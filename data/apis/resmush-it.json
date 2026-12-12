@@ -1,0 +1,23 @@
+{
+  "slug": "resmush-it",
+  "name": "reSmush.it",
+  "provider": "reSmush.it",
+  "category": "art-design",
+  "description": "Optimize image file sizes with a configurable output quality setting.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "The API is free for personal use with images under 5 MB. No fixed call quota is specified, but excessive traffic may be blocked. Businesses must arrange commercial use separately.",
+  "docs": "https://resmush.it/api/",
+  "source": "https://resmush.it/terms-and-conditions/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /ws.php"
+  ],
+  "tags": [
+    "image compression",
+    "optimization",
+    "quality",
+    "file size"
+  ]
+}

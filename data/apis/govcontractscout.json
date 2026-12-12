@@ -1,0 +1,26 @@
+{
+  "slug": "govcontractscout",
+  "name": "GovContractScout",
+  "provider": "GovContractScout",
+  "category": "government",
+  "description": "Explore state procurement coverage and counts of US contract listings.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Free keys allow 100 requests per month at 30 per minute for evaluation and testing. The free tier excludes document links, sustained polling and production collection. A paid plan is required for those uses.",
+  "docs": "https://scout.govbidportals.com/docs/api",
+  "source": "https://scout.govbidportals.com/docs/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/states"
+  ],
+  "tags": [
+    "procurement",
+    "contracts",
+    "states",
+    "united states"
+  ]
+}

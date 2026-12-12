@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "html2pdf-app",
+  "name": "html2pdf.app",
+  "provider": "html2pdf.app",
+  "description": "Turn styled HTML into PDF files for reports and invoices.",
+  "terms": "The free plan includes 100 credits each month. Generated PDFs are limited to 1 MB. Create a free account to obtain an API key.",
+  "docs": "https://html2pdf.app/",
+  "source": "https://html2pdf.app/",
+  "endpoints": [
+    "POST /v1/generate"
+  ],
+  "tags": [
+    "html",
+    "pdf",
+    "reports",
+    "invoices"
+  ],
+  "allowance": "100 credits per month"
+}

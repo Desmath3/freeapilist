@@ -1,0 +1,22 @@
+{
+  "slug": "docker-hub",
+  "name": "Docker Hub",
+  "provider": "Docker",
+  "category": "development",
+  "description": "List public container image repositories in a Docker Hub namespace.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public repository listings work without signing in. Response headers show the applicable per-minute request budget and reset time. Docker image pulls have separate limits.",
+  "docs": "https://docs.docker.com/reference/api/hub/latest/operations/listNamespaceRepositories/",
+  "source": "https://docs.docker.com/reference/api/hub/latest/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/namespaces/{namespace}/repositories"
+  ],
+  "tags": [
+    "containers",
+    "docker images",
+    "repositories"
+  ]
+}

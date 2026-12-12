@@ -1,0 +1,22 @@
+{
+  "slug": "lifestep-email-validator",
+  "name": "LifeStep Email Validator",
+  "provider": "LifeStep",
+  "category": "email",
+  "description": "Check email syntax and domain plausibility without contacting the mailbox.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public API reference shows no key requirement or fixed request allowance. Checks are heuristic and cannot establish whether an inbox exists or can receive a message.",
+  "docs": "https://email.lifestep.io/docs",
+  "source": "https://email.lifestep.io/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /validate"
+  ],
+  "tags": [
+    "syntax",
+    "forms",
+    "input validation"
+  ]
+}

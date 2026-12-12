@@ -1,0 +1,25 @@
+{
+  "slug": "ygoprodeck",
+  "name": "Yu-Gi-Oh! API",
+  "provider": "YGOPRODeck",
+  "category": "games",
+  "description": "Search Yu-Gi-Oh! cards by name and browse their effects and sets.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "second"
+  },
+  "terms": "Cache the returned data locally and avoid directly embedding images from the API host. Exceeding the rate limit can block access for one hour.",
+  "docs": "https://ygoprodeck.com/api-guide/",
+  "source": "https://db.ygoprodeck.com/api-guide/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v7/cardinfo.php"
+  ],
+  "tags": [
+    "yu-gi-oh",
+    "trading cards",
+    "card sets"
+  ]
+}

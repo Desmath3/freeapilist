@@ -1,0 +1,25 @@
+{
+  "slug": "unpaywall",
+  "name": "Unpaywall",
+  "provider": "OurResearch",
+  "category": "science",
+  "description": "Check open-access availability and publication metadata for a DOI.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100000,
+    "period": "day"
+  },
+  "terms": "Every API request must include a contact email as a query parameter. Use a database snapshot for higher volume and check the terms before redistribution.",
+  "docs": "https://unpaywall.org/products/api",
+  "source": "https://unpaywall.org/legal/terms-of-service",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/{doi}"
+  ],
+  "tags": [
+    "open access",
+    "DOI",
+    "research papers"
+  ]
+}

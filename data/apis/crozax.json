@@ -1,0 +1,23 @@
+{
+  "slug": "crozax",
+  "name": "CROZAX",
+  "provider": "CROZAX",
+  "category": "finance",
+  "description": "Retrieve exchange rates alongside precious metal and fuel prices in a single feed.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free with linked attribution",
+  "terms": "Cache each response for at least one minute and link to CROZAX beside the figures. Heavy traffic is throttled. Reselling the data as a separate feed is prohibited.",
+  "docs": "https://crozax.com/press",
+  "source": "https://crozax.com/api/v1/rates",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/rates"
+  ],
+  "tags": [
+    "currencies",
+    "precious metals",
+    "fuel prices"
+  ]
+}

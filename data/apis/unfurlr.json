@@ -1,0 +1,26 @@
+{
+  "slug": "unfurlr",
+  "name": "unfurlr",
+  "provider": "unfurlr",
+  "category": "development",
+  "description": "Read a link preview with a page title, description, icon and Open Graph metadata.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The free account permits 500 requests a month and ten per minute. Request a key for standard metadata access. The public demo has a separate quota.",
+  "docs": "https://unfurlr.onrender.com/docs",
+  "source": "https://unfurlr.onrender.com/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/metadata",
+    "GET /v1/usage"
+  ],
+  "tags": [
+    "link preview",
+    "open graph",
+    "metadata"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "cosmyday",
+  "name": "CosmyDay Astrology",
+  "provider": "CosmyDay",
+  "category": "entertainment",
+  "description": "Find upcoming sky events and retrieve dated astrology content for calendars.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free with attribution",
+  "terms": "Display a visible link to CosmyDay wherever you use the data. No key is required. Cache responses and poll only when the underlying data changes.",
+  "docs": "https://cosmyday.com/api-docs",
+  "source": "https://cosmyday.com/api-docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /events/upcoming"
+  ],
+  "tags": [
+    "sky events",
+    "astrology",
+    "calendars"
+  ]
+}

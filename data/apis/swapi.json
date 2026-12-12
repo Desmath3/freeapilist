@@ -1,0 +1,25 @@
+{
+  "slug": "swapi",
+  "name": "Star Wars API",
+  "provider": "SWAPI.info",
+  "category": "entertainment",
+  "description": "Browse Star Wars films, characters, species, planets and starships.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "SWAPI.info publishes its Star Wars dataset as free JSON without a stated rate cap. The service gives no assurance of commercial rights to the underlying material.",
+  "docs": "https://swapi.info/documentation",
+  "source": "https://swapi.info/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/films",
+    "GET /api/people/{id}",
+    "GET /api/planets/{id}"
+  ],
+  "tags": [
+    "star wars",
+    "films",
+    "science fiction",
+    "characters"
+  ]
+}

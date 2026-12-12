@@ -1,0 +1,25 @@
+{
+  "slug": "timefoo",
+  "name": "TimeFoo",
+  "provider": "time.foo",
+  "category": "development",
+  "description": "Fetch the current time in a chosen timezone and format it as an ISO string or Unix timestamp.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "The limit applies per IP over 60 seconds. Observe Retry-After on HTTP 429. The provider advises against use for safety-critical timing.",
+  "docs": "https://time.foo/api/",
+  "source": "https://time.foo/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/now"
+  ],
+  "tags": [
+    "time",
+    "timezone",
+    "unix timestamp"
+  ]
+}

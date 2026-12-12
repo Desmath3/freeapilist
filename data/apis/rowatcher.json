@@ -1,0 +1,26 @@
+{
+  "slug": "rowatcher",
+  "name": "RoWatcher",
+  "provider": "RoWatcher",
+  "category": "games",
+  "description": "Read daily aggregate player counts and historical trends for Roblox games.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "The public API allows 500 requests per day per IP or 1,000 with a free key. The daily CSV covers up to 730 days per request under CC BY 4.0. Credit RoWatcher and link to the source page.",
+  "docs": "https://rowatcher.com/developers",
+  "source": "https://rowatcher.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/games/{id}/history.csv"
+  ],
+  "tags": [
+    "roblox",
+    "game analytics",
+    "player counts",
+    "csv"
+  ]
+}

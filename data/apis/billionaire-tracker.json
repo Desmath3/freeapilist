@@ -1,0 +1,25 @@
+{
+  "slug": "billionaire-tracker",
+  "name": "Billionaire Tracker",
+  "provider": "Billionaire Tracker",
+  "category": "finance",
+  "description": "Read estimated net worth and ranked positions for the top 25 billionaires.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "Free evaluation access covers the top 25 people and up to 10 results per call. Include the required attribution link. Commercial use, full rankings and historical data require a paid plan.",
+  "docs": "https://billionairetracker.us/developers",
+  "source": "https://billionairetracker.us/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/rankings"
+  ],
+  "tags": [
+    "net worth",
+    "wealth",
+    "rankings"
+  ]
+}

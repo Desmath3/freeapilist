@@ -1,0 +1,26 @@
+{
+  "slug": "eodhd",
+  "name": "EODHD",
+  "provider": "EOD Historical Data",
+  "category": "finance",
+  "description": "Get daily stock prices and historical trading volumes for a market symbol.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 20,
+    "period": "day"
+  },
+  "terms": "The personal free package covers one year of end-of-day prices, splits and dividends. Each end-of-day lookup costs one call. The daily budget resets at midnight GMT. Other operations may cost several calls.",
+  "docs": "https://eodhd.com/financial-apis/api-for-historical-data-and-volumes",
+  "source": "https://eodhd.com/help/plans",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/eod/{symbol}"
+  ],
+  "tags": [
+    "historical prices",
+    "stocks",
+    "volume",
+    "market data"
+  ]
+}

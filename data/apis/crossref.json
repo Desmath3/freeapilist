@@ -1,0 +1,25 @@
+{
+  "slug": "crossref",
+  "name": "Crossref",
+  "provider": "Crossref",
+  "category": "books",
+  "description": "Find publication dates, authors and references for books and articles by DOI.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Public access allows five DOI lookups or one search per second, with one request at a time. Metadata is generally reusable, but some abstracts carry copyright.",
+  "docs": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+  "source": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /works/{doi}",
+    "GET /works"
+  ],
+  "tags": [
+    "doi",
+    "citations",
+    "bibliography",
+    "journals"
+  ],
+  "allowance": "1 search / second"
+}

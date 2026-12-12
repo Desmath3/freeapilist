@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "optiic",
+  "name": "Optiic",
+  "provider": "Optiic",
+  "description": "Extract text from images and scanned PDFs with standard OCR.",
+  "terms": "The free Basic plan includes 100 credits without a card. Quotas reset each billing cycle. An image or PDF counts as one call. Paid features have separate trials.",
+  "docs": "https://optiic.dev/",
+  "source": "https://optiic.dev/pricing",
+  "endpoints": [
+    "POST /process"
+  ],
+  "tags": [
+    "ocr",
+    "scans",
+    "images",
+    "pdf"
+  ],
+  "allowance": "100 credits per billing cycle"
+}

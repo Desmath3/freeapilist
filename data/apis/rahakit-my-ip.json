@@ -1,0 +1,23 @@
+{
+  "slug": "rahakit-my-ip",
+  "name": "What Is My IP",
+  "provider": "RahaKit",
+  "category": "geolocation",
+  "description": "Return the calling connection’s public IP address and optional network or country fields.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Light use with per-IP limits",
+  "terms": "The endpoint accepts anonymous requests for the calling connection. There is no published numerical quota. Respect the Retry-After value on HTTP 429.",
+  "docs": "https://rahakit.com/what-is-my-ip/",
+  "source": "https://rahakit.com/what-is-my-ip/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/what-is-my-ip"
+  ],
+  "tags": [
+    "my ip",
+    "connectivity",
+    "ip address"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "portfolio-optimizer",
+  "name": "Portfolio Optimizer",
+  "provider": "Portfolio Optimizer",
+  "category": "finance",
+  "description": "Compute portfolio statistics and minimum-variance weights from supplied data.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The free public API accepts anonymous requests. It applies tighter limits to anonymous clients. Authenticated access can raise those limits. The calculation uses inputs supplied by the caller.",
+  "docs": "https://docs.portfoliooptimizer.io/index.html",
+  "source": "https://portfoliooptimizer.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/portfolios/optimization/minimum-variance"
+  ],
+  "tags": [
+    "statistics",
+    "covariance",
+    "portfolio math"
+  ]
+}

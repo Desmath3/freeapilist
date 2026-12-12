@@ -1,0 +1,27 @@
+{
+  "slug": "theaudiodb",
+  "name": "TheAudioDB",
+  "provider": "TheAudioDB",
+  "category": "entertainment",
+  "description": "Search for artists and retrieve album lists and discographies.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Use the shared free key from the documentation in the v1 URL. Free access covers selected methods at 30 requests per minute. Version 2 requires a paid subscription.",
+  "docs": "https://www.theaudiodb.com/free_music_api",
+  "source": "https://www.theaudiodb.com/free_music_api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/json/{key}/search.php",
+    "GET /api/v1/json/{key}/discography.php"
+  ],
+  "tags": [
+    "music",
+    "artists",
+    "albums",
+    "discography"
+  ]
+}

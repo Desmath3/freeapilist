@@ -1,0 +1,25 @@
+{
+  "slug": "cardbincheck",
+  "name": "CardBinCheck",
+  "provider": "CardBinCheck",
+  "category": "finance",
+  "description": "Identify the issuing bank, network and country associated with an issuer prefix.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "For evaluation, the free route allows 30 calls per minute and 100 per day per IP, with 400 hourly lookups shared across all anonymous callers. Cache results. Use issuer prefixes only and never send full card numbers.",
+  "docs": "https://cardbincheck.com/bin-lookup-api",
+  "source": "https://cardbincheck.com/bin-lookup-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/bin/{bin}"
+  ],
+  "tags": [
+    "bank identifiers",
+    "issuer identification",
+    "card networks"
+  ]
+}

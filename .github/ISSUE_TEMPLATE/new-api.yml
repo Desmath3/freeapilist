@@ -1,0 +1,46 @@
+name: Suggest a free API
+description: Share a public API or a product with a recurring free allowance.
+title: "Add API – "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the directory for the provider first. Suggest one product per issue, including its related endpoints. Please leave out credentials, referral links and personal account details.
+  - type: input
+    id: product
+    attributes:
+      label: API name and provider
+      placeholder: GitHub REST API by GitHub
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Official API documentation
+      placeholder: https://docs.github.com/en/rest
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Evidence of ongoing free access
+      description: Link to the provider’s pricing, rate limits or public access policy. You can reuse the documentation link if it covers this.
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: What can developers use for free?
+      description: Describe the use case, access requirements, limits and any restrictions on commercial use. Include billing requirements if you know them.
+      placeholder: Public repositories can be read without a key. The default limit is 60 calls per hour per IP.
+    validations:
+      required: true
+  - type: textarea
+    id: endpoints
+    attributes:
+      label: Example endpoint
+      description: Give a documented HTTP method and path. Omit query strings and secrets.
+      placeholder: GET /repos/{owner}/{repo}
+      render: text
+    validations:
+      required: true

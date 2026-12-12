@@ -1,0 +1,23 @@
+{
+  "slug": "marta-gtfs",
+  "name": "MARTA Schedule Feed",
+  "provider": "MARTA",
+  "category": "transport",
+  "description": "Read Atlanta bus and rail schedules, routes and stop data from a recurring GTFS feed.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public GTFS schedule",
+  "terms": "The public schedule archive requires no key. Check the effective date and refresh when service changes. The separate rail arrivals API requires registration.",
+  "docs": "https://www.itsmarta.com/app-developer-resources.aspx",
+  "source": "https://www.itsmarta.com/google_transit_feed/google_transit.zip",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /google_transit_feed/google_transit.zip"
+  ],
+  "tags": [
+    "atlanta",
+    "timetables",
+    "gtfs"
+  ]
+}

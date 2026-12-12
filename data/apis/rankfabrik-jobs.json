@@ -1,0 +1,25 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "rankfabrik-jobs",
+  "name": "RankFabrik Jobs",
+  "provider": "RankFabrik",
+  "description": "Search French job postings by occupation, area and publication window.",
+  "terms": "Each product gets 500 units a month with no card or expiry. Returned job postings use one unit each. Empty results are free.",
+  "docs": "https://rankfabrik.com/produits/emplois",
+  "source": "https://rankfabrik.com/inscription",
+  "endpoints": [
+    "GET /offres",
+    "GET /balayer"
+  ],
+  "tags": [
+    "france",
+    "jobs",
+    "occupations",
+    "vacancies"
+  ],
+  "allowance": "500 job postings per month"
+}

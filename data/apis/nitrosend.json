@@ -1,0 +1,23 @@
+{
+  "slug": "nitrosend",
+  "name": "Nitrosend",
+  "provider": "Nitrosend",
+  "category": "email",
+  "description": "Connect your app to transactional email and reusable message templates.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 emails / month",
+  "terms": "Free accounts start with 5,000 non-expiring emails, then receive 500 each month. The plan supports three brands and one custom sending domain. Sender limits can also apply. Extra volume requires a paid plan.",
+  "docs": "https://docs.nitrosend.com/integrations/rest-api",
+  "source": "https://nitrosend.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/my/messages"
+  ],
+  "tags": [
+    "transactional email",
+    "templates",
+    "notifications"
+  ]
+}

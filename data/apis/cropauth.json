@@ -1,0 +1,25 @@
+{
+  "slug": "cropauth",
+  "name": "cropauth",
+  "provider": "cropauth",
+  "category": "open-data",
+  "description": "Check the reporting dates and update status of public agricultural registers in Germany and France.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The free service limits each IP and has a shared daily budget. Preserve the supplied attribution and verify the current official register.",
+  "docs": "https://cropauth-api.axolo6.workers.dev/",
+  "source": "https://cropauth-api.axolo6.workers.dev/v1/status",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/status"
+  ],
+  "tags": [
+    "agriculture",
+    "public registers",
+    "metadata"
+  ]
+}

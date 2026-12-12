@@ -1,0 +1,25 @@
+{
+  "slug": "emailjs",
+  "name": "EmailJS",
+  "provider": "EmailJS",
+  "category": "email",
+  "description": "Test template-based contact forms with an email service you connect.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "month"
+  },
+  "terms": "The Free plan is for testing and includes two templates. Each request can carry up to 50 KB. The send endpoint allows one request per second. Requests stop at the monthly cap without overage charges.",
+  "docs": "https://www.emailjs.com/docs/rest-api/send/",
+  "source": "https://www.emailjs.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1.0/email/send"
+  ],
+  "tags": [
+    "templates",
+    "contact forms",
+    "testing"
+  ]
+}

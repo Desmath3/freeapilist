@@ -1,0 +1,27 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 3000,
+    "period": "week"
+  },
+  "slug": "ethplorer",
+  "name": "Ethplorer",
+  "provider": "Ethplorer",
+  "description": "Look up Ethereum token metadata and rankings for development projects.",
+  "terms": "The shared development key permits up to 2 requests per second, 20 per minute, 100 per hour, 1,000 per day and 3,000 per week. The provider recommends a personal key for production.",
+  "docs": "https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API",
+  "source": "https://github.com/EverexIO/Ethplorer/wiki/Ethplorer-API",
+  "endpoints": [
+    "GET /getTokenInfo/{address}",
+    "GET /getTopTokens"
+  ],
+  "tags": [
+    "Ethereum",
+    "tokens",
+    "ERC-20",
+    "rankings"
+  ]
+}

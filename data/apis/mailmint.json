@@ -1,0 +1,23 @@
+{
+  "slug": "mailmint",
+  "name": "MailMint",
+  "provider": "MintAPIs",
+  "category": "email",
+  "description": "Turn incoming email into structured fields for your application.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "300 parsed emails / month",
+  "terms": "Free accounts can parse 300 messages per calendar month without a card. Extra API parsing requests are refused. Incoming mail is still accepted and delivered, with parsing skipped until the quota resets.",
+  "docs": "https://mailmint.app.mintapis.com/docs",
+  "source": "https://mailmint.app.mintapis.com/#pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/usage"
+  ],
+  "tags": [
+    "email parsing",
+    "inbound email",
+    "webhooks"
+  ]
+}

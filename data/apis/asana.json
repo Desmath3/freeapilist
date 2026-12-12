@@ -1,0 +1,26 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 150,
+    "period": "minute"
+  },
+  "slug": "asana",
+  "name": "Asana API",
+  "provider": "Asana",
+  "description": "Read project lists and organize tasks in an Asana workspace.",
+  "terms": "The Personal plan is free for up to two users. Free workspaces allow 150 requests a minute per authorization token. Some operations have additional limits.",
+  "docs": "https://developers.asana.com/reference/getprojects",
+  "source": "https://developers.asana.com/docs/rate-limits",
+  "endpoints": [
+    "GET /api/1.0/projects"
+  ],
+  "tags": [
+    "tasks",
+    "projects",
+    "workspaces",
+    "collaboration"
+  ]
+}

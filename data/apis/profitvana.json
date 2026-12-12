@@ -1,0 +1,23 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "profitvana",
+  "name": "Profitvana",
+  "provider": "Profitvana",
+  "description": "Look up seller fee schedules for marketplaces and payment processors.",
+  "terms": "The free public API permits commercial use with credit and a link to Profitvana. Cache results and use the combined index for bulk reads. No fixed quota is stated.",
+  "docs": "https://www.profitvana.com/developers",
+  "source": "https://www.profitvana.com/developers",
+  "endpoints": [
+    "GET /api/v1/platforms",
+    "GET /api/v1/platforms/{slug}"
+  ],
+  "tags": [
+    "marketplace fees",
+    "payment processors",
+    "ecommerce"
+  ]
+}

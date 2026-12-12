@@ -1,0 +1,23 @@
+{
+  "slug": "brewpage",
+  "name": "BrewPage",
+  "provider": "BrewPage",
+  "category": "development",
+  "description": "Share temporary web pages from HTML or Markdown and set an expiry date.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Up to 30 days without an account",
+  "terms": "Send a User-Agent identifying your app and version. Anonymous pages can last up to 30 days, or up to 90 with a free profile. Expired content is deleted. Respect the per-IP retry interval.",
+  "docs": "https://brewpage.app/api",
+  "source": "https://brewpage.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/html"
+  ],
+  "tags": [
+    "html",
+    "markdown",
+    "temporary hosting"
+  ]
+}

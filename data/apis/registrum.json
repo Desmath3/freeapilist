@@ -1,0 +1,26 @@
+{
+  "slug": "registrum",
+  "name": "Registrum",
+  "provider": "Registrum",
+  "category": "open-data",
+  "description": "Find UK companies and access structured financial statements from Companies House.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "The free key allows 50 calls each month, 15 a day and 10 per minute. No card is required.",
+  "docs": "https://api.registrum.co.uk/docs",
+  "source": "https://api.registrum.co.uk/v1/plans",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search",
+    "GET /v1/company/{company_number}/financials"
+  ],
+  "tags": [
+    "companies house",
+    "uk",
+    "business"
+  ]
+}

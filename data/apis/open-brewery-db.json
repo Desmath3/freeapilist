@@ -1,0 +1,24 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "open-brewery-db",
+  "name": "Open Brewery DB",
+  "provider": "Open Brewery DB",
+  "description": "Find breweries by location and type or retrieve directory totals.",
+  "terms": "Public brewery records and directory statistics are free without a key. Use the project’s data exports for bulk downloads. No fixed request quota is published.",
+  "docs": "https://www.openbrewerydb.org/documentation",
+  "source": "https://www.openbrewerydb.org/",
+  "endpoints": [
+    "GET /v1/breweries",
+    "GET /v1/breweries/meta"
+  ],
+  "tags": [
+    "breweries",
+    "beer",
+    "locations",
+    "directory"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "cropden",
+  "name": "CropDen Image Sizes",
+  "provider": "CropDen",
+  "category": "art-design",
+  "description": "Look up recommended image dimensions and safe cropping areas for social posts.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public JSON data is cached for one hour and allows cross-origin requests. Give CropDen credit and a link under CC BY 4.0. Paid image editing tools are separate. No fixed call limit is specified.",
+  "docs": "https://github.com/geektao1024/social-media-image-sizes",
+  "source": "https://raw.githubusercontent.com/geektao1024/social-media-image-sizes/main/README.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/social-media-image-sizes.json"
+  ],
+  "tags": [
+    "social media",
+    "dimensions",
+    "crop",
+    "safe areas"
+  ]
+}

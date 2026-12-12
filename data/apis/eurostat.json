@@ -1,0 +1,23 @@
+{
+  "slug": "eurostat",
+  "name": "Eurostat Statistics",
+  "provider": "Eurostat",
+  "category": "open-data",
+  "description": "Compare European statistics by country, year and dataset dimension.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Eurostat provides free access to statistical data and metadata. Filter large datasets to reduce response times. The Statistics API returns JSON-stat 2.0.",
+  "docs": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-getting-started/api",
+  "source": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-introduction",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /eurostat/api/dissemination/statistics/1.0/data/{datasetCode}"
+  ],
+  "tags": [
+    "europe",
+    "statistics",
+    "json-stat",
+    "datasets"
+  ]
+}

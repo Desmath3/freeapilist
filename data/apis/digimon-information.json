@@ -1,0 +1,25 @@
+{
+  "slug": "digimon-information",
+  "name": "Digimon API",
+  "provider": "Shadow Smith",
+  "category": "games",
+  "description": "Find Digimon characters by name or evolution level.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public character lookup",
+  "terms": "Use the Vercel endpoint for new integrations. The project does not publish a fixed quota. Cache frequent queries and check image rights separately.",
+  "docs": "https://digimon-api.vercel.app/",
+  "source": "https://digimon-api.vercel.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/digimon",
+    "GET /api/digimon/name/{name}",
+    "GET /api/digimon/level/{level}"
+  ],
+  "tags": [
+    "Digimon",
+    "evolution",
+    "characters"
+  ]
+}

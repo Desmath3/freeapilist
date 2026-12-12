@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "sahifa",
+  "name": "Sahifa",
+  "provider": "Sahifa",
+  "description": "Create watermarked PDFs from HTML to test document layouts.",
+  "terms": "The ongoing Sandbox plan includes 100 renders a month and up to 10 a day. No card is needed. PDFs and images share the allowance and carry a watermark.",
+  "docs": "https://sahifa.dev/en/docs",
+  "source": "https://sahifa.dev/en/docs",
+  "endpoints": [
+    "POST /v3/convert/pdf"
+  ],
+  "tags": [
+    "pdf",
+    "html",
+    "sandbox",
+    "rendering"
+  ],
+  "allowance": "100 watermarked renders per month"
+}

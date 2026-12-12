@@ -1,0 +1,23 @@
+{
+  "slug": "sonarqube-cloud",
+  "name": "SonarQube Cloud",
+  "provider": "SonarSource",
+  "category": "development",
+  "description": "Read code quality measurements such as line count and complexity for your own projects.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "50,000 private lines of code",
+  "terms": "The Free plan supports basic analysis with a limit of 50,000 lines of private code per organization. Use a token with permission to view the project. Paid trial features have separate limits.",
+  "docs": "https://docs.sonarsource.com/sonarqube-cloud/appendices/web-api",
+  "source": "https://docs.sonarsource.com/sonarqube-cloud/administering-sonarcloud/managing-subscription/subscription-plans",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/measures/component"
+  ],
+  "tags": [
+    "code quality",
+    "metrics",
+    "sonarcloud"
+  ]
+}

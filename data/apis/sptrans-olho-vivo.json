@@ -1,0 +1,23 @@
+{
+  "slug": "sptrans-olho-vivo",
+  "name": "Olho Vivo",
+  "provider": "SPTrans",
+  "category": "transport",
+  "description": "Find São Paulo bus lines and stops by name or route number.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The city provides free API access after registration. Create an application in the SPTrans portal and authenticate with its token before searching. Use a secure connection for credentials.",
+  "docs": "https://www.sptrans.com.br/desenvolvedores/api-do-olho-vivo-guia-de-referencia/documentacao-api/",
+  "source": "https://coleta.prefeitura.sp.gov.br/web/mobilidade/w/prefeitura-conquista-dois-pr%C3%AAmios-nacionais-de-mobilidade-com-aqu%C3%A1tico-sp-e-transpar%C3%AAncia-de-dados",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2.1/Linha/Buscar",
+    "GET /v2.1/Parada/Buscar"
+  ],
+  "tags": [
+    "brazil",
+    "sao paulo",
+    "bus"
+  ]
+}

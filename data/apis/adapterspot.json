@@ -1,0 +1,25 @@
+{
+  "slug": "adapterspot",
+  "name": "AdapterSpot",
+  "provider": "AdapterSpot",
+  "category": "ai",
+  "description": "Read power adapter labels and check electrical requirements for devices.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 label reads / month",
+  "terms": "A free API key includes 10 label reads each month. Looking up requirements from known ratings or listing connector types does not use a label read.",
+  "docs": "https://adapterspot.com/en/api/",
+  "source": "https://adapterspot.com/en/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/label",
+    "GET /v1/requirements"
+  ],
+  "tags": [
+    "electronics",
+    "labels",
+    "ocr",
+    "power adapters"
+  ]
+}

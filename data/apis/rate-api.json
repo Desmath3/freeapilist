@@ -1,0 +1,25 @@
+{
+  "slug": "rate-api",
+  "name": "Rate-API",
+  "provider": "Rate-API",
+  "category": "finance",
+  "description": "Look up the latest currency conversion table and select a subset of symbols.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2500,
+    "period": "month"
+  },
+  "terms": "The permanent free plan allows 2,500 requests per month and ten per minute with hourly updates. No card is required. The 14-day Pro introduction temporarily adds features.",
+  "docs": "https://rate-api.com/docs/api",
+  "source": "https://rate-api.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/latest"
+  ],
+  "tags": [
+    "currency converter",
+    "exchange rates",
+    "foreign exchange"
+  ]
+}

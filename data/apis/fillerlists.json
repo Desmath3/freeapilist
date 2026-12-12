@@ -1,0 +1,26 @@
+{
+  "slug": "fillerlists",
+  "name": "FillerLists",
+  "provider": "FillerLists",
+  "category": "anime",
+  "description": "Check whether an episode is filler, mixed, anime canon or manga canon.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free episode lookups",
+  "terms": "Public lookups need no key. Credit FillerLists and its sources, link the CC BY-SA 4.0 license, mark changes and share adapted data under the same license. Episode notes and summaries are excluded. No fixed quota is listed.",
+  "docs": "https://fillerlists.com/data",
+  "source": "https://fillerlists.com/data",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/shows",
+    "GET /api/v1/shows/{slug}",
+    "GET /api/v1/shows/{slug}/episodes/{n}"
+  ],
+  "tags": [
+    "episodes",
+    "filler",
+    "story arcs",
+    "canon"
+  ]
+}

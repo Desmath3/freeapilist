@@ -1,0 +1,25 @@
+{
+  "slug": "crime-data-catalog",
+  "name": "Crime Data API",
+  "provider": "Crime Data API",
+  "category": "government",
+  "description": "Check city coverage, source licenses and update dates for public safety data.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The free plan returns HTTP 429 at its limit. Credit each city and its license. The terms prohibit using the data to screen individuals or determine eligibility.",
+  "docs": "https://crimedata.dev/docs",
+  "source": "https://crimedata.dev/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/cities"
+  ],
+  "tags": [
+    "city coverage",
+    "public data",
+    "data sources"
+  ]
+}

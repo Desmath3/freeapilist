@@ -1,0 +1,24 @@
+{
+  "slug": "qrx",
+  "name": "QRX API",
+  "provider": "QRX Codes",
+  "category": "development",
+  "description": "Create illustrated QR codes and check the status of an existing design.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "42 codes / day",
+  "terms": "The no-card free plan covers 42 codes per day, shared between the app and the API. Scans wait five seconds before redirecting. Editable destinations and full scan analytics require a paid plan.",
+  "docs": "https://qrx.codes/developers/docs/reference",
+  "source": "https://qrx.codes/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/codes/{id}",
+    "POST /v1/codes"
+  ],
+  "tags": [
+    "qr art",
+    "qr codes",
+    "illustrations"
+  ]
+}

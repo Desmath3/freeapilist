@@ -1,0 +1,23 @@
+{
+  "slug": "pixela",
+  "name": "Pixela",
+  "provider": "Pixela",
+  "category": "productivity",
+  "description": "Build contribution-style graphs for a habit or activity and retrieve graph definitions.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free core features",
+  "terms": "Most features are free with a user token. Supporter features are separate. Check the usage restrictions for unattended integrations.",
+  "docs": "https://docs.pixe.la/entry/get-graph",
+  "source": "https://pixe.la/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/users/{username}/graphs"
+  ],
+  "tags": [
+    "habits",
+    "graphs",
+    "activity"
+  ]
+}

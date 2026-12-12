@@ -1,0 +1,23 @@
+{
+  "slug": "sanctions-source-lists",
+  "name": "Sanctions Screening API",
+  "provider": "Data and APIs",
+  "category": "finance",
+  "description": "See the sanctions lists covered by the provider and their publication dates.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 shared tokens / month",
+  "terms": "A free key includes 500 tokens a month without a card. Each source directory read costs one token. The catalog lists source coverage and update dates. Consult the original publisher for authoritative records.",
+  "docs": "https://dataandapis.com/apis/sanctions",
+  "source": "https://dataandapis.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/lists"
+  ],
+  "tags": [
+    "source metadata",
+    "sanctions lists",
+    "publication dates"
+  ]
+}

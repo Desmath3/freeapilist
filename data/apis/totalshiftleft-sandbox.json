@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "totalshiftleft-sandbox",
+  "name": "TotalShiftLeft Sandbox",
+  "provider": "TotalShiftLeft",
+  "description": "Practice REST and GraphQL requests against a simulated product catalog.",
+  "terms": "The free sandbox shares sample data across REST, GraphQL and SOAP within a session. Test data expires after 30 minutes of inactivity.",
+  "docs": "https://demo.totalshiftleft.ai/ui",
+  "source": "https://demo.totalshiftleft.ai/ui",
+  "endpoints": [
+    "GET /api/v1/products",
+    "GET /graphql"
+  ],
+  "tags": [
+    "mock products",
+    "graphql",
+    "soap",
+    "rest"
+  ]
+}

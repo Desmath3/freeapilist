@@ -1,0 +1,25 @@
+{
+  "slug": "stromberg",
+  "name": "Stromberg API",
+  "provider": "Stromberg API",
+  "category": "entertainment",
+  "description": "Explore episodes, characters and German dialogue from Stromberg.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The developer offers free JSON routes without authentication. No fixed request quota or commercial license for series material is stated.",
+  "docs": "https://stromberg-api.de/",
+  "source": "https://stromberg-api.de/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/episodes",
+    "GET /api/characters",
+    "GET /api/episodes/{id}"
+  ],
+  "tags": [
+    "stromberg",
+    "german",
+    "television",
+    "episodes"
+  ]
+}

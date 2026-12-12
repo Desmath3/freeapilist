@@ -1,0 +1,23 @@
+{
+  "slug": "isro-community",
+  "name": "ISRO Spacecraft Catalog",
+  "provider": "ISRO API community",
+  "category": "science",
+  "description": "Explore a community index of Indian spacecraft and space centers.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public catalog reads need no key. The community project publishes no fixed quota or update schedule. Check original agency sources for current information.",
+  "docs": "https://isro.vercel.app/",
+  "source": "https://github.com/isro/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/centres",
+    "GET /api/spacecrafts"
+  ],
+  "tags": [
+    "India",
+    "spacecraft",
+    "space centers"
+  ]
+}

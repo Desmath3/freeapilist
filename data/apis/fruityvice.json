@@ -1,0 +1,22 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "fruityvice",
+  "name": "Fruityvice",
+  "provider": "Fruityvice",
+  "description": "Look up fruit families and nutrients per 100 grams by fruit name or ID.",
+  "terms": "Public fruit lookups need no key. The documentation gives no fixed request allowance.",
+  "docs": "https://www.fruityvice.com/",
+  "source": "https://www.fruityvice.com/",
+  "endpoints": [
+    "GET /api/fruit/{name}"
+  ],
+  "tags": [
+    "fruit",
+    "nutrition",
+    "botany"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "trifecta-oscillator",
+  "name": "Trifecta Oscillator",
+  "provider": "Trifecta Signals",
+  "category": "finance",
+  "description": "Read daily market breadth measurements and their historical time series.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Daily public feed",
+  "terms": "The feed updates after the market close. Display the linked credit “Market Oscillator by Trifecta Signals” when showing it. Values before October 2018 are reconstructed. The sample code has a separate license.",
+  "docs": "https://github.com/trifectasignals/oscillator-feed",
+  "source": "https://github.com/trifectasignals/oscillator-feed",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /oscillator.json"
+  ],
+  "tags": [
+    "market breadth",
+    "daily indicators",
+    "history"
+  ]
+}

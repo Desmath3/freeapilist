@@ -1,0 +1,23 @@
+{
+  "slug": "aquanode",
+  "name": "Aquanode Marketplace",
+  "provider": "Aquanode",
+  "category": "development",
+  "description": "Compare listed cloud GPUs by region, specifications, price and availability.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free marketplace data",
+  "terms": "The public catalog needs no key or account. The provider asks clients to poll reasonably and does not promise a fixed limit. GPU rentals are separate from the catalog.",
+  "docs": "https://docs.aquanode.io/docs/api/marketplace",
+  "source": "https://docs.aquanode.io/docs/api/marketplace",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/marketplace"
+  ],
+  "tags": [
+    "GPU pricing",
+    "cloud computing",
+    "availability"
+  ]
+}

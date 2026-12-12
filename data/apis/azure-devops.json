@@ -1,0 +1,23 @@
+{
+  "slug": "azure-devops",
+  "name": "Azure DevOps Services",
+  "provider": "Microsoft",
+  "category": "development",
+  "description": "List development projects visible to an authorized Azure DevOps user.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "First 5 Basic users free",
+  "terms": "Basic includes the first five users in an organization. Project listings are limited to projects the caller can access. Additional seats and optional services have separate prices.",
+  "docs": "https://learn.microsoft.com/en-us/rest/api/azure/devops/core/projects/list?view=azure-devops-rest-7.1",
+  "source": "https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{organization}/_apis/projects"
+  ],
+  "tags": [
+    "Azure DevOps",
+    "projects",
+    "Microsoft Entra"
+  ]
+}

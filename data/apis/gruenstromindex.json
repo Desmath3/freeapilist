@@ -1,0 +1,23 @@
+{
+  "slug": "gruenstromindex",
+  "name": "GrünstromIndex",
+  "provider": "STROMDAO",
+  "category": "environment",
+  "description": "Forecast the hourly availability of renewable electricity in Germany.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public forecasts accept a German postal code without an API key. Corrently also offers free access tokens. The published operation does not set a fixed request quota or specify commercial licensing.",
+  "docs": "https://console.corrently.io/gsi.html",
+  "source": "https://console.corrently.io/index.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2.0/gsi/prediction"
+  ],
+  "tags": [
+    "renewable power",
+    "germany",
+    "green energy",
+    "energy mix"
+  ]
+}

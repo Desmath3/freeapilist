@@ -1,0 +1,23 @@
+{
+  "slug": "w3c-html-checker",
+  "name": "W3C HTML Checker",
+  "provider": "W3C",
+  "category": "development",
+  "description": "Check HTML markup and retrieve validation messages as JSON for build reports.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Shared public validation service",
+  "terms": "Use the current Nu HTML Checker for new projects. Keep automated traffic modest on the public instance and avoid sending private HTML. Run a local instance for bulk validation.",
+  "docs": "https://validator.w3.org/docs/api.html",
+  "source": "https://validator.w3.org/about.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /nu/"
+  ],
+  "tags": [
+    "markup",
+    "w3c validator",
+    "html validation"
+  ]
+}

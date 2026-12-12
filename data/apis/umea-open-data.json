@@ -1,0 +1,23 @@
+{
+  "slug": "umea-open-data",
+  "name": "OpenDataUmeå",
+  "provider": "Umeå Municipality",
+  "category": "open-data",
+  "description": "Browse open datasets published by the Swedish municipality of Umeå.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free dataset catalog",
+  "terms": "Public catalog metadata is available without a key. Check the licence on each individual dataset.",
+  "docs": "https://opendata.umea.se/api/",
+  "source": "https://opendata.umea.se/api/explore/v2.1/catalog/datasets?limit=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/explore/v2.1/catalog/datasets"
+  ],
+  "tags": [
+    "sweden",
+    "umea",
+    "municipal"
+  ]
+}

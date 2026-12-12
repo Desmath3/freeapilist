@@ -1,0 +1,27 @@
+{
+  "slug": "sudokumax",
+  "name": "Sudokumax",
+  "provider": "Sudokumax",
+  "category": "games",
+  "description": "Generate Sudoku puzzles, check uniqueness and analyze difficulty.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 6000,
+    "period": "minute"
+  },
+  "terms": "Free accounts allow 6,000 authenticated requests per minute and up to 20 puzzles per request. Other shared limits can apply without automatic overages. Credit Sudokumax with a visible link online or print its web address offline.",
+  "docs": "https://sudokumax.com/developers",
+  "source": "https://sudokumax.com/developers/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/generate",
+    "POST /api/v1/check"
+  ],
+  "tags": [
+    "sudoku",
+    "puzzles",
+    "logic",
+    "difficulty"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "slug": "emissaoja",
+  "name": "emissaoja",
+  "provider": "emissaoja",
+  "description": "Issue Brazilian electronic service invoices and retrieve their PDFs.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1 service invoice per month",
+  "terms": "Eligible Brazilian MEI and Simples Nacional businesses get one invoice per month without a card. Connecting the tax portal imports 90 days of records. Protect access credentials.",
+  "docs": "https://emissaoja.com.br/docs/",
+  "source": "https://emissaoja.com.br/termos/",
+  "endpoints": [
+    "GET /v1/notas/{origem}/{id}/pdf"
+  ],
+  "tags": [
+    "brazil",
+    "invoices",
+    "nfs-e",
+    "pdf"
+  ]
+}

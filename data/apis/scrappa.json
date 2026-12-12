@@ -1,0 +1,23 @@
+{
+  "slug": "scrappa",
+  "name": "Scrappa",
+  "provider": "Scrappa",
+  "category": "books",
+  "description": "Search Google Books by author, title or ISBN and retrieve book metadata through Scrappa.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 credits / month",
+  "terms": "Verify your email to receive the recurring credit balance. A successful search spends credits. Charges vary by endpoint and extra prepaid packs are optional.",
+  "docs": "https://scrappa.co/apis/google-books-api",
+  "source": "https://scrappa.co/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/google/books/search"
+  ],
+  "tags": [
+    "books",
+    "isbn",
+    "book search"
+  ]
+}

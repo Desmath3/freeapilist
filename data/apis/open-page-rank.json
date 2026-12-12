@@ -1,0 +1,23 @@
+{
+  "slug": "open-page-rank",
+  "name": "Open Page Rank",
+  "provider": "Keywords Everywhere",
+  "category": "development",
+  "description": "Read domain authority scores and historical rankings for SEO reporting.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "30,000 domains / month",
+  "terms": "The no-card Free plan includes 30,000 domains a month and up to 100 unique domains per request. Each valid domain counts once per request. Excess requests are declined without consuming quota.",
+  "docs": "https://keywordseverywhere.com/openpagerank/docs",
+  "source": "https://keywordseverywhere.com/openpagerank",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/domains/bulk"
+  ],
+  "tags": [
+    "seo",
+    "page rank",
+    "authority scores"
+  ]
+}

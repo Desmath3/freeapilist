@@ -1,0 +1,26 @@
+{
+  "slug": "oyyi",
+  "name": "OYYI API",
+  "provider": "OYYI",
+  "category": "development",
+  "description": "Resize images, process PDFs and convert media through a single API.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 300,
+    "period": "hour"
+  },
+  "terms": "Free accounts get 300 media requests per rolling hour and 500 AI calls per month, shared with MCP. Files are limited to 50 MB per request. The provider describes this no-card plan for prototypes, staging and personal projects.",
+  "docs": "https://oyyi.xyz/docs",
+  "source": "https://oyyi.xyz/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /image/resize"
+  ],
+  "tags": [
+    "resize",
+    "pdf",
+    "image processing",
+    "media"
+  ]
+}

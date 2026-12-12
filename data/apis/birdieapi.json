@@ -1,0 +1,24 @@
+{
+  "slug": "birdieapi",
+  "name": "BirdieAPI",
+  "provider": "BirdieAPI",
+  "category": "sports",
+  "description": "Explore professional golf tournaments, host courses and event schedules.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "500 credits per month",
+  "terms": "Each tournament list or schedule request costs one credit. The free balance renews monthly. Commercial apps may show derived results but may not resell the feed.",
+  "docs": "https://birdieapi.com/docs",
+  "source": "https://birdieapi.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/list_tournaments",
+    "POST /v1/get_schedule"
+  ],
+  "tags": [
+    "golf",
+    "PGA Tour",
+    "tournaments"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "shotkiln",
+  "name": "Shotkiln",
+  "provider": "Shotkiln",
+  "category": "development",
+  "description": "Render watermarked screenshots, PDFs and social preview cards from your own pages.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "10 renders / day",
+  "terms": "Without a key, each network can render ten items per day. An optional free key allows 100 watermarked renders per month, up to 30 per day and five requests per minute.",
+  "docs": "https://shotkiln.com/docs",
+  "source": "https://shotkiln.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/screenshot",
+    "POST /v1/pdf",
+    "GET /v1/og"
+  ],
+  "tags": [
+    "pdf",
+    "screenshots",
+    "open graph"
+  ]
+}

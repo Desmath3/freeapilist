@@ -1,0 +1,25 @@
+{
+  "slug": "findlocal",
+  "name": "FindLocal",
+  "provider": "FindLocal",
+  "category": "events",
+  "description": "Search local listings by city and date range for a calendar or neighborhood guide.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "Free keys allow up to 30 requests per minute with a hard stop at 100 per month. Display a link to FindLocal alongside event results and include each image credit when supplied.",
+  "docs": "https://findlocal.community/docs",
+  "source": "https://findlocal.community/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/events"
+  ],
+  "tags": [
+    "local events",
+    "city calendar",
+    "weekend"
+  ]
+}

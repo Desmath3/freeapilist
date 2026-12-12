@@ -1,0 +1,25 @@
+{
+  "slug": "inpe-queimadas",
+  "name": "Queimadas",
+  "provider": "INPE",
+  "category": "geolocation",
+  "description": "Map recent satellite fire detections across Brazil and the Amazon.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free KML feeds",
+  "terms": "INPE publishes rolling three-day feeds and daily fire observations for mapping clients. The public data guide does not state a numeric request cap.",
+  "docs": "https://terrabrasilis.dpi.inpe.br/queimadas/portal/pages/secao_downloads/tutorial-gearth/index.html",
+  "source": "https://www.gov.br/inpe/pt-br/acesso-a-informacao/perguntas-frequentes/principais-produtos-e-servicos-do-inpe/monitoramento-do-territorio-queimadas/os-produtos-de-queimadas-do",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /queimadas/queimadas/focos/kml/focos_AMZ_Legal_3dias.kml",
+    "GET /queimadas/queimadas/focos/kml/focos_diario_web.kml"
+  ],
+  "tags": [
+    "brazil",
+    "wildfire",
+    "satellites",
+    "kml"
+  ]
+}

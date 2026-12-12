@@ -1,0 +1,28 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "slug": "present-of-ai",
+  "name": "Present of AI",
+  "provider": "Present of AI",
+  "description": "Search AI companies, current job openings and dated industry news.",
+  "terms": "Open GET routes require no key and allow 60 requests a minute per IP. Reuse under CC BY 4.0 requires credit to Present of AI and a link to the source page.",
+  "docs": "https://presentofai.com/developers/api",
+  "source": "https://presentofai.com/developers/data",
+  "endpoints": [
+    "GET /api/v1/jobs",
+    "GET /api/v1/companies",
+    "GET /api/v1/news"
+  ],
+  "tags": [
+    "ai",
+    "companies",
+    "jobs",
+    "news"
+  ]
+}

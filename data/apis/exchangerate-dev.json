@@ -1,0 +1,25 @@
+{
+  "slug": "exchangerate-dev",
+  "name": "exchangerate.dev",
+  "provider": "Nusantara Ventures",
+  "category": "finance",
+  "description": "Use delayed exchange rates and a month of daily history for currency conversion.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 5000,
+    "period": "month"
+  },
+  "terms": "The free key permits ten requests per minute and 5,000 per month. Market rates are delayed 15 minutes. Commercial display requires a visible linked credit. Keyless use is limited to ten requests per minute and 100 per hour per IP.",
+  "docs": "https://exchangerate.dev/docs",
+  "source": "https://exchangerate.dev/free-plan-limits",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/latest/{base}"
+  ],
+  "tags": [
+    "forex",
+    "foreign exchange",
+    "daily history"
+  ]
+}

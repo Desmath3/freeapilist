@@ -1,0 +1,28 @@
+{
+  "slug": "open-library",
+  "name": "Open Library",
+  "provider": "Internet Archive",
+  "category": "books",
+  "description": "Search for books by title or author and compare editions of the same work.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "terms": "Use the free API for individual lookups. An app name and contact in User-Agent raise the limit to three requests per second. Use monthly dumps for bulk data.",
+  "docs": "https://openlibrary.org/dev/docs/api/search",
+  "source": "https://openlibrary.org/developers/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search.json",
+    "GET /works/{id}.json",
+    "GET /authors/{id}.json"
+  ],
+  "tags": [
+    "isbn",
+    "authors",
+    "editions",
+    "library catalog"
+  ]
+}

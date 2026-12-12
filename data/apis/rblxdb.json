@@ -1,0 +1,24 @@
+{
+  "slug": "rblxdb",
+  "name": "rblxdb",
+  "provider": "rblxdb",
+  "category": "games",
+  "description": "Look up Roblox song and decal IDs with catalog verification timestamps.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "The keyless API is free for noncommercial use. Cache results locally and link to rblxdb where you display them. The catalog refreshes hourly and has no fixed quota for reasonable use.",
+  "docs": "https://rblxdb.com/developers",
+  "source": "https://rblxdb.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/songs",
+    "GET /api/v1/decals"
+  ],
+  "tags": [
+    "roblox",
+    "music",
+    "decals",
+    "catalog"
+  ]
+}

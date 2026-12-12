@@ -1,0 +1,24 @@
+{
+  "slug": "the-subtitle-db",
+  "name": "The Subtitle DB",
+  "provider": "The Subtitle DB",
+  "category": "entertainment",
+  "description": "Find available subtitle languages for a film or series by TMDB ID.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The project offers free title lookups without a key or a fixed lookup rate limit. Credit the service in your app. Text search requires a key and separate limits apply to file downloads.",
+  "docs": "https://thesubtitledb.org/developer/api",
+  "source": "https://github.com/thesubtitledb/subtitledb-integrations",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/by-tmdb/movie/{id}",
+    "GET /v1/by-tmdb/tv/{id}"
+  ],
+  "tags": [
+    "subtitles",
+    "tmdb",
+    "metadata",
+    "languages"
+  ]
+}

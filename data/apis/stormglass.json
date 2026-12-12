@@ -1,0 +1,25 @@
+{
+  "slug": "stormglass",
+  "name": "Stormglass",
+  "provider": "Stormglass.io",
+  "category": "weather",
+  "description": "Get marine forecasts for waves, tides, wind and weather conditions.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "day"
+  },
+  "terms": "The no-card free account provides ten requests daily for evaluation and noncommercial use. Commercial applications require a qualifying paid subscription.",
+  "docs": "https://docs.stormglass.io/",
+  "source": "https://stormglass.io/faq/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/weather/point"
+  ],
+  "tags": [
+    "marine weather",
+    "waves",
+    "wind"
+  ]
+}

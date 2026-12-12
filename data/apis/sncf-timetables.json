@@ -1,0 +1,25 @@
+{
+  "slug": "sncf-timetables",
+  "name": "SNCF API",
+  "provider": "SNCF",
+  "category": "transport",
+  "description": "Find the geographic coverage of French rail timetable data and discover train schedules.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "terms": "Register for an authentication token. The free allowance is capped daily. SNCF does not include the RATP metro timetable in this service.",
+  "docs": "https://numerique.sncf.com/faq/api/",
+  "source": "https://numerique.sncf.com/faq/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/coverage"
+  ],
+  "tags": [
+    "france",
+    "rail",
+    "schedules"
+  ]
+}

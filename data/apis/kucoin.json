@@ -1,0 +1,24 @@
+{
+  "slug": "kucoin",
+  "name": "KuCoin Market Data",
+  "provider": "KuCoin",
+  "category": "cryptocurrency",
+  "description": "Look up listed digital currencies and their supported blockchain networks.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "2,000 weight units / 30 seconds",
+  "terms": "The public API shares a 2,000-unit budget per IP every 30 seconds. The currency catalog uses three units per call. Private account operations are outside this listing.",
+  "docs": "https://www.kucoin.com/docs-new/v2/rest/ua/currencies",
+  "source": "https://www.kucoin.com/docs-new/rate-limit-rule-uta",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/ua/v2/asset/currencies"
+  ],
+  "tags": [
+    "crypto assets",
+    "KuCoin",
+    "currency metadata",
+    "networks"
+  ]
+}

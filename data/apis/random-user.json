@@ -1,0 +1,23 @@
+{
+  "slug": "random-user",
+  "name": "Random User Generator",
+  "provider": "Random User Generator",
+  "category": "development",
+  "description": "Create sample user profiles with names, addresses and profile photos.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The free public API returns up to 5,000 generated profiles per request. Supply a seed to reproduce the same set of test users.",
+  "docs": "https://randomuser.me/documentation",
+  "source": "https://randomuser.me/documentation",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/"
+  ],
+  "tags": [
+    "test data",
+    "users",
+    "profiles",
+    "mock data"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "riot-data-dragon",
+  "name": "Riot Games Data Dragon",
+  "provider": "Riot Games",
+  "category": "games",
+  "description": "Find League of Legends patch versions, regional releases and champion data.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "terms": "Public Data Dragon files can be read without a key. Player-facing products require registration and Riot’s disclaimer. Monetization requires an approved or acknowledged product and a free access tier.",
+  "docs": "https://developer.riotgames.com/docs/lol",
+  "source": "https://developer.riotgames.com/docs/lol#data-dragon",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/versions.json",
+    "GET /realms/na.json"
+  ],
+  "tags": [
+    "league of legends",
+    "riot games",
+    "patches",
+    "champions"
+  ]
+}

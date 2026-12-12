@@ -1,0 +1,26 @@
+{
+  "slug": "pvgis",
+  "name": "PVGIS",
+  "provider": "European Commission Joint Research Centre",
+  "category": "environment",
+  "description": "Estimate solar power generation from a location, installed capacity and system losses.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "second"
+  },
+  "terms": "Use the versioned PVGIS interface without a key. Stay below 30 calls per second per IP and back off when the server is busy. Use a server-side client for browser applications.",
+  "docs": "https://joint-research-centre.ec.europa.eu/pvgis-photovoltaic-geographical-information-system/getting-started-pvgis/api-non-interactive-service",
+  "source": "https://joint-research-centre.ec.europa.eu/pvgis-photovoltaic-geographical-information-system/getting-started-pvgis/api-non-interactive-service",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v5_3/PVcalc",
+    "GET /api/v5_3/seriescalc"
+  ],
+  "tags": [
+    "photovoltaics",
+    "solar energy",
+    "irradiance"
+  ]
+}

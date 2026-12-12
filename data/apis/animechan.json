@@ -1,0 +1,28 @@
+{
+  "slug": "animechan",
+  "name": "Animechan",
+  "provider": "Animechan",
+  "category": "anime",
+  "description": "Look up anime series details and find quotes by title or character.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "terms": "All endpoints share 100 free requests per IP address each day. Credit Animechan where appropriate. The original rights holders retain ownership of quotes and series information.",
+  "docs": "https://animechan.io/docs",
+  "source": "https://animechan.io/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/anime/{id}",
+    "GET /v1/quotes",
+    "GET /v1/quotes/random"
+  ],
+  "tags": [
+    "quotes",
+    "characters",
+    "episode count",
+    "series"
+  ]
+}

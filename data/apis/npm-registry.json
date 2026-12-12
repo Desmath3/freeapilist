@@ -1,0 +1,24 @@
+{
+  "slug": "npm-registry",
+  "name": "npm Registry API",
+  "provider": "npm",
+  "category": "development",
+  "description": "Find public JavaScript package metadata, versions and distribution tags.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public package and version metadata can be read from registry.npmjs.org without logging in. The reference does not promise a fixed read quota. Private packages and publishing use separate access rules.",
+  "docs": "https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md",
+  "source": "https://github.com/npm/registry/blob/main/docs/REGISTRY-API.md",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{package}",
+    "GET /{package}/{version}"
+  ],
+  "tags": [
+    "javascript",
+    "node.js",
+    "packages",
+    "version metadata"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "geokeo",
+  "name": "Geokeo",
+  "provider": "Geokeo",
+  "category": "geolocation",
+  "description": "Convert a place name to coordinates and resolve coordinates to an address.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2500,
+    "period": "day"
+  },
+  "terms": "The free plan includes 2,500 API requests daily. The allowance resets at midnight UTC, and the service may throttle requests above the quota. Sign up for an API key.",
+  "docs": "https://geokeo.com/documentation.php",
+  "source": "https://geokeo.com/documentation.php",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /geocode/v1/search.php",
+    "GET /geocode/v1/reverse.php"
+  ],
+  "tags": [
+    "geocoding",
+    "reverse geocoding",
+    "places"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "the-dog-api",
+  "name": "TheDogAPI",
+  "provider": "That API Company",
+  "category": "animals",
+  "description": "Search dog breeds by name and look up individual breeds by ID.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10,
+    "period": "minute"
+  },
+  "terms": "The free plan covers learning and hobby projects. Send a key in the x-api-key header. Commercial use and the full breed dataset require a paid plan. Separate licensing rules govern data storage and reuse.",
+  "docs": "https://docs.thedogapi.com/docs/intro",
+  "source": "https://docs.thedogapi.com/docs/authorization",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/breeds",
+    "GET /v1/breeds/search",
+    "GET /v1/breeds/{id}"
+  ],
+  "tags": [
+    "dogs",
+    "breeds",
+    "pets",
+    "hobby projects"
+  ]
+}

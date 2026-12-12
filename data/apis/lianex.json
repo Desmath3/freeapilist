@@ -1,0 +1,23 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "lianex",
+  "name": "Lianex",
+  "provider": "Lianex",
+  "description": "Search cached Australian product listings and compare prices in AUD.",
+  "terms": "Public reads need no account. Results are drawn from stored listings and may change between pages. Respect the rate-limit headers for each caller.",
+  "docs": "https://lianex.ai/developers",
+  "source": "https://lianex.ai/developers",
+  "endpoints": [
+    "GET /api/public/search",
+    "GET /api/public/products"
+  ],
+  "tags": [
+    "australia",
+    "product catalog",
+    "price comparison"
+  ]
+}

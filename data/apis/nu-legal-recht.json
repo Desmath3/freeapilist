@@ -1,0 +1,25 @@
+{
+  "slug": "nu-legal-recht",
+  "name": "nu:legal Deutsches Recht",
+  "provider": "nu:legal",
+  "category": "government",
+  "description": "Browse German legislation and compare versions of statutory provisions.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The free public JSON service requires no key. Identify automated clients accurately, cache responses and preserve attribution fields. The general API has no fixed limit, but bulk traffic may be throttled. Bulk AI training is reserved.",
+  "docs": "https://recht.nulegal.eu/developers",
+  "source": "https://recht.nulegal.eu/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/laws",
+    "GET /v1/law/{abbrev}",
+    "GET /v1/norm/{abbrev}/{ref}/versions"
+  ],
+  "tags": [
+    "germany",
+    "legislation",
+    "law",
+    "statutes"
+  ]
+}

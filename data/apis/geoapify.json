@@ -1,0 +1,24 @@
+{
+  "slug": "geoapify",
+  "name": "Geoapify Geocoding",
+  "provider": "Geoapify",
+  "category": "geolocation",
+  "description": "Turn a street address or place name into coordinates and a formatted address.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The free account includes 3,000 credits per day and up to five requests per second. Display attribution for Geoapify and the original data sources.",
+  "docs": "https://apidocs.geoapify.com/docs/geocoding/forward-geocoding/",
+  "source": "https://www.geoapify.com/pricing/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/geocode/search"
+  ],
+  "tags": [
+    "forward geocoding",
+    "addresses",
+    "latitude",
+    "longitude"
+  ],
+  "allowance": "3,000 credits / day"
+}

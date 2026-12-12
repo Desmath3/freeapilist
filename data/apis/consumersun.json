@@ -1,0 +1,23 @@
+{
+  "slug": "consumersun",
+  "name": "ConsumerSun Recalls",
+  "provider": "ConsumerSun",
+  "category": "open-data",
+  "description": "Browse a combined feed of product recall notices from US government agencies.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free recall feed",
+  "terms": "Credit ConsumerSun and identify the issuing agency. Link to the official notice and make clear the compiled feed is independent.",
+  "docs": "https://consumersun.com/data/openapi.json",
+  "source": "https://consumersun.com/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/recalls.json"
+  ],
+  "tags": [
+    "recalls",
+    "consumer products",
+    "public notices"
+  ]
+}

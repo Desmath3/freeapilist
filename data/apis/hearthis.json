@@ -1,0 +1,23 @@
+{
+  "slug": "hearthis",
+  "name": "hearthis.at API",
+  "provider": "hearthis.at",
+  "category": "music",
+  "description": "Browse the music categories and genres available on hearthis.at.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public catalog reads",
+  "terms": "Use the public read host and preserve the trailing slash. The service applies per-IP limits and returns HTTP 429 when exceeded. Publishing requires Premium.",
+  "docs": "https://hearthis.at/api/",
+  "source": "https://hearthis.at/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /categories/"
+  ],
+  "tags": [
+    "genres",
+    "electronic music",
+    "categories"
+  ]
+}

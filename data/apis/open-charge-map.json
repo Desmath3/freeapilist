@@ -1,0 +1,23 @@
+{
+  "slug": "open-charge-map",
+  "name": "Open Charge Map",
+  "provider": "Open Charge Map",
+  "category": "transport",
+  "description": "Find electric vehicle charging locations and inspect available connector types.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free community service",
+  "terms": "Register an application for a free key. Identify your client, cache responses and preserve operator attribution. Review data licences for commercial use.",
+  "docs": "https://openchargemap.org/develop/api",
+  "source": "https://openchargemap.org/site/develop/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/poi/"
+  ],
+  "tags": [
+    "electric vehicles",
+    "charging",
+    "connectors"
+  ]
+}

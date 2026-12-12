@@ -1,0 +1,24 @@
+{
+  "slug": "fundbiz",
+  "name": "FundBiz Data API",
+  "provider": "FundBiz",
+  "category": "finance",
+  "description": "Compare published UK business lending terms and market rate snapshots.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "FundBiz offers free read-only access under CC BY 4.0. Credit FundBiz and link to its Lender Index. Per-IP limits apply without a published count. Typical rates are indicative.",
+  "docs": "https://fundbiz.co.uk/data/api/",
+  "source": "https://fundbiz.co.uk/data/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/lenders",
+    "GET /api/rates"
+  ],
+  "tags": [
+    "uk",
+    "lenders",
+    "business finance",
+    "interest rates"
+  ]
+}

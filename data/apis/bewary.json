@@ -1,0 +1,25 @@
+{
+  "slug": "bewary",
+  "name": "Bewary",
+  "provider": "Bewary",
+  "category": "security",
+  "description": "Check a suspicious link for scam indicators and show a risk verdict before a user opens it.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "Free keys receive 1,000 credits on the first of each month at UTC midnight. A standard URL lookup costs one credit and a deep lookup costs 30. No card is required.",
+  "docs": "https://bewary.app/docs",
+  "source": "https://bewary.app/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/url"
+  ],
+  "tags": [
+    "scam detection",
+    "phishing prevention",
+    "link safety"
+  ]
+}

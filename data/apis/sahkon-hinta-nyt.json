@@ -1,0 +1,23 @@
+{
+  "slug": "sahkon-hinta-nyt",
+  "name": "Sähkön hinta nyt",
+  "provider": "Sähkön hinta nyt",
+  "category": "environment",
+  "description": "Read the current Finnish electricity spot price as JSON or a plain number for a home automation display.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The open price feed requires no key. The integrations page does not specify a fixed quota. Cache the current interval and check whether the returned price includes VAT.",
+  "docs": "https://xn--shknhintanyt-gcb8w.org/integraatiot/",
+  "source": "https://xn--shknhintanyt-gcb8w.org/integraatiot/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/now",
+    "GET /v1/now.txt"
+  ],
+  "tags": [
+    "finland",
+    "electricity",
+    "nord pool"
+  ]
+}

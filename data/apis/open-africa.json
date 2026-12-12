@@ -1,0 +1,23 @@
+{
+  "slug": "open-africa",
+  "name": "openAFRICA",
+  "provider": "openAFRICA",
+  "category": "open-data",
+  "description": "Discover public data about African countries and find the original publishing organizations.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free metadata search",
+  "terms": "Public catalog search is keyless. Each dataset carries its own licence and availability conditions.",
+  "docs": "https://open.africa/",
+  "source": "https://open.africa/api/3/action/package_search?rows=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "africa",
+    "ckan",
+    "datasets"
+  ]
+}

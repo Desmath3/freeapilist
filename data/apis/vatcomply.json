@@ -1,0 +1,28 @@
+{
+  "slug": "vatcomply",
+  "name": "VATcomply",
+  "provider": "VATcomply",
+  "category": "finance",
+  "description": "Read exchange rates and currency metadata alongside EU VAT validation in one API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 2,
+    "period": "second"
+  },
+  "terms": "The public API requires no account. Each IP can make two requests per second. Cache frequently requested data and pause on HTTP 429. VAT checks rely on the availability of external registries.",
+  "docs": "https://www.vatcomply.com/api/exchange-rates/",
+  "source": "https://www.vatcomply.com/rate-limiting/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /rates",
+    "GET /currencies",
+    "GET /vat"
+  ],
+  "tags": [
+    "eu vat",
+    "currency rates",
+    "vat numbers",
+    "european central bank"
+  ]
+}

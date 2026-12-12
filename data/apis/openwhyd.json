@@ -1,0 +1,22 @@
+{
+  "slug": "openwhyd",
+  "name": "Openwhyd",
+  "provider": "Openwhyd",
+  "category": "music",
+  "description": "Discover tracks shared by the Openwhyd community across genres.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Request JSON format for public genre charts. The default page contains 20 posts. The guide gives no fixed request quota.",
+  "docs": "https://openwhyd.github.io/openwhyd/API.html",
+  "source": "https://openwhyd.github.io/openwhyd/API",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /hot/{genre}"
+  ],
+  "tags": [
+    "discovery",
+    "genres",
+    "charts"
+  ]
+}

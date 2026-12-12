@@ -1,0 +1,24 @@
+{
+  "slug": "safereel",
+  "name": "SafeReel",
+  "provider": "SafeReel",
+  "category": "ai",
+  "description": "Flag potentially unsuitable images and videos for content moderation.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,000 images + 25 videos / month",
+  "terms": "The free tier allows 1,000 images per month, with 500 per day and one request per second. Video limits are 25 files and 100 minutes per month, with a 10-minute cap per file.",
+  "docs": "https://safereel.ai/docs",
+  "source": "https://safereel.ai/docs",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/check",
+    "POST /v1/videos"
+  ],
+  "tags": [
+    "content moderation",
+    "image classification",
+    "video moderation"
+  ]
+}

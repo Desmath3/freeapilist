@@ -1,0 +1,22 @@
+{
+  "slug": "iseven",
+  "name": "isEven",
+  "provider": "isEven API",
+  "category": "science",
+  "description": "Check whether a nonnegative integer is even in a playful demo API.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public tier covers integers from 0 through 999,999. Responses can include an ad alongside the result. The site does not promise a fixed request allowance.",
+  "docs": "https://isevenapi.xyz/",
+  "source": "https://isevenapi.xyz/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/iseven/{number}/"
+  ],
+  "tags": [
+    "integers",
+    "parity",
+    "education"
+  ]
+}

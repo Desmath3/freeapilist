@@ -1,0 +1,24 @@
+{
+  "slug": "dotasense-timings",
+  "name": "DotaSense Timings",
+  "provider": "DotaSense",
+  "category": "games",
+  "description": "Load a structured schedule of Dota 2 match events into a practice timer.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public JSON and CSV reference",
+  "terms": "The files describe standard match timing. Cache the dataset and check its review date and freshness flags when game updates change the schedule.",
+  "docs": "https://dotasense.com/cheat-sheet",
+  "source": "https://dotasense.com/cheat-sheet",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /dota-2-timings.json",
+    "GET /dota-2-timings.csv"
+  ],
+  "tags": [
+    "Dota 2",
+    "timers",
+    "practice"
+  ]
+}

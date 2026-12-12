@@ -1,0 +1,27 @@
+{
+  "slug": "wordnik",
+  "name": "Wordnik",
+  "provider": "Wordnik",
+  "category": "dictionaries",
+  "description": "Find a random word for a vocabulary game and retrieve dictionary entries for language research.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "hour"
+  },
+  "terms": "The Basic plan covers nonprofit or research use. Free commercial access is a trial. Respect the per-minute limit in the response headers, display required source credits and avoid caching Basic plan data.",
+  "docs": "https://developer.wordnik.com/gettingstarted",
+  "source": "https://developer.wordnik.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v4/words.json/randomWord",
+    "GET /v4/word.json/{word}/definitions"
+  ],
+  "tags": [
+    "words",
+    "english",
+    "definitions",
+    "language research"
+  ]
+}

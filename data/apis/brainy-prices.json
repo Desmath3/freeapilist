@@ -1,0 +1,27 @@
+{
+  "slug": "brainy-prices",
+  "name": "Brainy Prices",
+  "provider": "Brainy",
+  "category": "finance",
+  "description": "Compare grocery prices and living costs in Dubai using dated local sources.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "The daily allowance resets at midnight UTC. Each network identity can make 30 requests per minute. Retain source URLs, dates, attribution and license conditions. Bulk datasets are excluded.",
+  "docs": "https://prices.brainy.ae/developers.html",
+  "source": "https://prices.brainy.ae/developers.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/grocery/stores",
+    "GET /api/v2/grocery/products"
+  ],
+  "tags": [
+    "Dubai",
+    "grocery prices",
+    "cost of living",
+    "UAE"
+  ]
+}

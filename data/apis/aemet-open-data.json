@@ -1,0 +1,24 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "aemet-open-data",
+  "name": "AEMET OpenData",
+  "provider": "Agencia Estatal de Meteorología",
+  "description": "Read weather warnings and local forecasts for Spanish municipalities.",
+  "terms": "Request a free API key and renew it when it expires. Credit AEMET when reusing its data. Many calls return a temporary link to the requested file.",
+  "docs": "https://opendata.aemet.es/dist/index.html",
+  "source": "https://opendata.aemet.es/centrodedescargas/inicio",
+  "endpoints": [
+    "GET /opendata/api/maestro/municipios",
+    "GET /opendata/api/avisos_cap/ultimoelaborado/area/{area}"
+  ],
+  "tags": [
+    "spain",
+    "warnings",
+    "forecasts",
+    "municipalities"
+  ]
+}

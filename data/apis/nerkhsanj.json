@@ -1,0 +1,26 @@
+{
+  "slug": "nerkhsanj",
+  "name": "Nerkhsanj",
+  "provider": "Nerkhsanj",
+  "category": "finance",
+  "description": "Read Iranian currency and gold prices in toman and compare them with daily historical series.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public rate files",
+  "terms": "No registration is needed for public reads. Credit Nerkhsanj when displaying the figures. Amounts are in toman. No fixed call allowance was confirmed.",
+  "docs": "https://nerkh.jahankhahan.shop/developers/en",
+  "source": "https://nerkh.jahankhahan.shop/data/live.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/live.json",
+    "GET /data/rates.json",
+    "GET /data/intraday.json"
+  ],
+  "tags": [
+    "iran",
+    "toman",
+    "exchange rates",
+    "gold"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 300,
+    "period": "minute"
+  },
+  "slug": "freehire",
+  "name": "freehire",
+  "provider": "freehire",
+  "description": "Search software jobs by filters and read public vacancy details.",
+  "terms": "Guests can make 300 public reads a minute per IP with up to 100 results a page. Personal and noncommercial use only. Republishing listings requires an API plan.",
+  "docs": "https://freehire.me/docs/api/data",
+  "source": "https://freehire.me/terms#data-licence",
+  "endpoints": [
+    "GET /api/v1/jobs/search",
+    "GET /api/v1/jobs/{slug}"
+  ],
+  "tags": [
+    "software",
+    "vacancies",
+    "job search",
+    "technology"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "random-fox",
+  "name": "RandomFox",
+  "provider": "RandomFox",
+  "category": "animals",
+  "description": "Retrieve a random fox photo URL and a link to its share page.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public endpoint returns a JSON object with two links. The site gives no fixed request limit or blanket permission to redistribute the photos.",
+  "docs": "https://randomfox.ca/",
+  "source": "https://randomfox.ca/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /floof/"
+  ],
+  "tags": [
+    "foxes",
+    "wildlife",
+    "random",
+    "photos"
+  ]
+}

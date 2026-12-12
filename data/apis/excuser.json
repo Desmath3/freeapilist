@@ -1,0 +1,23 @@
+{
+  "slug": "excuser",
+  "name": "Excuser",
+  "provider": "Excuser",
+  "category": "entertainment",
+  "description": "Generate a random excuse or choose a category such as family or office.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The hosted generator is free without signup or an API key. There is no documented fixed allowance. Check the returned text before displaying it.",
+  "docs": "https://excuser-three.vercel.app/",
+  "source": "https://excuser-three.vercel.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/excuse",
+    "GET /v1/excuse/{category}"
+  ],
+  "tags": [
+    "jokes",
+    "excuses",
+    "random text"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "category": "business",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "slug": "kontragentpro",
+  "name": "KontragentPro",
+  "provider": "KontragentPro",
+  "description": "Look up Russian companies by tax ID and review financial filings and events.",
+  "terms": "An email-verified key allows 100 requests per day and 60 per minute without a card. Only the basic company profile is available anonymously, under a smaller shared limit.",
+  "docs": "https://kontragentpro.ru/api/v2/docs",
+  "source": "https://kontragentpro.ru/developers",
+  "endpoints": [
+    "GET /api/v2/companies/{inn}",
+    "GET /api/v2/companies/{inn}/financials",
+    "GET /api/v2/companies/{inn}/timeline"
+  ],
+  "tags": [
+    "Russia",
+    "INN",
+    "company registry",
+    "financial statements"
+  ]
+}

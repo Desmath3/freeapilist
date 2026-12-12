@@ -1,0 +1,11 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Directory from "../components/Directory.astro"
+import { apis } from "../lib/catalog"
+---
+
+<Layout title="Saved APIs" description="APIs bookmarked in this browser." noindex>
+  <h1>Saved APIs</h1>
+  <p class="lede">Bookmarks stay in this browser. No account required.</p>
+  <Directory items={apis} mode="saved" />
+</Layout>

@@ -1,0 +1,25 @@
+{
+  "slug": "memeidea",
+  "name": "memeidea",
+  "provider": "memeidea",
+  "category": "entertainment",
+  "description": "Track daily meme format rankings and retrieve time-series data for individual formats.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Daily JSON feeds",
+  "terms": "The public files require no signup. Cache their daily updates and link back to memeidea.com when displaying the results.",
+  "docs": "https://memeidea.com/api/",
+  "source": "https://memeidea.com/api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/trending.json",
+    "GET /api/v1/scoreboard.json",
+    "GET /api/v1/meme/{slug}.json"
+  ],
+  "tags": [
+    "trends",
+    "meme rankings",
+    "daily feeds"
+  ]
+}

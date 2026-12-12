@@ -1,0 +1,22 @@
+{
+  "slug": "botlero",
+  "name": "Botlero",
+  "provider": "Botlero",
+  "category": "science",
+  "description": "Browse a catalog of humanoid robots with dated sources for specifications.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The publisher asks clients to cache results and request data at a modest pace. There is no fixed rate guarantee. Check individual source credits before reuse.",
+  "docs": "https://botlero.com/about",
+  "source": "https://botlero.com/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/robots"
+  ],
+  "tags": [
+    "robotics",
+    "humanoids",
+    "specifications"
+  ]
+}

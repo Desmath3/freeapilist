@@ -1,0 +1,25 @@
+{
+  "slug": "cloudmersive-validate",
+  "name": "Cloudmersive Validate",
+  "provider": "Cloudmersive",
+  "category": "email",
+  "description": "Validate the syntax of an email address before accepting form input.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 600,
+    "period": "month"
+  },
+  "terms": "The free evaluation tier includes 600 API calls per month with one request at a time and no expiry. Cloudmersive directs production users to a premium key. The syntax check does not establish mailbox ownership.",
+  "docs": "https://api.cloudmersive.com/docs/validate.asp",
+  "source": "https://cloudmersive.com/validate-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /validate/email/address/syntaxOnly"
+  ],
+  "tags": [
+    "syntax",
+    "input validation",
+    "forms"
+  ]
+}

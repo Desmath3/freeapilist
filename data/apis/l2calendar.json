@@ -1,0 +1,23 @@
+{
+  "category": "games",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "l2calendar",
+  "name": "L2Calendar",
+  "provider": "L2Calendar",
+  "description": "Find announced launch dates for community-run Lineage 2 servers.",
+  "terms": "The calendar returns public JSON without a key. Listings are submitted by server operators. No fixed request limit or data reuse license is stated.",
+  "docs": "https://l2calendar.com/api/servers",
+  "source": "https://l2calendar.com/terms",
+  "endpoints": [
+    "GET /api/servers"
+  ],
+  "tags": [
+    "lineage 2",
+    "game launches",
+    "mmorpg",
+    "calendar"
+  ]
+}

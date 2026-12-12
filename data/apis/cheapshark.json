@@ -1,0 +1,25 @@
+{
+  "slug": "cheapshark",
+  "name": "CheapShark",
+  "provider": "CheapShark",
+  "category": "games",
+  "description": "Find discounts on PC games and compare prices across online stores.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public game price search",
+  "terms": "Use CheapShark’s redirect links when sending users to deals. Make requests in response to user searches and avoid bulk polling. Excessive automation may be blocked.",
+  "docs": "https://apidocs.cheapshark.com/",
+  "source": "https://www.cheapshark.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/1.0/stores",
+    "GET /api/1.0/deals",
+    "GET /api/1.0/games"
+  ],
+  "tags": [
+    "PC games",
+    "deals",
+    "price comparison"
+  ]
+}

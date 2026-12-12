@@ -1,0 +1,338 @@
+---
+import "../styles/global.css"
+import "@fontsource-variable/inter/index.css"
+import {
+  Menu,
+  Heart,
+  Layers,
+  X,
+  Plus,
+  LayoutGrid,
+  Bookmark,
+  Scale,
+  ChevronRight,
+  GitFork,
+  Sun,
+  CodeXml,
+  Coins,
+  MapPin,
+  Database,
+  Sparkle,
+  Clapperboard,
+  FlaskConical,
+  BookOpen,
+  TrainFront,
+  PawPrint,
+  Film,
+  ShieldCheck,
+  Palette,
+  FingerprintPattern,
+  Blocks,
+  BriefcaseBusiness,
+  CalendarDays,
+  Cloud,
+  Workflow,
+  Bitcoin,
+  ListChecks,
+  BookA,
+  FileText,
+  Mail,
+  Leaf,
+  Ticket,
+  Utensils,
+  Gamepad2,
+  Landmark,
+  HeartPulse,
+  Briefcase,
+  AudioLines,
+  Newspaper,
+  ShoppingBag,
+  MessagesSquare,
+  Trophy,
+} from "@lucide/astro"
+import Promotion from "../components/Promotion.astro"
+import { sponsors } from "../lib/sponsors"
+import Github from "../components/Github.astro"
+import ExternalArrow from "../components/ExternalArrow.astro"
+import Link from "../components/Link.astro"
+import { categories, apis, repo } from "../lib/catalog"
+interface Props {
+  title: string
+  description: string
+  noindex?: boolean
+  breadcrumbs?: { name: string; path?: string }[]
+}
+const { title, description, noindex = false, breadcrumbs = [] } = Astro.props
+const route = Astro.url.pathname
+const url = new URL(route, Astro.site)
+const icons: Record<string, typeof Sun> = {
+  weather: Sun,
+  development: CodeXml,
+  finance: Coins,
+  geolocation: MapPin,
+  "open-data": Database,
+  ai: Sparkle,
+  entertainment: Clapperboard,
+  science: FlaskConical,
+  books: BookOpen,
+  transport: TrainFront,
+  animals: PawPrint,
+  anime: Film,
+  security: ShieldCheck,
+  "art-design": Palette,
+  authentication: FingerprintPattern,
+  blockchain: Blocks,
+  business: BriefcaseBusiness,
+  calendar: CalendarDays,
+  "cloud-storage": Cloud,
+  "continuous-integration": Workflow,
+  cryptocurrency: Bitcoin,
+  "data-validation": ListChecks,
+  dictionaries: BookA,
+  productivity: FileText,
+  email: Mail,
+  environment: Leaf,
+  events: Ticket,
+  food: Utensils,
+  games: Gamepad2,
+  government: Landmark,
+  health: HeartPulse,
+  jobs: Briefcase,
+  music: AudioLines,
+  news: Newspaper,
+  shopping: ShoppingBag,
+  social: MessagesSquare,
+  sports: Trophy,
+}
+const nav = [
+  ["/", "Directory"],
+  ["/collections/", "Collections"],
+  ["/whats-new/", "What’s new"],
+  ["/sponsor/", "Sponsor"],
+]
+const counts = new Map<string, number>()
+for (const api of apis) counts.set(api.category, (counts.get(api.category) || 0) + 1)
+const showPartner =
+  route === "/" || ["/category/", "/api/", "/collections/"].some((path) => route.startsWith(path))
+const current = (path: string) =>
+  path === "/"
+    ? ![...nav.slice(1).map((n) => n[0]), "/submit/"].some((p) => route.startsWith(p))
+    : route.startsWith(path)
+const crumbs = [{ name: "Directory", path: "/" }, ...breadcrumbs]
+const structured = breadcrumbs.length
+  ? {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: crumbs.map((c, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: c.name,
+        item: new URL(c.path || route, Astro.site).href,
+      })),
+    }
+  : {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "FreeAPIList",
+      url: Astro.site?.href,
+    }
+const live = import.meta.env.PUBLIC_LAUNCH === "true"
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {route.startsWith("/sponsor/") && <meta name="referrer" content="no-referrer" />}
+    <title>{title} · FreeAPIList</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="robots" content={noindex || !live ? "noindex,follow" : "index,follow"} />
+    <meta
+      name="google-site-verification"
+      content={import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION}
+    />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:type" content="website" />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(structured).replaceAll("<", "\\u003c")}
+    />
+    <script is:inline define:vars={{ canonicalOrigin: url.origin }}>
+      if (location.origin !== canonicalOrigin || location.search)
+        document.querySelector('meta[name="robots"]').content = "noindex,follow"
+    </script>
+  </head>
+  <body data-products={JSON.stringify(apis.map((a) => a.slug))}>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header class="topbar" id="header">
+      <button
+        class="icon-button mobile"
+        id="menu"
+        aria-expanded="false"
+        aria-controls="sidebar"
+        aria-label="Open navigation"
+      >
+        <Menu size={23} />
+      </button>
+      <a href="/" class="brand">
+        <img src="/favicon.svg" alt="" width="34" height="30" />
+        FreeAPIList
+      </a>
+      <nav aria-label="Primary" class="primary">
+        {nav.map(([path, label]) => (
+          <a href={path} aria-current={current(path) ? "page" : undefined}>
+            {path === "/sponsor/" && <Heart class="ico" size={16} />}
+            {label}
+          </a>
+        ))}
+      </nav>
+      <div class="actions">
+        <Link class="github git" href={repo}>
+          <Github />
+          GitHub
+        </Link>
+        <a href="/submit/" class="btn primary">
+          <Plus size={18} />
+          Submit API
+        </a>
+      </div>
+    </header>
+    <div class="frame">
+      <button class="scrim" id="scrim" hidden aria-label="Dismiss menu" tabindex="-1"></button>
+      <aside id="sidebar" aria-label="Directory navigation">
+        <div class="mobile drawer-head">
+          <a href="/" class="brand">
+            <img src="/favicon.svg" alt="" width="34" height="30" />
+            FreeAPIList
+          </a>
+          <button id="close" class="icon-button" aria-label="Close navigation">
+            <X size={22} />
+          </button>
+        </div>
+        <nav class="side-top side-links" aria-label="My directory">
+          <a class="side-link" href="/" aria-current={route === "/" ? "page" : undefined}>
+            <LayoutGrid class="ico" size={19} />
+            All APIs
+            <span class="counter" data-count="all">
+              {apis.length}
+            </span>
+          </a>
+          <a
+            class="side-link"
+            href="/saved/"
+            aria-current={route === "/saved/" ? "page" : undefined}
+          >
+            <Bookmark class="ico" size={19} />
+            Saved APIs<span class="counter" data-count="saved"></span>
+          </a>
+          <a
+            class="side-link"
+            href="/compare/"
+            aria-current={route === "/compare/" ? "page" : undefined}
+          >
+            <Scale class="ico" size={19} />
+            Compare<span class="counter" data-count="compare"></span>
+          </a>
+        </nav>
+        <hr />
+        <div class="cat-top">
+          <a
+            class="side-link all-cats"
+            href="/categories/"
+            aria-current={route === "/categories/" ? "page" : undefined}
+          >
+            <Layers class="ico" size={19} />
+            All categories
+          </a>
+          <ChevronRight size={16} class="ico" />
+        </div>
+        <div class="quick">
+          <span>Quick access</span>
+          <a href="/categories/" aria-label="Edit quick access">
+            Edit
+          </a>
+        </div>
+        <nav id="shortcuts" aria-label="Quick access">
+          {categories.map((c, i) => {
+            const Icon = icons[c.slug] ?? LayoutGrid
+            return (
+              <a
+                class="side-link"
+                href={"/category/" + c.slug + "/"}
+                hidden={i >= 6}
+                data-pin-link={c.slug}
+                aria-label={c.name}
+                aria-current={route === "/category/" + c.slug + "/" ? "page" : undefined}
+              >
+                <Icon size={19} color={c.color} />
+                <span class="pin-name">{c.name}</span>
+                <span
+                  class="cat-count"
+                  aria-hidden="true"
+                  data-total={counts.get(c.slug) || 0}
+                ></span>
+              </a>
+            )
+          })}
+        </nav>
+        <nav class="mobile drawer-links extra-nav" aria-label="More pages">
+          {nav.slice(1).map(([path, label]) => (
+            <a href={path} aria-current={current(path) ? "page" : undefined}>
+              {path === "/sponsor/" && <Heart size={16} />}
+              {label}
+            </a>
+          ))}
+          <Link href={repo} class="git">
+            <Github />
+            GitHub
+          </Link>
+        </nav>
+        <div class="rail-bottom">
+          {showPartner && sponsors.sidebar && <Promotion placement={sponsors.sidebar} />}
+          <Link href={repo + "/blob/main/CONTRIBUTING.md"} class="contribute">
+            <GitFork size={18} />
+            Contribute on GitHub
+          </Link>
+        </div>
+      </aside>
+      <main id="main" tabindex="-1" class:list={{ interior: route !== "/" }}>
+        {breadcrumbs.length > 0 && (
+          <nav aria-label="Breadcrumb" class="crumbs">
+            {crumbs.map((c, i) => (
+              <>
+                {i > 0 && <ChevronRight size={14} />}
+                {i === crumbs.length - 1 ? (
+                  <span aria-current="page">{c.name}</span>
+                ) : (
+                  <a href={c.path}>{c.name}</a>
+                )}
+              </>
+            ))}
+          </nav>
+        )}
+        <slot />
+      </main>
+    </div>
+    <span id="new-tab-hint" hidden>
+      Opens in a new tab
+    </span>
+    <template id="external-arrow">
+      <ExternalArrow />
+    </template>
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+    <noscript>
+      Enable JavaScript to search, compare and save APIs. You can open listings and browse
+      categories without it.
+    </noscript>
+    <script>
+      import "../lib/client"
+    </script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "slug": "unblock-master-ip",
+  "name": "Unblock Master IP",
+  "provider": "Unblock Master",
+  "category": "geolocation",
+  "description": "Estimate a country or city from an IP address for localized content.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Personal and commercial use are allowed without attribution. The limit applies per client. Cache results where possible and process only addresses you are permitted to use.",
+  "docs": "https://www.unblockmaster.com/free-ip-api/",
+  "source": "https://www.unblockmaster.com/free-ip-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/ip/{ip}"
+  ],
+  "tags": [
+    "localization",
+    "country",
+    "ip geolocation"
+  ]
+}

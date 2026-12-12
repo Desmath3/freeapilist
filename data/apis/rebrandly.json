@@ -1,0 +1,24 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "rebrandly",
+  "name": "Rebrandly",
+  "provider": "Rebrandly",
+  "description": "Manage short links and QR codes in a registered workspace.",
+  "terms": "The free account includes ten links and ten QR codes per month. Use an API key for the workspace. The link allowance counts creations even if links are later removed.",
+  "docs": "https://developers.rebrandly.com/docs/get-started",
+  "source": "https://www.rebrandly.com/pricing",
+  "endpoints": [
+    "POST /v1/links",
+    "GET /v1/account"
+  ],
+  "tags": [
+    "short links",
+    "qr codes",
+    "branded urls"
+  ],
+  "allowance": "10 links per month"
+}

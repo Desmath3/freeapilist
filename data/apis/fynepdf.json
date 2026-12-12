@@ -1,0 +1,24 @@
+{
+  "category": "productivity",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "fynepdf",
+  "name": "FynePDF",
+  "provider": "FynePDF",
+  "description": "Compress and transform PDF documents in automated workflows.",
+  "terms": "Live keys include 250 credits per month. Up to 50 of those credits can go toward AI steps. Test keys are free and produce watermarked results.",
+  "docs": "https://fynepdf.com/developers/docs/quickstart",
+  "source": "https://fynepdf.com/developers/docs/limits",
+  "endpoints": [
+    "POST /v1/pdf/compress",
+    "POST /v1/jobs/quote"
+  ],
+  "tags": [
+    "pdf",
+    "compression",
+    "workflows"
+  ],
+  "allowance": "250 credits per month"
+}

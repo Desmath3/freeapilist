@@ -1,0 +1,25 @@
+{
+  "slug": "userstack",
+  "name": "userstack",
+  "provider": "APILayer",
+  "category": "development",
+  "description": "Parse a user-agent string into browser, operating system and device information.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The Free plan includes 100 lookups per month for non-commercial use. The signup comparison excludes overages and reserves card details for paid plans. Bulk lookups require an upgrade.",
+  "docs": "https://docs.apilayer.com/userstack/docs/quickstart-guide",
+  "source": "https://userstack.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/detect"
+  ],
+  "tags": [
+    "user agent",
+    "operating system",
+    "device type"
+  ]
+}

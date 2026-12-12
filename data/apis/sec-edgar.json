@@ -1,0 +1,27 @@
+{
+  "slug": "sec-edgar",
+  "name": "SEC EDGAR",
+  "provider": "US Securities and Exchange Commission",
+  "category": "finance",
+  "description": "Read public company filings and standardized financial facts from US reports.",
+  "auth": "header",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 10,
+    "period": "second"
+  },
+  "terms": "Identify your organization and contact email in the User-Agent. The SEC applies its request limit across all machines operated by the same user.",
+  "docs": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+  "source": "https://www.sec.gov/about/developer-resources",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /submissions/CIK{cik}.json",
+    "GET /api/xbrl/companyfacts/CIK{cik}.json"
+  ],
+  "tags": [
+    "sec filings",
+    "xbrl",
+    "company financials",
+    "annual reports"
+  ]
+}

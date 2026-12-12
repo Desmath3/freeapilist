@@ -1,0 +1,27 @@
+{
+  "slug": "checkvat",
+  "name": "CheckVAT",
+  "provider": "CheckVAT",
+  "category": "data-validation",
+  "description": "Check the format of a UK VAT number or verify a UK or EU registration.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 20,
+    "period": "hour"
+  },
+  "terms": "The first 20 checks per IP each hour are free. Stop at the payment-required response or wait for the allowance to renew. Additional checks use a separate paid flow.",
+  "docs": "https://checkvatnumber.co.uk/vat-api",
+  "source": "https://checkvatnumber.co.uk/vat-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/check/{number}",
+    "GET /api/v1/format/{number}"
+  ],
+  "tags": [
+    "vat",
+    "registration",
+    "uk",
+    "european union"
+  ]
+}

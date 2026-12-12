@@ -1,0 +1,23 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "slug": "careerjet",
+  "name": "Careerjet Job Search",
+  "provider": "Careerjet",
+  "description": "Embed keyword and location searches for job seekers on partner sites.",
+  "terms": "Free for eligible publisher sites driving clicks to Careerjet. Each site needs a key. Requests require visitor IP and user-agent data. Independent data resale is prohibited.",
+  "docs": "https://www.careerjet.com/partners/api/",
+  "source": "https://www.careerjet.com/partners/api/terms-and-conditions",
+  "endpoints": [
+    "GET /v4/query"
+  ],
+  "tags": [
+    "publisher",
+    "jobs",
+    "career search",
+    "affiliates"
+  ]
+}

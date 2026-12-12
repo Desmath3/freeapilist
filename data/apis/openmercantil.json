@@ -1,0 +1,27 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 200,
+    "period": "day"
+  },
+  "slug": "openmercantil",
+  "name": "OpenMercantil",
+  "provider": "OpenMercantil",
+  "description": "Search Spanish commercial registry announcements and company filings.",
+  "terms": "Anonymous use is limited to 60 requests per minute and 200 per day per IP. Attribute OpenMercantil when reusing CC BY 4.0 data.",
+  "docs": "https://openmercantil.es/api/documentacion",
+  "source": "https://openmercantil.es/api/documentacion",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/health"
+  ],
+  "tags": [
+    "spain",
+    "companies",
+    "registry",
+    "borme"
+  ]
+}

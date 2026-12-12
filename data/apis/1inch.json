@@ -1,0 +1,25 @@
+{
+  "slug": "1inch",
+  "name": "1inch Spot Price API",
+  "provider": "1inch",
+  "category": "cryptocurrency",
+  "description": "Read spot prices for the tokens listed on a supported blockchain.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100000,
+    "period": "month"
+  },
+  "terms": "The free Developer plan shares 100,000 monthly calls and 60 requests per minute across the account. It includes one application and one API key. Rate spikes return HTTP 429 without overage fees.",
+  "docs": "https://business.1inch.com/portal/documentation/apis/spot-price/methods/v1.1/chainId/method/get",
+  "source": "https://business.1inch.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /price/v1.1/{chainId}"
+  ],
+  "tags": [
+    "spot prices",
+    "token prices",
+    "blockchain"
+  ]
+}

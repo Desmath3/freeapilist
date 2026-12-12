@@ -1,0 +1,24 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "pushbuild-political-polls",
+  "name": "Pushbuild Political Polls",
+  "provider": "Pushbuild",
+  "description": "Retrieve US election poll averages and historical approval trends.",
+  "terms": "One key shares a $1 monthly credit across Pushbuild APIs. Polls cost $0.08 per 1,000 result rows. Errors and empty searches are free. No card is required.",
+  "docs": "https://pushbuild.com/apis/political-polls.html",
+  "source": "https://pushbuild.com/apis/",
+  "endpoints": [
+    "POST /political-polls/run"
+  ],
+  "tags": [
+    "polls",
+    "elections",
+    "united states",
+    "approval"
+  ],
+  "allowance": "$1 monthly credit shared across APIs"
+}

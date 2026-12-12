@@ -1,0 +1,23 @@
+{
+  "slug": "presend-utilities",
+  "name": "Presend Utilities",
+  "provider": "Presend",
+  "category": "security",
+  "description": "Generate random version 4 UUIDs for test records and sample applications.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free under fair use",
+  "terms": "The public utility allows up to 100 UUIDs per request. Fair-use limits apply and the provider may throttle heavy traffic.",
+  "docs": "https://presend.pages.dev/api",
+  "source": "https://presend.pages.dev/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/uuid"
+  ],
+  "tags": [
+    "uuid",
+    "identifiers",
+    "test data"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "the-one-api",
+  "name": "The One API",
+  "provider": "The One API",
+  "category": "entertainment",
+  "description": "Look up books, chapters and film metadata from The Lord of the Rings.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public book list",
+  "terms": "The book list is accessible without a key. Chapter and film routes require a bearer token from a free account, limited to 100 requests every 10 minutes.",
+  "docs": "https://the-one-api.dev/documentation",
+  "source": "https://the-one-api.dev/documentation",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/book",
+    "GET /v2/book/{id}/chapter",
+    "GET /v2/movie"
+  ],
+  "tags": [
+    "tolkien",
+    "lord of the rings",
+    "fantasy",
+    "books"
+  ]
+}

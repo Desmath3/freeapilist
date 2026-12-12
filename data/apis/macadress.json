@@ -1,0 +1,25 @@
+{
+  "slug": "macadress",
+  "name": "macadress",
+  "provider": "macadress",
+  "category": "development",
+  "description": "Retrieve a manufacturer’s registered name as a plain-text result.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "Free name-only results are available without a key for 1,000 lookups a day per IP. The full JSON plan requires a key and has a separate 1,000-lookup monthly allowance without a card.",
+  "docs": "https://macadress.com/mac-address-api",
+  "source": "https://macadress.com/mac-address-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/vendor/{mac}"
+  ],
+  "tags": [
+    "manufacturer",
+    "vendor names",
+    "ieee registry"
+  ]
+}

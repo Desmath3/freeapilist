@@ -1,0 +1,23 @@
+{
+  "slug": "halal-terminal",
+  "name": "Halal Terminal",
+  "provider": "Halal Terminal",
+  "category": "finance",
+  "description": "Retrieve cached Shariah screening results for listed companies.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "500 tokens / month",
+  "terms": "Free API keys include 500 tokens per month with a hard stop and no card requirement. Reading a cached result costs one token. Fresh screening and other operations cost more.",
+  "docs": "https://api.halalterminal.com/docs",
+  "source": "https://api.halalterminal.com/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/result/{symbol}"
+  ],
+  "tags": [
+    "shariah",
+    "equity screening",
+    "stocks"
+  ]
+}

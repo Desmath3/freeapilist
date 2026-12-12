@@ -1,0 +1,24 @@
+{
+  "slug": "world-bank-indicators",
+  "name": "World Bank Indicators",
+  "provider": "World Bank",
+  "category": "finance",
+  "description": "Compare economic indicators across countries, income groups and years.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Most indicators allow commercial reuse with attribution under CC BY 4.0. Check the metadata for exceptions. The public API requires no key and lists no fixed quota.",
+  "docs": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures",
+  "source": "https://data.worldbank.org/summary-terms-of-use",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/country/{country}/indicator/{indicator}",
+    "GET /v2/country"
+  ],
+  "tags": [
+    "economic data",
+    "gdp",
+    "development",
+    "inflation"
+  ]
+}

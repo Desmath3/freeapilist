@@ -1,0 +1,22 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "google-pagespeed-insights",
+  "name": "PageSpeed Insights API",
+  "provider": "Google",
+  "description": "Measure page load performance and get Lighthouse improvement suggestions.",
+  "terms": "Google allows keyless performance checks and recommends an API key for frequent automated requests. The getting-started guide gives no fixed public quota.",
+  "docs": "https://developers.google.com/speed/docs/insights/v5/get-started",
+  "source": "https://developers.google.com/speed/docs/insights/v5/get-started",
+  "endpoints": [
+    "GET /pagespeedonline/v5/runPagespeed"
+  ],
+  "tags": [
+    "lighthouse",
+    "web performance",
+    "page speed"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "librivox",
+  "name": "LibriVox",
+  "provider": "LibriVox",
+  "category": "books",
+  "description": "Find volunteer-recorded audiobooks by author, title, genre or catalog date.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Public feeds support JSON and XML and return up to 500 results per request. Use offsets to page through records and pause between large requests.",
+  "docs": "https://librivox.org/api/info/",
+  "source": "https://librivox.org/api/info/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/feed/audiobooks",
+    "GET /api/feed/audiobooks/id/{id}/format/xml"
+  ],
+  "tags": [
+    "audiobooks",
+    "narration",
+    "literature",
+    "authors"
+  ]
+}

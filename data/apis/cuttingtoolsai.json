@@ -1,0 +1,23 @@
+{
+  "slug": "cuttingtoolsai",
+  "name": "CuttingToolsAI Cross-Reference",
+  "provider": "CuttingToolsAI",
+  "category": "open-data",
+  "description": "Look up manufacturer cross-references for industrial machining grades.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free reference lookup",
+  "terms": "The public cross-reference API needs no key. Verify suggestions with the manufacturer before relying on them.",
+  "docs": "https://cuttingtoolsai.eu/api",
+  "source": "https://cuttingtoolsai.eu/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/xref"
+  ],
+  "tags": [
+    "manufacturing",
+    "catalog",
+    "industrial materials"
+  ]
+}

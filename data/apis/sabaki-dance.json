@@ -1,0 +1,24 @@
+{
+  "slug": "sabaki-dance",
+  "name": "Sabaki Dance",
+  "provider": "Sabaki Dance",
+  "category": "events",
+  "description": "Sync Salsa, Bachata and Kizomba event listings and check for deleted events.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free after manual approval",
+  "terms": "Request a free key and explain where the events will appear. Approval is manual. Link each displayed event back to its Sabaki page.",
+  "docs": "https://sabaki.dance/developers",
+  "source": "https://partner.sabaki.dance/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/events",
+    "GET /v1/events/deleted"
+  ],
+  "tags": [
+    "latin dance",
+    "festivals",
+    "salsa"
+  ]
+}

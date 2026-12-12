@@ -1,0 +1,24 @@
+{
+  "slug": "screenshot-studio",
+  "name": "Screenshot Studio",
+  "provider": "Screenshot Studio",
+  "category": "art-design",
+  "description": "Recompress screenshot exports as optimized JPEG, PNG or WebP images.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public export endpoint is unmetered and requires no account or key. Request body size and server processing time still limit each export. Other operations have separate limits.",
+  "docs": "https://www.screenshot-studio.com/docs",
+  "source": "https://www.screenshot-studio.com/docs/authentication",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/export"
+  ],
+  "tags": [
+    "image compression",
+    "webp",
+    "jpeg",
+    "png",
+    "screenshots"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "umo-iq-public-feed",
+  "name": "Umo IQ Public XML Feed",
+  "provider": "Umo IQ",
+  "category": "transport",
+  "description": "Discover participating transit agencies and their identifiers through the public NextBus XML service.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public agency list",
+  "terms": "The public agency list is available without a key. Use the agencyList command and preserve copyright notices. Umo IQ may limit access and reserves support for contracted customers.",
+  "docs": "https://retro.umoiq.com/xmlFeedDocs/NextBusXMLFeed.pdf",
+  "source": "https://retro.umoiq.com/service/publicXMLFeed?command=agencyList",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /service/publicXMLFeed"
+  ],
+  "tags": [
+    "transit",
+    "nextbus",
+    "agencies",
+    "xml"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "locationiq",
+  "name": "LocationIQ",
+  "provider": "LocationIQ",
+  "category": "geolocation",
+  "description": "Resolve free-form addresses to coordinates using US or European servers.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 5000,
+    "period": "day"
+  },
+  "terms": "Free accounts allow two requests per second and 60 per minute. Commercial projects must display a prominent link back to LocationIQ.",
+  "docs": "https://docs.locationiq.com/docs/search-forward-geocoding",
+  "source": "https://locationiq.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/search"
+  ],
+  "tags": [
+    "address search",
+    "geocoding",
+    "maps",
+    "coordinates"
+  ]
+}

@@ -1,0 +1,27 @@
+---
+import { ArrowRight, Sparkle } from "@lucide/astro"
+import { sponsors } from "../lib/sponsors"
+import Promotion from "./Promotion.astro"
+const { featured } = sponsors
+---
+
+{featured.length > 0 && (
+  <section
+    id="featured"
+    aria-label="Featured free APIs"
+    class:list={["feature-strip", { multi: featured.length > 1 }]}
+  >
+    <div class="feat-label">
+      <Sparkle class="ico" size={17} />
+      Featured
+    </div>
+    <div class="feat-items">
+      {featured.map((placement) => (
+        <Promotion placement={placement} />
+      ))}
+    </div>
+    <a class="link promote" href="/sponsor/">
+      Sponsor <ArrowRight size={16} />
+    </a>
+  </section>
+)}

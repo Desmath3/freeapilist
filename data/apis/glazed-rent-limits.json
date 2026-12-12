@@ -1,0 +1,26 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "slug": "glazed-rent-limits",
+  "name": "Rent Limits",
+  "provider": "Glazed Data",
+  "description": "Look up HUD fair market rent figures by ZIP code and bedroom count.",
+  "terms": "The direct Basic plan includes 100 calls per month for HUD Fair Market Rents and coverage checks. Calls stop at the cap. Other housing programs need paid access.",
+  "docs": "https://glazeddata.com/rent-limits/api/",
+  "source": "https://glazeddata.com/rent-limits/pricing/",
+  "endpoints": [
+    "GET /v1/federal"
+  ],
+  "tags": [
+    "housing",
+    "rent",
+    "hud",
+    "united states"
+  ]
+}

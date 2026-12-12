@@ -1,0 +1,24 @@
+{
+  "slug": "us-freelancer-tax",
+  "name": "US Freelancer Tax API",
+  "provider": "Narwhal APIs",
+  "category": "finance",
+  "description": "Look up US self-employment tax figures and quarterly due dates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free reference data",
+  "terms": "The 2026 figures include IRS sources. Keep requests modest on the shared free host and use batch routes for bulk work.",
+  "docs": "https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api",
+  "source": "https://narwhalthepong.github.io/gumroad-license-check/free-tax-finance-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/figures",
+    "GET /v1/due-dates"
+  ],
+  "tags": [
+    "tax",
+    "freelancers",
+    "irs"
+  ]
+}

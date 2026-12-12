@@ -1,0 +1,26 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "slug": "yubhub",
+  "name": "YubHub",
+  "provider": "YubHub",
+  "description": "Search open jobs and explore trends in salaries, job titles and skills.",
+  "terms": "Public searches allow 30 requests a minute per IP. Statistics are also available without a key. Feed management and account endpoints require Pro Publisher.",
+  "docs": "https://yubhub.co/developers/api-reference/",
+  "source": "https://yubhub.co/developers/api-reference/",
+  "endpoints": [
+    "GET /search",
+    "GET /stats/overview"
+  ],
+  "tags": [
+    "job search",
+    "salaries",
+    "hiring trends"
+  ]
+}

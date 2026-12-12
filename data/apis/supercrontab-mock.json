@@ -1,0 +1,23 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "supercrontab-mock",
+  "name": "Supercrontab Mock Endpoints",
+  "provider": "Supercrontab",
+  "description": "Try sample HTTP responses in several formats and status codes.",
+  "terms": "Use the public examples without signing in. Each combination of status and format has a dedicated host. Creating custom endpoints requires an account.",
+  "docs": "https://supercrontab.com/mock",
+  "source": "https://supercrontab.com/mock/json/200",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "http status",
+    "mock responses",
+    "json",
+    "xml"
+  ]
+}

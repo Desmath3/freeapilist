@@ -1,0 +1,24 @@
+{
+  "slug": "paycrunch",
+  "name": "PayCrunch Salary API",
+  "provider": "PayCrunch",
+  "category": "open-data",
+  "description": "Find US occupational wage statistics and browse the available job categories.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free wage data",
+  "terms": "Credit PayCrunch under CC BY 4.0. The static JSON files are downloadable without a key. Check the wage reporting period.",
+  "docs": "https://paycrunch.co/api.html",
+  "source": "https://paycrunch.co/api/v1/index.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/index.json",
+    "GET /api/v1/jobs/{slug}.json"
+  ],
+  "tags": [
+    "salaries",
+    "occupations",
+    "united states"
+  ]
+}

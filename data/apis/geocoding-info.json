@@ -1,0 +1,24 @@
+{
+  "slug": "geocoding-info",
+  "name": "Geocoding.info",
+  "provider": "Geocoding.info",
+  "category": "geolocation",
+  "description": "Convert place names to coordinates or look up nearby address details.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5,000 requests / 30 days",
+  "terms": "The free plan shares 5,000 requests across all keys every 30 days. A 1,000-request UTC daily cap and one request per second also apply. Include OpenStreetMap attribution.",
+  "docs": "https://geocoding.info/",
+  "source": "https://geocoding.info/Pricing.aspx",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search",
+    "GET /reverse"
+  ],
+  "tags": [
+    "geocoding",
+    "reverse geocoding",
+    "openstreetmap"
+  ]
+}

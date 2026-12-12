@@ -1,0 +1,23 @@
+{
+  "slug": "imgflip",
+  "name": "Imgflip",
+  "provider": "Imgflip",
+  "category": "entertainment",
+  "description": "List popular meme templates with dimensions, image URLs and text-box counts.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public template list",
+  "terms": "Reading the popular template list needs no key. Premium tools have separate fees. Check image rights before reusing templates, which can contain user-uploaded material.",
+  "docs": "https://imgflip.com/api",
+  "source": "https://imgflip.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /get_memes"
+  ],
+  "tags": [
+    "templates",
+    "images",
+    "memes"
+  ]
+}

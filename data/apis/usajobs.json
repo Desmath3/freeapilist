@@ -1,0 +1,25 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "usajobs",
+  "name": "USAJOBS",
+  "provider": "US Office of Personnel Management",
+  "description": "Look up US federal job classifications, agency codes and pay plans.",
+  "terms": "Federal reference lists are public and keyless. Vacancy search requires a registered key. Commercial reuse is allowed, but avoid implying government endorsement.",
+  "docs": "https://developer.usajobs.gov/tutorials/code-list",
+  "source": "https://developer.usajobs.gov/guides/authentication",
+  "endpoints": [
+    "GET /api/codelist/payplans",
+    "GET /api/codelist/occupationalseries",
+    "GET /api/codelist/agencysubelements"
+  ],
+  "tags": [
+    "government jobs",
+    "occupations",
+    "federal agencies",
+    "pay plans"
+  ]
+}

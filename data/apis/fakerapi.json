@@ -1,0 +1,25 @@
+{
+  "category": "development",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "fakerapi",
+  "name": "FakerAPI",
+  "provider": "FakerAPI",
+  "description": "Generate sample books, products and other mock records for testing.",
+  "terms": "The public API is free without signup. Choose a locale and request up to 1,000 records in one call. Larger quantities are capped.",
+  "docs": "https://fakerapi.it/",
+  "source": "https://fakerapi.it/",
+  "endpoints": [
+    "GET /api/v2/books",
+    "GET /api/v2/products"
+  ],
+  "tags": [
+    "sample data",
+    "fake data",
+    "locale",
+    "fixtures"
+  ],
+  "allowance": "Up to 1,000 records per request"
+}

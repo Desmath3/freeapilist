@@ -1,0 +1,41 @@
+---
+import Layout from "../../layouts/Layout.astro"
+import "../../styles/sponsor-page.css"
+import { Clock3 } from "@lucide/astro"
+import { workerURL } from "../../lib/sponsors"
+---
+
+<Layout
+  title="Sponsorship status"
+  description="Check the status of your PayPal subscription and sponsorship review."
+  noindex
+  breadcrumbs={[{ name: "Sponsor", path: "/sponsor/" }, { name: "Booking status" }]}
+>
+  <section id="receipt" data-worker={workerURL} class="panel receipt">
+    <div class="receipt-icon">
+      <Clock3 size={32} />
+    </div>
+    <div aria-live="polite">
+      <h1>Confirming payment</h1>
+      <p id="receipt-message">We’ll check your subscription with PayPal before holding a spot.</p>
+    </div>
+    <noscript>
+      Enable JavaScript to check your payment status. Check your PayPal activity before retrying.
+    </noscript>
+    <div class="receipt-links">
+      <button class="btn primary" id="retry" hidden>
+        Check again
+      </button>
+      <a class="btn primary" id="resume" href="/sponsor/book/" hidden>
+        Resume checkout
+      </a>
+      <a class="link" href="/sponsor/">
+        View sponsorships
+      </a>
+    </div>
+  </section>
+</Layout>
+<script>
+  import { initReceipt } from "../../lib/sponsor-checkout"
+  initReceipt()
+</script>

@@ -1,0 +1,24 @@
+{
+  "slug": "http-dogs",
+  "name": "HTTP Status Dogs",
+  "provider": "HTTP Status Dogs",
+  "category": "animals",
+  "description": "Show a dog image that illustrates a three-digit HTTP response code.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Use the public JPEG route directly with a supported HTTP code. No key is needed. The site gives no fixed request count or blanket license for commercial use of the images.",
+  "docs": "https://http.dog/",
+  "source": "https://http.dog/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /{code}.jpg"
+  ],
+  "tags": [
+    "dogs",
+    "status codes",
+    "http errors",
+    "images",
+    "jpeg"
+  ]
+}

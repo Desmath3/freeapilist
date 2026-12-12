@@ -1,0 +1,25 @@
+{
+  "slug": "cloudflare-radar",
+  "name": "Cloudflare Radar",
+  "provider": "Cloudflare",
+  "category": "development",
+  "description": "List the countries and regions covered by Cloudflare’s internet usage reports.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1200,
+    "period": "5 minutes"
+  },
+  "terms": "Radar data is free with attribution for noncommercial use under CC BY-NC 4.0. A read token is required. The five-minute limit is shared across Cloudflare dashboard and API activity. Individual methods can have lower caps.",
+  "docs": "https://developers.cloudflare.com/api/radar/entities/locations/methods/list/",
+  "source": "https://developers.cloudflare.com/radar/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /client/v4/radar/entities/locations"
+  ],
+  "tags": [
+    "internet usage",
+    "regions",
+    "statistics"
+  ]
+}

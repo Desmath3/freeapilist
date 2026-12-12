@@ -1,0 +1,23 @@
+{
+  "slug": "snoopscan",
+  "name": "SnoopScan Search",
+  "provider": "SnoopScan",
+  "category": "development",
+  "description": "Search the public web and receive result links and page text in a structured response.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "1,500 credits / month",
+  "terms": "All endpoints share 1,500 free credits a month. The balance refreshes on the signup anniversary. Search requests can use multiple credits depending on the results requested.",
+  "docs": "https://snoopscan.com/docs",
+  "source": "https://snoopscan.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/search"
+  ],
+  "tags": [
+    "web search",
+    "text extraction",
+    "search results"
+  ]
+}

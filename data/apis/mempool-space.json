@@ -1,0 +1,24 @@
+{
+  "slug": "mempool-space",
+  "name": "Mempool.space",
+  "provider": "The Mempool Open Source Project",
+  "category": "cryptocurrency",
+  "description": "Read the latest Bitcoin block height and the hash of the chain tip.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public REST API requires no key for these network summaries. Exceeding the rate limit returns HTTP 429. The public reference does not guarantee a fixed number of free requests.",
+  "docs": "https://mempool.space/docs/api/rest",
+  "source": "https://mempool.fmt.mempool.space/docs/api/rest",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/blocks/tip/height",
+    "GET /api/blocks/tip/hash"
+  ],
+  "tags": [
+    "Bitcoin",
+    "block height",
+    "network data",
+    "BTC"
+  ]
+}

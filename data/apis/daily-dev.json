@@ -1,0 +1,26 @@
+{
+  "slug": "daily-dev",
+  "name": "daily.dev Public API",
+  "provider": "daily.dev",
+  "category": "news",
+  "description": "Find popular developer posts and follow discussions by topic or source.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 200,
+    "period": "month"
+  },
+  "terms": "Create a bearer token on a free account. The 200 requests renew every 30 days. Limits of 60 per minute per account and 300 per minute per IP also apply.",
+  "docs": "https://docs.daily.dev/public-api/",
+  "source": "https://docs.daily.dev/public-api/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /public/v1/feeds/popular",
+    "GET /public/v1/feeds/tag/{tag}"
+  ],
+  "tags": [
+    "software development",
+    "feeds",
+    "technology news"
+  ]
+}

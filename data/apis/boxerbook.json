@@ -1,0 +1,25 @@
+{
+  "slug": "boxerbook",
+  "name": "Boxerbook",
+  "provider": "Boxerbook",
+  "category": "sports",
+  "description": "Find upcoming boxing events with start times and broadcast details.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "Keyless schedule reads allow 50 requests per IP per UTC day, with a 60-per-minute cap. Personal projects and testing are free. Commercial display needs a license.",
+  "docs": "https://boxerbook.com/developers",
+  "source": "https://boxerbook.com/developers",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/schedule"
+  ],
+  "tags": [
+    "boxing",
+    "schedules",
+    "broadcasts"
+  ]
+}

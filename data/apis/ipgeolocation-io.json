@@ -1,0 +1,24 @@
+{
+  "slug": "ipgeolocation-io",
+  "name": "IPGeolocation.io",
+  "provider": "IPGeolocation.io",
+  "category": "geolocation",
+  "description": "Use approximate country, region and city data for localizing an app.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "1,000 credits / day",
+  "terms": "The free Developer plan includes 1,000 credits daily with no card or overage billing. A standard lookup uses one credit. Requests stop at the cap until midnight UTC. Commercial use is permitted under the provider’s terms.",
+  "docs": "https://ipgeolocation.io/documentation/ip-location-api.html",
+  "source": "https://ipgeolocation.io/pricing.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v3/ipgeo"
+  ],
+  "tags": [
+    "location",
+    "country",
+    "city",
+    "localization"
+  ]
+}

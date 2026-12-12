@@ -1,0 +1,25 @@
+{
+  "slug": "paralelo-bo",
+  "name": "paralelo.bo",
+  "provider": "paralelo.bo",
+  "category": "finance",
+  "description": "Compare the latest and historical parallel-market US dollar exchange rates in Bolivia.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Public data with attribution",
+  "terms": "The API needs no key. Credit paralelo.bo under CC BY 4.0 and indicate changes to its data. These figures describe parallel-market prices. The provider gives no fixed quota.",
+  "docs": "https://paralelo.bo/api",
+  "source": "https://paralelo.bo/api/v1/rate",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/rate",
+    "GET /api/v1/historical.json"
+  ],
+  "tags": [
+    "bolivia",
+    "bob",
+    "usd",
+    "parallel exchange rate"
+  ]
+}

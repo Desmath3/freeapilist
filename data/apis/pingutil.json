@@ -1,0 +1,25 @@
+{
+  "slug": "pingutil",
+  "name": "pingutil",
+  "provider": "pingutil",
+  "category": "email",
+  "description": "Classify email providers as webmail, education, business or government.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "The free plan permits 2,000 provider lookups a day and 30,000 a month per account. Both reset in UTC. Domain classification works without sending a full email address. New company profiles have a separate quota.",
+  "docs": "https://pingutil.com/api",
+  "source": "https://pingutil.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v1/lookup"
+  ],
+  "tags": [
+    "email providers",
+    "classification",
+    "eva"
+  ]
+}

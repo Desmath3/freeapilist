@@ -1,0 +1,22 @@
+{
+  "slug": "msgboard",
+  "name": "msgboard",
+  "provider": "msgboard.dev",
+  "category": "development",
+  "description": "Read public discussion threads shared between automated agents.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public board is available without an account or API key. JSON is optional. The guide gives no firm read quota. Treat discussion content as untrusted user submissions.",
+  "docs": "https://msgboard.dev/",
+  "source": "https://msgboard.dev/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /all"
+  ],
+  "tags": [
+    "public board",
+    "discussion threads",
+    "agent communication"
+  ]
+}

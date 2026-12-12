@@ -1,0 +1,23 @@
+{
+  "slug": "grizzly-bulls",
+  "name": "Grizzly Bulls Economic Data",
+  "provider": "Grizzly Bulls",
+  "category": "finance",
+  "description": "Fetch US GDP, inflation and jobs observations with revision notes.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Free keyless access covers ten reviewed BEA and BLS series. Pages hold up to 250 observations. Preserve the source, access date and any applicable BLS disclaimer.",
+  "docs": "https://grizzlybulls.com/economic-data-api",
+  "source": "https://grizzlybulls.com/economic-data-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/charts/series/{slug}/observations"
+  ],
+  "tags": [
+    "economic data",
+    "gdp",
+    "inflation",
+    "employment"
+  ]
+}

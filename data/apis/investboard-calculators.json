@@ -1,0 +1,24 @@
+{
+  "slug": "investboard-calculators",
+  "name": "Investboard Public Calculators",
+  "provider": "Investboard",
+  "category": "finance",
+  "description": "Retrieve formulas and model assumptions for savings and growth scenarios.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "60 calculator units / minute",
+  "terms": "Public calculator access requires no account or key. The catalog, schemas and calculations share 60 units per minute per IP. Ordinary requests use one unit and comparisons use one per scenario.",
+  "docs": "https://investboard.com/calculators/api",
+  "source": "https://investboard.com/calculators/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/public/calculators/etf-sparplan",
+    "POST /api/v1/public/calculators/etf-sparplan"
+  ],
+  "tags": [
+    "compound interest",
+    "savings",
+    "calculator"
+  ]
+}

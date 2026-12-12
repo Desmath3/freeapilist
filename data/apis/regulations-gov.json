@@ -1,0 +1,25 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "regulations-gov",
+  "name": "Regulations.gov",
+  "provider": "U.S. General Services Administration",
+  "description": "Search US federal rulemaking dockets and published agency documents.",
+  "terms": "Use a free api.data.gov key. The platform defaults to 1,000 requests per hour, but agency limits can vary. Check the rate headers for your key.",
+  "docs": "https://open.gsa.gov/api/regulationsgov/",
+  "source": "https://api.data.gov/docs/rate-limits/",
+  "endpoints": [
+    "GET /v4/documents",
+    "GET /v4/dockets"
+  ],
+  "tags": [
+    "regulations",
+    "federal agencies",
+    "dockets",
+    "united states"
+  ],
+  "allowance": "Default 1,000 requests per hour"
+}

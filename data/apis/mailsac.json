@@ -1,0 +1,24 @@
+{
+  "category": "email",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "mailsac",
+  "name": "Mailsac",
+  "provider": "Mailsac",
+  "description": "Check mail delivered to a private test inbox during application testing.",
+  "terms": "The free API key includes 1,500 monthly operations and one private address. API reads and incoming private mail use operations. Keep confidential data out of public inboxes.",
+  "docs": "https://mailsac.com/pages/email-testing-api/",
+  "source": "https://mailsac.com/pricing",
+  "endpoints": [
+    "GET /api/addresses/{email}/messages"
+  ],
+  "tags": [
+    "email testing",
+    "qa",
+    "test inbox",
+    "integration tests"
+  ],
+  "allowance": "1,500 operations per month"
+}

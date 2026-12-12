@@ -1,0 +1,24 @@
+{
+  "slug": "cardz-marketcap",
+  "name": "CardZ Marketcap",
+  "provider": "CardZ Marketcap",
+  "category": "games",
+  "description": "Browse daily rankings and estimated market values for graded trading cards.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Daily trading card snapshots",
+  "terms": "Cache results and avoid polling faster than the daily refresh. Reuse of figures requires credit to CardZ Marketcap, a source link and the figure’s effective date. Ask the provider for bulk access.",
+  "docs": "https://cardzmarketcap.com/data",
+  "source": "https://cardzmarketcap.com/data",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/market",
+    "GET /api/v1/search"
+  ],
+  "tags": [
+    "trading cards",
+    "collectibles",
+    "market prices"
+  ]
+}

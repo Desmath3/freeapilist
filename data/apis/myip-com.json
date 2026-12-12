@@ -1,0 +1,23 @@
+{
+  "slug": "myip-com",
+  "name": "MyIP.com",
+  "provider": "MyIP.com",
+  "category": "development",
+  "description": "Return the caller’s public IP and country code as a small JSON object.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Limited by server capacity",
+  "terms": "Commercial and personal use are free. MyIP.com sets no fixed request limit beyond available server capacity and appreciates attribution. Missing locations return the country code XX.",
+  "docs": "https://www.myip.com/api-docs/",
+  "source": "https://www.myip.com/api-docs/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /"
+  ],
+  "tags": [
+    "public ip",
+    "country code",
+    "network diagnostics"
+  ]
+}

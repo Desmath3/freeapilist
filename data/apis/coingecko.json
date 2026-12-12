@@ -1,0 +1,26 @@
+{
+  "slug": "coingecko",
+  "name": "CoinGecko",
+  "provider": "CoinGecko",
+  "category": "finance",
+  "description": "Check cryptocurrency prices in multiple currencies by coin ID or symbol.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The free Demo plan requires attribution and permits 100 calls per minute. Commercial licensing starts on paid plans.",
+  "docs": "https://docs.coingecko.com/demo/reference/simple-price",
+  "source": "https://www.coingecko.com/en/api/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v3/simple/price"
+  ],
+  "tags": [
+    "cryptocurrency",
+    "bitcoin",
+    "ethereum",
+    "prices"
+  ]
+}

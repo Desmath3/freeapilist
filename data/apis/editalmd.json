@@ -1,0 +1,27 @@
+{
+  "slug": "editalmd",
+  "name": "EditalMD Public Catalog",
+  "provider": "EditalMD",
+  "category": "government",
+  "description": "Browse Brazilian government procurement categories and tender summaries.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free catalog allows 1,000 public reads per day, with up to 20 items per page. Follow the pagination links and back off when the service is busy. Document processing and additional capacity are separate.",
+  "docs": "https://api.editalmd.com/licitacoes/openapi.json",
+  "source": "https://editalmd.com/en/precos",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /licitacoes/index.json",
+    "GET /licitacoes/modalidade/{modalidade}/index.json"
+  ],
+  "tags": [
+    "brazil",
+    "procurement",
+    "tenders",
+    "open data"
+  ]
+}

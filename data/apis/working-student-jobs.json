@@ -1,0 +1,27 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "slug": "working-student-jobs",
+  "name": "Working Student Jobs",
+  "provider": "workingstudentjobs.de",
+  "description": "Find internships and part-time jobs for university students in Germany.",
+  "terms": "The limit applies per IP. Use the supplied job or application link for each displayed role. Commercial apps are welcome, but competing job board copies are prohibited.",
+  "docs": "https://www.workingstudentjobs.de/developers",
+  "source": "https://www.workingstudentjobs.de/developers",
+  "endpoints": [
+    "GET /api/v1/jobs",
+    "GET /api/v1/cities"
+  ],
+  "tags": [
+    "germany",
+    "internships",
+    "student jobs",
+    "werkstudent"
+  ]
+}

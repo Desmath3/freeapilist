@@ -1,0 +1,23 @@
+{
+  "slug": "humanitarian-data-exchange",
+  "name": "Humanitarian Data Exchange",
+  "provider": "UN OCHA",
+  "category": "health",
+  "description": "Search humanitarian dataset descriptions and discover the organizations that publish them.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public catalog",
+  "terms": "Public metadata is accessible without login. Restricted data requires separate approval and each dataset has its own licence.",
+  "docs": "https://data.humdata.org/dataset/2048a947-5714-4220-905b-e662cbcd14c8/resource/3b675846-d01c-4fc9-b577-b7d426d2a598/download/hdx-ckan-api-cookbook.pdf#page=20",
+  "source": "https://data.humdata.org/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/3/action/package_search"
+  ],
+  "tags": [
+    "humanitarian",
+    "ckan",
+    "open data"
+  ]
+}

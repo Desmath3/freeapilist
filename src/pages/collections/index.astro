@@ -1,0 +1,29 @@
+---
+import Layout from "../../layouts/Layout.astro"
+import Mark from "../../components/Mark.astro"
+import { getApi } from "../../lib/catalog"
+import { collections } from "../../lib/collections"
+---
+
+<Layout
+  title="Project collections"
+  description="Explore free APIs that work together for travel apps, reading lists, developer tools and other projects."
+  breadcrumbs={[{ name: "Collections" }]}
+>
+  <h1>Project collections</h1>
+  <p class="lede">Start with a project and see how the APIs fit together.</p>
+  <div class="projects">
+    {collections.map((c) => (
+      <a class="project" href={"/collections/" + c.slug + "/"}>
+        <div class="project-icons">
+          {c.steps.map((s) => (
+            <Mark api={getApi(s.slug)} />
+          ))}
+        </div>
+        <h2>{c.name}</h2>
+        <p>{c.description}</p>
+        <span class="link">Explore {c.steps.length} APIs →</span>
+      </a>
+    ))}
+  </div>
+</Layout>

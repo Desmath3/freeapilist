@@ -1,0 +1,26 @@
+{
+  "slug": "coinpaprika",
+  "name": "CoinPaprika",
+  "provider": "CoinPaprika",
+  "category": "finance",
+  "description": "Look up crypto market prices, trading volumes and market capitalization.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 20000,
+    "period": "month"
+  },
+  "terms": "Personal projects can use the public ticker endpoint without registration. The free allowance covers 20,000 calls each month.",
+  "docs": "https://docs.coinpaprika.com/",
+  "source": "https://coinpaprika.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/tickers/{coin_id}"
+  ],
+  "tags": [
+    "crypto",
+    "market cap",
+    "trading volume",
+    "bitcoin"
+  ]
+}

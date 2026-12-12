@@ -1,0 +1,23 @@
+{
+  "slug": "pushbuild-election-night-results",
+  "name": "Pushbuild Election Night Results",
+  "provider": "Pushbuild",
+  "category": "government",
+  "description": "Read election returns from participating US states and Michigan counties.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "$1 monthly credit shared across APIs",
+  "terms": "Pushbuild renews one pool of credit each month across its services. Charges depend on the number of rows returned. No card is required.",
+  "docs": "https://pushbuild.com/apis/election-night-results.html",
+  "source": "https://pushbuild.com/apis/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /election-night-results/run"
+  ],
+  "tags": [
+    "elections",
+    "united states",
+    "returns"
+  ]
+}

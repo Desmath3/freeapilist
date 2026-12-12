@@ -1,0 +1,26 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "hour"
+  },
+  "slug": "knmi-open-data",
+  "name": "KNMI Open Data",
+  "provider": "Royal Netherlands Meteorological Institute",
+  "description": "List and download Dutch weather datasets, including station observations.",
+  "terms": "A registered key gets 1,000 requests per hour. Unregistered users share a key capped at 50 per minute. Check each dataset’s license before redistribution.",
+  "docs": "https://developer.dataplatform.knmi.nl/open-data-api",
+  "source": "https://developer.dataplatform.knmi.nl/fair-use",
+  "endpoints": [
+    "GET /open-data/v1/datasets/{datasetName}/versions/{versionId}/files"
+  ],
+  "tags": [
+    "netherlands",
+    "climate",
+    "observations",
+    "weather data"
+  ]
+}

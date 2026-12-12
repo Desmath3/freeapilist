@@ -1,0 +1,23 @@
+{
+  "slug": "static-radio",
+  "name": "Static Radio",
+  "provider": "Static Radio",
+  "category": "music",
+  "description": "Read station schedules and aggregate listener counts for Static Radio.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Cache schedules from data.staticradio.app for 15 minutes using ETags. Fetch counts from staticradio.app at most once a minute despite the 60 per minute IP ceiling.",
+  "docs": "https://staticradio.app/developers",
+  "source": "https://staticradio.app/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /schedule-wear.json",
+    "GET /api/counts"
+  ],
+  "tags": [
+    "radio",
+    "schedules",
+    "audience counts"
+  ]
+}

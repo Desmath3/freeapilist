@@ -1,0 +1,26 @@
+{
+  "slug": "ocr-space",
+  "name": "OCR.space",
+  "provider": "OCR.space",
+  "category": "ai",
+  "description": "Extract text from images and scanned PDFs into structured JSON.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 25000,
+    "period": "month"
+  },
+  "terms": "The free key covers 25,000 requests per month, with a separate limit of 500 per day per IP. Files can be up to 1 MB and PDFs up to three pages.",
+  "docs": "https://ocr.space/ocrapi",
+  "source": "https://ocr.space/ocrapi",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /parse/image"
+  ],
+  "tags": [
+    "ocr",
+    "pdf",
+    "text recognition",
+    "documents"
+  ]
+}

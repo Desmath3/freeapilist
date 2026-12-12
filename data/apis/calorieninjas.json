@@ -1,0 +1,26 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "slug": "calorieninjas",
+  "name": "CalorieNinjas",
+  "provider": "CalorieNinjas",
+  "description": "Look up nutrients for foods and drinks described in plain text.",
+  "terms": "The no-card free plan includes 10,000 calls a month for noncommercial use. Queries can contain up to 1,500 characters. Items without quantities default to 100 grams.",
+  "docs": "https://calorieninjas.com/api",
+  "source": "https://calorieninjas.com/pricing",
+  "endpoints": [
+    "GET /v1/nutrition"
+  ],
+  "tags": [
+    "nutrition",
+    "foods",
+    "calories",
+    "drinks"
+  ]
+}

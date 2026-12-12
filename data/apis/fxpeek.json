@@ -1,0 +1,23 @@
+{
+  "slug": "fxpeek",
+  "name": "FXpeek",
+  "provider": "FXpeek",
+  "category": "finance",
+  "description": "Read a currency pair’s latest reference rate with its source and observation date.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public latest-rate lookup",
+  "terms": "The reference endpoint works without a key. No fixed request quota was confirmed. Larger reporting workloads and paid API plans have separate limits. Use the data for reference only.",
+  "docs": "https://fxpeek.com/en/api",
+  "source": "https://fxpeek.com/api/rates?from=USD&to=IDR",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/rates"
+  ],
+  "tags": [
+    "forex",
+    "reference rates",
+    "currency pairs"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "fraudlabs-pro",
+  "name": "FraudLabs Pro",
+  "provider": "FraudLabs Pro",
+  "category": "security",
+  "description": "Review orders in your own store under the Micro plan for small merchants.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "Micro is limited to one free plan per account and monthly sales below US$25,000. Check eligibility and customer privacy requirements before integration.",
+  "docs": "https://www.fraudlabspro.com/developer/api/screen-order",
+  "source": "https://www.fraudlabspro.com/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /v2/order/screen"
+  ],
+  "tags": [
+    "commerce",
+    "order review",
+    "fraud prevention"
+  ]
+}

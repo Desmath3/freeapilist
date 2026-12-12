@@ -1,0 +1,26 @@
+{
+  "slug": "mbta-v3",
+  "name": "MBTA V3",
+  "provider": "Massachusetts Bay Transportation Authority",
+  "category": "transport",
+  "description": "Browse Boston transit routes and the stops served by each line.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "minute"
+  },
+  "terms": "A free registered key receives the default rate of 1,000 requests per minute. Keyless access has lower limits.",
+  "docs": "https://www.mbta.com/developers/v3-api",
+  "source": "https://api-v3.mbta.com/routes?page%5Blimit%5D=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /routes",
+    "GET /stops"
+  ],
+  "tags": [
+    "boston",
+    "mbta",
+    "public transit"
+  ]
+}

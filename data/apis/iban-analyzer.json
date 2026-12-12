@@ -1,0 +1,24 @@
+{
+  "slug": "iban-analyzer",
+  "name": "IBAN Analyzer",
+  "provider": "IBAN Analyzer",
+  "category": "finance",
+  "description": "Check IBANs against formatting rules and published bank directories.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "60 lookups / hour",
+  "terms": "Free access requires no key and allows 60 lookups per hour per network. Every input in a batch consumes a lookup. Results describe formatting and bank references, without proving account ownership.",
+  "docs": "https://iban-analyzer.com/free-iban-api",
+  "source": "https://iban-analyzer.com/free-iban-api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/public/analyze"
+  ],
+  "tags": [
+    "iban",
+    "bank codes",
+    "swift",
+    "bic"
+  ]
+}

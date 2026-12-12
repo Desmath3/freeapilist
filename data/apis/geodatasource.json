@@ -1,0 +1,25 @@
+{
+  "slug": "geodatasource",
+  "name": "GeoDataSource Location Search",
+  "provider": "GeoDataSource",
+  "category": "geolocation",
+  "description": "Find the nearest city and its country from geographic coordinates.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "The free Location Search subscription supports 500 queries per month. An API key is required. This allowance applies to the hosted city lookup service.",
+  "docs": "https://geodatasource.com/web-service",
+  "source": "https://geodatasource.com/web-service",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/city"
+  ],
+  "tags": [
+    "cities",
+    "coordinates",
+    "reverse geocoding"
+  ]
+}

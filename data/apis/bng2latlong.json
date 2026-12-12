@@ -1,0 +1,23 @@
+{
+  "slug": "bng2latlong",
+  "name": "bng2latlong",
+  "provider": "GetTheData",
+  "category": "geolocation",
+  "description": "Convert British National Grid eastings and northings to latitude and longitude.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free coordinate conversion",
+  "terms": "The public route returns JSON by default and also supports XML. The provider appreciates a link back, but attribution to the service is optional. No request allowance is stated.",
+  "docs": "https://www.getthedata.com/bng2latlong",
+  "source": "https://www.getthedata.com/bng2latlong",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /bng2latlong/{easting}/{northing}"
+  ],
+  "tags": [
+    "British National Grid",
+    "coordinate conversion",
+    "United Kingdom"
+  ]
+}

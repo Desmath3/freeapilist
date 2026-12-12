@@ -1,0 +1,26 @@
+{
+  "slug": "swiftnodes",
+  "name": "SwiftNodes",
+  "provider": "SwiftNodes",
+  "category": "blockchain",
+  "description": "Read network metadata and recent block heights through hosted RPC nodes.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 250000,
+    "period": "month"
+  },
+  "terms": "Free keys include all supported chains and 250,000 requests a month. HTTP traffic is capped at 20 requests per second. No card is required and excess requests are rate limited.",
+  "docs": "https://swiftnodes.io/",
+  "source": "https://swiftnodes.io/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /rpc/eth"
+  ],
+  "tags": [
+    "blockchain nodes",
+    "json-rpc",
+    "block height",
+    "ethereum"
+  ]
+}

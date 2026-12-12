@@ -1,0 +1,23 @@
+{
+  "slug": "racinghub",
+  "name": "RacingHub",
+  "provider": "RacingHub",
+  "category": "sports",
+  "description": "Look up Formula One seasons, race calendars and historical results.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public season catalog does not require an API key. No fixed rate limit, update schedule or commercial data license is stated in the specification.",
+  "docs": "https://racinghub.net/api/v1/docs",
+  "source": "https://racinghub.net/api/v1/openapi.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/seasons",
+    "GET /api/v1/seasons/{year}/races"
+  ],
+  "tags": [
+    "Formula One",
+    "motorsport",
+    "history"
+  ]
+}

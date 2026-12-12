@@ -1,0 +1,22 @@
+{
+  "slug": "apis-guru",
+  "name": "APIs.guru",
+  "provider": "APIs.guru",
+  "category": "development",
+  "description": "Browse a directory of API providers and their OpenAPI specifications.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public directory requires no key. The project publishes its collection under CC0. Individual services and their specifications can have separate terms. No fixed request quota was established.",
+  "docs": "https://apis.guru/api-doc/",
+  "source": "https://github.com/APIs-guru/openapi-directory",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/providers.json"
+  ],
+  "tags": [
+    "OpenAPI",
+    "Swagger",
+    "API directory"
+  ]
+}

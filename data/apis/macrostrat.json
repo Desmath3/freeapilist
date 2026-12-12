@@ -1,0 +1,22 @@
+{
+  "slug": "macrostrat",
+  "name": "Macrostrat",
+  "provider": "Macrostrat",
+  "category": "science",
+  "description": "Find sources for geological maps and their stratigraphic reference data.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "The public API does not require a key. Credit Macrostrat and the original data sources under CC BY 4.0. No fixed request limit is stated.",
+  "docs": "https://macrostrat.org/docs/data-services",
+  "source": "https://macrostrat.org/about",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v2/defs/sources"
+  ],
+  "tags": [
+    "geology",
+    "stratigraphy",
+    "map sources"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "astroworld",
+  "name": "Astroworld API",
+  "provider": "Astroworld",
+  "category": "games",
+  "description": "Look up Minecraft biomes, creatures and village trading information.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 100,
+    "period": "minute"
+  },
+  "terms": "The limit applies per IP address. Every page using the API must display the provider’s required attribution with a visible link that search engines can follow.",
+  "docs": "https://api.astroworldmc.com/",
+  "source": "https://api.astroworldmc.com/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/biomes",
+    "GET /api/v1/mobs"
+  ],
+  "tags": [
+    "Minecraft",
+    "biomes",
+    "game data"
+  ]
+}

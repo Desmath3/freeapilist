@@ -1,0 +1,25 @@
+{
+  "slug": "sudoku100",
+  "name": "Sudoku100",
+  "provider": "Sudoku100",
+  "category": "games",
+  "description": "Get a Sudoku puzzle image by difficulty or by a fixed puzzle number.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "No stated request cap",
+  "terms": "The provider permits commercial use and asks for credit when possible. Request a numbered puzzle to keep the same grid across visits.",
+  "docs": "https://www.sudoku100.com/api",
+  "source": "https://www.sudoku100.com/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /sudoku-img",
+    "GET /sudoku-img/{difficulty}",
+    "GET /img-id/{id}"
+  ],
+  "tags": [
+    "sudoku",
+    "puzzles",
+    "images"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "pokewallet",
+  "name": "PokéWallet",
+  "provider": "PokéWallet",
+  "category": "games",
+  "description": "Search Pokémon trading card records, sets and images by name or ID.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "terms": "The free plan provides 1,000 requests per day and 100 per hour without a card. It covers search, sets, card details and images. Commercial use is allowed. Public displays must credit and link to PokéWallet.",
+  "docs": "https://pokewallet.io/api-docs",
+  "source": "https://pokewallet.io/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /search",
+    "GET /cards/{id}",
+    "GET /sets"
+  ],
+  "tags": [
+    "pokemon",
+    "trading cards",
+    "tcg",
+    "collectibles"
+  ]
+}

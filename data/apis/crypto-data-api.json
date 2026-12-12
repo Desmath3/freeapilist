@@ -1,0 +1,28 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "slug": "crypto-data-api",
+  "name": "Crypto Data API",
+  "provider": "Crypto Data API",
+  "description": "Search cryptocurrency profiles and retrieve live price and supply figures.",
+  "terms": "The no-card Hobbyist plan includes live profiles and prices. A free API key allows 1,000 requests per day and ten per minute. The optional Pro trial has separate limits.",
+  "docs": "https://cryptodataapi.com/api/docs",
+  "source": "https://cryptodataapi.com/pricing",
+  "endpoints": [
+    "GET /api/v1/coins",
+    "GET /api/v1/coins/search",
+    "GET /api/v1/coins/{symbol}"
+  ],
+  "tags": [
+    "market data",
+    "coin search",
+    "crypto prices",
+    "supply"
+  ]
+}

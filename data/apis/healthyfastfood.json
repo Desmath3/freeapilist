@@ -1,0 +1,27 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 5,
+    "period": "minute"
+  },
+  "slug": "healthyfastfood",
+  "name": "HealthyFastFood",
+  "provider": "HealthyFastFood",
+  "description": "Search fast-food menus and compare nutrition by restaurant or dish.",
+  "terms": "Free for noncommercial use with a linked credit and up to 30 days of caching. A free key raises the IP limit from 5 to 20 calls per minute. Larger apps need a license.",
+  "docs": "https://healthyfastfood.org/developers",
+  "source": "https://healthyfastfood.org/data-license",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/restaurants"
+  ],
+  "tags": [
+    "nutrition",
+    "restaurants",
+    "fast food",
+    "menus"
+  ]
+}

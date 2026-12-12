@@ -1,0 +1,25 @@
+{
+  "category": "science",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "slug": "astro-agents",
+  "name": "Astro Agents",
+  "provider": "Astro Agents",
+  "description": "Calculate planetary positions and other astronomical events by date.",
+  "terms": "The no-card key allows 1,000 calls a month and 30 per minute for personal or research use. Up to 100 monthly calls can use premium data. Commercial use costs extra.",
+  "docs": "https://astro-agent.dev/llms.txt",
+  "source": "https://astro-agent.dev/pricing",
+  "endpoints": [
+    "POST /v1/astronomy/positions"
+  ],
+  "tags": [
+    "astronomy",
+    "ephemeris",
+    "planets"
+  ]
+}

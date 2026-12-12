@@ -1,0 +1,23 @@
+{
+  "slug": "cazimi",
+  "name": "Cazimi",
+  "provider": "Cazimi",
+  "category": "science",
+  "description": "Check when a planet appears to change direction in the night sky.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Display a visible link to Cazimi. The current status is cached for 60 seconds. No account or key is needed and no fixed request quota is stated.",
+  "docs": "https://cazimi.live/integrations",
+  "source": "https://cazimi.live/methodology",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/now",
+    "GET /api/v1/status"
+  ],
+  "tags": [
+    "planets",
+    "retrograde motion",
+    "astronomy"
+  ]
+}

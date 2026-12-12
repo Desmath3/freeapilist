@@ -1,0 +1,23 @@
+{
+  "slug": "covid-tracking-project",
+  "name": "The COVID Tracking Project",
+  "provider": "The Atlantic",
+  "category": "health",
+  "description": "Read historical US COVID-19 totals for dates through March 7, 2021.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free historical archive",
+  "terms": "Data collection ended on March 7, 2021. Credit The COVID Tracking Project under CC BY 4.0.",
+  "docs": "https://covidtracking.com/data/api/version-2",
+  "source": "https://api.covidtracking.com/v2/us/daily/2021-01-02.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v2/us/daily/{date}.json"
+  ],
+  "tags": [
+    "covid-19",
+    "historical",
+    "united states"
+  ]
+}

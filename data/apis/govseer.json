@@ -1,0 +1,25 @@
+{
+  "slug": "govseer",
+  "name": "Govseer API",
+  "provider": "Govseer",
+  "category": "business",
+  "description": "Extract product label text and shipping fields from safety data sheets.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "25 sheets / month",
+  "terms": "The free API plan covers 25 sheets a month. Each lab report processed for a CPSC certificate uses ten sheets. Rendering confirmed codes uses no sheets. Paid API plans charge for additional sheets.",
+  "docs": "https://govseer.com/docs/api",
+  "source": "https://govseer.com/docs/api",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "POST /api/v1/check",
+    "POST /api/v1/render"
+  ],
+  "tags": [
+    "product labels",
+    "compliance",
+    "safety data sheets",
+    "shipping"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "nbp",
+  "name": "NBP Web API",
+  "provider": "Narodowy Bank Polski",
+  "category": "finance",
+  "description": "Find official Polish exchange rates and gold prices for a selected date.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public API returns JSON or XML without a key. Each date-range query can cover up to 93 days. The documentation gives no fixed request rate.",
+  "docs": "https://api.nbp.pl/en.html",
+  "source": "https://api.nbp.pl/en.html",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/exchangerates/tables/{table}/",
+    "GET /api/cenyzlota/"
+  ],
+  "tags": [
+    "gold",
+    "poland",
+    "zloty",
+    "exchange rates"
+  ]
+}

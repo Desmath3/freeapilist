@@ -1,0 +1,27 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "slug": "fipe-vehicles",
+  "name": "FIPE Vehicles",
+  "provider": "Parallelum",
+  "description": "Browse Brazilian vehicle makes, model years and FIPE reference prices.",
+  "terms": "The free public service allows 500 requests every 24 hours or 1,000 with a free token. Unlimited access and a year of historical prices require paid support.",
+  "docs": "https://deividfortuna.github.io/fipe/",
+  "source": "https://deividfortuna.github.io/fipe/",
+  "endpoints": [
+    "GET /fipe/api/v1/carros/marcas",
+    "GET /fipe/api/v1/carros/marcas/{marca}/modelos"
+  ],
+  "tags": [
+    "brazil",
+    "fipe",
+    "vehicle prices",
+    "models"
+  ]
+}

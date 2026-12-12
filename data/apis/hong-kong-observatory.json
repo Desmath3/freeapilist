@@ -1,0 +1,23 @@
+{
+  "category": "weather",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "hong-kong-observatory",
+  "name": "Hong Kong Observatory",
+  "provider": "Hong Kong Observatory",
+  "description": "Get Hong Kong’s nine-day forecast, local outlook and weather readings.",
+  "terms": "Open weather feeds require no key. Commercial reuse is free with acknowledgment of the government, the data provider and DATA.GOV.HK.",
+  "docs": "https://www.hko.gov.hk/en/abouthko/opendata_intro.htm",
+  "source": "https://data.gov.hk/en/terms-and-conditions",
+  "endpoints": [
+    "GET /weatherAPI/opendata/weather.php"
+  ],
+  "tags": [
+    "hong kong",
+    "hko",
+    "forecast",
+    "observations"
+  ]
+}

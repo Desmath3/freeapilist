@@ -1,0 +1,24 @@
+{
+  "slug": "stranger-things-quotes",
+  "name": "Stranger Things Quotes API",
+  "provider": "shadowoff09",
+  "category": "entertainment",
+  "description": "Find a random Stranger Things quote and the character who says it.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public API supplies one quote or a requested count without authentication. The project gives no fixed request quota or commercial rights to series dialogue.",
+  "docs": "https://github.com/shadowoff09/strangerthings-quotes",
+  "source": "https://strangerthings-quotes.vercel.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/quotes",
+    "GET /api/quotes/{count}"
+  ],
+  "tags": [
+    "stranger things",
+    "television",
+    "dialogue",
+    "quotes"
+  ]
+}

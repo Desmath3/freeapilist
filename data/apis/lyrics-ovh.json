@@ -1,0 +1,22 @@
+{
+  "slug": "lyrics-ovh",
+  "name": "Lyrics.ovh Suggestions",
+  "provider": "Lyrics.ovh",
+  "category": "music",
+  "description": "Suggest matching song titles and artists from partial search text.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The project documents a public suggestion endpoint without a key. It gives no fixed request limit or commercial reuse terms for results.",
+  "docs": "https://github.com/NTag/lyrics.ovh/blob/main/README.md",
+  "source": "https://github.com/NTag/lyrics.ovh",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /suggest/{searchTerm}"
+  ],
+  "tags": [
+    "autocomplete",
+    "song titles",
+    "artists"
+  ]
+}

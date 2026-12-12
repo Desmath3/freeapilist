@@ -1,0 +1,23 @@
+{
+  "category": "transport",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "smartcar-compatibility",
+  "name": "Smartcar Compatibility",
+  "provider": "Smartcar",
+  "description": "Check supported vehicle models by make, region and powertrain type.",
+  "terms": "The public compatibility catalog requires no key. A query returns every matching entry in one response. Cache results locally. Connected-car APIs have separate plans.",
+  "docs": "https://smartcar.com/docs/api-reference/compatible-vehicles",
+  "source": "https://smartcar.com/docs/api-reference/compatibility-api-intro",
+  "endpoints": [
+    "GET /v3/compatible-vehicles"
+  ],
+  "tags": [
+    "vehicle compatibility",
+    "models",
+    "powertrains",
+    "automotive"
+  ]
+}

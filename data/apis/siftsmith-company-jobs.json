@@ -1,0 +1,24 @@
+{
+  "category": "jobs",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "siftsmith-company-jobs",
+  "name": "Siftsmith Company Jobs",
+  "provider": "Siftsmith",
+  "description": "Read open roles from company job boards in a common format.",
+  "terms": "The free Apify account includes $5 a month across services. This actor charges $1 per 1,000 public job rows. Workday boards are currently unavailable.",
+  "docs": "https://apify.com/siftsmith/company-jobs/api",
+  "source": "https://apify.com/pricing",
+  "endpoints": [
+    "POST /v2/actors/siftsmith~company-jobs/run-sync-get-dataset-items"
+  ],
+  "tags": [
+    "job boards",
+    "greenhouse",
+    "lever",
+    "ashby"
+  ],
+  "allowance": "$5 of shared Apify credit per month"
+}

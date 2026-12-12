@@ -1,0 +1,23 @@
+{
+  "slug": "find-sauna-plunge",
+  "name": "FindSaunaPlunge",
+  "provider": "FindSaunaPlunge",
+  "category": "health",
+  "description": "Find sauna and cold plunge venues in a downloadable JSON directory.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free venue feed",
+  "terms": "Credit FindSaunaPlunge with a link under CC BY 4.0. Cache the static feed between updates.",
+  "docs": "https://findsaunaplunge.com/api/",
+  "source": "https://findsaunaplunge.com/api/v1/venues.json",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/venues.json"
+  ],
+  "tags": [
+    "sauna",
+    "cold plunge",
+    "venues"
+  ]
+}

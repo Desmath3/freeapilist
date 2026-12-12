@@ -1,0 +1,24 @@
+{
+  "slug": "memesio",
+  "name": "Memesio",
+  "provider": "Memesio",
+  "category": "entertainment",
+  "description": "Search approved meme templates and browse their image and animation metadata.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public template discovery",
+  "terms": "The template catalog is open to anonymous clients. AI generation has a separate keyed quota. Check the rights on underlying media before publishing it.",
+  "docs": "https://memesio.com/developers/api",
+  "source": "https://memesio.com/api/openapi",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/free/templates",
+    "GET /api/gifs"
+  ],
+  "tags": [
+    "template search",
+    "meme formats",
+    "gifs"
+  ]
+}

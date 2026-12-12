@@ -1,0 +1,127 @@
+---
+import Layout from "../../layouts/Layout.astro"
+import Card from "../../components/Card.astro"
+import Link from "../../components/Link.astro"
+import Mark from "../../components/Mark.astro"
+import Save from "../../components/Save.astro"
+import { apis, categoryFor, repo } from "../../lib/catalog"
+import { collections } from "../../lib/collections"
+import { quotaText, authLabels, useLabels, reviewDate } from "../../lib/schema"
+import { BadgeCheck, SquareTerminal } from "@lucide/astro"
+export function getStaticPaths() {
+  return apis.map((api) => ({ params: { slug: api.slug }, props: { api } }))
+}
+const { api } = Astro.props
+const category = categoryFor(api.category)
+const related = apis.filter((a) => a.category === api.category && a.slug !== api.slug).slice(0, 3)
+const projects = collections.filter((p) => p.steps.some((s) => s.slug === api.slug))
+const path = "/category/" + category.slug + "/"
+---
+
+<Layout
+  title={api.name + " free plan, limits and endpoints"}
+  description={
+    api.description + " Check free usage, access requirements and commercial restrictions."
+  }
+  breadcrumbs={[{ name: category.name + " APIs", path }, { name: api.name }]}
+>
+  <div class="page-intro">
+    <div class="row detail-title">
+      <div class="product">
+        <Mark api={api} />
+        <div>
+          <h1>{api.name}</h1>
+          <small>By {api.provider}</small>
+        </div>
+      </div>
+      <div class="actions">
+        <label class="check">
+          <input type="checkbox" data-compare={api.slug} />
+          Compare
+        </label>
+        <Save api={api} />
+        <Link href={api.docs} class="btn primary">
+          Documentation
+        </Link>
+      </div>
+    </div>
+    <p class="lede">{api.description}</p>
+  </div>
+  <div class="detail-grid">
+    <section class="panel">
+      <h2 class="flex gap-2 items-center">
+        <BadgeCheck color="#038560" />
+        Reviewed free plan
+      </h2>
+      <dl class="limits">
+        <div class="row">
+          <dt>Free allowance</dt>
+          <dd>{quotaText(api)}</dd>
+        </div>
+        <div class="row">
+          <dt>Authentication</dt>
+          <dd>{authLabels[api.auth]}</dd>
+        </div>
+        <div class="row">
+          <dt>Commercial use</dt>
+          <dd>{useLabels[api.commercial]}</dd>
+        </div>
+      </dl>
+      <p>{api.terms}</p>
+      <Link class="link" href={api.source}>
+        Check provider terms
+      </Link>
+      <small class="reviewed">
+        Last reviewed <time datetime={api.reviewed}>{reviewDate(api.reviewed)}</time>
+      </small>
+    </section>
+    <section class="panel">
+      <h2>
+        <SquareTerminal size={22} />
+        Example endpoints
+      </h2>
+      {api.endpoints.map((ep) => (
+        <code>{ep}</code>
+      ))}
+      <Link href={api.docs} class="link">
+        Parameters and examples
+      </Link>
+    </section>
+  </div>
+  <div class="sources">
+    <Link href={repo + "/edit/main/data/apis/" + api.slug + ".json"} class="link">
+      Edit on GitHub
+    </Link>
+    <Link
+      class="link"
+      href={
+        repo +
+        "/issues/new?template=correction.yml&listing=" +
+        encodeURIComponent(new URL(Astro.url.pathname, Astro.site).href)
+      }
+    >
+      Report a change
+    </Link>
+  </div>
+  {projects.length > 0 && (
+    <div class="sources">
+      Featured in{" "}
+      {projects.map((p) => (
+        <a class="link" href={"/collections/" + p.slug + "/"}>
+          {p.name} →
+        </a>
+      ))}
+    </div>
+  )}
+  <h2 class="section-title">More in {category.name}</h2>
+  <div class="cards">
+    {related.map((item) => (
+      <Card api={item} />
+    ))}
+  </div>
+  <div class="sources">
+    <a href={path} class="link">
+      All {category.name} APIs →
+    </a>
+  </div>
+</Layout>

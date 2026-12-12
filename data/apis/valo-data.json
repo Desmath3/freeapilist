@@ -1,0 +1,25 @@
+{
+  "slug": "valo-data",
+  "name": "Valo.Data",
+  "provider": "ValoTCG",
+  "category": "games",
+  "description": "Identify trading cards and compare price summaries across editions.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "500 sandbox credits per month",
+  "terms": "Noncommercial prototypes get 250 distinct cards or sealed products monthly, 100 billed requests daily and 10 requests per minute. Sandbox history covers 30 days.",
+  "docs": "https://valotcg.com/developers/api/pokemon",
+  "source": "https://valotcg.com/developers/terms",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /data/v1/games",
+    "GET /data/v1/analysis/identify",
+    "GET /data/v1/analysis/cards/{card_id}/summary"
+  ],
+  "tags": [
+    "pokemon",
+    "trading cards",
+    "card prices"
+  ]
+}

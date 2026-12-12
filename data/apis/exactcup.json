@@ -1,0 +1,24 @@
+{
+  "category": "food",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "exactcup",
+  "name": "ExactCup",
+  "provider": "ExactCup",
+  "description": "Convert ingredient volumes to grams using US cup and spoon measurements.",
+  "terms": "Public JSON files need no key. Cache responses locally. CC BY 4.0 allows commercial use and adaptation with credit and a link to ExactCup.",
+  "docs": "https://exactcup.github.io/api/",
+  "source": "https://exactcup.github.io/api/",
+  "endpoints": [
+    "GET /api/v1/ingredients/{slug}.json",
+    "GET /api/v1/ingredients.json"
+  ],
+  "tags": [
+    "baking",
+    "density",
+    "measurements",
+    "conversions"
+  ]
+}

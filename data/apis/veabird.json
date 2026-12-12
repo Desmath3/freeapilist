@@ -1,0 +1,23 @@
+{
+  "slug": "veabird",
+  "name": "Veabird",
+  "provider": "Veabird",
+  "category": "weather",
+  "description": "Browse ski resort and beach forecasts with snow and seaweed conditions.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The API requires visible Veabird credit with a link. Forecasts are modeled estimates for planning and should not guide safety decisions. No fixed quota is stated.",
+  "docs": "https://veabird.com/api/v1/openapi.json",
+  "source": "https://veabird.com/api/v1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /api/v1/ski/resorts",
+    "GET /api/v1/beach/conditions"
+  ],
+  "tags": [
+    "ski forecast",
+    "beaches",
+    "sargassum"
+  ]
+}

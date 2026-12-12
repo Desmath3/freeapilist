@@ -1,0 +1,26 @@
+{
+  "category": "geolocation",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "day"
+  },
+  "slug": "postalcodecheck",
+  "name": "PostalCodeCheck",
+  "provider": "IPNOVA",
+  "description": "Retrieve place and region details from country and postal codes.",
+  "terms": "Keyless access covers 100 calls a day per IP for personal use or evaluation. A free IPNOVA key shares 5,000 monthly calls across products. Confirm commercial rights first.",
+  "docs": "https://postalcodecheck.com/postal-code-api",
+  "source": "https://postalcodecheck.com/postal-code-api",
+  "endpoints": [
+    "GET /api/postal/{country}/{code}"
+  ],
+  "tags": [
+    "postal codes",
+    "zip codes",
+    "regions",
+    "addresses"
+  ]
+}

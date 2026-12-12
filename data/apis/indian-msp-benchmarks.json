@@ -1,0 +1,26 @@
+{
+  "slug": "indian-msp-benchmarks",
+  "name": "Indian MSP Benchmarks",
+  "provider": "India MSP API",
+  "category": "government",
+  "description": "Find Indian minimum support prices by crop and agricultural season.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "The free API needs no key and allows 100 requests per 15 minutes per IP. Its source is Indian government support price publications under GODL-India. Credit the source and check the applicable crop season.",
+  "docs": "https://msp-benchmarks-api.vercel.app/docs",
+  "source": "https://msp-benchmarks-api.vercel.app/",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/msp/current",
+    "GET /v1/msp/crops",
+    "GET /v1/msp/seasons/{season}"
+  ],
+  "tags": [
+    "india",
+    "agriculture",
+    "minimum support prices",
+    "crops"
+  ]
+}

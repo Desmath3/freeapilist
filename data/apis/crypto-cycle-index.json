@@ -1,0 +1,25 @@
+{
+  "category": "cryptocurrency",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "slug": "crypto-cycle-index",
+  "name": "Crypto Cycle Index",
+  "provider": "Crypto Cycle Index",
+  "description": "Read historical crypto market cycle scores, phases and daily indicators.",
+  "terms": "No key is needed. Files refresh hourly. Credit CryptoCycleIndex under CC BY 4.0 for its own scores and phases. Third-party prices and other raw inputs retain their original terms.",
+  "docs": "https://cryptocycleindex.com/data/",
+  "source": "https://cryptocycleindex.com/data/",
+  "endpoints": [
+    "GET /api/data.php",
+    "GET /api/cci-history.php",
+    "GET /api/phase-history.php"
+  ],
+  "tags": [
+    "market cycles",
+    "Bitcoin",
+    "historical data",
+    "sentiment"
+  ]
+}

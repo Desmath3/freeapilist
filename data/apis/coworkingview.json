@@ -1,0 +1,25 @@
+{
+  "slug": "coworkingview",
+  "name": "CoworkingView",
+  "provider": "CoworkingView",
+  "category": "open-data",
+  "description": "Browse coworking spaces by city and compare published price data.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "The limit applies per IP. Credit the CC BY 4.0 Price Index. Separate terms cover descriptions, images and systematic extraction.",
+  "docs": "https://coworkingview.com/en/api",
+  "source": "https://api.coworkingview.com/v1/properties?locale=en&city=berlin&pageSize=1",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/properties"
+  ],
+  "tags": [
+    "coworking",
+    "office space",
+    "prices"
+  ]
+}

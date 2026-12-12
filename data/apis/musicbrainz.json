@@ -1,0 +1,27 @@
+{
+  "slug": "musicbrainz",
+  "name": "MusicBrainz API",
+  "provider": "MetaBrainz Foundation",
+  "category": "entertainment",
+  "description": "Match artists with recordings, releases and stable music identifiers.",
+  "auth": "header",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1,
+    "period": "second"
+  },
+  "terms": "Noncommercial lookups are free. Send a descriptive User-Agent identifying your application and keep to one request per second. Contact MetaBrainz about commercial plans.",
+  "docs": "https://musicbrainz.org/doc/MusicBrainz_API",
+  "source": "https://musicbrainz.org/doc/MusicBrainz_API",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /ws/2/artist/{mbid}",
+    "GET /ws/2/release/{mbid}"
+  ],
+  "tags": [
+    "music",
+    "artists",
+    "albums",
+    "recordings"
+  ]
+}

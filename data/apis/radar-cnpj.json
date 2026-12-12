@@ -1,0 +1,23 @@
+{
+  "category": "government",
+  "reviewed": "2026-12-11",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "radar-cnpj",
+  "name": "Radar CNPJ",
+  "provider": "Radar CNPJ",
+  "description": "Retrieve basic Brazilian business registration and activity records.",
+  "terms": "The masked basic company record is public without a key or quota. Live checks use a separate account allowance. Handle any returned personal data with care.",
+  "docs": "https://radar-cnpj.com/api/",
+  "source": "https://radar-cnpj.com/api/",
+  "endpoints": [
+    "GET /api/cnpj/{cnpj}"
+  ],
+  "tags": [
+    "brazil",
+    "cnpj",
+    "companies",
+    "registry"
+  ]
+}

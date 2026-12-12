@@ -1,0 +1,27 @@
+{
+  "slug": "gstinapi",
+  "name": "GSTIN API Vendor Monitoring",
+  "provider": "gstinapi.in",
+  "category": "business",
+  "description": "Monitor Indian suppliers for changes to GST registration and filing status.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "5 monitored vendors / account",
+  "terms": "Monitor five distinct vendor GSTINs per account for free across all watchlists. Monitoring continues when lookup credits run out. Ordinary live lookups use a separate balance of up to 75 initial credits, followed by paid packs.",
+  "docs": "https://www.gstinapi.in/docs",
+  "source": "https://www.gstinapi.in/pricing",
+  "reviewed": "2026-12-11",
+  "endpoints": [
+    "GET /v1/watchlists",
+    "POST /v1/watchlists",
+    "POST /v1/watchlists/{id}/entries"
+  ],
+  "tags": [
+    "india",
+    "gst",
+    "vendor monitoring",
+    "gstin",
+    "watchlists"
+  ]
+}

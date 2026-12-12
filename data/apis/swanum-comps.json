@@ -1,0 +1,25 @@
+{
+  "category": "shopping",
+  "reviewed": "2026-12-11",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "slug": "swanum-comps",
+  "name": "Swanum Comps",
+  "provider": "Swanum",
+  "description": "Compare completed Vinted sales and price ranges across European markets.",
+  "terms": "The free key includes one full result a day across the API, site and assistants. Up to 200 answers a day include limited summaries. Send at most one request a second.",
+  "docs": "https://swanum.com/comps/docs",
+  "source": "https://swanum.com/comps/docs",
+  "endpoints": [
+    "GET /comps/api/v1/vinted/sold",
+    "GET /comps/api/v1/vinted/compare"
+  ],
+  "tags": [
+    "vinted",
+    "resale",
+    "secondhand",
+    "clothing"
+  ],
+  "allowance": "1 full search per day"
+}
