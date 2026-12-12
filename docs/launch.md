@@ -28,11 +28,13 @@ Create a [Railway Website](https://docs.railway.com/websites) from the approved 
 | Node | `24.21.0` from [the version file](../.nvmrc) |
 | Build command | `npm run build` |
 | Output directory | `dist` |
-| Start command and fallback file | Leave both empty. Check that missing URLs return 404. |
+| Start command and fallback file | Leave both empty. Keep [Staticfile](../Staticfile) at the repository root to disable Railpack's automatic homepage fallback. |
 | Initial production and all previews | `PUBLIC_LAUNCH=false` |
 | Analytics, sponsor service and secrets | Leave unset for the directory launch |
 
-Confirm a **static** release. Open the temporary Railway URL, test search, category browsing and a direct reload of `/api/open-meteo/`. Inspect the raw HTML for the API title and canonical URL. Ensure `/api/v1/apis.json` returns JSON with the `X-Robots-Tag` from [the release headers](../public/_headers). Keep the homepage out of the fallback setting so a missing product cannot return a successful homepage response.
+Confirm a **static** release. Open the temporary Railway URL, test search, category browsing and a direct reload of `/api/open-meteo/`. Inspect the raw HTML for the API title and canonical URL. Ensure `/api/v1/apis.json` returns JSON with the `X-Robots-Tag` from [the release headers](../public/_headers).
+
+Request a missing route such as `/api/_missing_/` and verify HTTP 404 and the “Page unavailable” page. [Railpack detects Astro as a static site](https://railpack.com/languages/node/#static-sites) and can serve the homepage with HTTP 200 for unknown routes even when Railway's fallback field is empty. The `index_fallback: false` setting prevents this.
 
 ## 3. Confirm domain ownership, DNS and TLS
 
