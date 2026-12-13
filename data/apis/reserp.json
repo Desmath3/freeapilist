@@ -1,0 +1,27 @@
+{
+  "slug": "reserp",
+  "name": "Reserp",
+  "provider": "Reserp",
+  "category": "development",
+  "description": "Turn Google Search results into a list of URLs or extract structured results, ads and search features.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "Search and Structured share 500 requests per account each month at 1 request per second on shared capacity. The allowance resets at midnight UTC on the first of the month. No card is needed. A positive prepaid balance is spent before the free allowance. Automatic refill is optional. Both search routes resolve links by default. Separate requests to Resolve URLs and X post author lookups require prepaid funds. Third-party content terms apply.",
+  "docs": "https://reserp.ai/docs",
+  "source": "https://reserp.ai/pricing",
+  "reviewed": "2026-12-13",
+  "endpoints": [
+    "POST /v2/serp/search",
+    "POST /v2/serp/structured"
+  ],
+  "tags": [
+    "google search",
+    "serp",
+    "seo",
+    "search results"
+  ]
+}
