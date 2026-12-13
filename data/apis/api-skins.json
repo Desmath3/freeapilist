@@ -1,0 +1,27 @@
+{
+  "slug": "api-skins",
+  "name": "API Skins",
+  "provider": "API Skins",
+  "category": "games",
+  "description": "Compare Counter-Strike 2 skin prices across marketplaces and retrieve sales summaries and public Steam inventories.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 requests / 30 days",
+  "terms": "Sign in with Steam to get a free key and send it in the X-API-KEY header. The plan covers all 27 marketplaces with 100 requests every 30 days and a limit of 60 per minute. A batch of up to 100 items counts once. Sales summaries cover DMarket and Market.CSGO. Full catalog, robot and monitor API routes require payment. Use data in your own tools and apps. Reselling or redistributing it as a price feed is prohibited. Users must be at least 18, meet any higher local age of majority and be allowed to trade game items.",
+  "docs": "https://apiskins.com/api-docs",
+  "source": "https://apiskins.com/pricing",
+  "reviewed": "2026-12-13",
+  "endpoints": [
+    "GET /v1/offers/single",
+    "POST /v1/offers/batch",
+    "GET /v1/sales/summary/single",
+    "GET /v1/steam/inventory/steam-id"
+  ],
+  "tags": [
+    "counter-strike 2",
+    "cs2",
+    "skin prices",
+    "steam inventory"
+  ]
+}
