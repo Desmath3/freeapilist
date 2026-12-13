@@ -1,0 +1,26 @@
+{
+  "slug": "removezero",
+  "name": "RemoveZero",
+  "provider": "RemoveZero",
+  "category": "art-design",
+  "description": "Remove image backgrounds on a server and export full-resolution cutouts as PNG, WebP or JPEG.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "30 successful images / month",
+  "terms": "Verify your email to activate the free API sandbox. No card is required. The API and image tools share 30 full-resolution images per month, with up to 15 per batch. Failed cutouts do not count and unused images do not roll over. One active key allows 5 requests per minute and 2 concurrent requests, subject to shared capacity. Keep the key on your server. The terms allow business use generally but expressly cover customer integrations only for the paid API. Confirm free sandbox rights with RemoveZero before integrating it into a customer app.",
+  "docs": "https://removezero.com/api-docs",
+  "source": "https://removezero.com/pricing",
+  "reviewed": "2026-12-13",
+  "endpoints": [
+    "POST /api/v1/remove-background",
+    "POST /v1.0/removebg",
+    "GET /api/v1/quota"
+  ],
+  "tags": [
+    "background removal",
+    "image editing",
+    "product photography",
+    "cutouts"
+  ]
+}
