@@ -1,0 +1,26 @@
+{
+  "slug": "asicordx-developer-tools-api",
+  "name": "asicordx Developer Tools API",
+  "provider": "asicordx",
+  "category": "development",
+  "description": "Check your public IP address, look up DNS records and see when a website’s TLS certificate expires.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "3–300 requests / minute by endpoint",
+  "terms": "Each listed example allows 30 requests per minute per source IP without an account. Limits vary by endpoint. An optional free key raises the limit fivefold for light requests only. Shared caps are 300, 60 and 30 requests per minute for light, medium and heavy endpoints respectively. Only public addresses are supported. Availability is not guaranteed.",
+  "docs": "https://tool.asicordx.com/dev/api.html",
+  "source": "https://tool.asicordx.com/dev/api.html",
+  "reviewed": "2026-12-13",
+  "endpoints": [
+    "GET /api/dev/myip",
+    "GET /api/dev/dns",
+    "GET /api/dev/ssl"
+  ],
+  "tags": [
+    "ip address",
+    "dns records",
+    "tls",
+    "ssl certificates"
+  ]
+}
