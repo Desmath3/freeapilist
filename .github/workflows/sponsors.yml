@@ -10,8 +10,12 @@ on:
     - cron: '15 0 * * *'
   workflow_dispatch:
     inputs:
+      verify_only:
+        description: 'Run tests with simulated bookings only. Skip live review, billing and deployment.'
+        type: boolean
+        default: false
       key:
-        description: 'Optional public placement UUID to recover a missing review. Leave blank to reconcile and rebuild.'
+        description: 'Live runs only. Enter a public placement UUID to recover a review or leave blank to reconcile and rebuild.'
         type: string
         required: false
 
@@ -24,12 +28,27 @@ env:
   SPONSOR_WORKER_URL: ${{ vars.SPONSOR_WORKER_URL }}
 
 jobs:
+  self-test:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.verify_only
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: ./.github/actions/sponsor-runtime
+      - name: Check review decisions, billing and publication with simulated bookings
+        run: node --experimental-strip-types --test tests/automation.test.ts tests/worker.test.ts tests/sponsors.test.ts
+
   review:
     if: >-
       github.ref == 'refs/heads/main' && vars.SPONSOR_WORKER_URL != '' &&
       ((github.event_name == 'repository_dispatch' && github.actor == vars.SPONSOR_DISPATCH_LOGIN &&
         github.event.client_payload.action == 'review') ||
-       (github.event_name == 'workflow_dispatch' && inputs.key != ''))
+       (github.event_name == 'workflow_dispatch' && !inputs.verify_only && inputs.key != ''))
     environment: sponsorships
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -86,7 +105,7 @@ jobs:
       github.ref == 'refs/heads/main' && vars.SPONSOR_WORKER_URL != '' &&
       ((github.event_name == 'repository_dispatch' && github.actor == vars.SPONSOR_DISPATCH_LOGIN &&
         github.event.client_payload.action == 'rebuild') ||
-       (github.event_name == 'workflow_dispatch' && inputs.key == '') ||
+       (github.event_name == 'workflow_dispatch' && !inputs.verify_only && inputs.key == '') ||
        github.event_name == 'schedule')
     environment: sponsorships
     permissions:

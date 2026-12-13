@@ -2,6 +2,14 @@
 
 The [Sponsorships workflow](../.github/workflows/sponsors.yml) runs on the protected default branch, `main`. The Worker owns billing and sends separate `sponsor_update` events for editorial review and for publication. Each event contains an action and a public placement UUID. Never put a PayPal ID, checkout reference, payer details, raw webhook or secret in Git, a workflow input, a PR, or an issue.
 
+## Configure GitHub Actions
+
+GitHub [blocks `pull_request_target` by default on public repositories](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target). The sponsorship decision needs a trusted `main` checkout even when a maintainer closes a PR without merging. Before enabling that event, confirm that the decision job checks out only the protected base revision, uses read-only GitHub permissions and treats PR content as data. Never execute the review branch with environment credentials.
+
+In **Settings → Actions → Policies**, create an active event rule scoped to the exact path `.github/workflows/sponsors.yml`. Allow the four events this file uses, `pull_request_target`, `repository_dispatch`, `schedule` and `workflow_dispatch`. Keep the default protection for other workflow files. Review this rule when renaming the file or changing its triggers.
+
+After the next ordinary PR to `main` closes, expect a **skipped** Sponsorships run with no live jobs. A **startup failure** means the workflow never reached its job conditions. Check the run annotation and the policy's workflow path and events. A new closure exercises the current policy even if GitHub cannot retry the original run.
+
 ## Provision a sandbox first
 
 1. Connect the intended GitHub repository and follow the [release checklist](launch.md). Use a separate repository, Worker, R2 bucket and Railway environment for sandbox orders. Bootstrap the reviewed code and workflows on `main` before testing any sponsor edits. The PR check reads its guard from the base commit.
@@ -41,7 +49,15 @@ The [Sponsorships workflow](../.github/workflows/sponsors.yml) runs on the prote
 
 ## Verify and recover
 
-The daily [schedule](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) runs at **00:15 UTC**. It requests Worker reconciliation and rebuilds even when Git is unchanged. GitHub can delay or drop scheduled runs, and may disable schedules in inactive public repositories. Monitor the last successful run. To run it immediately, choose **Actions → Sponsorships → Run workflow**, select `main` and leave the key blank.
+For a test without production credentials, select **Actions → Sponsorships → Run workflow**, choose `main` and check **Run tests with simulated bookings only**. The equivalent command is
+
+```sh
+gh workflow run sponsors.yml --ref main -f verify_only=true
+```
+
+Only `self-test` should run. It uses simulated GitHub, Worker, PayPal and Railway responses and has no access to the `sponsorships` environment. A passing test validates the logic. Use the [separate sandbox](#provision-a-sandbox-first) to verify real service connections.
+
+The daily [schedule](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) runs at **00:15 UTC**. It requests Worker reconciliation and rebuilds even when Git is unchanged. GitHub can delay or drop scheduled runs, and may disable schedules in inactive public repositories. Monitor the last successful run. To run **live reconciliation** immediately, choose **Actions → Sponsorships → Run workflow**, select `main`, leave the test option unchecked and leave the key blank.
 
 For each rebuild, Actions checks that the current `main` SHA passed its [push workflow](https://docs.github.com/en/rest/actions/workflow-runs#list-workflow-runs-for-a-workflow), asks Railway to [build that exact commit](https://docs.railway.com/integrations/api/manage-services), and polls the returned [deployment ID](https://docs.railway.com/integrations/api/manage-deployments). It compares `/api/v1/sponsorships.json` against a fresh private snapshot joined with the approved catalog. All three available counts, the sorted paid keys and checkout status must agree. A mismatch after retries fails the run. The audit also fails if an active paid booking has no visible placement, including after an editorial cutoff. Investigate the billing status promptly.
 
