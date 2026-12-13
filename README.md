@@ -1,5 +1,7 @@
 # FreeAPIList
 
+**[Browse free APIs at freeapilist.dev](https://freeapilist.dev/)**
+
 An open-source directory of reviewed free APIs. Browse by project, compare published allowances, and search for a provider or a specific endpoint. Bookmarks, comparisons, the layout and six category shortcuts stay in the browser.
 
 Each API has its own static HTML page with endpoints, provider documentation, usage terms and a review date. The site also exports the reviewed catalog as JSON. For an example, see [Open-Meteo](data/apis/open-meteo.json) and the [page template](src/pages/api/%5Bslug%5D.astro).
