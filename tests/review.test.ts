@@ -64,7 +64,7 @@ function fixture(t: TestContext) {
       urls: JSON.parse(readFileSync(urls, "utf8")),
     }
   }
-  return { cwd, put, run, pr }
+  return { cwd, put, run, pr, tree }
 }
 
 test("only ordinary documentation or listing files receive a reduced check scope", (t) => {
@@ -143,6 +143,57 @@ test("a symlink is never read as a catalog entry", (t) => {
   assert.equal(result.status, 1)
   assert.match(result.summary, /symlinks/)
   assert.equal(result.output, "kind=full\n")
+})
+
+test("old unsafe values stay redacted while corrections and authorized removals pass", (t) => {
+  const { cwd, put, pr, run, tree } = fixture(t)
+  put(path, {
+    ...api,
+    name: "old-unpublished-name",
+    source: "https://old.example.org/?api_key=old-unpublished-value",
+    docs: "https://old.example.org/docs",
+  })
+  const base = tree()
+  const event = { ...pr, base: { ...pr.base, sha: base } }
+  put(path, api)
+  const fixed = run(event, base)
+  assert.equal(fixed.status, 0, fixed.summary)
+  assert.match(fixed.summary, /### Updated/)
+  assert.match(fixed.summary, /Previous values withheld/)
+  assert.doesNotMatch(fixed.summary, /old-unpublished|old\.example/)
+  assert.deepEqual(fixed.urls, [api.docs])
+  put(path, { ...api, source: "https://example.org/?token=unsafe" })
+  assert.equal(run(event, base).status, 1)
+  rmSync(join(cwd, path))
+  assert.equal(run(event, base).status, 1)
+  const removed = run({ ...event, user: { type: "User", login: "freeapilist" } }, base)
+  assert.equal(removed.status, 0, removed.summary)
+  assert.match(removed.summary, /### Removed/)
+  assert.match(removed.summary, /Previous values withheld/)
+  assert.doesNotMatch(removed.summary, /old-unpublished|old\.example/)
+  assert.deepEqual(removed.urls, [])
+})
+
+test("promotions and removals appear above the detail cap even in large changes", (t) => {
+  const { cwd, put, run, tree } = fixture(t)
+  const rows = Array.from({ length: 100 }, (_, i) => ({
+    ...api,
+    slug: "a-" + i,
+    name: "Example " + i,
+    docs: "https://example.org/docs/" + i,
+  }))
+  for (const row of rows) put("data/apis/" + row.slug + ".json", row)
+  const base = tree()
+  for (const row of rows)
+    put("data/apis/" + row.slug + ".json", { ...row, description: "Updated description" })
+  rmSync(join(cwd, path))
+  const result = run(undefined, base)
+  assert.equal(result.status, 0, result.summary.slice(0, 500))
+  const top = result.summary.split("###")[0]
+  assert.match(top, /Promoted listings changed.*open-meteo/)
+  assert.match(top, /Removed listings.*open-meteo/)
+  assert.match(result.summary, /Some listings are omitted/)
+  assert.doesNotMatch(result.summary, /### Removed/)
 })
 
 test("removal limits apply independently and strictly above each threshold", () => {

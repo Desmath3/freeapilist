@@ -23,6 +23,19 @@ async function stubBilling(page: Page) {
 const link = "https://www.sandbox.paypal.com/webapps/billing/subscriptions?ba_token=fixture"
 const approval = { approvalUrl: link, reference: "test-reference" }
 
+async function stubApprovalReturn(page: Page, destination: string) {
+  await page.route(link, (route) => {
+    // WebKit cannot fulfill a 302. Navigate back from the intercepted provider page instead.
+    if (page.context().browser()?.browserType().name() === "webkit") {
+      return route.fulfill({
+        contentType: "text/html",
+        body: `<script>location.replace(${JSON.stringify(destination)})</script>`,
+      })
+    }
+    return route.fulfill({ status: 302, headers: { Location: destination } })
+  })
+}
+
 test("a paid receipt requires confirmation from the service, then reflects review and refund status", async ({
   page,
   baseURL,
@@ -34,12 +47,7 @@ test("a paid receipt requires confirmation from the service, then reflects revie
     order = route.request().postDataJSON()
     return route.fulfill({ json: approval })
   })
-  await page.route(link, (route) =>
-    route.fulfill({
-      status: 302,
-      headers: { Location: baseURL + "/sponsor/return/?result=success&token=provider-token" },
-    }),
-  )
+  await stubApprovalReturn(page, baseURL + "/sponsor/return/?result=success&token=provider-token")
   await page.route("**/status", (route) => {
     reference = route.request().postDataJSON()
     return route.fulfill({ json: { status, until: "2027-02-10" } })
@@ -74,12 +82,7 @@ test("canceling PayPal preserves the selected API and its pitch for a retry", as
 }) => {
   await stubBilling(page)
   await page.route("**/checkout", (route) => route.fulfill({ json: approval }))
-  await page.route(link, (route) =>
-    route.fulfill({
-      status: 302,
-      headers: { Location: baseURL + "/sponsor/return/?result=cancel" },
-    }),
-  )
+  await stubApprovalReturn(page, baseURL + "/sponsor/return/?result=cancel")
   await page.goto("/sponsor/book/?tier=sidebar")
   await page.locator("#product").selectOption("open-meteo")
   await page.locator("#tagline").fill("Forecast by location")

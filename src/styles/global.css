@@ -123,9 +123,14 @@ h2 {
   line-height: 1.22;
   font-weight: 690;
 }
-h3 {
+h3,
+#comparisons h2 {
   font-size: 18px;
   letter-spacing: -0.035em;
+}
+#comparisons h2 {
+  font-weight: 660;
+  line-height: 1.25;
 }
 small,
 .muted {
@@ -1024,7 +1029,7 @@ summary::-webkit-details-marker {
   font-weight: 675;
   line-height: 1;
   background: color-mix(in srgb, var(--tint, var(--accent)) 10%, white);
-  color: color-mix(in srgb, var(--tint, var(--accent)) 82%, black);
+  color: color-mix(in srgb, var(--tint, var(--accent)) 80%, black);
 }
 .y-logo {
   font-size: 27px;

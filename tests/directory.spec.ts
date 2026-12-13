@@ -12,7 +12,7 @@ async function applyMinimum(page: Page, calls: number, period: string) {
   await expect(form).toBeHidden()
 }
 
-test("search links combine endpoint and provider terms with exact quota periods", async ({
+test("@smoke search links combine endpoint and provider terms with exact quota periods", async ({
   page,
 }) => {
   await page.goto("/?q=Open-Meteo+GET+%2Fv1%2Fforecast")

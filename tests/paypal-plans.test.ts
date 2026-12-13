@@ -2,6 +2,7 @@ import { test } from "node:test"
 import assert from "node:assert/strict"
 import { provision, planDefinitions } from "../scripts/paypal-plans.mjs"
 
+type Plan = ReturnType<typeof planDefinitions>[number]
 const env = { PAYPAL_ENV: "sandbox", PAYPAL_CLIENT_ID: "client", PAYPAL_CLIENT_SECRET: "private" }
 test("plan preview is offline and uses the same monthly USD prices as the site", async () => {
   let called = false
@@ -12,7 +13,7 @@ test("plan preview is offline and uses the same monthly USD prices as the site",
   assert.equal(called, false)
   assert.deepEqual(plans, planDefinitions())
   assert.deepEqual(
-    plans.map((p: any) => p.billing_cycles[0].pricing_scheme.fixed_price.value),
+    plans.map((p: Plan) => p.billing_cycles[0].pricing_scheme.fixed_price.value),
     ["1.00", "5.00", "10.00"],
   )
   for (const p of plans) {
@@ -38,8 +39,8 @@ test("plan writes require an explicit matching environment and valid credentials
   )
 })
 test("provisioning can resume without duplicating a product or plans and rejects billing drift", async () => {
-  const plans: any[] = []
-  let product: any
+  const plans: (Plan & { id: string })[] = []
+  let product: { id: string } | undefined
   const mock: typeof fetch = async (address, options = {}) => {
     assert.equal(options.redirect, "error")
     const url = new URL(String(address))
@@ -56,7 +57,7 @@ test("provisioning can resume without duplicating a product or plans and rejects
         return Response.json(obj)
       }
       assert.equal(url.pathname, "/v1/billing/plans")
-      assert.equal(obj.product_id, product.id)
+      assert.equal(obj.product_id, product?.id)
       const record = { ...obj, id: "P-TEST" + plans.length }
       plans.push(record)
       return Response.json(record)
@@ -64,7 +65,7 @@ test("provisioning can resume without duplicating a product or plans and rejects
     if (url.pathname.startsWith("/v1/catalogs/products/"))
       return product ? Response.json(product) : new Response(null, { status: 404 })
     if (url.pathname === "/v1/billing/plans") {
-      assert.equal(url.searchParams.get("product_id"), product.id)
+      assert.equal(url.searchParams.get("product_id"), product?.id)
       return Response.json({ plans })
     }
     return Response.json(plans.find((p) => url.pathname === "/v1/billing/plans/" + p.id))

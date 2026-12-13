@@ -1,4 +1,4 @@
-import { readFileSync, existsSync, readdirSync } from "node:fs"
+import { readFileSync, existsSync, readdirSync, lstatSync } from "node:fs"
 import { join, resolve } from "node:path"
 import assert from "node:assert/strict"
 import { createHash } from "node:crypto"
@@ -24,6 +24,45 @@ assert.ok(
   "Review the public-apis license notice",
 )
 const entries = readdirSync(root, { recursive: true })
+assert.match(
+  readFileSync("Staticfile", "utf8"),
+  /^index_fallback: false\s*$/,
+  "Disable homepage fallback",
+)
+const headers = read("_headers").replaceAll("\r\n", "\n")
+for (const [route, header] of [
+  ["/api/v1/*", "X-Robots-Tag: noindex, follow"],
+  ["/sponsor/return/*", "Referrer-Policy: no-referrer"],
+  ["/sponsor/return/*", "X-Robots-Tag: noindex, follow"],
+  ["/*", "X-Content-Type-Options: nosniff"],
+]) {
+  assert.ok(
+    headers.split(/\n(?=\S)/).some((section) => {
+      const [name, ...values] = section.split("\n")
+      return name === route && values.some((v) => v.trim() === header)
+    }),
+    "Missing required header for " + route + " " + header,
+  )
+}
+const forbidden =
+  /(?:^|\/)(?:\.git|\.private|\.env(?:\..*)?|\.dev\.vars.*|\.npmrc|\.ssh|\.wrangler|\.railway|[^/]+\.(?:sqlite3?(?:-\w+)?|csv|jsonl|key|pem|p12|pfx))($|\/)/i
+const marker =
+  /-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----|\b(?:gh[pousr]_[\w-]{30,}|github_pat_[\w-]{50,}|AKIA[A-Z\d]{16})\b/
+for (const entry of entries) {
+  const info = lstatSync(join(root, entry))
+  assert.ok(
+    !info.isSymbolicLink() && !forbidden.test(entry.replaceAll("\\", "/")),
+    "Unexpected private file or symlink in build",
+  )
+  if (!info.isFile() || !/\.(?:html|m?js|css|json|map|txt|svg|xml)$/i.test(entry)) continue
+  const body = read(entry)
+  assert.ok(!marker.test(body), "Credential marker in generated output")
+  for (const key of ["SNAPSHOT_TOKEN", "ADMIN_TOKEN", "RAILWAY_TOKEN", "PAYPAL_CLIENT_SECRET"]) {
+    const value = process.env[key]
+    if (value && value.length >= 8)
+      assert.ok(!body.includes(value), "Private configuration in generated output")
+  }
+}
 const files = entries.filter((path) => path.endsWith("index.html"))
 const sitemap = read("sitemap.xml")
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])
@@ -35,9 +74,12 @@ assert.deepEqual(catalog.map((a) => a.slug + ".json").sort(), inputs)
 assert.ok(catalog.length >= 100, "Expected at least 100 reviewed products")
 const cats = new Set(catalog.map((a) => a.category))
 assert.ok(cats.size >= 10, "Missing category coverage")
+const inventory = JSON.parse(read("api/v1/sponsorships.json"))
+assert.equal(typeof inventory.checkoutEnabled, "boolean")
+assert.ok(Array.isArray(inventory.published))
 assert.ok(
-  !entries.some((path) => /\.private|\.sqlite|\.jsonl|\.csv|\.env/.test(path)),
-  "Private file in output",
+  inventory.available &&
+    Object.values(inventory.available).every((n) => Number.isSafeInteger(n) && n >= 0),
 )
 assert.ok(read("robots.txt").includes("Sitemap: " + origin + "/sitemap.xml"))
 const expected = []
@@ -77,7 +119,17 @@ for (const file of files) {
   assert.ok(page.includes('name="robots" content="' + meta + '"'), "Robots mismatch " + path)
   if (!personal) expected.push(canonical)
   assert.ok(page.match(/<h1[ >]/g)?.length === 1, "Missing or repeated page title " + path)
-  assert.ok(page.includes('name="description" content="'), "Missing description " + path)
+  assert.equal(
+    [...page.matchAll(/<title>[^<]+<\/title>/g)].length,
+    1,
+    "Missing or repeated title " + path,
+  )
+  assert.equal(
+    [...page.matchAll(/<meta name="description" content="[^"]+"/g)].length,
+    1,
+    "Missing or repeated description " + path,
+  )
+  assert.equal([...page.matchAll(/rel="canonical"/g)].length, 1, "Duplicate canonical " + path)
   const json = JSON.parse(page.match(/<script type="application\/ld\+json">(.+?)<\/script>/s)[1])
   if (/^\/(api|category|collections)\//.test(path)) {
     assert.equal(json["@type"], "BreadcrumbList")

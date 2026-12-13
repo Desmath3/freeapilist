@@ -7,7 +7,7 @@ import type { Environment, Bucket } from "../workers/sponsor-webhook/ledger.ts"
 class MemoryBucket implements Bucket {
   version = 0
   body = ""
-  async get(_key: string) {
+  async get() {
     const body = this.body
     return body ? { httpEtag: '"' + this.version + '"', json: async () => JSON.parse(body) } : null
   }

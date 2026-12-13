@@ -42,10 +42,16 @@ CI uses Node.js 24.21.0 and Python 3.12. Run the following from the repository r
 
 ```sh
 npm ci
+npm run format:check
+npm run lint
+npm audit --audit-level=high
 npm test
 npm run check
-npm run build
+PUBLIC_LAUNCH=false npm run build
 npm run test:sponsor-build
+PUBLIC_LAUNCH=true npm run build
+PUBLIC_LAUNCH=false npm run build
+node scripts/test-release-gates.mjs
 npx playwright install --with-deps chromium
 npm run test:e2e
 ```
@@ -54,4 +60,16 @@ The sponsorship tests use a local service with synthetic orders. They require no
 
 On macOS or Windows, use `npx playwright install chromium` for the browser install step. Run `npm run dev` to preview the directory and check that the listing appears in search, opens from its category and links to the right documentation.
 
-In your pull request, describe what changed, link your sources and summarize the checks you ran. GitHub also runs the checks on pull requests and pushes to `main`.
+## What happens to your pull request
+
+Describe what changed, link your sources and summarize the checks you ran. First-time contributors may need a maintainer to start the workflow. Open the **Directory checks** run summary to see the changed fields, evidence, warnings and failures. Push a correction to the same branch to run the checks again. Never submit keys, referral links, payment information or private URLs.
+
+| Change | Automated checks |
+| --- | --- |
+| Documentation only | Security, workflow validation, formatting, lint, types, build, site audit and Chromium smoke tests including axe |
+| Catalog only | The same checks plus unit, Worker and catalog tests and a comparison with the base revision |
+| Application, mixed or unrecognized changes | All checks plus sponsorship simulations, both indexing modes, a rollback rehearsal and the full Chromium suite |
+
+Every push to `main` receives the full suite. Firefox and WebKit also run weekly. To reproduce those checks after a preview build, install both engines with `npx playwright install firefox webkit` and run `CROSS_BROWSER=true npm run test:e2e -- --project=firefox --project=webkit --timeout=120000`.
+
+Documentation availability is advisory. A provider outage alone never removes a listing. A maintainer reviews price changes, evidence, domain changes, duplicate warnings and removals. Link the provider's retirement notice for each removal. More than five removals or more than 1% of the catalog requires a separate, deletion-only maintainer PR. Keep sponsorship changes separate from community submissions.

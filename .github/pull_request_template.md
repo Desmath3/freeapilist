@@ -6,6 +6,8 @@
 
 <!-- Link the official documentation and free access policy. Note what you verified, including changed limits or discontinued plans. Skip this section for code-only changes. -->
 
+<!-- Explain any new domain, paid requirement or removal. For each removal, include the provider's retirement notice for maintainer review. -->
+
 ## Verification
 
 <!-- List the checks you ran and any outstanding issues. Include a screenshot for visible changes when useful. -->

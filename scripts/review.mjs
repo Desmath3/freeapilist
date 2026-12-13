@@ -3,7 +3,6 @@
 import { execFileSync } from "node:child_process"
 import { appendFileSync, readFileSync, writeFileSync } from "node:fs"
 import { isDeepStrictEqual as equal } from "node:util"
-import { pathToFileURL } from "node:url"
 import { isEndpoint, isEvidenceUrl, isPublicText } from "./review-policy.mjs"
 
 const listing = /^data\/apis\/([a-z0-9]+(?:-[a-z0-9]+)*)\.json$/
@@ -96,7 +95,8 @@ function isMaintainerRemoval(env, onlyDeletes) {
 function problem(row, path) {
   if (!row || typeof row !== "object" || Object.keys(row).some((k) => !fields.includes(k)))
     return "Invalid JSON or unexpected fields"
-  if (path !== "data/apis/" + row.slug + ".json") return "The filename must match the slug"
+  if (typeof row.slug !== "string" || path !== "data/apis/" + row.slug + ".json")
+    return "The filename must match the slug"
   if (!isEvidenceUrl(row.docs) || !isEvidenceUrl(row.source))
     return "Use public HTTPS evidence without credentials, referral codes or tracking parameters"
   if (!Array.isArray(row.endpoints) || !row.endpoints.length || !row.endpoints.every(isEndpoint))
@@ -168,11 +168,12 @@ function display(value) {
   return "`" + (safe.length > 500 ? safe.slice(0, 499) + "…" : safe) + "`"
 }
 
-function details(before, after, warnings) {
+function details(slug, before, after, warnings, redacted) {
   const row = after || before
-  const action = !before ? "Added" : after ? "Updated" : "Removed"
-  const lines = ["### " + action + " " + display(row.slug)]
+  const action = !after ? "Removed" : before || redacted ? "Updated" : "Added"
+  const lines = ["### " + action + " " + slug]
   for (const message of warnings) lines.push("- **Review** " + message)
+  if (!row) return lines.join("\n")
   for (const key of ["docs", "source"]) {
     lines.push(
       "- " +
@@ -284,21 +285,31 @@ function review(env) {
     }
   }
 
+  // Retain the priority list even when the per-listing details need to be capped.
+  const promotions = []
+  const removals = []
+  const redactions = []
   for (const path of changes) {
-    const before = json.get(base.get(path))
+    const slug = listing.exec(path)[1]
+    const label = isPublicText(slug) ? display(slug) : "(redacted)"
+    if (promoted.has(slug)) promotions.push(label)
+    if (!next.has(path)) removals.push(label)
+    const previous = json.get(base.get(path))
     const after = catalog.get(path)
     if (next.has(path) && !after) continue
-    if (base.has(path) && problem(before, path)) {
-      failures.add("Could not safely display one previous listing.")
-      continue
-    }
-    const row = after || before
+    // An old policy violation must be removable. Never pass any of its fields to the report.
+    const redacted = base.has(path) && Boolean(problem(previous, path))
+    const before = redacted ? undefined : previous
     const notes = []
-    if (promoted.has(row.slug))
+    if (redacted) {
+      redactions.push(label)
+      notes.push("Previous values withheld because the old listing failed validation.")
+    }
+    if (promoted.has(slug))
       notes.push("Promoted listing. Verify its destination, copy and sponsorship approval.")
     if (!after) notes.push("Confirm retirement evidence and check for broken references.")
     if (after) {
-      if (before?.docs !== after.docs && !isOperation(after)) urls.add(after.docs)
+      if (previous?.docs !== after.docs && !isOperation(after)) urls.add(after.docs)
       if (before) {
         for (const field of ["docs", "source"]) {
           const oldHost = new URL(before[field]).hostname
@@ -333,8 +344,8 @@ function review(env) {
         break
       }
     }
-    if (notes.length) warnings.push(display(row.slug) + " needs review.")
-    if (reports.length < 80) reports.push(details(before, after, notes))
+    if (notes.length) warnings.push(label + " needs review.")
+    if (reports.length < 80) reports.push(details(label, before, after, notes, redacted))
   }
 
   const lines = [
@@ -357,6 +368,20 @@ function review(env) {
       warnings.length +
       " warnings",
   ]
+  for (const [title, labels] of [
+    ["Promoted listings changed", promotions],
+    ["Removed listings", removals],
+    ["Previous values withheld", redactions],
+  ]) {
+    if (!labels.length) continue
+    const list = labels.join(", ")
+    lines.push(
+      "**" +
+        title +
+        "** " +
+        (list.length > 180000 ? list.slice(0, 180000) + "… See the full diff." : list),
+    )
+  }
   for (const failure of [...failures].slice(0, 50)) lines.push("- **Blocked** " + failure)
   if (exceedsRemovalLimit(removed, original) && !failures.size) lines.push(warnings[0])
   if (changes.length)
@@ -374,7 +399,7 @@ function review(env) {
   return { kind, summary, failed: failures.size > 0, urls: failures.size ? [] : [...urls] }
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (import.meta.main) {
   const env = process.env
   let result
   try {

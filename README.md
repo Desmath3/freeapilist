@@ -64,14 +64,20 @@ The directory counts reviewed products and populated categories at build time. E
 ## Build and verify
 
 ```sh
+npm run format:check
+npm run lint
+npm audit --audit-level=high
 npm test
 npm run check
 npm run build
 npm run test:sponsor-build
+node scripts/test-release-gates.mjs
 npx playwright install chromium
 npm run test:e2e
 npm run preview
 ```
+
+Open the **Directory checks** summary on a pull request for the catalog diff, evidence, warnings and test outcomes. See [contributor checks](CONTRIBUTING.md#check-your-changes) and the [release and rollback guide](docs/launch.md#release-verification-and-rollback).
 
 The build creates static HTML and a read-only JSON export at `/api/v1/apis.json`. It checks catalog coverage, matching filenames, canonical URLs, breadcrumbs, robots directives, internal links and sitemap membership. CI also exercises the browser flows. For a separate, offline million-row import test, run `python3 scripts/scale.py`. This uses synthetic input inside a temporary folder.
 

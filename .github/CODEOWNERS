@@ -18,3 +18,16 @@
 /tests/worker*             @freeapilist
 /package.json              @freeapilist
 /package-lock.json         @freeapilist
+/.gitleaksignore           @freeapilist
+/.railwayignore            @freeapilist
+/Staticfile                @freeapilist
+/astro.config.mjs          @freeapilist
+/eslint.config.mjs         @freeapilist
+/playwright.config.ts      @freeapilist
+/public/_headers           @freeapilist
+/public/_redirects         @freeapilist
+/scripts/                  @freeapilist
+/ops/                      @freeapilist
+/src/lib/project.json      @freeapilist
+/src/lib/schema.ts         @freeapilist
+/data/apis/proweblook-geoip.json @freeapilist

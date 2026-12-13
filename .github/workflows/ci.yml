@@ -2,17 +2,66 @@ name: Directory checks
 
 on:
   pull_request:
+    branches: [main]
   push:
     branches: [main]
+
+# A new revision supersedes only its own PR. Railway needs a verdict for each main SHA.
+concurrency:
+  group: directory-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
 
 jobs:
-  verify:
+  security:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan Git history and lint GitHub workflows
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 --max-time 90 -o lint.tar.gz https://github.com/rhysd/actionlint/releases/download/v1.7.12/actionlint_1.7.12_linux_amd64.tar.gz
+          curl -fsSL --retry 3 --max-time 90 -o scan.tar.gz https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
+          echo '8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8  lint.tar.gz' | sha256sum -c -
+          echo '551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  scan.tar.gz' | sha256sum -c -
+          tar xzf lint.tar.gz actionlint
+          tar xzf scan.tar.gz gitleaks
+          cd "$GITHUB_WORKSPACE"
+          git show "$BASE:.gitleaksignore" > "$RUNNER_TEMP/.gitleaksignore"
+          printf '[extend]\nuseDefault = true\n' > "$RUNNER_TEMP/scan.toml"
+          "$RUNNER_TEMP/gitleaks" git --log-opts=HEAD --no-banner --redact --ignore-gitleaks-allow \
+            --config "$RUNNER_TEMP/scan.toml" --gitleaks-ignore-path "$RUNNER_TEMP/.gitleaksignore" .
+          "$RUNNER_TEMP/actionlint"
+      - name: Review new dependencies
+        if: github.event_name == 'pull_request' && github.event.repository.private == false
+        uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
+        with:
+          fail-on-severity: high
+          comment-summary-in-pr: never
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24.21.0'
+          package-manager-cache: false
+      - name: Audit locked dependencies
+        run: npm audit --audit-level=high --ignore-scripts
+
+  verify:
+    needs: security
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Require the security job to pass
+        run: test "${{ needs.security.result }}" = success
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
@@ -21,29 +70,121 @@ jobs:
         with:
           node-version: '24.21.0'
           cache: npm
-      - name: Check sponsorship edit permissions
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Review catalog against the trusted base
         if: github.event_name == 'pull_request'
-        shell: bash
+        id: review
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          REVIEW_URLS: ${{ runner.temp }}/docs.json
+        run: |
+          for script in review.mjs review-policy.mjs; do
+            git show "$BASE:scripts/$script" > "$RUNNER_TEMP/$script"
+            test -s "$RUNNER_TEMP/$script"
+          done
+          node "$RUNNER_TEMP/review.mjs"
+          grep -Exq 'kind=(docs|catalog|full)' "$GITHUB_OUTPUT"
+      - name: Authorize sponsor changes from the base revision
+        if: github.event_name == 'pull_request'
+        id: sponsor
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
           SPONSOR_GUARD: 'true'
           SPONSOR_MAINTAINERS: ${{ vars.SPONSOR_MAINTAINERS }}
           SPONSOR_APP_LOGIN: ${{ vars.SPONSOR_APP_LOGIN }}
         run: |
-          # Compare GitHub's merge commit with its base. A rename or removal counts too.
           if git diff --quiet --no-renames "$BASE" HEAD -- data/sponsors.json; then
             exit 0
           else
             test "$?" -eq 1
           fi
-          git show "$BASE:scripts/sponsor-guard.mjs" | node --input-type=module
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+          git show "$BASE:scripts/sponsor-guard.mjs" > "$RUNNER_TEMP/sponsor-guard.mjs"
+          test -s "$RUNNER_TEMP/sponsor-guard.mjs"
+          node "$RUNNER_TEMP/sponsor-guard.mjs"
+      - name: Check changed documentation links (advisory)
+        id: links
+        if: github.event_name == 'pull_request' && steps.review.outputs.kind != 'docs'
+        continue-on-error: true
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git show "$BASE:ops/monitor/monitor.py" > "$RUNNER_TEMP/monitor.py"
+          timeout 45s python3 -I -B "$RUNNER_TEMP/monitor.py" --advisory "$RUNNER_TEMP/docs.json" >> "$GITHUB_STEP_SUMMARY"
+      - run: npm ci --no-fund --no-audit
+      - name: Check formatting, lint and types
+        id: quality
+        run: |
+          npm run format:check
+          npm run lint
+          npm run check
+      - name: Run application and Worker tests
+        id: unit
+        if: steps.review.outputs.kind != 'docs'
+        run: npm test
+      - name: Build and audit all pages
+        id: site
+        env:
+          PUBLIC_LAUNCH: 'false'
+        run: npm run build
+      - name: Test payment isolation, outages and launch indexing
+        id: payment
+        if: github.event_name == 'push' || steps.review.outputs.kind == 'full'
+        run: |
+          npm run test:sponsor-build
+          PUBLIC_LAUNCH=true npm run build
+          PUBLIC_LAUNCH=false npm run build
+          node scripts/test-release-gates.mjs
+      - name: Run Chromium, accessibility and navigation checks
+        id: browser
+        env:
+          KIND: ${{ steps.review.outputs.kind }}
+        run: |
+          npx --no-install playwright install --with-deps chromium
+          if [[ "$KIND" == docs || "$KIND" == catalog ]]; then
+            npm run test:e2e -- --project=chromium --grep @smoke
+          else
+            npm run test:e2e -- --project=chromium
+          fi
+      - name: Save failure traces
+        if: failure() && steps.browser.outcome == 'failure'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          python-version: '3.12'
-      - run: npm ci
-      - run: npm test
-      - run: npm run check
-      - run: npm run build
-      - run: npm run test:sponsor-build
-      - run: npx playwright install --with-deps chromium
-      - run: npm run test:e2e
+          name: chromium-failures-${{ github.run_attempt }}
+          path: test-results/**/trace.zip
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Report the merge checks
+        if: always()
+        env:
+          SECURITY: ${{ needs.security.result }}
+          KIND: ${{ steps.review.outputs.kind || 'full' }}
+          REVIEW: ${{ steps.review.outcome }}
+          SPONSOR: ${{ steps.sponsor.outcome }}
+          LINKS: ${{ steps.links.outcome }}
+          QUALITY: ${{ steps.quality.outcome }}
+          UNIT: ${{ steps.unit.outcome }}
+          SITE: ${{ steps.site.outcome }}
+          PAYMENT: ${{ steps.payment.outcome }}
+          BROWSER: ${{ steps.browser.outcome }}
+          RESULT: ${{ job.status }}
+        run: |
+          {
+            echo "## Directory checks ($KIND)"
+            echo '| Check | Outcome |'
+            echo '| --- | --- |'
+            echo "| Security | $SECURITY |"
+            echo "| Catalog and duplicates | $REVIEW |"
+            echo "| Sponsorship authorization | $SPONSOR |"
+            echo "| Documentation probe (advisory) | $LINKS |"
+            echo "| Code quality | $QUALITY |"
+            echo "| Unit tests | $UNIT |"
+            echo "| Build, exports and SEO | $SITE |"
+            echo "| Payments and launch indexing | $PAYMENT |"
+            echo "| Browser and accessibility | $BROWSER |"
+            echo
+            if [[ "$RESULT" == success && "$GITHUB_EVENT_NAME" == pull_request ]]; then
+              echo 'Ready for maintainer review. Check provider evidence, changed domains, permissions and removals before merging.'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"

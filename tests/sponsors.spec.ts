@@ -14,7 +14,10 @@ test("promotions stay outside organic controls, and browsing history restores th
   await expect(strip).toBeHidden()
   await page.locator("#no-key").check()
   await page.getByRole("link", { name: "Details for Open-Meteo" }).click()
+  // Firefox can resolve the click before the detail document commits to history.
+  await page.waitForURL("**/api/open-meteo/")
   await page.goBack()
+  await page.waitForURL((url) => url.pathname === "/")
   await expect(page.locator("#search")).toHaveValue("Open-Meteo GET /v1/forecast")
   await expect(page.locator("#no-key")).toBeChecked()
   await expect(page.locator("#results article:visible")).toHaveCount(1)

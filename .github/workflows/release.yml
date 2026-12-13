@@ -1,0 +1,53 @@
+name: Verify Railway release
+
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event.deployment.creator.login == 'railway-app[bot]' &&
+        github.event.deployment_status.creator.login == 'railway-app[bot]' &&
+        github.event.deployment.environment == 'zonal-mindfulness / production' &&
+        contains(fromJSON('["success","failure","error"]'), github.event.deployment_status.state))
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Match the deployed revision to trusted main
+        id: latest
+        env:
+          REVISION: ${{ github.event.deployment.sha || github.sha }}
+          STATE: ${{ github.event.deployment_status.state || 'success' }}
+        run: |
+          if [[ "$REVISION" != "$(git rev-parse HEAD)" ]]; then
+            echo 'Outdated deployment. Skipping the comparison against a different main revision.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if [[ "$STATE" != success ]]; then
+            echo "::error::Railway reported a deployment failure. Check the active release before retrying."
+            exit 1
+          fi
+          echo "current=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: steps.latest.outputs.current == 'true'
+        with:
+          node-version: '24.21.0'
+          package-manager-cache: false
+      - name: Verify the live catalog, affected pages, response headers, SEO and 404 handling
+        if: steps.latest.outputs.current == 'true'
+        env:
+          PUBLIC_LAUNCH: ${{ vars.PUBLIC_LAUNCH || 'false' }}
+        run: node scripts/check-release.mjs
+      - name: Record the recovery procedure
+        if: failure()
+        run: echo 'Check Railway deployments and the last healthy revision. Follow the release rollback procedure in docs/launch.md.' >> "$GITHUB_STEP_SUMMARY"

@@ -2,24 +2,25 @@
 
 The planned public address is `https://freeapilist.dev`. GitHub hosts the code and reviews, Railway Websites serves the static site, and Cloudflare manages DNS and incoming mail. Local builds default to `noindex,follow` and send no analytics. Each API has a separate HTML page and a canonical URL.
 
-Treat this checklist as a plan. A local build does not publish the repository, create a hosted service or activate email.
+Keep repository publication, website indexing, email and checkout as separate decisions. A local build cannot activate them.
 
 ## Before publication
 
-- The planned repository is `freeapilist/freeapilist`, owned by [@freeapilist](https://github.com/freeapilist). Before creating it, verify that `gh api user --jq .login` returns `freeapilist` and check for an existing repository under that account. Keep the [project settings](../src/lib/project.json), contribution links, Worker configuration and [code owners](../.github/CODEOWNERS) aligned with the repository.
-- Check Git author and committer identities **before the first commit**. Use the account's [GitHub-provided noreply address](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address) for private personal email. Keep the actual mail destination in Cloudflare only.
+- Verify that `gh api user --jq .login` returns `freeapilist`. Keep the [project settings](../src/lib/project.json), contribution links, Worker configuration and [code owners](../.github/CODEOWNERS) aligned with `freeapilist/freeapilist`.
+- Review author and committer identities across all branches, including squash commits created on GitHub. Use the account's [GitHub-provided noreply address](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address) for private email. Keep the actual mail destination in Cloudflare only.
 - Review the public file list, including hidden files. Keep private staging, credentials, payment records, the discarded design experiment and build output out of Git. Keep the [third-party license notices](../public/third-party) in the release.
 - Rehearse a clean install and the [verification commands](../README.md#build-and-verify). Publish the GitHub repository once the source, catalog and public attribution are ready. The npm package's `private` flag prevents accidental registry publication.
 
 ## 1. Establish the reviewed branch
 
-- Confirm write access and enable Issues and private vulnerability reporting. Only grant Railway access to this repository. Bootstrap the reviewed source on `main` and check that the first GitHub Actions run passes.
-- Require pull requests and the passing `verify` check on `main`. Once a second maintainer can review changes, require approvals and dismiss stale approvals. Do not enable paid placements until the separate sponsorship review controls are in place. Review changes to CI and disable force pushes and branch deletion.
-- Check one suggestion and one correction using the issue forms. On a test pull request, confirm an invalid source fails and the corrected entry passes. Confirm that merging is the only way a new entry reaches production. The local tests validate links and build behavior. A hosted run is still required.
+- Keep `freeapilist` as the sole writer at launch. Review the [contribution report](../CONTRIBUTING.md#what-happens-to-your-pull-request) and the full diff, especially workflows, sponsorships, domain changes and removals. Confirm retirement evidence before approving any deletion. Check changed CI definitions before authorizing a fork workflow. Use GitHub-hosted runners only.
+- At publication protect `main`, including admins. Require a current PR, resolved conversations and the `security` and `verify` checks from GitHub Actions. Disable direct pushes, force pushes, branch deletion and automatic merging. Squash approved work and delete merged branches. With a second maintainer, require one independent approval, code-owner review and dismissal of stale approvals.
+- Enable private vulnerability reporting, secret scanning with push protection, dependency alerts, security updates and CodeQL for JavaScript/TypeScript and Python. Verify the first public dependency review. Keep the Actions token read-only, restrict allowed actions, require full SHA pins and check the spending cap before increasing CI usage.
+- Rehearse an invalid and corrected catalog contribution on the same PR. Close the synthetic PR without merging. Review the weekly browser run and grouped Dependabot updates. Never put production credentials into contributor workflows.
 
 ## 2. Provision the static website
 
-Create a [Railway Website](https://docs.railway.com/websites) from the approved GitHub repository. Verify the intended workspace before provisioning. Keep preview deployments isolated from production credentials.
+Check the [Railway Website](https://docs.railway.com/websites) against the approved GitHub repository. Limit the Railway installation to this repository and leave automatic PR environments off.
 
 | Setting | Value |
 | --- | --- |
@@ -57,6 +58,15 @@ Request a missing route such as `/api/_missing_/` and verify HTTP 404 and the â€
 - If using PostHog, configure the dedicated projectâ€™s public token and region in Railway. The integration sends a random page identifier, pathname and event name for visits and filter changes. It omits raw queries, keys, saved items and email addresses. Review the notice and consent requirements for the intended audience before enabling it. Leaving the key blank disables capture.
 - When release checks pass, set `PUBLIC_LAUNCH=true` in production only and rebuild. Run `npm run launch:check -- --indexed` and inspect a filtered search manually. Submit `https://freeapilist.dev/sitemap.xml` to Search Console and monitor indexing, errors and search impressions.
 - Test a real reviewed merge through Railway, then check that the previous release is available for rollback. For urgent withdrawals, remove bad records from the reviewed set, rebuild and purge stale caches. Update the baseline in `scripts/audit.mjs` if a deliberate removal takes the catalog below its launch threshold.
+
+### Release verification and rollback
+
+1. Compare the merged SHA, the successful `main` checks and the active Railway deployment. If CI fails, confirm the last healthy deployment is still active. Correct the failure in a PR. Never override **Wait for CI** to bypass a failing check.
+2. Watch **Verify Railway release** for the matching Railway deployment event. Enable GitHub Actions failure notifications. Check the export, changed pages, preview indexing, headers, sitemap and missing routes. A post-deploy failure needs a human rollback. A stale deployment is skipped. Use the manual workflow on `main` to repeat the live checks.
+3. In Railway, open the website's **Deployments** list, select the last healthy revision by SHA and use **Rollback**. Record both SHAs and the time. Check the active deployment, then run `node scripts/check-release.mjs` from the trusted restored revision with its parent available. Use `PUBLIC_LAUNCH=true` only after domain cutover. The latest `main` may still describe the failed release.
+4. Revert or fix the failed change in a reviewed PR. Verify the replacement deployment and close the incident only after recovery. Keep the repository variable `PUBLIC_LAUNCH` aligned with Railway at cutover. Update the release workflow's environment filter if the Railway project or environment is renamed.
+
+After a preview build, `node scripts/test-release-gates.mjs` rehearses a broken detail page, promotion and rollback offline. It leaves live services untouched. Rehearse a real rollback on an isolated staging service before relying on it for production. See the [independent monitor runbook](../ops/monitor/README.md) for host security, scheduled checks, alert delivery and recovery tests.
 
 ### Operating the directory
 

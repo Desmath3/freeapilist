@@ -3,12 +3,34 @@ import { test, expect } from "@playwright/test"
 test.describe("static navigation", () => {
   test.use({ javaScriptEnabled: false })
 
+  test("@smoke browse a category and reload an API without JavaScript", async ({ page }) => {
+    await page.goto("/")
+    await page.getByRole("link", { name: "Weather", exact: true }).click()
+    await expect(page).toHaveURL(/\/category\/weather\/$/)
+    await page.getByRole("link", { name: "Details for Open-Meteo", exact: true }).click()
+    await expect(page).toHaveURL(/\/api\/open-meteo\/$/)
+    // Firefox can revalidate the cached HTML on reload.
+    expect([200, 304]).toContain((await page.reload())?.status())
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Open-Meteo")
+    await expect(page.locator("code").first()).toContainText("GET /v1/forecast")
+  })
+
+  test("@smoke missing API deep links return an actual 404", async ({ page }) => {
+    const response = await page.goto("/api/_missing_listing_/")
+    expect(response?.status()).toBe(404)
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Page unavailable")
+    await expect(page.getByRole("link", { name: "Search the directory" })).toHaveAttribute(
+      "href",
+      "/",
+    )
+  })
+
   test("only external links show the new-tab arrow, including on narrow screens", async ({
     page,
   }) => {
     await page.setViewportSize({ width: 320, height: 720 })
     await page.goto("/")
-    const license = page.getByRole("link", { name: "Open source under the MIT license" })
+    const license = page.getByRole("link", { name: "Open source MIT license" })
     await expect(license.locator(".lucide-arrow-up-right")).toBeVisible()
     await expect(license).toHaveAccessibleDescription("Opens in a new tab")
     await page.goto("/whats-new/")
