@@ -2,6 +2,7 @@
 import Layout from "../../layouts/Layout.astro"
 import Card from "../../components/Card.astro"
 import Link from "../../components/Link.astro"
+import ListingBadge from "../../components/ListingBadge.astro"
 import Mark from "../../components/Mark.astro"
 import Save from "../../components/Save.astro"
 import { apis, categoryFor, repo } from "../../lib/catalog"
@@ -113,6 +114,7 @@ const path = "/category/" + category.slug + "/"
       ))}
     </div>
   )}
+  <ListingBadge />
   <h2 class="section-title">More in {category.name}</h2>
   <div class="cards">
     {related.map((item) => (

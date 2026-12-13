@@ -155,7 +155,14 @@ for (const a of catalog) {
   const url = "/api/" + a.slug + "/"
   assert.ok(urls.includes(origin + url))
   assert.ok(read("category/" + a.category + "/index.html").includes('href="' + url + '"'))
-  assert.ok(read(url + "index.html").includes("data/apis/" + a.slug + ".json"))
+  const detail = read(url + "index.html")
+  assert.ok(detail.includes("data/apis/" + a.slug + ".json"))
+  const badge = origin + "/badges/listed.svg"
+  assert.ok(detail.includes(`[![Listed on FreeAPIList](${badge})](${origin + url})`), url)
+  assert.ok(
+    detail.includes(`&lt;a href=&quot;${origin + url}&quot;&gt;&lt;img src=&quot;${badge}&quot;`),
+    url,
+  )
 }
 console.log(
   catalog.length +

@@ -1,0 +1,158 @@
+---
+import { ChevronDown, Copy } from "@lucide/astro"
+
+const listing = new URL(Astro.url.pathname, Astro.site).href
+const badge = new URL("/badges/listed.svg", Astro.site)
+const alt = "Listed on FreeAPIList"
+const snippets = [
+  { format: "Markdown", code: `[![${alt}](${badge})](${listing})` },
+  {
+    format: "HTML",
+    code: `<a href="${listing}"><img src="${badge}" alt="${alt}" width="190" height="32"></a>`,
+  },
+]
+---
+
+<details id="badge">
+  <summary>
+    <img src={badge.pathname} alt={alt} width="190" height="32" />
+    <span class="hint">Link to this listing from your README or website.</span>
+    <span class="link">
+      <span>
+        Get <span class="noun">badge </span>code
+      </span>
+      <ChevronDown size={16} aria-hidden="true" />
+    </span>
+  </summary>
+  <div class="snippets">
+    {snippets.map(({ format, code }) => (
+      <div class="snippet">
+        <div class="row">
+          <label for={`badge-${format}`}>{format}</label>
+          <button class="link" type="button" aria-label={`Copy ${format}`} hidden>
+            <Copy size={15} aria-hidden="true" />
+            Copy
+          </button>
+        </div>
+        <textarea id={`badge-${format}`} rows={4} spellcheck="false" readonly>{code}</textarea>
+      </div>
+    ))}
+  </div>
+  <p role="status"></p>
+</details>
+
+<script>
+  const status = document.querySelector('#badge [role="status"]')!
+  for (const snippet of document.querySelectorAll("#badge .snippet")) {
+    const button = snippet.querySelector("button")!
+    const field = snippet.querySelector("textarea")!
+    const format = snippet.querySelector("label")!.textContent
+    button.hidden = false
+    button.addEventListener("click", async () => {
+      status.textContent = ""
+      try {
+        await navigator.clipboard.writeText(field.value)
+        status.textContent = `${format} copied.`
+      } catch {
+        field.focus()
+        field.select()
+        status.textContent = `${format} selected. Copy it with your keyboard or device menu.`
+      }
+    })
+  }
+</script>
+
+<style>
+  details {
+    margin-top: 20px;
+    scroll-margin-top: calc(var(--header) + 12px);
+    border: 1px solid var(--edge);
+    border-radius: 12px;
+    background: var(--side);
+    font-size: 14px;
+  }
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 15px 20px;
+    border-radius: inherit;
+  }
+  summary:hover {
+    background: var(--wash);
+  }
+  summary .link {
+    white-space: nowrap;
+  }
+  details[open] summary :global(svg) {
+    transform: rotate(180deg);
+  }
+  .hint {
+    margin-right: auto;
+    color: var(--muted);
+  }
+  .snippets {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    padding: 0 20px 16px;
+  }
+  .snippet {
+    display: grid;
+    grid-template-rows: auto 1fr;
+  }
+  .row {
+    min-height: 40px;
+    font-weight: 620;
+  }
+  button {
+    min-height: 40px;
+  }
+  textarea {
+    field-sizing: content;
+    min-height: calc(3lh + 26px);
+    width: 100%;
+    display: block;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--edge);
+    resize: vertical;
+    background: var(--paper);
+    color: #25457c;
+    font:
+      13px/1.5 ui-monospace,
+      monospace;
+    overflow-wrap: anywhere;
+  }
+  [role="status"]:not(:empty) {
+    padding: 0 20px 12px;
+    color: var(--green);
+    font-size: 13px;
+  }
+  @media (max-width: 1060px) {
+    .hint {
+      display: none;
+    }
+  }
+  @media (max-width: 760px) {
+    summary {
+      padding: 12px;
+      gap: 10px;
+    }
+    img {
+      min-width: 0;
+      height: auto;
+    }
+    .snippets {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 10px;
+      padding: 0 12px 12px;
+    }
+  }
+  @media (max-width: 380px) {
+    .noun {
+      display: none;
+    }
+  }
+</style>

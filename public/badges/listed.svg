@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="32" viewBox="0 0 190 32" role="img" aria-labelledby="title">
+  <title id="title">Listed on FreeAPIList</title>
+  <rect x=".5" y=".5" width="189" height="31" rx="7" fill="#111a31" stroke="#526486"/>
+  <g transform="translate(10 7) scale(.5)" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m15 6-12 12 12 12" stroke="#18d9b4"/>
+    <path d="m29 6 12 12-12 12" stroke="#639fff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="41" y="21" font-size="13" fill="#d3ddef" textLength="53" lengthAdjust="spacingAndGlyphs">Listed on</text>
+    <text x="99" y="21" font-size="14" font-weight="bold" fill="#fff" textLength="80" lengthAdjust="spacingAndGlyphs">FreeAPIList</text>
+  </g>
+</svg>

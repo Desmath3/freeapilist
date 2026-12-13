@@ -96,6 +96,10 @@ Free plans can have rate limits, attribution requirements, commercial restrictio
 
 [Suggest an API or submit a correction](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Review private candidates](docs/imports.md) · [Release checklist](docs/launch.md)
 
+### Add a badge to your project
+
+Open your API’s listing and choose **Get badge code**. Copy the Markdown into your README or the HTML into your website. Both versions link to your listing and use the same [static SVG](public/badges/listed.svg). The badge shows that your API appears in the directory. It makes no uptime or endorsement claims.
+
 ## Build and verify
 
 ```sh
