@@ -1,10 +1,70 @@
-# FreeAPIList
+# FreeAPIList — 1,500+ Free APIs and Public APIs
 
-**[Browse free APIs at freeapilist.dev](https://freeapilist.dev/)**
+**[Browse free APIs at freeapilist.dev](https://freeapilist.dev/)** · [All categories](https://freeapilist.dev/categories/) · [Project ideas](https://freeapilist.dev/collections/) · [JSON catalog](https://freeapilist.dev/api/v1/apis.json)
 
-An open-source directory of reviewed free APIs. Browse by project, compare published allowances, and search for a provider or a specific endpoint. Bookmarks, comparisons, the layout and six category shortcuts stay in the browser.
+FreeAPIList is an open-source directory of reviewed APIs across 37 categories. Search by provider, keyword or endpoint. Compare up to four APIs side by side to check rate limits, authentication requirements and commercial use restrictions. Each listing links to the provider’s documentation and includes example endpoints.
 
-Each API has its own static HTML page with endpoints, provider documentation, usage terms and a review date. The site also exports the reviewed catalog as JSON. For an example, see [Open-Meteo](data/apis/open-meteo.json) and the [page template](src/pages/api/%5Bslug%5D.astro).
+Looking for a weather API? [Search for `GET /v1/forecast`](https://freeapilist.dev/?q=GET%20%2Fv1%2Fforecast) and set **Min. calls** to 10,000 per day. The filter matches the provider’s published time window, so a per-minute limit won’t count as a daily allowance.
+
+## Try a public API without an API key
+
+Run this command in your terminal to get this repository’s details from the [GitHub REST API](https://freeapilist.dev/api/github-rest/).
+
+```sh
+curl -fsSL https://api.github.com/repos/freeapilist/freeapilist
+```
+
+The JSON response includes `description`, `homepage` and `stargazers_count`. To find more free APIs without a key, select **No API key** in the directory. Some providers still require an identifying header.
+
+## Browse free APIs by category
+
+Choose a category to explore its APIs on the website, or open an example JSON file to see how the repository records endpoints and limits.
+
+| Category | What you can do | Example JSON file |
+| --- | --- | --- |
+| [Weather](https://freeapilist.dev/category/weather/) | Get an hourly rain forecast | [Open-Meteo](data/apis/open-meteo.json) |
+| [Development](https://freeapilist.dev/category/development/) | Look up a public repository | [GitHub REST API](data/apis/github-rest.json) |
+| [Finance](https://freeapilist.dev/category/finance/) | Compare exchange rates by date | [Frankfurter](data/apis/frankfurter.json) |
+| [Geolocation](https://freeapilist.dev/category/geolocation/) | Find the time zone for an IP address | [ProWebLook GeoIP](data/apis/proweblook-geoip.json) |
+| [Open data](https://freeapilist.dev/category/open-data/) | Query relationships between people and places | [Wikidata](data/apis/wikidata.json) |
+| [AI](https://freeapilist.dev/category/ai/) | Generate text or embeddings | [Workers AI](data/apis/workers-ai.json) |
+| [Entertainment](https://freeapilist.dev/category/entertainment/) | Find the next episode of a TV show | [TVmaze](data/apis/tvmaze.json) |
+| [Science](https://freeapilist.dev/category/science/) | Show NASA’s daily astronomy image or video | [NASA Astronomy Picture of the Day](data/apis/nasa-apod.json) |
+| [Books](https://freeapilist.dev/category/books/) | Find a book by title or author | [Open Library](data/apis/open-library.json) |
+| [Transport](https://freeapilist.dev/category/transport/) | Check bike and dock availability | [CityBikes](data/apis/citybikes.json) |
+| [Animals](https://freeapilist.dev/category/animals/) | Compare dog breeds by lifespan | [Breed Health Score](data/apis/breed-health-score.json) |
+| [Anime](https://freeapilist.dev/category/anime/) | Look up anime airing schedules with GraphQL | [AniList](data/apis/anilist.json) |
+| [Security](https://freeapilist.dev/category/security/) | Check a URL for scam indicators | [Bewary](data/apis/bewary.json) |
+| [Art & Design](https://freeapilist.dev/category/art-design/) | Find open-access artwork | [The Met Collection API](data/apis/met-museum.json) |
+| [Authentication](https://freeapilist.dev/category/authentication/) | Discover OpenID Connect settings | [Auth0](data/apis/auth0.json) |
+| [Blockchain](https://freeapilist.dev/category/blockchain/) | List supported networks and block explorers | [Etherscan](data/apis/etherscan.json) |
+| [Business](https://freeapilist.dev/category/business/) | Look up Belgian company registrations | [Belfirm](data/apis/belfirm.json) |
+| [Calendar](https://freeapilist.dev/category/calendar/) | Find holidays by Indian state | [India Calendar API](data/apis/india-calendar.json) |
+| [Cloud Storage](https://freeapilist.dev/category/cloud-storage/) | Track changes in a folder | [Dropbox API](data/apis/dropbox.json) |
+| [Continuous Integration](https://freeapilist.dev/category/continuous-integration/) | Check a project’s latest pipeline runs | [CircleCI](data/apis/circleci.json) |
+| [Cryptocurrency](https://freeapilist.dev/category/cryptocurrency/) | Look up prices and market capitalization | [CoinLore](data/apis/coinlore.json) |
+| [Data Validation](https://freeapilist.dev/category/data-validation/) | Validate an electronic invoice | [Attestwire](data/apis/attestwire.json) |
+| [Dictionaries](https://freeapilist.dev/category/dictionaries/) | Look up definitions and pronunciations | [Free Dictionary API](data/apis/free-dictionary.json) |
+| [Documents & Productivity](https://freeapilist.dev/category/productivity/) | Read records from an Airtable base | [Airtable Web API](data/apis/airtable.json) |
+| [Email](https://freeapilist.dev/category/email/) | Send a contact form submission by email | [EmailJS](data/apis/emailjs.json) |
+| [Environment](https://freeapilist.dev/category/environment/) | Check air quality by ZIP code | [AirNow API](data/apis/airnow.json) |
+| [Events](https://freeapilist.dev/category/events/) | Browse event categories | [Eventbrite](data/apis/eventbrite.json) |
+| [Food & Drink](https://freeapilist.dev/category/food/) | Find ingredients by barcode | [Open Food Facts](data/apis/open-food-facts.json) |
+| [Games & Comics](https://freeapilist.dev/category/games/) | Search for amiibo figures by character | [AmiiboAPI](data/apis/amiiboapi.json) |
+| [Government](https://freeapilist.dev/category/government/) | Find tables in Sweden’s statistical database | [Statistics Sweden PxWebApi](data/apis/scb-pxweb.json) |
+| [Health](https://freeapilist.dev/category/health/) | Find medication label revisions | [DailyMed](data/apis/dailymed.json) |
+| [Jobs](https://freeapilist.dev/category/jobs/) | Look up US federal pay plans | [USAJOBS](data/apis/usajobs.json) |
+| [Music](https://freeapilist.dev/category/music/) | Get an album’s track list | [Discogs API](data/apis/discogs.json) |
+| [News](https://freeapilist.dev/category/news/) | Search headlines by language and country | [GNews API](data/apis/gnews.json) |
+| [Shopping](https://freeapilist.dev/category/shopping/) | Look up electronic component specifications | [DigiKey Product Information](data/apis/digikey-product-information.json) |
+| [Social](https://freeapilist.dev/category/social/) | Find descriptions of custom feeds | [Bluesky Public API](data/apis/bluesky.json) |
+| [Sports](https://freeapilist.dev/category/sports/) | Explore Formula One circuits and race results | [Jolpica F1](data/apis/jolpica-f1.json) |
+
+## Build a project with public APIs
+
+- [Bike commute planner](https://freeapilist.dev/collections/bike-commute/) pairs CityBikes station availability with an Open-Meteo rain forecast.
+- [Developer news digest](https://freeapilist.dev/collections/developer-digest/) connects Hacker News stories to GitHub repositories and PyPI releases.
+- [Personal reading list](https://freeapilist.dev/collections/reading-list/) matches Open Library editions with HathiTrust records and LibriVox audiobooks.
 
 ## Run locally
 
@@ -15,53 +75,26 @@ npm ci
 npm run dev
 ```
 
-Open the URL printed by Astro. Use ⌘K or Ctrl+K to focus search. Try `GET /v1/forecast`, then filter for 10,000 calls per day. The quota filter compares the exact window. It never extrapolates a burst rate to a longer allowance. A keyless result may still require an identifying header. Check each provider’s terms, including attribution and overage billing.
+Open the URL printed by Astro. Use ⌘K or Ctrl+K to focus search. Bookmarks, comparisons, layout preferences and category shortcuts stay in your browser.
 
 ## Catalog
 
-[Browse the reviewed files](data/apis) · [Suggest an API or send a PR](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Review private candidates](docs/imports.md) · [Release checklist](docs/launch.md)
+[Download the full catalog](https://freeapilist.dev/api/v1/apis.json) or browse the [individual JSON files](data/apis). Each object describes one API. For example, this command uses `jq` to list weather APIs with no authentication requirement and print their documentation links.
 
-The directory counts reviewed products and populated categories at build time. Each product has an original summary, review date, provider evidence, documentation and one or more endpoint paths. We check provider documentation and sample public endpoints where possible. Availability and response quality are not monitored. Use the provider’s current terms for production decisions.
+```sh
+curl -fsSL https://freeapilist.dev/api/v1/apis.json |
+  jq -r '.[] | select(.category == "weather" and .auth == "none") | [.name, .docs] | @tsv'
+```
 
-| Category | Example source file |
-| --- | --- |
-| Weather | [Open-Meteo](data/apis/open-meteo.json) |
-| Development | [GitHub REST API](data/apis/github-rest.json) |
-| Finance | [Frankfurter](data/apis/frankfurter.json) |
-| Geolocation | [ProWebLook GeoIP](data/apis/proweblook-geoip.json) |
-| Open data | [Wikidata](data/apis/wikidata.json) |
-| AI | [Workers AI](data/apis/workers-ai.json) |
-| Entertainment | [TVmaze](data/apis/tvmaze.json) |
-| Science | [NASA Astronomy Picture of the Day](data/apis/nasa-apod.json) |
-| Books | [Open Library](data/apis/open-library.json) |
-| Transport | [CityBikes](data/apis/citybikes.json) |
-| Animals | [Breed Health Score](data/apis/breed-health-score.json) |
-| Anime | [AniList](data/apis/anilist.json) |
-| Security | [Bewary](data/apis/bewary.json) |
-| Art & Design | [The Met Collection API](data/apis/met-museum.json) |
-| Authentication | [Auth0](data/apis/auth0.json) |
-| Blockchain | [Etherscan](data/apis/etherscan.json) |
-| Business | [Belfirm](data/apis/belfirm.json) |
-| Calendar | [India Calendar API](data/apis/india-calendar.json) |
-| Cloud Storage | [Dropbox API](data/apis/dropbox.json) |
-| Continuous Integration | [CircleCI](data/apis/circleci.json) |
-| Cryptocurrency | [CoinLore](data/apis/coinlore.json) |
-| Data Validation | [Attestwire](data/apis/attestwire.json) |
-| Dictionaries | [Free Dictionary API](data/apis/free-dictionary.json) |
-| Documents & Productivity | [Airtable Web API](data/apis/airtable.json) |
-| Email | [EmailJS](data/apis/emailjs.json) |
-| Environment | [AirNow API](data/apis/airnow.json) |
-| Events | [Eventbrite](data/apis/eventbrite.json) |
-| Food & Drink | [Open Food Facts](data/apis/open-food-facts.json) |
-| Games & Comics | [AmiiboAPI](data/apis/amiiboapi.json) |
-| Government | [Statistics Sweden PxWebApi](data/apis/scb-pxweb.json) |
-| Health | [DailyMed](data/apis/dailymed.json) |
-| Jobs | [USAJOBS](data/apis/usajobs.json) |
-| Music | [Discogs API](data/apis/discogs.json) |
-| News | [GNews API](data/apis/gnews.json) |
-| Shopping | [DigiKey Product Information](data/apis/digikey-product-information.json) |
-| Social | [Bluesky Public API](data/apis/bluesky.json) |
-| Sports | [Jolpica F1](data/apis/jolpica-f1.json) |
+See the [field definitions](CONTRIBUTING.md#edit-a-listing) and the [API page template](src/pages/api/%5Bslug%5D.astro).
+
+### How we review APIs
+
+APIs qualify if they offer ongoing free access or a recurring free allowance. Time-limited trials and one-time credits don’t qualify. For each listing, we check the provider’s documentation, test public endpoints where possible and record the review date.
+
+Free plans can have rate limits, attribution requirements, commercial restrictions or overage fees. Check the provider’s current terms before using an API in production. We don’t continuously monitor uptime or response quality.
+
+[Suggest an API or submit a correction](CONTRIBUTING.md) · [Report a security issue](SECURITY.md) · [Review private candidates](docs/imports.md) · [Release checklist](docs/launch.md)
 
 ## Build and verify
 
