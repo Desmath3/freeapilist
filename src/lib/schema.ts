@@ -12,6 +12,7 @@ export const categories = [
   {
     slug: "weather",
     name: "Weather",
+    searchTitle: "Weather APIs for Forecasts & Alerts",
     topic: topics[1],
     keywords: "forecast climate temperature rain",
     color: "#c37a00",
@@ -20,6 +21,7 @@ export const categories = [
   {
     slug: "development",
     name: "Development",
+    searchTitle: "Developer APIs for Code & Testing",
     topic: topics[0],
     keywords: "developer tools code software testing authentication",
     color: "#4731ec",
@@ -28,6 +30,7 @@ export const categories = [
   {
     slug: "finance",
     name: "Finance",
+    searchTitle: "Finance APIs for Stocks & Exchange Rates",
     topic: topics[2],
     keywords: "exchange rates currency trading crypto money payments",
     color: "#00994f",
@@ -36,6 +39,7 @@ export const categories = [
   {
     slug: "geolocation",
     name: "Geolocation",
+    searchTitle: "Geolocation APIs for IP & Address Lookup",
     topic: topics[1],
     keywords: "location maps ip geocoding places",
     color: "#e74750",
@@ -44,6 +48,7 @@ export const categories = [
   {
     slug: "open-data",
     name: "Open data",
+    searchTitle: "Open Data APIs for Public Records",
     topic: topics[3],
     keywords: "government public countries statistics",
     color: "#097bef",
@@ -52,6 +57,7 @@ export const categories = [
   {
     slug: "ai",
     name: "AI",
+    searchTitle: "AI APIs for Text & Images",
     topic: topics[3],
     keywords: "artificial intelligence language models machine learning",
     color: "#6936ed",
@@ -60,6 +66,7 @@ export const categories = [
   {
     slug: "entertainment",
     name: "Entertainment",
+    searchTitle: "Entertainment APIs for Movies & TV",
     topic: topics[4],
     keywords: "music games news movies tv",
     color: "#d06223",
@@ -68,6 +75,7 @@ export const categories = [
   {
     slug: "science",
     name: "Science",
+    searchTitle: "Science APIs for Research & Space Data",
     topic: topics[3],
     keywords: "biology research space astronomy",
     color: "#0a836f",
@@ -76,6 +84,7 @@ export const categories = [
   {
     slug: "books",
     name: "Books",
+    searchTitle: "Book APIs for ISBNs, Authors & Editions",
     topic: topics[4],
     keywords: "education reads publishing library literature",
     color: "#9e4692",
@@ -84,6 +93,7 @@ export const categories = [
   {
     slug: "transport",
     name: "Transport",
+    searchTitle: "Transport APIs for Routes & Schedules",
     topic: topics[5],
     keywords: "transit trips travel trains flights traffic",
     color: "#00879e",
@@ -92,6 +102,7 @@ export const categories = [
   {
     slug: "animals",
     name: "Animals",
+    searchTitle: "Animal APIs for Pets & Wildlife",
     topic: topics[1],
     keywords: "pets cats dogs birds wildlife breeds biodiversity animal images",
     color: "#198256",
@@ -100,6 +111,7 @@ export const categories = [
   {
     slug: "anime",
     name: "Anime",
+    searchTitle: "Anime APIs for Shows & Manga",
     topic: topics[4],
     keywords: "manga animation series characters episodes japanese comics",
     color: "#bb4285",
@@ -108,6 +120,7 @@ export const categories = [
   {
     slug: "security",
     name: "Security",
+    searchTitle: "Security APIs for URLs & Threat Data",
     topic: topics[0],
     keywords: "anti-malware safety phishing abuse reputation protection",
     color: "#156992",
@@ -117,6 +130,7 @@ export const categories = [
   {
     slug: "art-design",
     name: "Art & Design",
+    searchTitle: "Art & Design APIs for Images & Fonts",
     topic: topics[4],
     keywords: "art museums design icons images colors palettes fonts logos",
     color: "#b24960",
@@ -126,6 +140,7 @@ export const categories = [
   {
     slug: "authentication",
     name: "Authentication",
+    searchTitle: "Authentication APIs for App Login",
     topic: topics[0],
     keywords: "identity sign-in login passwordless oidc oauth",
     color: "#6056b2",
@@ -134,6 +149,7 @@ export const categories = [
   {
     slug: "blockchain",
     name: "Blockchain",
+    searchTitle: "Blockchain APIs for Network Data",
     topic: topics[2],
     keywords: "crypto ethereum networks chains web3 blocks",
     color: "#86651a",
@@ -142,6 +158,7 @@ export const categories = [
   {
     slug: "business",
     name: "Business",
+    searchTitle: "Business APIs for Company Data",
     topic: topics[2],
     keywords: "companies corporate registry tenders invoicing marketing productivity",
     color: "#13716e",
@@ -150,6 +167,7 @@ export const categories = [
   {
     slug: "calendar",
     name: "Calendar",
+    searchTitle: "Calendar APIs for Holidays & Workdays",
     topic: topics[0],
     keywords: "dates calendar holidays working days observances scheduling events",
     color: "#b54252",
@@ -158,6 +176,7 @@ export const categories = [
   {
     slug: "cloud-storage",
     name: "Cloud Storage",
+    searchTitle: "Cloud Storage APIs for Files & Images",
     topic: topics[0],
     keywords: "file sharing cloud storage documents uploads drive hosting images",
     color: "#1867a9",
@@ -166,6 +185,7 @@ export const categories = [
   {
     slug: "continuous-integration",
     name: "Continuous Integration",
+    searchTitle: "Continuous Integration APIs for Builds",
     topic: topics[0],
     keywords: "ci cd continuous integration devops pipelines builds testing status",
     color: "#49771d",
@@ -174,6 +194,7 @@ export const categories = [
   {
     slug: "cryptocurrency",
     name: "Cryptocurrency",
+    searchTitle: "Cryptocurrency APIs for Prices & Markets",
     topic: topics[2],
     keywords: "crypto bitcoin ethereum tokens exchanges price market data",
     color: "#a46916",
@@ -182,6 +203,7 @@ export const categories = [
   {
     slug: "data-validation",
     name: "Data Validation",
+    searchTitle: "Data Validation APIs for Forms & IDs",
     topic: topics[0],
     keywords: "validation normalize format address vat registration identifiers",
     color: "#0a7786",
@@ -190,6 +212,7 @@ export const categories = [
   {
     slug: "dictionaries",
     name: "Dictionaries",
+    searchTitle: "Dictionary APIs for Words & Synonyms",
     topic: topics[4],
     keywords: "words spelling definitions vocabulary thesaurus pronunciation synonyms language",
     color: "#7353ab",
@@ -199,6 +222,7 @@ export const categories = [
   {
     slug: "productivity",
     name: "Documents & Productivity",
+    searchTitle: "Productivity APIs for Documents & Tasks",
     topic: topics[2],
     keywords: "documents office collaboration notes pdf spreadsheets tasks productivity",
     color: "#2562a2",
@@ -207,6 +231,7 @@ export const categories = [
   {
     slug: "email",
     name: "Email",
+    searchTitle: "Email APIs for Sending & Testing",
     topic: topics[0],
     keywords: "email messaging inbox newsletters transactional delivery testing templates",
     color: "#7050bd",
@@ -216,6 +241,7 @@ export const categories = [
   {
     slug: "environment",
     name: "Environment",
+    searchTitle: "Environment APIs for Air Quality & Energy",
     topic: topics[1],
     keywords:
       "air quality climate solar carbon emissions soil electricity sustainability energy grid",
@@ -226,6 +252,7 @@ export const categories = [
   {
     slug: "events",
     name: "Events",
+    searchTitle: "Event APIs for Venues & Tickets",
     topic: topics[4],
     keywords: "tickets concerts conferences festivals venues live shows listings events",
     color: "#cb3952",
@@ -235,6 +262,7 @@ export const categories = [
   {
     slug: "food",
     name: "Food & Drink",
+    searchTitle: "Food APIs for Recipes & Nutrition",
     topic: topics[3],
     keywords: "food drinks recipes ingredients nutrition groceries meals beverages",
     color: "#b55121",
@@ -243,6 +271,7 @@ export const categories = [
   {
     slug: "games",
     name: "Games & Comics",
+    searchTitle: "Games & Comics APIs for Characters & Cards",
     topic: topics[4],
     keywords: "gaming video games comics tabletop board games trading cards game data collectibles",
     color: "#614ac1",
@@ -252,6 +281,7 @@ export const categories = [
   {
     slug: "government",
     name: "Government",
+    searchTitle: "Government APIs for Laws & Statistics",
     topic: topics[3],
     keywords:
       "government civic public sector administration legislation official statistics open data",
@@ -262,6 +292,7 @@ export const categories = [
   {
     slug: "health",
     name: "Health",
+    searchTitle: "Health APIs for Medical Data & Statistics",
     topic: topics[3],
     keywords: "health care public health statistics hospitals healthcare resources wellbeing",
     color: "#b54569",
@@ -271,6 +302,7 @@ export const categories = [
   {
     slug: "jobs",
     name: "Jobs",
+    searchTitle: "Job APIs for Openings & Remote Work",
     topic: topics[2],
     keywords: "careers employment jobs hiring vacancies remote roles listings job boards",
     color: "#167b67",
@@ -279,6 +311,7 @@ export const categories = [
   {
     slug: "music",
     name: "Music",
+    searchTitle: "Music APIs for Artists, Albums & Songs",
     topic: topics[4],
     keywords: "music audio musicians artists albums radio streaming tracks songs",
     color: "#7746cf",
@@ -287,6 +320,7 @@ export const categories = [
   {
     slug: "news",
     name: "News",
+    searchTitle: "News APIs for Headlines & Articles",
     topic: topics[4],
     keywords: "news journalism articles newspapers headlines feeds archives press",
     color: "#395cb4",
@@ -295,6 +329,7 @@ export const categories = [
   {
     slug: "shopping",
     name: "Shopping",
+    searchTitle: "Shopping APIs for Products & Prices",
     topic: topics[2],
     keywords: "shopping retail products prices stores ecommerce coupons",
     color: "#aa4b16",
@@ -303,6 +338,7 @@ export const categories = [
   {
     slug: "social",
     name: "Social",
+    searchTitle: "Social Media APIs for Posts & Feeds",
     topic: topics[4],
     keywords: "social networks communities posts forums discussions",
     color: "#12736f",
@@ -311,6 +347,7 @@ export const categories = [
   {
     slug: "sports",
     name: "Sports",
+    searchTitle: "Sports APIs for Scores & Schedules",
     topic: topics[4],
     keywords: "sports fixtures teams tournaments scores leagues rankings",
     color: "#236d48",

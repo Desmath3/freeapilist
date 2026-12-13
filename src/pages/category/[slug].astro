@@ -3,23 +3,26 @@ import Layout from "../../layouts/Layout.astro"
 import CategorySponsor from "../../components/CategorySponsor.astro"
 import Directory from "../../components/Directory.astro"
 import { apis, categories } from "../../lib/catalog"
+import { categoryMetadata } from "../../lib/metadata"
 export function getStaticPaths() {
   return categories.map((category) => ({ params: { slug: category.slug }, props: { category } }))
 }
 const { category } = Astro.props
 const title = category.name + " APIs"
+const items = apis.filter((api) => api.category === category.slug)
+const metadata = categoryMetadata(category, items)
 ---
 
 <Layout
-  title={"Free " + title}
-  description={category.summary}
+  title={metadata.title}
+  description={metadata.description}
   breadcrumbs={[{ name: "All categories", path: "/categories/" }, { name: title }]}
 >
   <div class="page-intro">
     <h1>{title}</h1>
     <p class="lede">{category.summary}</p>
   </div>
-  <Directory mode="category" items={apis.filter((a) => a.category === category.slug)}>
+  <Directory mode="category" items={items}>
     <CategorySponsor slot="promotion" category={category} />
   </Directory>
 </Layout>

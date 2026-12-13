@@ -19,8 +19,15 @@ export interface Filters {
   min?: number
   period?: string
 }
+export function needsNoApiKey(auth: string) {
+  return auth === "none" || auth === "header"
+}
 export function matches(row: SearchRow, filter: Filters) {
-  if (filter.auth && filter.auth !== row.auth && !(filter.auth === "none" && row.auth === "header"))
+  if (
+    filter.auth &&
+    filter.auth !== row.auth &&
+    !(filter.auth === "none" && needsNoApiKey(row.auth))
+  )
     return false
   if (filter.commercial && row.commercial !== "allowed") return false
   // A burst limit is not a promise of a sustained daily or monthly allowance.

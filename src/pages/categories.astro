@@ -1,14 +1,15 @@
 ---
 import Layout from "../layouts/Layout.astro"
-import { categories, topics } from "../lib/schema"
+import { apis, categories } from "../lib/catalog"
+import { topics } from "../lib/schema"
 import { Pin, Search, Braces, Globe, Landmark, Brain, Play, TrainFront } from "@lucide/astro"
 const icons = [Braces, Globe, Landmark, Brain, Play, TrainFront]
 const tints = ["#126dfe", "#00a879", "#c78500", "#7346ee", "#e4760e", "#029783"]
 ---
 
 <Layout
-  title="All categories"
-  description="Browse free APIs by topic or name. Pin up to six categories to your own Quick access menu."
+  title="Free APIs and Public APIs by Category"
+  description={`Explore ${apis.length.toLocaleString("en-US")} free APIs across ${categories.length} categories, from weather and finance to AI and sports. Search by topic and pin your favorite categories.`}
 >
   <section id="categories">
     <div class="flex justify-between items-start gap-3">

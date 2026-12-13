@@ -6,12 +6,14 @@ import Mark from "../../components/Mark.astro"
 import Save from "../../components/Save.astro"
 import { apis, categoryFor, repo } from "../../lib/catalog"
 import { collections } from "../../lib/collections"
+import { apiMetadata } from "../../lib/metadata"
 import { quotaText, authLabels, useLabels, reviewDate } from "../../lib/schema"
 import { BadgeCheck, SquareTerminal } from "@lucide/astro"
 export function getStaticPaths() {
   return apis.map((api) => ({ params: { slug: api.slug }, props: { api } }))
 }
 const { api } = Astro.props
+const { title, description } = apiMetadata(api)
 const category = categoryFor(api.category)
 const related = apis.filter((a) => a.category === api.category && a.slug !== api.slug).slice(0, 3)
 const projects = collections.filter((p) => p.steps.some((s) => s.slug === api.slug))
@@ -19,10 +21,8 @@ const path = "/category/" + category.slug + "/"
 ---
 
 <Layout
-  title={api.name + " free plan, limits and endpoints"}
-  description={
-    api.description + " Check free usage, access requirements and commercial restrictions."
-  }
+  title={title}
+  description={description}
   breadcrumbs={[{ name: category.name + " APIs", path }, { name: api.name }]}
 >
   <div class="page-intro">
