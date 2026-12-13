@@ -2,11 +2,14 @@
 import Layout from "../layouts/Layout.astro"
 import Directory from "../components/Directory.astro"
 import { apis } from "../lib/catalog"
+
+const apiCount = apis.length.toLocaleString("en-US")
+const categoryCount = new Set(apis.map((api) => api.category)).size
 ---
 
 <Layout
-  title="Find a free API"
-  description="Browse reviewed free APIs by provider, endpoint, authentication and free request limits. Save your picks or compare restrictions side by side."
+  title="Free APIs and Public APIs for Developers"
+  description={`Browse ${apiCount} free APIs and public APIs across ${categoryCount} categories. Compare rate limits and API key requirements, then explore example endpoints and official docs.`}
 >
   <Directory items={apis} />
 </Layout>
