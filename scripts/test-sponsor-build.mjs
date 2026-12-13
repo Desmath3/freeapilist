@@ -99,7 +99,15 @@ const server = createServer(async (req, res) => {
   res.writeHead(response.status, Object.fromEntries(response.headers)).end(await response.text())
 })
 try {
-  for (const path of ["src", "data", "public", "astro.config.mjs", "package.json", "tsconfig.json"])
+  for (const path of [
+    "src",
+    "data",
+    "public",
+    "astro.config.mjs",
+    "package.json",
+    "tsconfig.json",
+    "scripts/review-policy.mjs",
+  ])
     cpSync(path, join(workspace, path), { recursive: true })
   symlinkSync(resolve("node_modules"), join(workspace, "node_modules"), "junction")
   const approvals = JSON.parse(readFileSync("data/sponsors.json")).placements.filter((p) => p.house)

@@ -1,0 +1,11 @@
+[Unit]
+Description=FreeAPIList samples check timer
+
+[Timer]
+OnCalendar=*-*-* *:00/15:15 UTC
+Unit=freeapilist-monitor@samples.service
+Persistent=yes
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,28 @@
+[Unit]
+Description=FreeAPIList public checks (%i)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=freeapilist-monitor
+Group=freeapilist-monitor
+StateDirectory=freeapilist-monitor
+StateDirectoryMode=0700
+UMask=0077
+EnvironmentFile=-/etc/freeapilist-monitor.conf
+ExecStart=/usr/bin/python3 -I -B /opt/freeapilist-monitor/monitor.py --job %i
+TimeoutStartSec=2h
+MemoryMax=192M
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+LockPersonality=yes

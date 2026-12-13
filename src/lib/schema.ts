@@ -1,4 +1,5 @@
 import { z } from "zod"
+import { isEndpoint, isEvidenceUrl, isPublicText } from "../../scripts/review-policy.mjs"
 export const topics = [
   "Software",
   "Earth & places",
@@ -337,16 +338,20 @@ export const authLabels = {
   account: "Account",
 }
 export const useLabels = { allowed: "Allowed", restricted: "Restricted", unknown: "Check terms" }
-const plain = z.string().trim().min(1).max(1500)
-const link = z.url({ protocol: /^https$/ }).refine((v) => {
-  const u = URL.parse(v)
-  if (!u || u.username || u.password) return false
-  return ![...u.searchParams.keys()].some((name) =>
-    /^(?:key|token|access_token|api[_-]?key|password|client_secret)$/i.test(name),
-  )
-})
+const plain = z
+  .string()
+  .trim()
+  .min(1)
+  .max(1500)
+  .refine(isPublicText, "Remove credentials and referral codes")
+const link = z
+  .string()
+  .refine(isEvidenceUrl, "Use a public HTTPS URL without credentials or referral codes")
 export const product = z.strictObject({
-  slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
+  slug: z
+    .string()
+    .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
+    .refine(isPublicText),
   name: plain,
   provider: plain,
   category: z.enum(categories.map((c) => c.slug)),
@@ -360,7 +365,7 @@ export const product = z.strictObject({
   docs: link,
   source: link,
   reviewed: z.iso.date().refine((d) => d <= new Date().toISOString().slice(0, 10)),
-  endpoints: z.array(plain.regex(/^(GET|POST|PUT|DELETE|PATCH|HEAD|OPTIONS) \/[^\s?#]*$/)).min(1),
+  endpoints: z.array(plain.refine(isEndpoint, "Use an HTTP method and path only")).min(1),
   tags: z.array(plain).min(2),
 })
 export type API = z.infer<typeof product>

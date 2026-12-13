@@ -1,0 +1,11 @@
+[Unit]
+Description=FreeAPIList daily check timer
+
+[Timer]
+OnCalendar=*-*-* 03:17:00 UTC
+Unit=freeapilist-monitor@daily.service
+Persistent=yes
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

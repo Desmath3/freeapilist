@@ -1,0 +1,11 @@
+[Unit]
+Description=FreeAPIList home check timer
+
+[Timer]
+OnCalendar=*-*-* *:00/5:00 UTC
+Unit=freeapilist-monitor@home.service
+Persistent=yes
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

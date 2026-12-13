@@ -1,3 +1,4 @@
+import { randomUUID } from "node:crypto"
 import assert from "node:assert/strict"
 import test from "node:test"
 import { canEdit, allowedMaintainer, matchesReview } from "../scripts/sponsor-guard.mjs"
@@ -12,7 +13,7 @@ import {
   run,
 } from "../scripts/sponsor-automation.mjs"
 
-const key = "3f3575bc-5b84-4564-82a4-6dd7087fcb20"
+const key = randomUUID()
 const input = {
   key,
   docs: "https://open-meteo.com/en/docs",

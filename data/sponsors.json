@@ -4,6 +4,7 @@
       "key": "house-proweblook",
       "tier": "featured",
       "slug": "proweblook-geoip",
+      "docs": "https://proweblook.com/ipapi",
       "starts": "2026-12-11",
       "house": true
     }
