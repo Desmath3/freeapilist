@@ -61,6 +61,17 @@ class MonitorTest(unittest.TestCase):
             self.assertEqual(list(m.check_links(["https://docs.example.org/"])), ["skipped"])
             create.assert_not_called()
 
+    def test_tls_floor_and_identity_checks_before_handshake(self):
+        with patch.object(m, "resolve", return_value=(socket.AF_INET, "8.8.8.8")), patch.object(
+                socket, "socket"), patch.object(m.ssl.SSLContext, "wrap_socket",
+                                               autospec=True, side_effect=m.ssl.SSLError) as wrap:
+            with self.assertRaises(m.ssl.SSLError):
+                m.request("docs.example.org", "/")
+        context = wrap.call_args.args[0]
+        self.assertGreaterEqual(context.minimum_version, m.ssl.TLSVersion.TLSv1_2)
+        self.assertEqual(context.verify_mode, m.ssl.CERT_REQUIRED)
+        self.assertTrue(context.check_hostname)
+
     def test_pins_ip_and_uses_dns_name_for_tls_and_host_without_following_redirects(self):
         self.dns.side_effect = None
         self.dns.return_value = [(socket.AF_INET, 1, 6, "", ("8.8.8.8", 443))]

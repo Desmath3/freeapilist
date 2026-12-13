@@ -93,6 +93,29 @@ test("canceling PayPal preserves the selected API and its pitch for a retry", as
   await expect(page.locator("#product")).toHaveValue("open-meteo")
   await expect(page.locator("#tagline")).toHaveValue("Forecast by location")
 })
+test("canceled checkout offers only fixed local links for recognized draft tiers", async ({
+  page,
+}) => {
+  await page.goto("/sponsor/return/?result=cancel")
+  const resume = page.locator("#resume")
+  for (const tier of ["category", "featured", "sidebar", "sidebar&extra=invalid", "constructor"]) {
+    await page.evaluate((tier) => {
+      sessionStorage.setItem(
+        "freeapilist.booking-draft",
+        JSON.stringify({ tier, slug: "open-meteo" }),
+      )
+    }, tier)
+    await page.goto("/sponsor/return/?result=cancel")
+    await expect(page.locator("#receipt h1")).toHaveText("Checkout canceled")
+    if (["category", "featured", "sidebar"].includes(tier)) {
+      await expect(resume).toBeVisible()
+      await expect(resume).toHaveAttribute("href", "/sponsor/book/?tier=" + tier)
+    } else {
+      await expect(resume).toBeHidden()
+      await expect(resume).toHaveAttribute("href", "/sponsor/book/")
+    }
+  }
+})
 test("a last-slot race and an unexpected approval destination both keep the buyer on site", async ({
   page,
 }) => {

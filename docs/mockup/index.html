@@ -2853,6 +2853,7 @@ const full = scenario === "full",
   partial = scenario === "partial"
 const plans = {
   category: {
+    bookingUrl: "#/book/category/",
     price: 1,
     name: "Category exclusive",
     capacity: cats.length,
@@ -2860,6 +2861,7 @@ const plans = {
     location: "One listing above the category results.",
   },
   featured: {
+    bookingUrl: "#/book/featured/",
     price: 5,
     name: "Homepage featured",
     capacity: 3,
@@ -2867,6 +2869,7 @@ const plans = {
     location: "Share this strip with up to two other APIs.",
   },
   sidebar: {
+    bookingUrl: "#/book/sidebar/",
     price: 10,
     name: "Sidebar partner",
     capacity: 1,
@@ -3253,7 +3256,7 @@ function sponsor() {
 let draft = null,
   receiptOrder = null
 function booking(id) {
-  const p = plans[id]
+  const p = Object.hasOwn(plans, id) ? plans[id] : null
   if (!p || !openSpots(id)) {
     main.innerHTML =
       title(
@@ -3339,8 +3342,9 @@ function booking(id) {
   }
 }
 function receipt(status) {
+  if (!["pending", "canceled", "refunded"].includes(status)) return missing()
   const order = status === "canceled" ? draft : status === "pending" ? receiptOrder : null
-  const p = order && plans[order.id]
+  const p = order && Object.hasOwn(plans, order.id) ? plans[order.id] : null
   const info =
     {
       pending: [
@@ -3366,7 +3370,12 @@ function receipt(status) {
   main.innerHTML = `<div class="panel receipt" id="receipt"><div class="receipt-icon">${icon(info[0], 34)}</div><h1>${info[1]}</h1><div class="status">${info[2]}</div>
  ${p ? `<strong>${clean(api(order.slug)?.name || "")} · ${p.name} · $${p.price}/month</strong>` : ""}<p>${info[3]}</p>
  <small>${status === "pending" && p ? "This simulated payment holds a spot until you reload the preview. You haven’t been charged." : "This is a preview. No payment was taken."}</small>
- <div class="receipt-links">${status === "canceled" && p ? `<a class="btn primary" href="#/book/${order.id}/">Resume checkout</a>` : '<a class="btn primary" href="#/">Back to directory</a>'}<a href="#/sponsor/" class="link">View sponsorships</a></div></div>`
+ <div class="receipt-links"><a class="btn primary" href="#/">Back to directory</a><a href="#/sponsor/" class="link">View sponsorships</a></div></div>`
+  if (status === "canceled" && p) {
+    const resume = main.querySelector(".receipt-links .primary")
+    resume.href = p.bookingUrl
+    resume.textContent = "Resume checkout"
+  }
 }
 function submit() {
   main.innerHTML = `<div class="narrow">${title("Submit a free API", "Suggest a public API with ongoing free access or a recurring free allowance. A maintainer checks every submission.")}

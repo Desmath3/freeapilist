@@ -116,6 +116,8 @@ def request(host, path, *, limit=0, timeout=5):
     with deadline(timeout):
         family, address = resolve(host)
         context = ssl.create_default_context()
+        # Older supported runtimes can still negotiate TLS 1.0 by default.
+        context.minimum_version = ssl.TLSVersion.TLSv1_2
         with socket.socket(family, socket.SOCK_STREAM) as raw:
             raw.settimeout(timeout)
             raw.connect((address, 443))  # numeric, previously validated, no second resolution

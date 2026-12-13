@@ -191,6 +191,12 @@ export function initBooking() {
   })
 }
 
+// Session storage can select a tier, but only these fixed local links reach the DOM.
+const resumeLinks: Record<Tier, string> = {
+  category: "/sponsor/book/?tier=category",
+  featured: "/sponsor/book/?tier=featured",
+  sidebar: "/sponsor/book/?tier=sidebar",
+}
 const receipts = {
   pending: [
     "Payment received",
@@ -229,7 +235,7 @@ export function initReceipt() {
     const draft = getDraft()
     if (draft) {
       const resume = byId<HTMLAnchorElement>("resume")
-      resume.href = "/sponsor/book/?tier=" + draft.tier
+      resume.href = resumeLinks[draft.tier]
       resume.hidden = false
     }
     return
