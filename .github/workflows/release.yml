@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   release:
@@ -16,7 +17,10 @@ jobs:
         github.event.deployment.environment == 'zonal-mindfulness / production' &&
         contains(fromJSON('["success","failure","error"]'), github.event.deployment_status.state))
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
+    concurrency:
+      group: freeapilist-production-release
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -51,3 +55,43 @@ jobs:
       - name: Record the recovery procedure
         if: failure()
         run: echo 'Check Railway deployments and the last healthy revision. Follow the release rollback procedure in docs/launch.md.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Find the last acknowledged IndexNow inventory
+        id: restore
+        if: >-
+          steps.latest.outputs.current == 'true' && vars.PUBLIC_LAUNCH == 'true' &&
+          github.repository == 'freeapilist/freeapilist'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/restore-indexnow.sh
+      - name: Reconstruct the previous release on first use or after artifact expiry
+        if: steps.restore.outputs.current == 'true'
+        env:
+          PUBLIC_LAUNCH: 'true'
+        run: |
+          set -euo pipefail
+          previous="$RUNNER_TEMP/previous/pages.json"
+          if [[ ! -f "$previous" ]]; then
+            base="$RUNNER_TEMP/parent"
+            mkdir -p "$base"
+            git archive HEAD^ | tar -x -C "$base"
+            (cd "$base" && npm ci --no-fund --no-audit --ignore-scripts && npm run build > "$RUNNER_TEMP/parent.log")
+            node --input-type=module -e 'import {pageFingerprints} from "./scripts/indexnow-pages.mjs";
+              console.log(JSON.stringify(pageFingerprints(process.argv[1])))' "$base/dist" > "$previous"
+          fi
+          # A failed notification must leave the previous inventory available for retry.
+          cp "$previous" "$RUNNER_TEMP/pages.json"
+      - name: Notify IndexNow of changed API and category pages
+        id: notify
+        if: steps.restore.outputs.current == 'true'
+        env:
+          PUBLIC_LAUNCH: 'true'
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: node scripts/indexnow.mjs
+      - name: Save the acknowledged inventory for the next release
+        if: "!cancelled() && (steps.notify.outcome == 'success' || steps.notify.outcome == 'failure')"
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: indexnow-state
+          path: ${{ runner.temp }}/pages.json
+          if-no-files-found: error
+          overwrite: true

@@ -62,11 +62,19 @@ Request a missing route such as `/api/_missing_/` and verify HTTP 404 and the â€
 ### Release verification and rollback
 
 1. Compare the merged SHA, the successful `main` checks and the active Railway deployment. If CI fails, confirm the last healthy deployment is still active. Correct the failure in a PR. Never override **Wait for CI** to bypass a failing check.
-2. Watch **Verify Railway release** for the matching Railway deployment event. Enable GitHub Actions failure notifications. Check the export, changed pages, preview indexing, headers, sitemap and missing routes. A post-deploy failure needs a human rollback. A stale deployment is skipped. Use the manual workflow on `main` to repeat the live checks.
+2. Watch **Verify Railway release** for the matching Railway deployment event. Enable GitHub Actions failure notifications. Check the export, changed pages, preview indexing, headers, sitemap and missing routes. Investigate failed live checks before rolling back. An IndexNow failure alone does not require rollback. A stale deployment is skipped. Use the manual workflow on `main` to repeat the live checks.
 3. In Railway, open the website's **Deployments** list, select the last healthy revision by SHA and use **Rollback**. Record both SHAs and the time. Check the active deployment, then run `node scripts/check-release.mjs` from the trusted restored revision with its parent available. Use `PUBLIC_LAUNCH=true` only after domain cutover. The latest `main` may still describe the failed release.
 4. Revert or fix the failed change in a reviewed PR. Verify the replacement deployment and close the incident only after recovery. Keep the repository variable `PUBLIC_LAUNCH` aligned with Railway at cutover. Update the release workflow's environment filter if the Railway project or environment is renamed.
 
 After a preview build, `node scripts/test-release-gates.mjs` rehearses a broken detail page, promotion and rollback offline. It leaves live services untouched. Rehearse a real rollback on an isolated staging service before relying on it for production. See the [independent monitor runbook](../ops/monitor/README.md) for host security, scheduled checks, alert delivery and recovery tests.
+
+### IndexNow notifications
+
+Set the same `INDEXNOW_KEY` in the production Railway service and the GitHub Actions repository secrets. Generate 16 random bytes encoded as 32 lowercase hexadecimal characters. Keep the value out of source control and logs. A public build serves the [IndexNow verification file](https://www.indexnow.org/documentation) at the root and writes a non-indexable inventory of page hashes and the deployment revision to `/api/v1/indexnow.json`. Preview builds publish neither file.
+
+After **Verify Railway release** checks the current public deployment, it checks the live revision, sitemap and key file. It submits added, changed and removed API and category URLs, including changes to `/categories/`. The comparison covers page titles, descriptions, main content, links and listing data. Shared navigation, related cards and promotions are ignored. Keep the fingerprint tests up to date when changing the templates.
+
+The `indexnow-state` Actions artifact holds the last acknowledged page hashes. On first use or after expiry the workflow rebuilds the parent commit for comparison. HTTP 200 confirms receipt and 202 means key validation is pending. Neither guarantees indexing. A failed request leaves the old hashes available. Resolve the error, respect any rate limit and rerun **Verify Railway release** on `main` to retry. The next verified release also picks up outstanding changes. Keep the sitemap in Search Console for Google.
 
 ### Operating the directory
 

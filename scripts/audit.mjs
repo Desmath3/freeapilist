@@ -3,6 +3,7 @@ import { join, resolve } from "node:path"
 import assert from "node:assert/strict"
 import { createHash } from "node:crypto"
 import project from "../src/lib/project.json" with { type: "json" }
+import { writeIndexNow } from "./indexnow-pages.mjs"
 const root = resolve("dist")
 const origin = project.site
 assert.equal(new URL(origin).origin, origin, "Use a canonical origin without a path")
@@ -57,7 +58,13 @@ for (const entry of entries) {
   if (!info.isFile() || !/\.(?:html|m?js|css|json|map|txt|svg|xml)$/i.test(entry)) continue
   const body = read(entry)
   assert.ok(!marker.test(body), "Credential marker in generated output")
-  for (const key of ["SNAPSHOT_TOKEN", "ADMIN_TOKEN", "RAILWAY_TOKEN", "PAYPAL_CLIENT_SECRET"]) {
+  for (const key of [
+    "INDEXNOW_KEY",
+    "SNAPSHOT_TOKEN",
+    "ADMIN_TOKEN",
+    "RAILWAY_TOKEN",
+    "PAYPAL_CLIENT_SECRET",
+  ]) {
     const value = process.env[key]
     if (value && value.length >= 8)
       assert.ok(!body.includes(value), "Private configuration in generated output")
@@ -164,6 +171,7 @@ for (const a of catalog) {
     url,
   )
 }
+writeIndexNow(root, launch, process.env)
 console.log(
   catalog.length +
     " products / " +
