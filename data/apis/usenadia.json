@@ -1,0 +1,21 @@
+{
+  "slug": "usenadia",
+  "name": "UseNadia",
+  "provider": "UseNadia",
+  "category": "social",
+  "description": "Social media publishing and automation API for scheduling posts, managing channels, and automating workflows across multiple platforms.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The free plan includes public API access with 2 connected accounts, no credit card and no time limit. Rate limits are per organization; POST /posts allows at least 30 requests per hour and unlisted routes are unlimited.",
+  "docs": "https://usenadia.com/docs/public-api/introduction",
+  "source": "https://usenadia.com/pricing",
+  "reviewed": "2026-12-17",
+  "endpoints": [
+    "GET /is-connected"
+  ],
+  "tags": [
+    "social media",
+    "publishing"
+  ]
+}
