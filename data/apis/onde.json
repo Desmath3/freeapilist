@@ -1,0 +1,24 @@
+{
+  "slug": "onde",
+  "name": "Onde",
+  "provider": "Onde",
+  "category": "geolocation",
+  "description": "Provides city autocomplete, reverse geocoding, and country lookup data through a unified JSON API.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 10000,
+    "period": "month"
+  },
+  "terms": "The free plan includes 10,000 lookups per month across City API and Country API at up to 5 requests per second, with no credit card or time limit. Requests are refused until the next month once the limit is reached. Commercial use is allowed when the product shows \"Data by Onde\" with a link to onde.earth.",
+  "docs": "https://onde.earth/pricing",
+  "source": "https://onde.earth/pricing",
+  "reviewed": "2026-12-17",
+  "endpoints": [
+    "POST /v1/cities/reverse/batch"
+  ],
+  "tags": [
+    "geolocation",
+    "reverse geocoding"
+  ]
+}
