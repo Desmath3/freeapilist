@@ -77,6 +77,10 @@ npm run dev
 
 Open the URL printed by Astro. Use ⌘K or Ctrl+K to focus search. Bookmarks, comparisons, layout preferences and category shortcuts stay in your browser.
 
+## List your API
+
+[Suggest a free API on GitHub](https://github.com/freeapilist/freeapilist/issues/new?template=new-api.yml) or open a pull request. Maintainers who prefer email can [request a personal invitation](https://freeapilist.dev/submit/#invitation) when requests are open. Both GitHub options work without an invitation. Keep email addresses and private credentials out of issues and pull requests.
+
 ## Catalog
 
 [Download the full catalog](https://freeapilist.dev/api/v1/apis.json) or browse the [individual JSON files](data/apis). Each object describes one API. For example, this command uses `jq` to list weather APIs with no authentication requirement and print their documentation links.

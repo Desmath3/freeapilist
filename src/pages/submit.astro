@@ -1,4 +1,5 @@
 ---
+import Invitation from "../components/Invitation.astro"
 import Layout from "../layouts/Layout.astro"
 import { ArrowRight, CirclePlus, GitPullRequest } from "@lucide/astro"
 import { repo } from "../lib/catalog"
@@ -52,6 +53,7 @@ import Link from "../components/Link.astro"
         </Link>
       </div>
     </section>
+    <Invitation />
     <p class="aside-note">
       Already listed?{" "}
       <a class="link" href="/sponsor/">

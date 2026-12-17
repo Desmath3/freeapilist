@@ -1,0 +1,153 @@
+---
+import { ChevronDown, Mail } from "@lucide/astro"
+---
+
+<details class="panel" id="invitation">
+  <summary>
+    <Mail size={21} aria-hidden="true" />
+    Get an invitation to list your API
+    <ChevronDown size={19} aria-hidden="true" />
+  </summary>
+  <p>
+    Maintain a free API? Request a personal invitation with submission guidance. You can also use
+    either GitHub option above at any time.
+  </p>
+  <div id="availability" role="status">
+    Email requests are currently paused. You can still submit on GitHub.
+  </div>
+  <form hidden class="form-layout" method="post" action="https://invite.freeapilist.dev/request">
+    <label>
+      API name
+      <input
+        type="text"
+        name="name"
+        pattern="[\p{L}\p{N}][\p{L}\p{N} +&'\(\)\-]+"
+        title="Start with a letter or number. Use letters, numbers, spaces, +, &amp;, apostrophes, parentheses or hyphens."
+        minlength="2"
+        maxlength="80"
+        required
+        autocomplete="off"
+      />
+    </label>
+    <label>
+      Official documentation URL
+      <input
+        type="url"
+        name="docs"
+        required
+        placeholder="https://example.org/docs"
+        maxlength="512"
+        pattern="https://[^?#@% ]+"
+        aria-describedby="docs-note"
+      />
+      <small id="docs-note">
+        Use a public HTTPS link without keys, query parameters or fragments.
+      </small>
+    </label>
+    <label>
+      Business email
+      <input type="email" name="email" required autocomplete="email" maxlength="254" />
+    </label>
+    <label class="consent">
+      <input type="checkbox" name="consent" value="true" required />I want FreeAPIList to email me a
+      confirmation link and one invitation for this API if it qualifies.
+    </label>
+    <small>
+      Confirm within 24 hours. Your email stays out of the public directory. We use Cloudflare and
+      Postmark to process requests and prevent repeat messages. You can opt out by email.
+    </small>
+    <button class="btn primary" type="submit">
+      Request invitation
+    </button>
+    <small>
+      Prefer email? Write to <strong>invite@freeapilist.dev</strong> with the subject
+      <strong>Invite: Your API Name</strong> and just your documentation link in the message.
+    </small>
+  </form>
+</details>
+
+<script>
+  const section = document.querySelector<HTMLDetailsElement>("#invitation")!
+  const form = section.querySelector("form")!
+  const notice = section.querySelector<HTMLElement>("#availability")!
+  const unavailable = notice.textContent
+  let checking = false
+  async function check() {
+    if (!section.open || checking || !form.hidden) return
+    checking = true
+    notice.textContent = "Checking email availability…"
+    try {
+      const response = await fetch(new URL("/health", form.action), {
+        cache: "no-store",
+        credentials: "omit",
+        referrerPolicy: "no-referrer",
+        signal: AbortSignal.timeout(6000),
+      })
+      if (response.ok && (await response.json()).accepting === true) {
+        form.hidden = false
+        notice.hidden = true
+      }
+    } catch {
+      // Both GitHub submission paths remain available during outages.
+    } finally {
+      checking = false
+      notice.textContent = unavailable
+    }
+  }
+  section.addEventListener("toggle", check)
+  function openInvitation() {
+    if (location.hash === "#invitation") section.open = true
+  }
+  openInvitation()
+  window.addEventListener("hashchange", openInvitation)
+</script>
+<style>
+  details {
+    scroll-margin-top: 6rem;
+    margin-bottom: 18px;
+  }
+  summary {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1.08rem;
+    letter-spacing: -0.025em;
+    font-weight: 630;
+  }
+  summary :global(svg) {
+    color: var(--accent);
+    flex: none;
+  }
+  summary :global(svg:last-child) {
+    margin-left: auto;
+  }
+  details[open] summary :global(svg:last-child) {
+    transform: rotate(180deg);
+  }
+  form:not([hidden]) {
+    display: grid;
+    gap: 16px;
+  }
+  small,
+  #availability:not([hidden]) {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 420;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+  input + small {
+    margin-top: 6px;
+  }
+  .consent {
+    display: flex;
+    gap: 10px;
+  }
+  .consent input {
+    margin-top: 3px;
+  }
+  button {
+    justify-self: start;
+  }
+</style>
