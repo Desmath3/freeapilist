@@ -1,0 +1,22 @@
+{
+  "slug": "kunavo-pricing",
+  "name": "Kunavo pricing feed",
+  "provider": "Kunavo",
+  "category": "ai",
+  "description": "Look up USD rates by AI model and billing unit.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "The public JSON feed is free without an account, API key or payment method. Responses may be cached for 10 minutes. Kunavo does not publish a fixed request quota for this feed. Model inference is billed separately.",
+  "docs": "https://cooldk.github.io/kunavo-examples/pricing-feed/",
+  "source": "https://kunavo.com/pricing.json",
+  "reviewed": "2026-12-15",
+  "endpoints": [
+    "GET /pricing.json"
+  ],
+  "tags": [
+    "model pricing",
+    "llm",
+    "cost estimation"
+  ]
+}
