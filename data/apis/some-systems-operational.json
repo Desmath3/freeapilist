@@ -1,0 +1,21 @@
+{
+  "slug": "some-systems-operational",
+  "name": "Some Systems Operational",
+  "provider": "Some Systems Operational",
+  "category": "development",
+  "description": "Retrieves live operational status and open incidents for 253 internet services in JSON format.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Free public access with no key or signup required, limited to about 90 requests per minute per IP address.",
+  "docs": "https://somesystemsoperational.com/api",
+  "source": "https://somesystemsoperational.com/api",
+  "reviewed": "2026-12-17",
+  "endpoints": [
+    "GET /api/v2/summary.json"
+  ],
+  "tags": [
+    "status",
+    "monitoring"
+  ]
+}
