@@ -1,0 +1,28 @@
+{
+  "slug": "prokerala-astrology",
+  "name": "Prokerala Astrology API",
+  "provider": "Prokerala",
+  "category": "vedic-astrology",
+  "description": "Generate kundli charts, daily panchang and kundli matching results.",
+  "auth": "oauth",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "minute"
+  },
+  "terms": "The forever-free plan adds 5,000 credits a month with a limit of 5 requests per minute and no card required. Each endpoint uses a different number of credits. It also covers Western charts, numerology and horoscopes.",
+  "docs": "https://api.prokerala.com/getting-started",
+  "source": "https://api.prokerala.com/pricing",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /v2/astrology/kundli",
+    "GET /v2/astrology/panchang",
+    "GET /v2/astrology/kundli-matching"
+  ],
+  "tags": [
+    "kundli",
+    "panchang",
+    "kundli matching",
+    "vedic astrology"
+  ]
+}

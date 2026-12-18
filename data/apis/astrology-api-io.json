@@ -1,0 +1,28 @@
+{
+  "slug": "astrology-api-io",
+  "name": "Astrology-API.io",
+  "provider": "Astrology-API.io",
+  "category": "birth-charts",
+  "description": "Calculate natal, transit and synastry charts with Western house systems.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 50,
+    "period": "month"
+  },
+  "terms": "The free plan includes 50 requests a month on standard endpoints with no card required. Calls return HTTP 429 once the monthly allowance is used. Premium features such as palm reading, PDF reports and chart images need a paid plan. The provider confirms commercial use for paid plans only.",
+  "docs": "https://api.astrology-api.io/docs",
+  "source": "https://astrology-api.io/pricing",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "POST /api/v3/charts/natal",
+    "POST /api/v3/charts/transit",
+    "POST /api/v3/charts/synastry"
+  ],
+  "tags": [
+    "natal chart",
+    "transits",
+    "synastry",
+    "western astrology"
+  ]
+}

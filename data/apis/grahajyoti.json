@@ -1,0 +1,28 @@
+{
+  "slug": "grahajyoti",
+  "name": "GrahaJyoti API",
+  "provider": "GrahaJyoti",
+  "category": "vedic-astrology",
+  "description": "Calculate Vedic birth charts, dashas, KP significators and kundli matching.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The free plan allows 1,000 requests a month and 30 per minute, with every endpoint included. Bhava Chalit, Ashtakavarga and matching calls count as 5 requests each. Usage resets on the 1st of each month.",
+  "docs": "https://grahajyoti.com/api-reference",
+  "source": "https://grahajyoti.com/api-pricing",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "POST /api/v1/charts",
+    "POST /api/v1/charts/dasha",
+    "POST /api/v1/match"
+  ],
+  "tags": [
+    "kundli",
+    "dasha",
+    "kp astrology",
+    "kundli matching"
+  ]
+}

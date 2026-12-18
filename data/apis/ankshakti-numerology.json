@@ -1,0 +1,26 @@
+{
+  "slug": "ankshakti-numerology",
+  "name": "AnkShakti Numerology API",
+  "provider": "Flying Star",
+  "category": "divination",
+  "description": "Calculate Chaldean and Pythagorean name numbers and birth-date numerology.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free with attribution",
+  "terms": "No key or signup is needed and CORS is open. Personal and commercial use are allowed; if you publish results, link to AnkShakti using the source field in each response.",
+  "docs": "https://ankshakti.flyingstar.in/api/",
+  "source": "https://ankshakti.flyingstar.in/api/",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /api/v1/name",
+    "GET /api/v1/birth",
+    "GET /api/v1/compatibility"
+  ],
+  "tags": [
+    "numerology",
+    "chaldean",
+    "pythagorean",
+    "name number"
+  ]
+}

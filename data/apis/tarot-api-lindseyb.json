@@ -1,0 +1,25 @@
+{
+  "slug": "tarot-api-lindseyb",
+  "name": "Tarot-API.com",
+  "provider": "LindseyB",
+  "category": "divination",
+  "description": "Draw random tarot cards and read upright and reversed meanings by suit and rank.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access",
+  "terms": "No key is required. The source code is MIT licensed; card data includes planet, sign and element associations. No usage limits are published.",
+  "docs": "https://github.com/LindseyB/tarot-api",
+  "source": "https://tarot-api.com/",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /cards",
+    "GET /cards/{suit}/{rank}",
+    "GET /draw/{n}"
+  ],
+  "tags": [
+    "tarot",
+    "tarot cards",
+    "card draw"
+  ]
+}

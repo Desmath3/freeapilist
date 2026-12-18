@@ -1,0 +1,25 @@
+{
+  "slug": "apiverve-horoscope",
+  "name": "APIVerve Horoscope",
+  "provider": "APIVerve",
+  "category": "horoscopes",
+  "description": "Fetch the daily horoscope reading for a zodiac sign as JSON.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 100,
+    "period": "month"
+  },
+  "terms": "The free plan gives 200 credits a month shared across all APIVerve APIs. Each horoscope call costs 2 credits, so the plan covers about 100 lookups. The limit is 5 requests per minute, attribution is required and commercial use needs a paid plan. Lucky numbers, compatibility and other dates are paid features.",
+  "docs": "https://apiverve.com/marketplace/horoscope",
+  "source": "https://apiverve.com/pricing",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /v1/horoscope"
+  ],
+  "tags": [
+    "horoscope",
+    "zodiac",
+    "daily horoscope"
+  ]
+}

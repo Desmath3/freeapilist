@@ -1,0 +1,28 @@
+{
+  "slug": "astrologer-api",
+  "name": "Astrologer API",
+  "provider": "Kerykeion",
+  "category": "birth-charts",
+  "description": "Generate natal, transit and synastry chart data and SVG charts from birth details.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 75,
+    "period": "month"
+  },
+  "terms": "The free BASIC plan on RapidAPI allows 75 requests a month as a hard limit across all endpoints. A RapidAPI key is required. The hosted API may be used in commercial and closed-source apps under your plan.",
+  "docs": "https://github.com/g-battaglia/Astrologer-API",
+  "source": "https://rapidapi.com/gbattaglia/api/astrologer/pricing",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "POST /api/v6.1/chart/birth-chart",
+    "POST /api/v6.1/chart/transit",
+    "POST /api/v6.1/chart/synastry"
+  ],
+  "tags": [
+    "natal chart",
+    "transits",
+    "synastry",
+    "svg charts"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "freeastrologyapi",
+  "name": "FreeAstrologyAPI",
+  "provider": "FreeAstrologyAPI",
+  "category": "vedic-astrology",
+  "description": "Get Vedic planet positions, divisional charts, panchang and ashtakoot scores.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 500,
+    "period": "day"
+  },
+  "terms": "The free plan allows 500 requests a day at 1 request per second. The terms allow integrating the API into your applications but forbid reselling it or building a competing service.",
+  "docs": "https://freeastrologyapi.com/api-reference",
+  "source": "https://freeastrologyapi.com/pricing",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "POST /planets",
+    "POST /complete-panchang",
+    "POST /match-making/ashtakoot-score"
+  ],
+  "tags": [
+    "kundli",
+    "panchang",
+    "divisional charts",
+    "kundli matching"
+  ]
+}

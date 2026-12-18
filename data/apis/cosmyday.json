@@ -2,7 +2,7 @@
   "slug": "cosmyday",
   "name": "CosmyDay Astrology",
   "provider": "CosmyDay",
-  "category": "entertainment",
+  "category": "birth-charts",
   "description": "Find upcoming sky events and retrieve dated astrology content for calendars.",
   "auth": "none",
   "commercial": "allowed",

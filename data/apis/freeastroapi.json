@@ -1,0 +1,27 @@
+{
+  "slug": "freeastroapi",
+  "name": "FreeAstroAPI",
+  "provider": "FreeAstroAPI",
+  "category": "birth-charts",
+  "description": "Compute Western natal charts and synastry, with Vedic and Chinese endpoints too.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 200,
+    "period": "day"
+  },
+  "terms": "The free plan allows 200 requests a day at 1 request per second with no card required, and commercial use is allowed. It covers public projects; private projects and higher limits need a paid plan. Requests over the limit are throttled, not charged.",
+  "docs": "https://www.freeastroapi.com/docs",
+  "source": "https://www.freeastroapi.com/pricing",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "POST /api/v1/natal/calculate",
+    "POST /api/v2/western/synastry"
+  ],
+  "tags": [
+    "natal chart",
+    "synastry",
+    "western astrology",
+    "vedic astrology"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "divinacci-i-ching",
+  "name": "I Ching Dataset",
+  "provider": "Divinacci",
+  "category": "divination",
+  "description": "Download English texts for all 64 I Ching hexagrams as versioned JSON files.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free with attribution",
+  "terms": "No key or signup is needed. The texts are licensed under CC BY 4.0, so credit Divinacci when you reuse them. Files in a release are never edited, and a manifest lists checksums and withdrawn files.",
+  "docs": "https://divinacci.com/docs/api/",
+  "source": "https://divinacci.com/",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /v1/current.json",
+    "GET /v1/releases/{release}/iching/en/hexagrams/{number}.json",
+    "GET /v1/releases/{release}/iching/en/book.json"
+  ],
+  "tags": [
+    "i ching",
+    "hexagrams",
+    "divination"
+  ]
+}

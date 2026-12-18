@@ -1,0 +1,28 @@
+{
+  "slug": "kundlidost",
+  "name": "KundliDost API",
+  "provider": "KundliDost",
+  "category": "vedic-astrology",
+  "description": "Get panchang, choghadiya, rahu kaal, daily rashifal and 36-guna kundli matching.",
+  "auth": "header",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "No key or signup is needed, and personal and commercial use are allowed. Show a visible link to kundlidost.in, name your service in the User-Agent and email the page with the link; from 22 December 2026 uncredited services get HTTP 403. Panchang allows 60 requests per minute per IP and matching 20. Label horoscope text as computer-generated.",
+  "docs": "https://www.kundlidost.in/api/",
+  "source": "https://www.kundlidost.in/api/",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /api/panchang/public",
+    "GET /api/horoscope/public/{rashiIndex}",
+    "POST /api/matching/public"
+  ],
+  "tags": [
+    "panchang",
+    "rashifal",
+    "kundli matching",
+    "choghadiya"
+  ]
+}

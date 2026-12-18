@@ -1,0 +1,25 @@
+{
+  "slug": "tarot-api-ekelen",
+  "name": "TarotAPI.dev",
+  "provider": "ekelen",
+  "category": "divination",
+  "description": "Look up, search and randomly draw Rider-Waite-Smith tarot cards with meanings.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access",
+  "terms": "No key is required. Card meanings come from A. E. Waite’s Pictorial Key to the Tarot (1910). The repository has no license file, so check with the author before commercial use.",
+  "docs": "https://github.com/ekelen/tarot-api",
+  "source": "https://tarotapi.dev/",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /api/v1/cards",
+    "GET /api/v1/cards/random",
+    "GET /api/v1/cards/search"
+  ],
+  "tags": [
+    "tarot",
+    "tarot cards",
+    "card meanings"
+  ]
+}

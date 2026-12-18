@@ -7,6 +7,7 @@ export const topics = [
   "Data & AI",
   "Media",
   "Travel",
+  "Astrology",
 ] as const
 export const categories = [
   {
@@ -352,6 +353,42 @@ export const categories = [
     keywords: "sports fixtures teams tournaments scores leagues rankings",
     color: "#236d48",
     summary: "Follow teams, check match schedules and compare historical results.",
+  },
+  {
+    slug: "horoscopes",
+    name: "Horoscopes",
+    searchTitle: "Horoscope APIs for Daily Zodiac Readings",
+    topic: topics[6],
+    keywords: "horoscope zodiac sun sign daily weekly monthly rashifal astrology readings",
+    color: "#b34a7d",
+    summary: "Get daily, weekly and monthly horoscopes and readings for each zodiac sign.",
+  },
+  {
+    slug: "birth-charts",
+    name: "Birth Charts & Transits",
+    searchTitle: "Birth Chart APIs for Natal Charts & Transits",
+    topic: topics[6],
+    keywords: "natal chart birth chart western astrology transits synastry aspects houses",
+    color: "#5248b8",
+    summary: "Calculate natal charts, planetary transits, synastry and other Western chart data.",
+  },
+  {
+    slug: "vedic-astrology",
+    name: "Vedic Astrology",
+    searchTitle: "Vedic Astrology APIs for Kundli & Panchang",
+    topic: topics[6],
+    keywords: "vedic jyotish kundli kundali panchang muhurat dasha dosha kundli matching",
+    color: "#b3541e",
+    summary: "Generate kundli charts, daily panchang, dashas and kundli matching scores.",
+  },
+  {
+    slug: "divination",
+    name: "Tarot & Divination",
+    searchTitle: "Tarot & Numerology APIs for Card Readings",
+    topic: topics[6],
+    keywords: "tarot cards numerology i ching divination oracle readings palmistry",
+    color: "#7d3f8c",
+    summary: "Draw tarot cards, calculate numerology numbers and look up I Ching hexagrams.",
   },
 ]
 export const periods = [

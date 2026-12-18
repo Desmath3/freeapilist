@@ -1,0 +1,25 @@
+{
+  "slug": "api-ninjas-horoscope",
+  "name": "API Ninjas Horoscope",
+  "provider": "API Ninjas",
+  "category": "horoscopes",
+  "description": "Get today’s horoscope text for any of the 12 zodiac signs.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 3000,
+    "period": "month"
+  },
+  "terms": "The free plan allows 3,000 calls a month and 100 per hour across API Ninjas APIs. It is for evaluation and demos only, requires attribution and does not allow caching or storing results. Historical dates need a premium plan.",
+  "docs": "https://api-ninjas.com/api/horoscope",
+  "source": "https://api-ninjas.com/pricing",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /v1/horoscope"
+  ],
+  "tags": [
+    "horoscope",
+    "zodiac",
+    "daily horoscope"
+  ]
+}

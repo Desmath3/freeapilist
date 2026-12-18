@@ -1,0 +1,26 @@
+{
+  "slug": "freehoroscopeapi",
+  "name": "FreeHoroscopeAPI",
+  "provider": "FreeHoroscopeAPI",
+  "category": "horoscopes",
+  "description": "Read daily, weekly and monthly horoscopes, plus planetary positions, panchang and tarot data.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free with attribution",
+  "terms": "No key or account is needed. Commercial and personal use are allowed with a visible “Powered by FreeHoroscopeAPI” link. Calculation endpoints allow 30 requests per minute per IP; horoscope calls have a 10-second time limit.",
+  "docs": "https://freehoroscopeapi.com/docs",
+  "source": "https://freehoroscopeapi.com/terms",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /api/v1/get-horoscope/daily",
+    "GET /api/v1/get-horoscope/weekly",
+    "GET /api/v1/planetary-positions"
+  ],
+  "tags": [
+    "horoscope",
+    "zodiac",
+    "panchang",
+    "planetary positions"
+  ]
+}
