@@ -1,0 +1,26 @@
+{
+  "slug": "health-vietnam",
+  "name": "Health Vietnam MCP & Knowledge Tools",
+  "provider": "Health Vietnam",
+  "category": "health",
+  "summary": "Zero-auth clinical guides and 37 health calculators",
+  "description": "Public read-only Streamable HTTP Model Context Protocol server and multilingual clinical knowledge repository exposing 6 tools for topic discovery, medical guide search, knowledge-graph exploration, and 37 deterministic clinical/nutrition calculators including WHO Asia-Pacific BMI/TDEE and CKD-EPI 2021 eGFR across 15 languages (educational, non-diagnostic, zero PHI).",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public access",
+  "terms": "Content and repository documentation are licensed under CC BY 4.0. Provided strictly for educational and informational use, not medical diagnosis or clinical care.",
+  "docs": "https://github.com/healthvietnam/healthvietnam.com",
+  "source": "https://healthvietnam.com/mcp",
+  "reviewed": "2026-12-17",
+  "endpoints": [
+    "POST /mcp"
+  ],
+  "tags": [
+    "health",
+    "mcp",
+    "nutrition",
+    "clinical-calculators",
+    "multilingual"
+  ]
+}
