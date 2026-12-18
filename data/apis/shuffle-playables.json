@@ -1,0 +1,25 @@
+{
+  "slug": "shuffle-playables",
+  "name": "Shuffle Playables API",
+  "provider": "DNFT, Inc.",
+  "category": "social",
+  "summary": "Free saved video reference search for social posts",
+  "description": "Search saved social video references by keyword with source links, hook analysis and recurring format patterns to help plan social posts.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free reference search",
+  "terms": "Saved-reference search via searchContentReferences consumes zero credits and returns up to 30 existing references per query (10 by default, 3–300 character queries) using an authorized Shuffle bearer key with the research:read scope obtained through a free Shuffle account or agent-connect approval. The OpenAPI specification also offers unauthenticated starter game kits (GET /api/v1/kits) and free HTML game version pushes. Rate limits apply (HTTP 429) without a single published fixed quota. Fresh content research and AI generation consume paid or promotional Shuffle credits, and search results do not verify performance or grant reuse rights to third-party media; programmatic dataset extraction or building competing AI models is prohibited without written consent.",
+  "docs": "https://www.textshuffle.com/api/v1/openapi",
+  "source": "https://www.textshuffle.com/api/v1/openapi",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "POST /api/v1/research/references/search"
+  ],
+  "tags": [
+    "social media",
+    "content research",
+    "video references",
+    "content planning"
+  ]
+}

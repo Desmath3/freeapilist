@@ -1,0 +1,29 @@
+{
+  "slug": "opicalc",
+  "name": "OpiCalc Clinical & Drug API",
+  "provider": "OpiCalc",
+  "category": "health",
+  "summary": "Clinical calculators, drug search & interactions",
+  "description": "Compute clinical calculator scores, search verified drug monographs and check pairwise drug interactions over a JSON REST API.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "month"
+  },
+  "terms": "The ongoing free Sandbox plan includes 1,000 successful requests per month at up to 10 requests per minute with no credit card required; errors, 429 responses and /usage calls are not billed. Free access covers supported clinical score calculations, calculator definitions, drug search and pairwise interaction checks with an API key. Requests beyond the monthly allowance return HTTP 402 rather than automatic overage charges unless you opt into Pay-As-You-Go or prepaid credits. Full drug monographs, 20-drug batch screening and clinical guidelines require a paid plan or credits, and production or commercial EHR deployments require an eligible plan and terms review. Clinical outputs are informational decision support only and must be independently verified.",
+  "docs": "https://www.opicalc.com/developers/docs",
+  "source": "https://www.opicalc.com/pricing/api",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /api/v1/drugs/search",
+    "GET /api/v1/drugs/interactions",
+    "POST /api/v1/calculators/compute"
+  ],
+  "tags": [
+    "clinical calculators",
+    "drug interactions",
+    "pharmacology",
+    "medical"
+  ]
+}

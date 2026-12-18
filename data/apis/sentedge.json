@@ -1,0 +1,31 @@
+{
+  "slug": "sentedge",
+  "name": "SentEdge Cryptocurrency Sentiment API",
+  "provider": "SentEdge",
+  "category": "cryptocurrency",
+  "summary": "Bitcoin sentiment scores and bot activity metrics",
+  "description": "Retrieve latest cryptocurrency sentiment scores, discussion activity counts, bot-likelihood measurements and widget sentiment data as JSON.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 750,
+    "period": "month"
+  },
+  "terms": "The ongoing free plan includes 750 API requests per month for 1 tracked token (Bitcoin) with account registration and a dashboard API key sent as an HTTP Bearer token, with no undisclosed overage fees. Free access covers the latest sentiment, interval-count, results, bot-score and widget-score endpoints; the widget-score route also enforces a 120 requests per minute limit. Historical endpoints and expanded token coverage require a paid subscription. Terms permit internal analysis and application integration consistent with your plan, while customer-facing publication, onward redistribution, resale and removing required attribution are restricted unless expressly covered by your plan or written license. Data is analytical only, not financial advice.",
+  "docs": "https://www.sentedge.com/documentation",
+  "source": "https://www.sentedge.com/pricing",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /api/latest/score",
+    "GET /api/latest/interval-count",
+    "GET /api/latest/results",
+    "GET /api/latest/bot-score",
+    "GET /api/widget-score"
+  ],
+  "tags": [
+    "crypto sentiment",
+    "bitcoin",
+    "social analytics",
+    "bot detection"
+  ]
+}
