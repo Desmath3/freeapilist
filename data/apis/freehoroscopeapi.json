@@ -8,7 +8,7 @@
   "commercial": "allowed",
   "quota": null,
   "allowance": "Free with attribution",
-  "terms": "No key or account is needed. Commercial and personal use are allowed with a visible “Powered by FreeHoroscopeAPI” link. Calculation endpoints allow 30 requests per minute per IP; horoscope calls have a 10-second time limit.",
+  "terms": "No key or account is needed. Commercial and personal use are allowed with a visible “Powered by FreeHoroscopeAPI” link. General API rate limit is 6,000 requests per minute (rolling 60-second window); calculation endpoints allow 30 requests per minute per IP. Horoscope calls have a 10-second timeout.",
   "docs": "https://freehoroscopeapi.com/docs",
   "source": "https://freehoroscopeapi.com/terms",
   "reviewed": "2026-12-18",
