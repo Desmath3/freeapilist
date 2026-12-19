@@ -1,0 +1,25 @@
+{
+  "slug": "veyra",
+  "name": "Veyra API",
+  "provider": "RubricLock",
+  "category": "ai",
+  "summary": "AI text involvement classification with Veyra 3.2",
+  "description": "Classify AI involvement in text passages with the Veyra 3.2 detection model over a JSON REST API.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "100,000 words / month",
+  "terms": "Free developer early access provides A$25 in monthly API usage credits (up to 100,000 words at A$0.25 per 1,000 words) for eligible accounts after email verification and accepting developer terms, with no credit card and no automatic charges. Unused words reset at 00:00 UTC on the first of each month and free accounts stop at the limit. Requests use a Bearer API key (up to 10 active keys) with inputs of 1 to 10,000 words (up to 10,000 Unicode code points and 48 KiB JSON). Limits are 5 requests per minute per account, 1 concurrent inference (up to 3 queued per account, 20 globally, 30-second max wait), and shared service ceilings of 250,000 words and 800 requests per UTC day; public scans have priority and rejected calls do not consume credits. Commercial integration is permitted while access is active, provided you disclose processing, submit only authorized non-sensitive text, include human review and an appeal path, and never penalize someone on a score alone. Free early access may change, pause or end, and although deletion of free-call scans is requested before returning results, zero retention is not guaranteed.",
+  "docs": "https://rubriclock.com/developers/docs",
+  "source": "https://rubriclock.com/developers/docs/pricing",
+  "reviewed": "2026-12-19",
+  "endpoints": [
+    "POST /api/veyra/v1/classify"
+  ],
+  "tags": [
+    "AI detection",
+    "text classification",
+    "NLP",
+    "content moderation"
+  ]
+}
