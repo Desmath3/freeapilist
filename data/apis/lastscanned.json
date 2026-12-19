@@ -3,17 +3,17 @@
   "name": "lastscanned",
   "provider": "lastscanned",
   "category": "transport",
-  "description": "Check the shipping status of a package through a single carrier-aware interface.",
+  "description": "Check the shipping status of a package across 1,087 carriers through a single carrier-aware interface.",
   "auth": "key",
   "commercial": "unknown",
   "quota": {
-    "limit": 5,
+    "limit": 3,
     "period": "day"
   },
-  "terms": "The free key covers five daily lookups. Use only shipments you are authorized to track. Higher volume requires upgrading.",
+  "terms": "The free key covers three daily tracking lookups (plus one keyless lookup per day per IP). Use only shipments you are authorized to track. Higher volume requires upgrading.",
   "docs": "https://docs.lastscanned.com/",
-  "source": "https://docs.lastscanned.com/authentication",
-  "reviewed": "2026-12-11",
+  "source": "https://docs.lastscanned.com/plans",
+  "reviewed": "2026-12-18",
   "endpoints": [
     "GET /v1/track/{tracking_number}"
   ],
