@@ -1,0 +1,32 @@
+{
+  "slug": "bitpont",
+  "name": "Bitpont Developer API",
+  "provider": "Bitpont",
+  "category": "cryptocurrency",
+  "summary": "DeFi market data, yields, bridges and positions",
+  "description": "Read DeFi market data, perpetuals, order books, yield opportunities, bridge routes and public wallet positions across supported chains as JSON.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "30 request units / minute per IP",
+  "terms": "Public market reads, resource discovery, named views and unsigned workflow drafts require no registration, API key, billing setup or payment. The default budget is 30 request units per minute per IP, subject to shared free limits of 300 units per minute and 10,000 per 24-hour window per server process, with up to 2 active provider reads per client (4 shared) and 6 reads per batch. Batches cost 1 unit per item and named views cost 1 unit per underlying resource; limits are configurable, counters reset on restart and callers must respect Retry-After. Eligible market reads may be cached up to 15 seconds while wallet reads stay outside the shared cache. Commercial integrations may use the published SDK, declarations and examples under Bitpont's public integration license by keeping the copyright notice with substantial copies and marking material changes; white-labeling and branding Bitpont as your own are excluded. Product, protocol and network fees can apply to transactions, and no public uptime SLA is provided.",
+  "docs": "https://www.bitpont.com/developers/api-reference/",
+  "source": "https://www.bitpont.com/developers/free-access/",
+  "reviewed": "2026-12-18",
+  "endpoints": [
+    "GET /api/v1/read/gmx.markets",
+    "GET /api/v1/read/earn.opportunities",
+    "GET /api/v1/read/bridge.networks",
+    "GET /api/v1/resources",
+    "GET /api/v1/views",
+    "GET /api/v1/access-policy"
+  ],
+  "tags": [
+    "DeFi",
+    "GMX",
+    "perpetuals",
+    "market data",
+    "yield",
+    "bridges"
+  ]
+}
