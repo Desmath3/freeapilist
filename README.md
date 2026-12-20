@@ -1,10 +1,12 @@
 # FreeAPIList — 1,500+ Free APIs and Public APIs
 
-**[Browse free APIs at freeapilist.dev](https://freeapilist.dev/)** · [All categories](https://freeapilist.dev/categories/) · [Project ideas](https://freeapilist.dev/collections/) · [JSON catalog](https://freeapilist.dev/api/v1/apis.json)
+**[Browse free APIs at freeapilist.dev](https://freeapilist.dev/)** · [All categories](https://freeapilist.dev/categories/) · [Project ideas](https://freeapilist.dev/collections/) · [JSON catalog](https://freeapilist.dev/api/v1/apis.json) · [Submit an API](https://freeapilist.dev/submit/) · [Discussions](https://github.com/freeapilist/freeapilist/discussions)
 
 FreeAPIList is an open-source directory of reviewed APIs across 41 categories. Search by provider, keyword or endpoint. Compare up to four APIs side by side to check rate limits, authentication requirements and commercial use restrictions. Each listing links to the provider’s documentation and includes example endpoints.
 
 Looking for a weather API? [Search for `GET /v1/forecast`](https://freeapilist.dev/?q=GET%20%2Fv1%2Fforecast) and set **Min. calls** to 10,000 per day. The filter matches the provider’s published time window, so a per-minute limit won’t count as a daily allowance.
+
+> **Star & contribute:** If FreeAPIList saves you time finding or comparing public APIs, **star this repository** to help more developers discover it. Fork the repository and add a single JSON file in [`data/apis/`](data/apis) ([contribution guide](CONTRIBUTING.md)) to list or update an API in under a minute, [suggest an API via an issue](https://github.com/freeapilist/freeapilist/issues/new?template=new-api.yml), or share what you built in [GitHub Discussions](https://github.com/freeapilist/freeapilist/discussions).
 
 ## Try a public API without an API key
 
@@ -83,7 +85,7 @@ Open the URL printed by Astro. Use ⌘K or Ctrl+K to focus search. Bookmarks, co
 
 ## List your API
 
-[Suggest a free API on GitHub](https://github.com/freeapilist/freeapilist/issues/new?template=new-api.yml) or open a pull request. Maintainers who prefer email can [request a personal invitation](https://freeapilist.dev/submit/#invitation) when requests are open. Both GitHub options work without an invitation. Keep email addresses and private credentials out of issues and pull requests.
+[Create a JSON listing in `data/apis/`](https://github.com/freeapilist/freeapilist/new/main/data/apis), [suggest a free API on GitHub](https://github.com/freeapilist/freeapilist/issues/new?template=new-api.yml), [start from freeapilist.dev/submit](https://freeapilist.dev/submit/), or join [GitHub Discussions](https://github.com/freeapilist/freeapilist/discussions) to ask questions and share projects. Maintainers who prefer email can [request a personal invitation](https://freeapilist.dev/submit/#invitation) when requests are open. GitHub issues and pull requests work without an invitation. Keep email addresses and private credentials out of issues, discussions and pull requests.
 
 ## Catalog
 
