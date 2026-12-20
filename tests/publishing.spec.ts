@@ -162,3 +162,30 @@ test("compact navigation never has its own scrolling area", async ({ page }) => 
     expect(dimensions.shortcuts).toBeLessThanOrEqual(6)
   }
 })
+
+test("top bar and mobile drawer expose the Star on GitHub callout without horizontal overflow", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 800 })
+  await page.goto("/")
+  const topStar = page.locator("#header").getByRole("link", { name: "Star on GitHub" })
+  await expect(topStar).toBeVisible()
+  await expect(topStar).toHaveAttribute("href", "https://github.com/freeapilist/freeapilist")
+  await expect(topStar.locator(".lucide-arrow-up-right")).toBeVisible()
+
+  for (const width of [901, 960, 1060, 1180, 1280]) {
+    await page.setViewportSize({ width, height: 800 })
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+      String(width),
+    ).toBeLessThanOrEqual(width)
+  }
+
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.getByRole("button", { name: "Open navigation" }).click()
+  const drawerStar = page
+    .locator("#sidebar .drawer-links")
+    .getByRole("link", { name: "Star on GitHub" })
+  await expect(drawerStar).toBeVisible()
+  await expect(drawerStar).toHaveAttribute("href", "https://github.com/freeapilist/freeapilist")
+})

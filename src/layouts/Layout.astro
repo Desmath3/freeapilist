@@ -196,7 +196,9 @@ const live = import.meta.env.PUBLIC_LAUNCH === "true"
       <div class="actions">
         <Link class="github git" href={repo}>
           <Github />
-          GitHub
+          <span>
+            <span class="git-verb">Star on </span>GitHub
+          </span>
         </Link>
         <a href="/submit/" class="btn primary">
           <Plus size={18} />
@@ -291,7 +293,7 @@ const live = import.meta.env.PUBLIC_LAUNCH === "true"
           ))}
           <Link href={repo} class="git">
             <Github />
-            GitHub
+            Star on GitHub
           </Link>
         </nav>
         <div class="rail-bottom">

@@ -337,12 +337,25 @@ a:not(.link, .btn, .git, .contribute, .stats > a) > .external-arrow {
 }
 #header .actions {
   margin-left: auto;
-  gap: 26px;
+  gap: 14px;
 }
 .git {
   gap: 8px;
   font-weight: 570;
   font-size: 14px;
+  white-space: nowrap;
+}
+#header .github.git {
+  min-height: 39px;
+  padding: 7px 13px;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: var(--side);
+}
+#header .github.git:hover {
+  border-color: #bacce8;
+  background: var(--wash);
+  color: var(--blue);
 }
 .git svg:first-child {
   width: 20px;
@@ -354,6 +367,7 @@ a:not(.link, .btn, .git, .contribute, .stats > a) > .external-arrow {
 #header .btn {
   padding: 8px 16px;
   min-height: 39px;
+  white-space: nowrap;
 }
 #sidebar {
   position: fixed;
@@ -1546,6 +1560,11 @@ dialog .side-link {
   }
   .list-view h3 {
     font-size: 16px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1000px) {
+  #header .git-verb {
+    display: none;
   }
 }
 @media (min-width: 901px) and (max-width: 1060px) {
