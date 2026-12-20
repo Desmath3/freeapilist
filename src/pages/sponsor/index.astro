@@ -1,7 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro"
 import "../../styles/sponsor-page.css"
-import { ArrowRight, ChevronDown, CircleCheck, Clock3, ShieldCheck } from "@lucide/astro"
+import { ArrowRight, ChevronDown, CircleCheck, Clock3, Eye, ShieldCheck } from "@lucide/astro"
 import { apis } from "../../lib/catalog"
 import { sponsors } from "../../lib/sponsors"
 import { tiers, tierIds, price } from "../../lib/sponsor-config"
@@ -22,6 +22,7 @@ const info = {
   ],
 }
 const categoryCount = new Set(apis.map((a) => a.category)).size
+const preview = !sponsors.checkoutEnabled
 ---
 
 <Layout
@@ -31,8 +32,21 @@ const categoryCount = new Set(apis.map((a) => a.category)).size
 >
   <div class="sponsor-page">
     <div class="page-intro">
-      <h1>Put your API in front of developers</h1>
-      <p>Choose where your API appears. Every placement supports the open-source directory.</p>
+      <h1>{preview ? "Preview sponsorships" : "Put your API in front of developers"}</h1>
+      {preview ? (
+        <p class="billing-paused" role="status">
+          Checkout is paused.{" "}
+          {sponsors.inventoryKnown
+            ? "Compare monthly prices, preview your placement or"
+            : "We can’t verify availability. You can still"}{" "}
+          <a class="link" href="/submit/">
+            submit your API for free
+          </a>
+          .
+        </p>
+      ) : (
+        <p>Choose where your API appears. Every placement supports the open-source directory.</p>
+      )}
     </div>
     <div class="tiers">
       {tierIds.map((id) => {
@@ -63,22 +77,30 @@ const categoryCount = new Set(apis.map((a) => a.category)).size
                 <strong>{price(id)}</strong> / month
               </div>
               <p>{info[id][1]}</p>
-              <span class:list={["inventory", { sold: !open }]}>
-                {open ? <CircleCheck size={15} /> : <Clock3 size={15} />}
+              <span class:list={["inventory", { sold: !open || preview }]}>
+                {!open ? (
+                  <Clock3 size={15} />
+                ) : preview ? (
+                  <Eye size={15} />
+                ) : (
+                  <CircleCheck size={15} />
+                )}
                 {!sponsors.inventoryKnown
-                  ? "Availability unavailable"
-                  : open
-                    ? left + " of " + capacity + " available"
-                    : next
-                      ? "Next opening " + reviewDate(next)
-                      : "Sold out"}
+                  ? "Availability unknown"
+                  : open && preview
+                    ? "Preview only"
+                    : open
+                      ? left + " of " + capacity + " available"
+                      : next
+                        ? "Next opening " + reviewDate(next)
+                        : "Sold out"}
               </span>
               {open ? (
                 <a
                   class:list={["btn", { primary: id === "featured" }]}
                   href={"/sponsor/book/?tier=" + id}
                 >
-                  Choose {info[id][0]} <ArrowRight size={16} />
+                  {preview ? "Preview" : "Choose"} {info[id][0]} <ArrowRight size={16} />
                 </a>
               ) : (
                 <button class="btn" disabled>
@@ -92,13 +114,12 @@ const categoryCount = new Set(apis.map((a) => a.category)).size
     </div>
     <div class="billing-note">
       <ShieldCheck size={18} />
-      <span>Monthly in USD through PayPal. Cancel anytime. All placements require review.</span>
+      <span>
+        {preview
+          ? "Prices are in USD. Previews are free and don’t reserve a spot."
+          : "Monthly in USD through PayPal. Cancel anytime. All placements require review."}
+      </span>
     </div>
-    {!sponsors.checkoutEnabled && (
-      <p class="billing-paused" role="status">
-        PayPal checkout is currently unavailable. You can still submit your API for free.
-      </p>
-    )}
     <section class="faq">
       <h2>Before you book</h2>
       <details>

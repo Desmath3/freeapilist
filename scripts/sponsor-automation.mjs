@@ -8,6 +8,7 @@ import {
   publicPlacement,
   publicInventory,
   resolveSponsors,
+  snapshotForSite,
   workerOrigin,
   offline,
 } from "../src/lib/sponsor-inventory.ts"
@@ -277,15 +278,16 @@ export async function run(mode, env, event = json(env.GITHUB_EVENT_PATH)) {
       method,
       body,
     )
-  const worker = (path, body) => {
+  const worker = async (path, body) => {
     const token = path === "/snapshot" ? env.SNAPSHOT_TOKEN : env.ADMIN_TOKEN
     check(token, "Missing Worker credential.")
-    return request(
+    const result = await request(
       origin + path,
       { Authorization: "Bearer " + token },
       body === undefined ? "GET" : "POST",
       body,
     )
+    return path === "/snapshot" ? snapshotForSite(result, env.SITE_ORIGIN || project.site) : result
   }
   if (env.GITHUB_EVENT_NAME === "workflow_dispatch") {
     check(

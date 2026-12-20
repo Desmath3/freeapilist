@@ -22,18 +22,25 @@ const inventory = {
   open: sponsors.openCategories,
   featured: sponsors.bookedFeatured,
 }
+const heading = inventory.enabled ? "Book a placement" : "Preview a placement"
+const description = inventory.enabled
+  ? "Choose a listed API and review how it will appear."
+  : "Choose a listed API to preview your sponsorship and check the monthly price."
 ---
 
 <Layout
-  title="Book a sponsorship"
-  description="Choose a reviewed API and check your monthly subscription before continuing to PayPal."
-  breadcrumbs={[{ name: "Sponsor", path: "/sponsor/" }, { name: "Book a placement" }]}
+  title={heading}
+  description={description}
+  breadcrumbs={[{ name: "Sponsor", path: "/sponsor/" }, { name: heading }]}
   noindex
 >
   <div class="checkout">
     <div class="page-intro">
-      <h1>Book a placement</h1>
-      <p>Choose a listed API and review how it will appear.</p>
+      <h1>{heading}</h1>
+      <p>
+        {!inventory.enabled && "Checkout is paused. "}
+        {description}
+      </p>
     </div>
     <div
       class="booking-grid"
@@ -105,21 +112,27 @@ const inventory = {
         </div>
       </form>
       <section class="panel summary-panel">
-        <h2>Order summary</h2>
+        <h2>{inventory.enabled ? "Order summary" : "Price preview"}</h2>
         <div class="row">
           <span id="tier-name"></span>
-          <b id="monthly"></b>
+          <b id="monthly" hidden={!inventory.enabled}></b>
         </div>
         <div id="order-info"></div>
         <div class="row total">
-          <strong>Due today</strong>
+          <strong>{inventory.enabled ? "Due today" : "Monthly price"}</strong>
           <strong id="due"></strong>
         </div>
-        <p>
-          Renews monthly at <span id="recurring"></span> until canceled in PayPal. Billing starts
-          today. Publication follows review.
-        </p>
-        <p>Rejected bookings and payments for unavailable spots receive a full refund.</p>
+        {inventory.enabled ? (
+          <>
+            <p>
+              Renews monthly at <span id="recurring"></span> until canceled in PayPal. Billing
+              starts today. Publication follows review.
+            </p>
+            <p>Rejected bookings and payments for unavailable spots receive a full refund.</p>
+          </>
+        ) : (
+          <p>This preview won’t reserve a spot or start a subscription.</p>
+        )}
         <button type="submit" form="booking" class="btn paypal" id="continue" disabled>
           Continue with <b>PayPal</b>
         </button>
@@ -128,7 +141,7 @@ const inventory = {
           <span>
             {sponsors.checkoutEnabled
               ? "PayPal will ask you to approve the subscription."
-              : "PayPal checkout is currently unavailable."}
+              : "PayPal checkout is paused."}
           </span>
         </div>
         <a class="link alternatives" href="/sponsor/">
@@ -136,7 +149,7 @@ const inventory = {
         </a>
       </section>
     </div>
-    <noscript>Enable JavaScript to choose your placement and check availability.</noscript>
+    <noscript>Enable JavaScript to preview a placement.</noscript>
   </div>
 </Layout>
 <script>

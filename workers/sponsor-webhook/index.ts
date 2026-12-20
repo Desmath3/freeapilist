@@ -48,21 +48,41 @@ function selection(value: Record<string, unknown>): Selection {
   }
 }
 
-async function body(req: Request, limit = 4096) {
+async function readObject(req: Request, limit: number) {
   if (
+    !req.body ||
     req.headers.get("content-type")?.split(";")[0].trim() !== "application/json" ||
     Number(req.headers.get("content-length")) > limit
   )
     throw invalid()
-  const text = await req.text()
-  if (text.length > limit) throw invalid()
+  // Check actual bytes even when a request has no Content-Length. Reject invalid
+  // UTF-8 instead of replacing bytes in a signed notification.
+  const reader = req.body.getReader()
+  const decoder = new TextDecoder("utf-8", { fatal: true, ignoreBOM: true })
+  let raw = ""
+  let size = 0
   try {
-    const value = JSON.parse(text)
+    for (;;) {
+      const { done, value } = await reader.read()
+      if (done) break
+      size += value.byteLength
+      if (size > limit) throw invalid()
+      raw += decoder.decode(value, { stream: true })
+    }
+    raw += decoder.decode()
+    const value = JSON.parse(raw)
     if (!value || typeof value !== "object" || Array.isArray(value)) throw invalid()
-    return value as Record<string, unknown>
+    return { value: value as Record<string, unknown>, raw }
   } catch {
+    void reader.cancel().catch(() => {})
     throw invalid()
+  } finally {
+    reader.releaseLock()
   }
+}
+
+async function body(req: Request) {
+  return (await readObject(req, 4096)).value
 }
 
 function authorize(req: Request, token: string) {
@@ -75,6 +95,14 @@ function authorize(req: Request, token: string) {
 }
 
 async function handle(req: Request, env: Environment, ctx: Context, path: string) {
+  if (path === "/webhook" && req.method === "POST") {
+    const { value, raw } = await readObject(req, 262144)
+    const event = value as unknown as Webhook
+    const api = paypal(env, { event, raw })
+    await webhook(env, api, req.headers, event)
+    ctx.waitUntil(drain(env, api))
+    return { ok: true }
+  }
   const api = paypal(env)
   if (path === "/checkout" && req.method === "POST") {
     if (!checkoutEnabled(env)) throw new Failure(503, "Checkout is currently paused")
@@ -118,14 +146,14 @@ async function handle(req: Request, env: Environment, ctx: Context, path: string
     }
     return receipt(b)
   }
-  if (path === "/webhook" && req.method === "POST") {
-    await webhook(env, api, req.headers, (await body(req, 262144)) as unknown as Webhook)
-    ctx.waitUntil(drain(env, api))
-    return { ok: true }
-  }
   if (path === "/snapshot" && req.method === "GET") {
     authorize(req, env.SNAPSHOT_TOKEN)
-    return { bookings: snapshot((await read(env)).data), checkoutEnabled: checkoutEnabled(env) }
+    return {
+      bookings: snapshot((await read(env)).data),
+      checkoutEnabled: checkoutEnabled(env),
+      siteOrigin: env.SITE_ORIGIN,
+      paypalEnvironment: env.PAYPAL_ENV,
+    }
   }
   if (env.ADMIN_TOKEN && env.ADMIN_TOKEN === env.SNAPSHOT_TOKEN)
     throw Error("Credentials must be distinct")

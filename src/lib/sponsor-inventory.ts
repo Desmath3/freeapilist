@@ -1,4 +1,5 @@
 import { z } from "zod"
+import project from "./project.json" with { type: "json" }
 import type { API } from "./schema.ts"
 import { tiers, tierIds, type Tier } from "./sponsor-config.ts"
 
@@ -168,7 +169,27 @@ export function workerOrigin(value: string) {
   return url.origin
 }
 
-export async function readSnapshot(origin: string, token: string, request: typeof fetch = fetch) {
+const privateSnapshot = snapshotSchema.extend({
+  paypalEnvironment: z.enum(["live", "sandbox"]),
+  siteOrigin: z.string(),
+})
+
+// A valid read token alone cannot identify the site or the PayPal account mode.
+// Drop the routing fields before resolving placements or building the public feed.
+export function snapshotForSite(value: unknown, site: string = project.site): BillingSnapshot {
+  const { siteOrigin, paypalEnvironment, ...snapshot } = privateSnapshot.parse(value)
+  const origin = workerOrigin(site)
+  if (siteOrigin !== origin || paypalEnvironment !== (origin === project.site ? "live" : "sandbox"))
+    throw Error("Payment environment or site mismatch")
+  return snapshot
+}
+
+export async function readSnapshot(
+  origin: string,
+  token: string,
+  request: typeof fetch = fetch,
+  site: string = project.site,
+) {
   const response = await request(workerOrigin(origin) + "/snapshot", {
     headers: { Authorization: "Bearer " + token },
     signal: AbortSignal.timeout(8000),
@@ -176,5 +197,5 @@ export async function readSnapshot(origin: string, token: string, request: typeo
     redirect: "error",
   })
   if (!response.ok) throw Error("Payment service unavailable")
-  return snapshotSchema.parse(await response.json())
+  return snapshotForSite(await response.json(), site)
 }

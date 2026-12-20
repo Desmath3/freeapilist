@@ -12,9 +12,10 @@ const attributes = externalLinkAttributes(
   rel,
   Astro.props["aria-describedby"],
 )
+const props = { ...Astro.props, ...attributes }
 ---
 
-<a {...Astro.props} {...attributes}>
+<a {...props}>
   <slot />
   {attributes && <ExternalArrow />}
 </a>

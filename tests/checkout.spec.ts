@@ -1,9 +1,10 @@
 import { expect, test, type Page } from "@playwright/test"
+import { approvalTarget } from "../src/lib/sponsor-checkout"
 
 // Enable only the test page's checkout. All billing and PayPal traffic stays intercepted.
 // Even a configured local build must never create an actual subscription during this suite.
-async function stubBilling(page: Page) {
-  await page.addInitScript(() => {
+async function stubBilling(page: Page, enabled = true) {
+  await page.addInitScript((enabled) => {
     document.addEventListener("readystatechange", () => {
       if (document.readyState !== "interactive") return
       const root = document.querySelector<HTMLElement>("#booking-grid, #receipt")
@@ -11,17 +12,72 @@ async function stubBilling(page: Page) {
       root.dataset.worker = location.origin
       if (root.dataset.inventory) {
         const inventory = JSON.parse(root.dataset.inventory)
-        inventory.enabled = true
+        inventory.enabled = enabled
         root.dataset.inventory = JSON.stringify(inventory)
       }
     })
-  })
+  }, enabled)
   await page.route("**/checkout", (route) => route.abort())
   await page.route("**/status", (route) => route.abort())
   await page.route("https://*.paypal.com/**", (route) => route.abort())
 }
 const link = "https://www.sandbox.paypal.com/webapps/billing/subscriptions?ba_token=fixture"
 const approval = { approvalUrl: link, reference: "test-reference" }
+const liveLink = link.replace("www.sandbox.paypal.com", "www.paypal.com")
+
+test("a paused checkout ignores a stale enabled button even with a configured worker", async ({
+  page,
+}) => {
+  await stubBilling(page, false)
+  await page.goto("/sponsor/book/?tier=featured")
+  await page.locator("#product").selectOption("open-meteo")
+  const submit = page.locator("#continue")
+  await expect(submit).toBeDisabled()
+  await submit.evaluate((button: HTMLButtonElement) => {
+    button.disabled = false
+    button.click()
+  })
+  expect(await page.evaluate(() => sessionStorage.getItem("freeapilist.booking-draft"))).toBeNull()
+})
+
+test("approval URLs must match the checkout site's environment", () => {
+  const production = "https://freeapilist.dev"
+  expect(approvalTarget(liveLink, production)).toBe(liveLink)
+  expect(() => approvalTarget(link, production)).toThrow()
+  for (const origin of [
+    "http://localhost:4578",
+    "https://staging.freeapilist.dev",
+    "https://freeapilist.dev.example.org",
+  ]) {
+    expect(approvalTarget(link, origin)).toBe(link)
+    expect(() => approvalTarget(liveLink, origin)).toThrow()
+  }
+  for (const value of [
+    "blob:" + liveLink,
+    "https://user@www.paypal.com/",
+    "https://www.paypal.com:8443/",
+  ]) {
+    expect(() => approvalTarget(value, production)).toThrow()
+  }
+})
+
+test("a local checkout rejects a live approval before saving the reference or leaving", async ({
+  page,
+}) => {
+  await stubBilling(page)
+  await page.route("**/checkout", (route) =>
+    route.fulfill({ json: { ...approval, approvalUrl: liveLink } }),
+  )
+  await page.goto("/sponsor/book/?tier=featured")
+  await page.locator("#product").selectOption("open-meteo")
+  await page.locator("#continue").click()
+  await expect(page.locator("#checkout-status")).toContainText("Couldn’t open PayPal")
+  await expect(page.locator("#continue")).toBeEnabled()
+  await expect(page).toHaveURL(/\/sponsor\/book\//)
+  expect(
+    await page.evaluate(() => sessionStorage.getItem("freeapilist.booking-reference")),
+  ).toBeNull()
+})
 
 async function stubApprovalReturn(page: Page, destination: string) {
   await page.route(link, (route) => {

@@ -1,3 +1,4 @@
+import project from "../../src/lib/project.json" with { type: "json" }
 import { tiers, type Tier } from "../../src/lib/sponsor-config.ts"
 import { Failure, day, type Booking, type Environment, type Sale } from "./ledger.ts"
 
@@ -91,6 +92,7 @@ export function checkoutEnabled(env: Environment) {
   const plans = [env.PAYPAL_PLAN_CATEGORY, env.PAYPAL_PLAN_FEATURED, env.PAYPAL_PLAN_SIDEBAR]
   return (
     env.CHECKOUT_ENABLED === "true" &&
+    env.PAYPAL_ENV === (env.SITE_ORIGIN === project.site ? "live" : "sandbox") &&
     ["v1", "v2"].includes(env.PAYPAL_REFUND_API ?? "v2") &&
     plans.every((p) => /^P-[A-Z0-9]+$/.test(p)) &&
     new Set(plans).size === 3 &&
@@ -120,7 +122,7 @@ export function assertMerchant(env: Environment, record: Payee) {
     throw Error("Unexpected PayPal merchant")
 }
 
-export function paypal(env: Environment) {
+export function paypal(env: Environment, notification?: { event: Webhook; raw: string }) {
   const sandbox = env.PAYPAL_ENV === "sandbox"
   if (!sandbox && env.PAYPAL_ENV !== "live") throw Error("Invalid payment environment")
   const base = sandbox ? "https://api-m.sandbox.paypal.com" : "https://api-m.paypal.com"
@@ -130,7 +132,7 @@ export function paypal(env: Environment) {
     if (!env.PAYPAL_CLIENT_ID || !env.PAYPAL_CLIENT_SECRET) throw Error("Missing credentials")
     const response = await fetch(base + "/v1/oauth2/token", {
       method: "POST",
-      redirect: "error",
+      redirect: "manual",
       signal: AbortSignal.timeout(8000),
       headers: {
         Authorization: "Basic " + btoa(env.PAYPAL_CLIENT_ID + ":" + env.PAYPAL_CLIENT_SECRET),
@@ -143,11 +145,11 @@ export function paypal(env: Environment) {
     if (!result.access_token) throw Error("Missing PayPal token")
     return result.access_token
   }
-  async function request<T>(path: string, body?: object, requestId?: string): Promise<T> {
+  async function request<T>(path: string, body?: object | string, requestId?: string): Promise<T> {
     token ??= authenticate()
     const res = await fetch(base + path, {
       method: body ? "POST" : "GET",
-      redirect: "error",
+      redirect: "manual",
       signal: AbortSignal.timeout(10000),
       headers: {
         Authorization: "Bearer " + (await token),
@@ -155,7 +157,7 @@ export function paypal(env: Environment) {
         ...(requestId ? { "PayPal-Request-Id": requestId } : {}),
         ...(body && path.startsWith("/v2/") ? { Prefer: "return=representation" } : {}),
       },
-      body: body ? JSON.stringify(body) : undefined,
+      body: typeof body === "string" ? body : JSON.stringify(body),
     })
     if (!res.ok) throw Error("PayPal request failed")
     return (res.status === 204 ? undefined : await res.json()) as T
@@ -208,6 +210,8 @@ export function paypal(env: Environment) {
       return { subscription: sub.id, approvalUrl: url.href }
     },
     async verify(headers: Headers, event: Webhook) {
+      if (!notification || notification.event !== event)
+        throw new Failure(400, "Missing webhook body")
       const fields = [
         "transmission_id",
         "transmission_time",
@@ -220,13 +224,12 @@ export function paypal(env: Environment) {
       )
       if (!env.PAYPAL_WEBHOOK_ID || !Object.values(signature).every(Boolean))
         throw new Failure(401, "Missing signature")
+      // PayPal verifies the original JSON, including whitespace and escape sequences.
+      // readObject has already checked that raw is exactly one JSON object.
+      const metadata = JSON.stringify({ ...signature, webhook_id: env.PAYPAL_WEBHOOK_ID })
       const verification = await request<{ verification_status: string }>(
         "/v1/notifications/verify-webhook-signature",
-        {
-          ...signature,
-          webhook_id: env.PAYPAL_WEBHOOK_ID,
-          webhook_event: event,
-        },
+        metadata.slice(0, -1) + ',"webhook_event":' + notification.raw + "}",
       )
       if (verification.verification_status !== "SUCCESS")
         throw new Failure(401, "Invalid signature")

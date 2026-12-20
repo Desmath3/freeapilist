@@ -368,10 +368,8 @@
 .checkout .btn:disabled b {
   color: inherit;
 }
-.billing-paused {
-  text-align: center;
-  margin: -19px auto 28px;
-  font-size: 13px;
+.billing-paused .link {
+  font-size: inherit;
 }
 .faq summary {
   list-style: none;

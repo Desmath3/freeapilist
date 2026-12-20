@@ -4,6 +4,7 @@ import { offline, readSnapshot, resolveSponsors, workerOrigin } from "./sponsor-
 
 const endpoint = import.meta.env.SPONSOR_WORKER_URL || process.env.SPONSOR_WORKER_URL
 const token = import.meta.env.SNAPSHOT_TOKEN || process.env.SNAPSHOT_TOKEN
+const site = import.meta.env.SITE_ORIGIN || process.env.SITE_ORIGIN || undefined
 
 // Validate repository data unconditionally. Payment outages must never take the directory offline.
 const fallback = resolveSponsors(apis, approvals, offline)
@@ -13,7 +14,7 @@ async function load() {
   try {
     if (!endpoint || !token) throw Error("Incomplete billing configuration")
     workerURL = workerOrigin(endpoint)
-    const snapshot = await readSnapshot(workerURL, token)
+    const snapshot = await readSnapshot(workerURL, token, fetch, site)
     return { ...resolveSponsors(apis, approvals, snapshot), inventoryKnown: true, workerURL }
   } catch {
     console.error(

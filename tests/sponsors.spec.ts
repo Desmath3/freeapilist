@@ -43,13 +43,53 @@ test("availability reflects the catalog and the three configured USD tiers", asy
     const card = page.locator('[data-tier="' + tier + '"]')
     await expect(card.locator(".price strong")).toHaveText("$" + price)
     if (inventory.available[tier] > 0) {
-      await expect(card.locator(".inventory")).toContainText(
-        inventory.available[tier] + " of " + cap,
-      )
+      if (inventory.checkoutEnabled) {
+        await expect(card.locator(".inventory")).toContainText(
+          inventory.available[tier] + " of " + cap,
+        )
+      } else {
+        await expect(card.locator(".inventory")).toContainText("Preview only")
+        await expect(card.locator("a")).toContainText("Preview")
+      }
       await expect(card.locator("a")).toHaveAttribute("href", "/sponsor/book/?tier=" + tier)
     } else await expect(card.locator("button")).toBeDisabled()
   }
   await expect(page.locator("main")).not.toContainText("Express")
+})
+test("paused sponsorships keep all three previews and free submissions open without billing", async ({
+  page,
+  request,
+}) => {
+  const inventory = await (await request.get("/api/v1/sponsorships.json")).json()
+  test.skip(inventory.checkoutEnabled, "Requires the default preview build")
+  const billing: string[] = []
+  await page.route(/\/checkout$|paypal\.com\//, (route) => {
+    billing.push(route.request().url())
+    return route.abort()
+  })
+  await page.goto("/sponsor/")
+  await expect(page.locator("main .page-intro")).toContainText("Checkout is paused")
+  await expect(page.locator("main .page-intro a")).toHaveAttribute("href", "/submit/")
+  for (const [tier, price] of [
+    ["category", "$1"],
+    ["featured", "$5"],
+    ["sidebar", "$10"],
+  ]) {
+    await page.goto("/sponsor/book/?tier=" + tier + "&cat=weather")
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Preview a placement")
+    await page.locator("#product").selectOption("open-meteo")
+    await page.locator("#tagline").fill("Forecast by location")
+    await expect(page.locator("#sample-product")).toContainText("Forecast by location")
+    await expect(page.locator(".total")).toContainText("Monthly price")
+    await expect(page.locator("#due")).toHaveText(price + " USD")
+    await expect(page.locator(".summary-panel")).not.toContainText(/Due today|Billing starts today/)
+    await expect(page.locator("#continue")).toBeDisabled()
+    await expect(page.locator("#checkout-status")).toContainText("paused")
+    await page.locator("#booking").evaluate((form: HTMLFormElement) => form.requestSubmit())
+    await expect(page.locator("#continue")).toBeDisabled()
+    await expect(page.locator("#booking .helper a")).toHaveAttribute("href", "/submit/")
+  }
+  expect(billing).toEqual([])
 })
 test("category checkout limits API choices, shows the correct amount, and respects the payment switch", async ({
   page,

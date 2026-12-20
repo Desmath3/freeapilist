@@ -24,6 +24,7 @@ class MemoryBucket implements Bucket {
 }
 
 const origin = "https://site.test"
+const liveOrigin = "https://freeapilist.dev"
 const admin = "a".repeat(40)
 const snapshot = "s".repeat(40)
 const inputs = {
@@ -55,6 +56,9 @@ function setup(t: import("node:test").TestContext) {
   const dispatches: { action: string; key: string }[] = []
   const api = {
     trusted: true,
+    redirectPath: "",
+    redirectModes: [] as (RequestRedirect | undefined)[],
+    verificationBody: "",
     failDispatch: false,
     failCancel: false,
     failRefund: false,
@@ -92,26 +96,38 @@ function setup(t: import("node:test").TestContext) {
     const body =
       typeof init?.body === "string" && init.body.startsWith("{") ? JSON.parse(init.body) : {}
     requests.push(path)
+    const redirect = path === api.redirectPath
+    if (redirect) api.redirectModes.push(init?.redirect)
+    // A redirect can carry a valid-looking payload. Reject it based on status alone.
+    const reply = (value: unknown) =>
+      Response.json(
+        value,
+        redirect
+          ? { status: 307, headers: { Location: "https://other.test/redirected" } }
+          : undefined,
+      )
     if (u.origin === origin && path === "/api/v1/apis.json")
-      return Response.json([
+      return reply([
         { slug: "forecast", category: "weather", docs: api.docs },
         { slug: "meteo", category: "weather", docs: "https://alt.test/" },
       ])
     if (u.hostname === "api.github.com") {
       assert.equal(body.event_type, "sponsor_update")
       assert.deepEqual(Object.keys(body.client_payload).sort(), ["action", "key"])
+      if (redirect) return reply({})
       if (api.failDispatch) return new Response(null, { status: 503 })
       dispatches.push(body.client_payload)
       return new Response(null, { status: 204 })
     }
     assert.equal(u.origin, "https://api-m.sandbox.paypal.com")
-    if (path === "/v1/oauth2/token") return Response.json({ access_token: "verified" })
+    if (path === "/v1/oauth2/token") return reply({ access_token: "verified" })
     if (path === "/v1/notifications/verify-webhook-signature") {
       assert.equal(body.webhook_id, "webhook")
+      api.verificationBody = String(init?.body)
       return Response.json({ verification_status: api.trusted ? "SUCCESS" : "FAILURE" })
     }
     if (path.startsWith("/v1/billing/plans/")) {
-      return Response.json({
+      return reply({
         id: path.split("/").at(-1),
         status: "ACTIVE",
         payment_preferences: { auto_bill_outstanding: false, payment_failure_threshold: 1 },
@@ -194,12 +210,17 @@ function setup(t: import("node:test").TestContext) {
     if (sub) return Response.json(sub)
     throw new Error("Unexpected endpoint " + path)
   })
-  const call = async (path: string, data?: unknown, token?: string) => {
+  const call = async (
+    path: string,
+    data?: unknown,
+    token?: string,
+    headers: Record<string, string> = {},
+  ) => {
     const req = new Request("https://payments.test" + path, {
       method: data ? "POST" : "GET",
-      body: data ? JSON.stringify(data) : null,
+      body: data instanceof Blob ? data : data ? JSON.stringify(data) : null,
       headers: {
-        Origin: origin,
+        Origin: env.SITE_ORIGIN,
         "content-type": "application/json",
         ...(token ? { Authorization: "Bearer " + token } : {}),
         "paypal-transmission-id": "tx",
@@ -207,6 +228,7 @@ function setup(t: import("node:test").TestContext) {
         "paypal-auth-algo": "SHA256withRSA",
         "paypal-cert-url": "https://api.sandbox.paypal.com/cert",
         "paypal-transmission-sig": "sig",
+        ...headers,
       },
     })
     const tasks: Promise<unknown>[] = []
@@ -251,7 +273,12 @@ function setup(t: import("node:test").TestContext) {
   const status = async (reference: string) =>
     (await (await call("/status", { reference })).json()) as { status: string; until?: string }
   const view = () =>
-    readSnapshot("https://payments.test", snapshot, () => call("/snapshot", undefined, snapshot))
+    readSnapshot(
+      "https://payments.test",
+      snapshot,
+      () => call("/snapshot", undefined, snapshot),
+      env.SITE_ORIGIN,
+    )
   return { env, api, checkout, call, event, status, view, requests, dispatches, pay, time, errors }
 }
 
@@ -284,6 +311,119 @@ test("checkout requires an eligible catalog entry and exact monthly plan, and tr
   assert.equal((await call("/checkout", inputs)).status, 503)
   assert.equal((await call("/snapshot")).status, 401)
   assert.equal((await call("/reconcile", {}, snapshot)).status, 401)
+})
+
+test("checkout refuses redirects from the catalog, PayPal OAuth and PayPal API", async (t) => {
+  const { api, call, requests } = setup(t)
+  const steps = ["/api/v1/apis.json", "/v1/oauth2/token", "/v1/billing/plans/P-ONE"]
+  for (const [index, path] of steps.entries()) {
+    api.redirectPath = path
+    assert.equal((await call("/checkout", inputs)).status, 503)
+    assert.deepEqual(requests.splice(0), steps.slice(0, index + 1))
+    assert.deepEqual(api.redirectModes.splice(0), ["manual"])
+  }
+})
+
+test("redirected GitHub dispatches retry at the original destination only", async (t) => {
+  const { api, checkout, pay, event, requests, dispatches, env } = setup(t)
+  const { id } = await checkout()
+  pay(id)
+  const path = "/repos/test/project/dispatches"
+  api.redirectPath = path
+  assert.equal((await event(id)).status, 200)
+  assert.deepEqual(api.redirectModes, ["manual", "manual"])
+  assert.equal(dispatches.length, 0)
+  api.redirectPath = ""
+  const later = Date.now() + 180000
+  t.mock.method(Date, "now", () => later)
+  await worker.scheduled({}, env)
+  assert.deepEqual(dispatches.map((job) => job.action).sort(), ["rebuild", "review"])
+  assert.equal(requests.filter((p) => p === path).length, 4)
+  assert.equal(requests.includes("/redirected"), false)
+})
+
+test("checkout requires matching website and PayPal environments before any network call", async (t) => {
+  const { env, call, requests } = setup(t)
+  for (const [paypalEnvironment, siteOrigin, checkoutEnabled] of [
+    ["sandbox", origin, true],
+    ["sandbox", "http://localhost:4321", true],
+    ["live", liveOrigin, true],
+    ["sandbox", liveOrigin, false],
+    ["live", "https://staging.freeapilist.dev", false],
+    ["live", "https://localhost:4321", false],
+  ] as const) {
+    env.PAYPAL_ENV = paypalEnvironment
+    env.SITE_ORIGIN = siteOrigin
+    const response = await call("/snapshot", undefined, snapshot)
+    assert.equal(response.status, 200)
+    assert.deepEqual(await response.json(), {
+      bookings: [],
+      checkoutEnabled,
+      siteOrigin,
+      paypalEnvironment,
+    })
+    if (!checkoutEnabled) {
+      assert.equal((await call("/checkout", inputs)).status, 503)
+      assert.equal((await call("/status", { reference: "missing" })).status, 404)
+      assert.equal((await call("/reconcile", {}, admin)).status, 200)
+    }
+  }
+  env.PAYPAL_ENV = "live"
+  env.SITE_ORIGIN = "http://localhost:4321"
+  assert.equal((await call("/checkout", inputs)).status, 503)
+  assert.deepEqual(requests, [])
+})
+
+test("PayPal postback preserves the exact original webhook JSON as an object", async (t) => {
+  const { api, call, time } = setup(t)
+  const raw =
+    ' {\r\n  "id" : "WH-1", "event_type": "BILLING.SUBSCRIPTION.CREATED",\n' +
+    '  "resource":{"id":"I-1", "note":"café \\u002F", "amount":1.00}\n}\n'
+  const bytes = new TextEncoder().encode(raw)
+  const split = bytes.indexOf(0xc3) + 1
+  const event = new Blob([bytes.slice(0, split), bytes.slice(split)])
+  assert.equal((await call("/webhook", event)).status, 200)
+  assert.deepEqual(JSON.parse(api.verificationBody), {
+    transmission_id: "tx",
+    transmission_time: time(0),
+    transmission_sig: "sig",
+    auth_algo: "SHA256withRSA",
+    cert_url: "https://api.sandbox.paypal.com/cert",
+    webhook_id: "webhook",
+    webhook_event: JSON.parse(raw),
+  })
+  assert.ok(api.verificationBody.includes(raw))
+})
+
+test("webhooks reject malformed or oversized data before contacting PayPal", async (t) => {
+  const { call, requests } = setup(t)
+  const raw = '{"id":"WH-2","event_type":"BILLING.SUBSCRIPTION.CREATED","resource":{"id":"I-2"}}'
+  const boundary = raw.padEnd(262144)
+  for (const data of [
+    new Blob([""]),
+    new Blob(["null"]),
+    new Blob(["[" + raw + "]"]),
+    new Blob([raw + ',"webhook_id":"other"']),
+    new Blob([raw.slice(0, -1), ',"note":"', new Uint8Array([0xff]), '"}']),
+    new Blob([boundary, " "]),
+    new Blob([raw.slice(0, -1), ',"note":"', "é".repeat(131072), '"}']),
+  ]) {
+    assert.equal((await call("/webhook", data)).status, 400)
+  }
+  const ok = new Blob([raw])
+  const invalidHeaders: Record<string, string>[] = [
+    { "content-length": "262145" },
+    { "content-type": "text/plain" },
+  ]
+  for (const headers of invalidHeaders) {
+    assert.equal((await call("/webhook", ok, undefined, headers)).status, 400)
+  }
+  assert.equal(
+    (await call("/webhook", ok, undefined, { "paypal-transmission-sig": "" })).status,
+    401,
+  )
+  assert.deepEqual(requests, [])
+  assert.equal((await call("/webhook", new Blob([boundary]))).status, 200)
 })
 
 test("verification and completed transactions gate review, approved bookings renew and cancellations retain paid time", async (t) => {
@@ -611,6 +751,7 @@ test("sandbox and live use separate ledger keys and cannot authorize each other"
   })
   assert.equal((await view()).bookings.length, 1)
   env.PAYPAL_ENV = "live"
+  env.SITE_ORIGIN = liveOrigin
   assert.deepEqual((await view()).bookings, [])
   assert.deepEqual(seen, ["sandbox/inventory.json", "live/inventory.json"])
   env.ADMIN_TOKEN = env.SNAPSHOT_TOKEN

@@ -41,7 +41,7 @@ jobs:
           persist-credentials: false
       - uses: ./.github/actions/sponsor-runtime
       - name: Check review decisions, billing and publication with simulated bookings
-        run: node --experimental-strip-types --test tests/automation.test.ts tests/worker.test.ts tests/sponsors.test.ts
+        run: node --experimental-strip-types --test tests/automation.test.ts tests/worker*.test.ts tests/sponsors.test.ts tests/paypal-plans.test.ts
 
   review:
     if: >-
@@ -70,6 +70,7 @@ jobs:
         run: node --experimental-strip-types scripts/sponsor-automation.mjs review
         env:
           GITHUB_TOKEN: ${{ steps.app.outputs.token }}
+          SITE_ORIGIN: ${{ vars.SITE_ORIGIN }}
           ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
           SNAPSHOT_TOKEN: ${{ secrets.SNAPSHOT_TOKEN }}
 

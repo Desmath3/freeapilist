@@ -288,7 +288,12 @@ test("scheduled recovery uses a scoped credential per endpoint and checks produc
           ? { serviceInstanceDeployV2: "deploy-3" }
           : { deployment: { status: "SUCCESS" } },
       })
-    if (pathname === "/snapshot") return Response.json(snapshot)
+    if (pathname === "/snapshot")
+      return Response.json({
+        ...snapshot,
+        siteOrigin: env.SITE_ORIGIN,
+        paypalEnvironment: "sandbox",
+      })
     if (pathname === "/api/v1/sponsorships.json") return Response.json(expected)
     throw Error("Unexpected request")
   })

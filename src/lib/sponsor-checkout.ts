@@ -1,4 +1,5 @@
 import { tiers, price, isTier, type Tier } from "./sponsor-config"
+import project from "./project.json" with { type: "json" }
 
 interface Product {
   slug: string
@@ -43,14 +44,12 @@ async function post(worker: string, path: string, payload: unknown) {
     signal: AbortSignal.timeout(20000),
   })
 }
-export function approvalTarget(value: unknown) {
+export function approvalTarget(value: unknown, siteOrigin: string) {
   if (typeof value !== "string") throw Error("Missing approval URL")
   const url = new URL(value)
-  if (
-    !["https://www.sandbox.paypal.com", "https://www.paypal.com"].includes(url.origin) ||
-    url.username ||
-    url.password
-  )
+  const expected =
+    siteOrigin === project.site ? "https://www.paypal.com" : "https://www.sandbox.paypal.com"
+  if (url.protocol !== "https:" || url.origin !== expected || url.username || url.password)
     throw Error("Unexpected approval URL")
   return url.href
 }
@@ -108,7 +107,8 @@ export function initBooking() {
     byId("tier-name").textContent = tiers[id].name
     byId("monthly").textContent = price(id) + "/month"
     byId("due").textContent = price(id) + " USD"
-    byId("recurring").textContent = price(id)
+    const recurring = document.getElementById("recurring")
+    if (recurring) recurring.textContent = price(id)
     const sold =
       !inventory.available[id] || (id === "category" && !inventory.open.includes(category.value))
     submit.disabled = busy || sold || !worker || !inventory.enabled || !selected
@@ -146,7 +146,7 @@ export function initBooking() {
   }
   byId<HTMLFormElement>("booking").onsubmit = async (event) => {
     event.preventDefault()
-    if (submit.disabled || !worker || busy) return
+    if (submit.disabled || !worker || !inventory.enabled || busy) return
     const order = choice()
     try {
       sessionStorage.setItem(draftKey, JSON.stringify(order))
@@ -172,7 +172,7 @@ export function initBooking() {
         return
       }
       const { approvalUrl, reference } = await result.json()
-      const target = approvalTarget(approvalUrl)
+      const target = approvalTarget(approvalUrl, location.origin)
       if (typeof reference !== "string" || !reference) throw Error("Missing checkout reference")
       sessionStorage.setItem(referenceKey, reference)
       location.assign(target)

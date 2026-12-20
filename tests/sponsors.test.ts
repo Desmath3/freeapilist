@@ -148,9 +148,26 @@ test("snapshot requests stay private, reject bad origins and fail closed on unav
     assert.equal(url, "https://billing.example/snapshot")
     assert.equal(new Headers(init?.headers).get("authorization"), "Bearer secret")
     assert.equal(init?.redirect, "error")
-    return Response.json(snapshot([]))
+    return Response.json({
+      ...snapshot([]),
+      siteOrigin: "https://freeapilist.dev",
+      paypalEnvironment: "live",
+    })
   })
   assert.deepEqual(good, snapshot([]))
+  const sandbox = {
+    ...snapshot([]),
+    siteOrigin: "https://staging.freeapilist.dev",
+    paypalEnvironment: "sandbox",
+  }
+  const read = (body: unknown, site?: string) =>
+    readSnapshot("https://billing.example", "secret", async () => Response.json(body), site)
+  assert.deepEqual(await read(sandbox, sandbox.siteOrigin), snapshot([]))
+  await assert.rejects(read(sandbox))
+  await assert.rejects(read({ ...sandbox, siteOrigin: "https://freeapilist.dev" }))
+  await assert.rejects(read({ ...sandbox, paypalEnvironment: "live" }, sandbox.siteOrigin))
+  await assert.rejects(read(sandbox, "https://other.example"))
+  await assert.rejects(read(snapshot([])))
   await assert.rejects(
     readSnapshot(
       "https://billing.example",

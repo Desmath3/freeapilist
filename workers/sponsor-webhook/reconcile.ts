@@ -22,7 +22,7 @@ import { exact, type PayPal, type Subscription, type Transaction, type Webhook }
 
 export async function loadCatalog(env: Environment) {
   const res = await fetch(env.SITE_ORIGIN + "/api/v1/apis.json", {
-    redirect: "error",
+    redirect: "manual",
     signal: AbortSignal.timeout(8000),
   })
   if (!res.ok) throw Error("Catalog unavailable")
@@ -91,6 +91,8 @@ function publicState(b: Booking) {
   return until ? JSON.stringify([status, until, renewing(b)]) : ""
 }
 
+const staleCheckout = (b: Booking, now: number) => !b.sales.length && b.created <= now - 30 * day
+
 async function prepare(
   api: PayPal,
   booking: Booking,
@@ -116,12 +118,29 @@ async function prepare(
     (tx) => tx.status === "COMPLETED" && !booking.sales.some((s) => s.id === tx.id),
   )
   const eligible = !newPayment || (await catalog())(booking) === booking.docs
-  return (data: Ledger) => {
+  return (data: Ledger, cleanupAt?: number) => {
     if (event && data.events.includes(event.id)) return false
     const index = data.bookings.findIndex((b) => b.key === booking.key)
     if (index < 0) throw Error("Missing booking")
     // Keep a malformed provider record isolated from other subscriptions in a scheduled batch.
     const b = structuredClone(data.bookings[index])
+    // Only a fresh inspection in the scheduled batch can retire an unpaid checkout.
+    // An empty transaction feed alone says nothing about future subscription charges.
+    const pending = sub.status === "APPROVAL_PENDING"
+    if (pending && b.providerStatus !== sub.status && staleCheckout(b, checked))
+      throw Error("Inconsistent subscription status")
+    const stale = cleanupAt !== undefined && staleCheckout(b, cleanupAt)
+    if (
+      stale &&
+      (pending || sub.status === "CANCELLED" || sub.status === "EXPIRED") &&
+      b.checked === booking.checked &&
+      b.providerStatus === booking.providerStatus &&
+      txs.every((tx) => tx.status === "DECLINED" || tx.status === "FAILED") &&
+      !data.jobs.some((job) => job.key === b.key)
+    ) {
+      data.bookings.splice(index, 1)
+      return false
+    }
     const before = publicState(b)
     if (checked >= b.checked) {
       b.checked = checked
@@ -158,7 +177,7 @@ async function prepare(
       data.events = data.events.slice(-1024)
     }
     data.bookings[index] = b
-    return b.sales.some((s) => s.state === "partial")
+    return (stale && !b.sales.length) || b.sales.some((s) => s.state === "partial")
   }
 }
 
@@ -196,7 +215,7 @@ async function dispatch(env: Environment, job: Job) {
     "https://api.github.com/repos/" + env.GITHUB_REPOSITORY + "/dispatches",
     {
       method: "POST",
-      redirect: "error",
+      redirect: "manual",
       signal: AbortSignal.timeout(8000),
       headers: {
         Authorization: "Bearer " + env.GITHUB_TOKEN,
@@ -284,14 +303,15 @@ export async function reconcile(env: Environment, api: PayPal) {
   // queues independently so abandoned checkouts cannot crowd out renewals or late payments.
   const due = data.bookings
     .filter(
-      (b) => !closed(b) || currentSale(b) || b.sales.some((s) => s.state === "refund_pending"),
+      (b) =>
+        !closed(b) ||
+        staleCheckout(b, now) ||
+        currentSale(b) ||
+        b.sales.some((s) => s.state === "refund_pending"),
     )
     .sort((a, b) => a.checked - b.checked)
   const paid = due.filter((b) => b.sales.length).slice(0, 16)
-  const bookings = [
-    ...paid,
-    ...due.filter((b) => !b.sales.length && b.created > now - 30 * day).slice(0, 18 - paid.length),
-  ]
+  const bookings = [...paid, ...due.filter((b) => !b.sales.length).slice(0, 18 - paid.length)]
   let cached: ReturnType<typeof loadCatalog> | undefined
   const catalog = () => (cached ??= loadCatalog(env))
   const results = await Promise.allSettled(bookings.map((b) => prepare(api, b, catalog)))
@@ -300,15 +320,13 @@ export async function reconcile(env: Environment, api: PayPal) {
     for (const [i, result] of results.entries()) {
       try {
         if (result.status === "rejected") throw result.reason
-        if (result.value(ledger)) errors = true
+        if (result.value(ledger, now)) errors = true
       } catch {
         errors = true
         const b = ledger.bookings.find((b) => b.key === bookings[i].key)
         if (b) b.checked = Math.max(b.checked, now)
       }
     }
-    // An abandoned PayPal checkout never reserves inventory.
-    ledger.bookings = ledger.bookings.filter((b) => b.sales.length || b.created > now - 30 * day)
     return errors
   })
   await drain(env, api)
