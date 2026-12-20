@@ -1,6 +1,6 @@
 # Contribute to FreeAPIList
 
-[Suggest an API](https://github.com/freeapilist/freeapilist/issues/new?template=new-api.yml) or [report a correction](https://github.com/freeapilist/freeapilist/issues/new?template=correction.yml) with a link to the provider’s documentation. You can also open a pull request directly.
+[Suggest an API](https://github.com/freeapilist/freeapilist/issues/new?template=new-api.yml) or [report a correction](https://github.com/freeapilist/freeapilist/issues/new?template=correction.yml) with a link to the provider’s documentation. You can also [generate a pre-filled JSON pull request](https://freeapilist.dev/submit/#builder) or open a pull request directly.
 
 ## What qualifies
 

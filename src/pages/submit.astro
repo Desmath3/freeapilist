@@ -1,5 +1,6 @@
 ---
 import Invitation from "../components/Invitation.astro"
+import ListingBuilder from "../components/ListingBuilder.astro"
 import Layout from "../layouts/Layout.astro"
 import { ArrowRight, CirclePlus, GitPullRequest } from "@lucide/astro"
 import { repo } from "../lib/catalog"
@@ -48,11 +49,17 @@ import Link from "../components/Link.astro"
           </Link>{" "}
           explains the required fields and checks.
         </p>
-        <Link href={repo + "/new/main/data/apis"} class="btn">
-          Create a listing
-        </Link>
+        <div class="choice-actions">
+          <a href="#builder" class="btn primary" data-open-builder>
+            Build listing JSON
+          </a>
+          <Link href={repo + "/new/main/data/apis"} class="btn">
+            Create a listing
+          </Link>
+        </div>
       </div>
     </section>
+    <ListingBuilder />
     <Invitation />
     <p class="aside-note">
       Already listed?{" "}
@@ -67,3 +74,12 @@ import Link from "../components/Link.astro"
     </p>
   </article>
 </Layout>
+
+<style>
+  .choice-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+</style>

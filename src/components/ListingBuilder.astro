@@ -1,0 +1,552 @@
+---
+import { ChevronDown, Copy, FileJson } from "@lucide/astro"
+import Github from "./Github.astro"
+import Link from "./Link.astro"
+import { repo } from "../lib/catalog"
+import { authLabels, categories, periods, useLabels } from "../lib/schema"
+
+const sortedCategories = [...categories].sort((a, b) => a.name.localeCompare(b.name, "en"))
+const authOptions: { value: keyof typeof authLabels; label: string }[] = [
+  { value: "none", label: "No key required (none)" },
+  { value: "key", label: "API key (key)" },
+  { value: "oauth", label: "OAuth (oauth)" },
+  { value: "header", label: "Identifying header (header)" },
+  { value: "account", label: "Free account (account)" },
+]
+const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
+  { value: "unknown", label: "Unclear / check terms (unknown)" },
+  { value: "allowed", label: "Commercial use allowed (allowed)" },
+  { value: "restricted", label: "Non-commercial or restricted (restricted)" },
+]
+---
+
+<details class="panel" id="builder" data-repo={repo}>
+  <summary>
+    <FileJson size={21} aria-hidden="true" />
+    Build a pre-filled JSON pull request
+    <ChevronDown size={19} aria-hidden="true" />
+  </summary>
+  <p>
+    Fill out the listing details below to validate against the FreeAPIList schema and open GitHub
+    with <code>data/apis/&lt;slug&gt;.json</code> already populated. Everything runs locally in your
+    browser.
+  </p>
+
+  <form id="builder-form" class="form-layout" novalidate>
+    <div class="builder-grid">
+      <label>
+        Product title
+        <input
+          type="text"
+          name="name"
+          required
+          maxlength="120"
+          placeholder="Open-Meteo"
+          autocomplete="off"
+        />
+      </label>
+      <label>
+        Listing slug
+        <input
+          type="text"
+          name="slug"
+          required
+          maxlength="80"
+          placeholder="open-meteo"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <small>Lowercase letters, numbers and hyphens. Determines the JSON filename.</small>
+      </label>
+    </div>
+
+    <div class="builder-grid">
+      <label>
+        Provider or maintainer
+        <input
+          type="text"
+          name="provider"
+          maxlength="120"
+          placeholder="Defaults to product title"
+          autocomplete="off"
+        />
+      </label>
+      <label>
+        Category
+        <select name="category" required>
+          <option value="">Select a category…</option>
+          {sortedCategories.map((cat) => (
+            <option value={cat.slug}>{cat.name}</option>
+          ))}
+        </select>
+      </label>
+    </div>
+
+    <div class="builder-grid">
+      <label>
+        Authentication
+        <select name="auth">
+          {authOptions.map((opt) => (
+            <option value={opt.value}>{opt.label}</option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Commercial use
+        <select name="commercial">
+          {commercialOptions.map((opt) => (
+            <option value={opt.value}>{opt.label}</option>
+          ))}
+        </select>
+      </label>
+    </div>
+
+    <div class="builder-grid three">
+      <label>
+        Rate limit (optional)
+        <input
+          type="text"
+          inputmode="numeric"
+          name="quotaLimit"
+          maxlength="12"
+          placeholder="10000"
+          autocomplete="off"
+        />
+        <small>Leave blank if no single number fits.</small>
+      </label>
+      <label>
+        Rate-limit window
+        <select name="quotaPeriod">
+          {periods.map((period) => (
+            <option value={period} selected={period === "day"}>
+              per {period}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Allowance note (optional)
+        <input
+          type="text"
+          name="allowance"
+          maxlength="46"
+          placeholder="Free with attribution"
+          autocomplete="off"
+        />
+        <small>Up to 46 chars when rate limit is blank.</small>
+      </label>
+    </div>
+
+    <label>
+      One-sentence description
+      <input
+        type="text"
+        name="description"
+        required
+        maxlength="240"
+        placeholder="Get hourly forecasts for temperature, rain, wind and sunlight worldwide."
+        autocomplete="off"
+      />
+      <small>Explain what a developer can do with the API (aim for 60–115 characters).</small>
+    </label>
+
+    <label>
+      Short card summary (optional)
+      <input
+        type="text"
+        name="summary"
+        maxlength="52"
+        placeholder="Forecasts for noncommercial use."
+        autocomplete="off"
+      />
+      <small>Up to 52 characters for compact directory cards.</small>
+    </label>
+
+    <label>
+      Free access &amp; usage terms
+      <textarea
+        name="terms"
+        rows={3}
+        required
+        maxlength="1500"
+        placeholder="Free access is for noncommercial use with attribution. Limits apply at 10,000 calls per day."
+      ></textarea>
+      <small>Summarize recurring free quota, attribution, per-IP caps or billing rules.</small>
+    </label>
+
+    <div class="builder-grid">
+      <label>
+        Reference docs link
+        <input
+          type="url"
+          name="docs"
+          required
+          maxlength="512"
+          placeholder="https://example.org/docs"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <small>Public HTTPS URL without tracking or referral query parameters.</small>
+      </label>
+      <label>
+        Free plan or pricing link
+        <input
+          type="url"
+          name="source"
+          maxlength="512"
+          placeholder="Defaults to reference docs link"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <small>Page confirming ongoing free access (leave blank if same as docs).</small>
+      </label>
+    </div>
+
+    <div class="builder-grid">
+      <label>
+        Example endpoints
+        <textarea
+          name="endpoints"
+          rows={3}
+          required
+          spellcheck="false"
+          placeholder={"GET /v1/forecast\nGET /v1/archive"}
+        ></textarea>
+        <small>One METHOD /path per line. Omit hostnames, ?queries and #fragments.</small>
+      </label>
+      <label>
+        Search tags
+        <textarea
+          name="tags"
+          rows={3}
+          required
+          placeholder="forecast, weather, temperature"
+        ></textarea>
+        <small>At least two comma-separated search keywords.</small>
+      </label>
+    </div>
+
+    <div id="builder-errors" class="builder-errors" role="alert" hidden></div>
+
+    <div class="preview-box">
+      <div class="row preview-head">
+        <label for="builder-json-preview">
+          Generated file: <span id="builder-filename">data/apis/your-api.json</span>
+        </label>
+        <button type="button" class="link" id="builder-copy">
+          <Copy size={15} aria-hidden="true" /> Copy JSON
+        </button>
+      </div>
+      <textarea id="builder-json-preview" rows={10} readonly spellcheck="false"></textarea>
+    </div>
+
+    <div class="builder-actions">
+      <Link href={repo + "/new/main/data/apis"} class="btn primary git" id="builder-pr-link">
+        <Github size={19} /> Open pre-filled PR on GitHub
+      </Link>
+      <button type="reset" class="btn" id="builder-reset">
+        Reset fields
+      </button>
+    </div>
+    <p id="builder-status" class="builder-status" role="status"></p>
+  </form>
+</details>
+
+<script>
+  import {
+    buildListingDraft,
+    slugifyListingName,
+    type ListingDraftInput,
+  } from "../lib/listing-builder"
+
+  const details = document.querySelector<HTMLDetailsElement>("#builder")!
+  const repoUrl = details.dataset.repo || "https://github.com/freeapilist/freeapilist"
+  const form = details.querySelector<HTMLFormElement>("#builder-form")!
+  const nameInput = form.elements.namedItem("name") as HTMLInputElement
+  const slugInput = form.elements.namedItem("slug") as HTMLInputElement
+  const categorySelect = form.elements.namedItem("category") as HTMLSelectElement
+  const filenameLabel = details.querySelector<HTMLElement>("#builder-filename")!
+  const previewField = details.querySelector<HTMLTextAreaElement>("#builder-json-preview")!
+  const errorBox = details.querySelector<HTMLElement>("#builder-errors")!
+  const statusLine = details.querySelector<HTMLElement>("#builder-status")!
+  const copyButton = details.querySelector<HTMLButtonElement>("#builder-copy")!
+  const prLink = details.querySelector<HTMLAnchorElement>("#builder-pr-link")!
+
+  const allowedCategories = new Set(
+    [...categorySelect.options].map((opt) => opt.value).filter(Boolean),
+  )
+
+  let slugTouched = false
+  let showErrors = false
+
+  function readInput(): ListingDraftInput {
+    const data = new FormData(form)
+    const str = (key: string) => String(data.get(key) ?? "")
+    return {
+      name: str("name"),
+      slug: str("slug"),
+      provider: str("provider"),
+      category: str("category"),
+      description: str("description"),
+      summary: str("summary"),
+      auth: str("auth") || "none",
+      commercial: str("commercial") || "unknown",
+      quotaLimit: str("quotaLimit"),
+      quotaPeriod: str("quotaPeriod") || "day",
+      allowance: str("allowance"),
+      terms: str("terms"),
+      docs: str("docs"),
+      source: str("source"),
+      endpoints: str("endpoints"),
+      tags: str("tags"),
+    }
+  }
+
+  function sync() {
+    const result = buildListingDraft(readInput(), {
+      categories: allowedCategories,
+      repoUrl,
+    })
+
+    filenameLabel.textContent = result.filename
+    previewField.value = result.ok ? result.json : result.previewJson
+
+    for (const el of form.querySelectorAll<HTMLElement>("[name]")) {
+      el.removeAttribute("aria-invalid")
+    }
+
+    if (result.ok) {
+      prLink.href = result.githubUrl
+      errorBox.hidden = true
+      errorBox.replaceChildren()
+      if (showErrors) {
+        statusLine.textContent = "Listing JSON passes schema checks and is ready to open on GitHub."
+      }
+    } else {
+      prLink.href = repoUrl + "/new/main/data/apis"
+      if (showErrors) {
+        for (const err of result.errors) {
+          const field = form.elements.namedItem(err.field)
+          if (field instanceof HTMLElement) field.setAttribute("aria-invalid", "true")
+        }
+        const heading = document.createElement("strong")
+        heading.textContent = `Fix ${result.errors.length} ${result.errors.length === 1 ? "field" : "fields"} before opening GitHub:`
+        const list = document.createElement("ul")
+        for (const err of result.errors) {
+          const item = document.createElement("li")
+          item.textContent = err.message
+          list.append(item)
+        }
+        errorBox.replaceChildren(heading, list)
+        errorBox.hidden = false
+        statusLine.textContent = ""
+      } else {
+        errorBox.hidden = true
+        errorBox.replaceChildren()
+      }
+    }
+
+    return result
+  }
+
+  nameInput.addEventListener("input", () => {
+    if (!slugTouched) {
+      slugInput.value = slugifyListingName(nameInput.value)
+    }
+    sync()
+  })
+
+  slugInput.addEventListener("input", () => {
+    slugTouched =
+      slugInput.value.trim().length > 0 && slugInput.value !== slugifyListingName(nameInput.value)
+    sync()
+  })
+
+  form.addEventListener("input", (event) => {
+    if (event.target === nameInput || event.target === slugInput) return
+    sync()
+  })
+  form.addEventListener("change", sync)
+
+  form.addEventListener("reset", () => {
+    slugTouched = false
+    showErrors = false
+    statusLine.textContent = ""
+    requestAnimationFrame(sync)
+  })
+
+  prLink.addEventListener("click", (event) => {
+    showErrors = true
+    const result = sync()
+    if (!result.ok) {
+      event.preventDefault()
+      const firstInvalid = form.elements.namedItem(result.errors[0].field)
+      if (firstInvalid instanceof HTMLElement) firstInvalid.focus()
+    }
+  })
+
+  copyButton.addEventListener("click", async () => {
+    showErrors = true
+    const result = sync()
+    if (!result.ok) {
+      const firstInvalid = form.elements.namedItem(result.errors[0].field)
+      if (firstInvalid instanceof HTMLElement) firstInvalid.focus()
+      return
+    }
+    try {
+      await navigator.clipboard.writeText(result.json + "\n")
+      statusLine.textContent = `Copied ${result.filename} JSON to clipboard.`
+    } catch {
+      previewField.focus()
+      previewField.select()
+      statusLine.textContent = "JSON selected. Copy it with your keyboard or device menu."
+    }
+  })
+
+  function openFromHashOrTrigger(focusField = false) {
+    details.open = true
+    sync()
+    if (focusField) nameInput.focus()
+  }
+
+  if (location.hash === "#builder") openFromHashOrTrigger()
+  window.addEventListener("hashchange", () => {
+    if (location.hash === "#builder") openFromHashOrTrigger(true)
+  })
+
+  for (const trigger of document.querySelectorAll<HTMLAnchorElement>("[data-open-builder]")) {
+    trigger.addEventListener("click", (event) => {
+      event.preventDefault()
+      history.replaceState(null, "", "#builder")
+      openFromHashOrTrigger(true)
+      details.scrollIntoView({ behavior: "smooth", block: "start" })
+    })
+  }
+
+  details.addEventListener("toggle", () => {
+    if (details.open) sync()
+  })
+  sync()
+</script>
+
+<style>
+  details {
+    scroll-margin-top: 6rem;
+    margin-bottom: 18px;
+  }
+  summary {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    cursor: pointer;
+    font-size: 1.08rem;
+    letter-spacing: -0.025em;
+    font-weight: 630;
+  }
+  summary :global(svg) {
+    color: var(--accent);
+    flex: none;
+  }
+  summary :global(svg:last-child) {
+    margin-left: auto;
+  }
+  details[open] summary :global(svg:last-child) {
+    transform: rotate(180deg);
+  }
+  p code {
+    display: inline;
+    padding: 2px 6px;
+    margin: 0;
+    font-size: 0.85rem;
+  }
+  form {
+    display: grid;
+    gap: 16px;
+  }
+  .builder-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .builder-grid.three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  small {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.82rem;
+    font-weight: 420;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+  [aria-invalid="true"] {
+    border-color: #c93b57 !important;
+    background: #fffafb !important;
+  }
+  .builder-errors:not([hidden]) {
+    padding: 13px 16px;
+    border-radius: 10px;
+    border: 1px solid #f1c4cd;
+    background: #fff5f7;
+    color: #9f1d35;
+    font-size: 13.5px;
+  }
+  .builder-errors :global(ul) {
+    margin: 8px 0 0;
+    padding-left: 18px;
+    display: grid;
+    gap: 4px;
+  }
+  .preview-box {
+    border: 1px solid var(--edge);
+    border-radius: 11px;
+    background: var(--side);
+    padding: 12px 14px 14px;
+    min-width: 0;
+  }
+  .preview-head {
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+  .preview-head label {
+    font-size: 13.5px;
+    font-weight: 610;
+    overflow-wrap: anywhere;
+  }
+  #builder-filename {
+    font-family: ui-monospace, monospace;
+    color: #25457c;
+  }
+  #builder-json-preview {
+    margin-top: 0;
+    background: var(--paper);
+    color: #25457c;
+    font:
+      12.5px/1.5 ui-monospace,
+      monospace;
+    overflow-wrap: anywhere;
+  }
+  .builder-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+  }
+  .builder-status {
+    margin: 0 !important;
+    font-size: 13.5px !important;
+    color: var(--green) !important;
+  }
+  .builder-status:empty {
+    display: none;
+  }
+  @media (max-width: 720px) {
+    .builder-grid,
+    .builder-grid.three {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .builder-actions :global(.btn) {
+      width: 100%;
+    }
+  }
+</style>
