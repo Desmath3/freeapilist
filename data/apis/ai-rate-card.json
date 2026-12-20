@@ -3,17 +3,17 @@
   "name": "AI Rate Card",
   "provider": "AI Rate Card",
   "category": "ai",
-  "description": "Compare model prices and provider offers across AI services.",
+  "description": "Compare model prices and provider offers across AI services via REST API or a free remote MCP server.",
   "auth": "none",
   "commercial": "allowed",
   "quota": {
     "limit": 60,
     "period": "minute"
   },
-  "terms": "Public access allows 60 requests per minute with up to 50 rows per page and no daily cap. A free personal key raises the limit to 120 per minute. Credit and link to AI Rate Card under CC BY 4.0.",
+  "terms": "Public REST API and remote MCP server (https://airatecard.com/mcp) allow 60 requests per minute with up to 50 rows per page and no daily cap. A free personal key raises the limit to 120 per minute. Under CC BY 4.0, credit AI Rate Card and link to the specific card or page the data came from.",
   "docs": "https://airatecard.com/en/docs",
   "source": "https://airatecard.com/en/docs",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-20",
   "endpoints": [
     "GET /v1/offers",
     "GET /v1/models"
@@ -22,6 +22,7 @@
     "model prices",
     "llm",
     "costs",
-    "providers"
+    "providers",
+    "mcp"
   ]
 }
