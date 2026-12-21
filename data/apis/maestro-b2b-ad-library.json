@@ -1,0 +1,30 @@
+{
+  "slug": "maestro-b2b-ad-library",
+  "name": "Maestro B2B Ad Library",
+  "provider": "Maestro",
+  "category": "business",
+  "summary": "Search B2B LinkedIn & Meta ads, copy and visuals.",
+  "description": "Search and filter B2B LinkedIn and Meta ads by advertiser, copy, semantic meaning, visual similarity, video transcript or landing page over REST or MCP.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free search; 30 visual/min & 500/day",
+  "terms": "Public read-only search and research across the REST API (https://library.maestrogtm.com) and remote MCP server (https://library.maestrogtm.com/mcp) require no account, API key or billing setup. Paginated search returns up to 50 records per page with no general numeric cap published for keyword searches; visual searches are limited to 30 per minute and 500 per day. Saving boards and tracking brands require a free personal bearer key after signing in. Commercial reuse rights for third-party advertiser creative are unspecified, and advertiser content is untrusted source material.",
+  "docs": "https://maestrogtm.com/b2b-ad-library/connect/",
+  "source": "https://maestrogtm.com/b2b-ad-library/connect/#know",
+  "reviewed": "2026-12-21",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/ads/{id}",
+    "GET /api/v1/advertisers",
+    "GET /api/v1/collections",
+    "GET /api/v1/visual-search"
+  ],
+  "tags": [
+    "b2b marketing",
+    "ad library",
+    "advertising",
+    "competitor research",
+    "mcp"
+  ]
+}
