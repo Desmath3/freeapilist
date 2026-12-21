@@ -1,0 +1,32 @@
+{
+  "slug": "b2b-influencers",
+  "name": "B2B Influencers",
+  "provider": "B2B Influencers",
+  "category": "business",
+  "summary": "B2B creators, newsletters, podcasts & sponsors.",
+  "description": "Search B2B creators on LinkedIn, YouTube and X alongside newsletters, podcasts, brand sponsorships and monthly sponsorship rankings.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free, no key",
+  "terms": "Read-only REST API, bulk JSON exports and remote MCP server (https://b2binfluencer.marketing/mcp) require no API key, account or billing setup and publish no fixed numeric request quota (paginated endpoints return up to 50 items per request). People and AI agents may read, search and cite pages and data files with a link back to the cited page; bulk resale of the content is prohibited, and callers should check original sources before relying on AI-assisted summaries.",
+  "docs": "https://b2binfluencer.marketing/for-agents/",
+  "source": "https://b2binfluencer.marketing/terms/",
+  "reviewed": "2026-12-21",
+  "endpoints": [
+    "GET /api/creators",
+    "GET /api/brands",
+    "GET /api/publications",
+    "GET /api/topics",
+    "GET /api/sponsorship-index"
+  ],
+  "tags": [
+    "b2b marketing",
+    "influencers",
+    "creators",
+    "newsletters",
+    "podcasts",
+    "sponsorships",
+    "mcp"
+  ]
+}
