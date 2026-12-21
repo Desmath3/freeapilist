@@ -1,0 +1,28 @@
+{
+  "slug": "card-weather",
+  "name": "Card Weather",
+  "provider": "Zveno",
+  "category": "finance",
+  "description": "Look up dated, sourced rules for crypto debit cards, such as fees, FX costs, cashback, limits and countries, each with its source link and a truth label.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free, no key, fair use",
+  "terms": "Free for everyone with no account or key. Reuse, including in apps and AI assistants, is allowed if you link to https://cardweather.com and keep each fact's label, source and date. Use the service at a normal pace; heavy callers get HTTP 429. Facts only, not financial advice.",
+  "docs": "https://mcp.cardweather.com/docs",
+  "source": "https://cardweather.com/terms.html",
+  "reviewed": "2026-12-20",
+  "endpoints": [
+    "GET /v1/cards",
+    "GET /v1/cards/{card}/rules",
+    "GET /v1/changes"
+  ],
+  "tags": [
+    "crypto",
+    "debit cards",
+    "fees",
+    "cashback",
+    "mcp"
+  ],
+  "summary": "Sourced crypto debit card rules."
+}
