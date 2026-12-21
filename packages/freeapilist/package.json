@@ -1,0 +1,42 @@
+{
+  "name": "freeapilist",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and Model Context Protocol (MCP) server to search, filter, and compare 1,600+ verified free and public APIs from FreeAPIList.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "freeapilist": "./cli.mjs"
+  },
+  "exports": {
+    ".": "./lib.mjs",
+    "./mcp": "./mcp.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "lib.mjs",
+    "mcp.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "homepage": "https://freeapilist.dev/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/freeapilist/freeapilist.git",
+    "directory": "packages/freeapilist"
+  },
+  "bugs": {
+    "url": "https://github.com/freeapilist/freeapilist/issues"
+  },
+  "keywords": [
+    "free-apis",
+    "public-apis",
+    "api-directory",
+    "api-discovery",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "cli"
+  ]
+}

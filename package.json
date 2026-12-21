@@ -17,9 +17,9 @@
     "stage": "python3 scripts/stage.py",
     "launch:check": "node scripts/launch.mjs",
     "paypal:plans": "node --experimental-strip-types scripts/paypal-plans.mjs",
-    "format": "prettier --write src tests/*.ts scripts/*.mjs workers/sponsor-webhook/*.ts *.ts *.mjs",
-    "lint": "eslint --max-warnings 0 src tests scripts workers *.ts *.mjs",
-    "format:check": "prettier --check src tests/*.ts scripts/*.mjs workers/sponsor-webhook/*.ts *.ts *.mjs"
+    "format": "prettier --write src tests/*.ts scripts/*.mjs workers/sponsor-webhook/*.ts packages/freeapilist/*.mjs *.ts *.mjs",
+    "lint": "eslint --max-warnings 0 src tests scripts workers packages *.ts *.mjs",
+    "format:check": "prettier --check src tests/*.ts scripts/*.mjs workers/sponsor-webhook/*.ts packages/freeapilist/*.mjs *.ts *.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.1",

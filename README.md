@@ -98,6 +98,18 @@ curl -fsSL https://freeapilist.dev/api/v1/apis.json |
 
 See the [field definitions](CONTRIBUTING.md#edit-a-listing) and the [API page template](src/pages/api/%5Bslug%5D.astro).
 
+### CLI and MCP server
+
+[`packages/freeapilist`](packages/freeapilist/README.md) provides a zero-dependency Node.js CLI and a Model Context Protocol (`stdio`) server backed by `/api/v1/apis.json`:
+
+```sh
+node packages/freeapilist/cli.mjs search forecast --category weather --no-key
+node packages/freeapilist/cli.mjs show open-meteo
+node packages/freeapilist/cli.mjs categories
+```
+
+To expose `search_free_apis`, `get_free_api`, `list_api_categories` and `build_listing_submission_url` to Claude Code, Cursor, Windsurf or Antigravity, point an MCP `stdio` entry at `node /path/to/freeapilist/packages/freeapilist/cli.mjs mcp` (or `npx -y freeapilist mcp` once published to npm).
+
 ### How we review APIs
 
 APIs qualify if they offer ongoing free access or a recurring free allowance. Time-limited trials and one-time credits don’t qualify. For each listing, we check the provider’s documentation, test public endpoints where possible and record the review date.

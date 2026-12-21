@@ -1,5 +1,5 @@
 ---
-import { ChevronDown, Copy, FileJson } from "@lucide/astro"
+import { ChevronDown, Copy, FileCode } from "@lucide/astro"
 import Github from "./Github.astro"
 import Link from "./Link.astro"
 import { repo } from "../lib/catalog"
@@ -22,7 +22,7 @@ const commercialOptions: { value: keyof typeof useLabels; label: string }[] = [
 
 <details class="panel" id="builder" data-repo={repo}>
   <summary>
-    <FileJson size={21} aria-hidden="true" />
+    <FileCode size={21} aria-hidden="true" />
     Build a pre-filled JSON pull request
     <ChevronDown size={19} aria-hidden="true" />
   </summary>
