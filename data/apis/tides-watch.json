@@ -10,12 +10,15 @@
     "limit": 100,
     "period": "day"
   },
-  "terms": "Free keys are for testing and personal projects. Display the returned source credits and state that estimates are unsuitable for navigation or safety decisions.",
+  "terms": "Free keys (100 requests/day, no card) are for testing and personal projects; commercial use is allowed on the paid Unlimited plan (€49/month or €490/year). Display the returned source credits and state that estimates are unsuitable for navigation or safety decisions.",
   "docs": "https://tides.watch/api/",
   "source": "https://tides.watch/api/terms/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-21",
   "endpoints": [
-    "GET /v1/tides"
+    "GET /v1/tides",
+    "GET /v1/heights",
+    "GET /v1/stations",
+    "GET /widget/v1/search"
   ],
   "tags": [
     "tide predictions",
