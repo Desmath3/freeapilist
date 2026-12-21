@@ -1,0 +1,31 @@
+{
+  "slug": "gcc-car-deals-open-data",
+  "name": "GCC Car Deals Open Data",
+  "provider": "GCC Car Deals",
+  "category": "open-data",
+  "summary": "GCC car price, overpricing & depreciation CSVs.",
+  "description": "Compare advertised car prices, overpricing rates and three-year depreciation across Qatar, the UAE and Saudi Arabia through public CSV feeds.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Public CSV feeds, no key",
+  "terms": "Public CSV feeds require no API key, account or payment card and publish no fixed request quota. Commercial reuse is allowed under CC BY 4.0 with attribution and a link to GCC Car Deals. A separate paid valuation API covers additional dealer data.",
+  "docs": "https://gcccardeals.com/en-qa/insights/price-index",
+  "source": "https://gcccardeals.com/en-qa/insights/price-index",
+  "reviewed": "2026-12-21",
+  "endpoints": [
+    "GET /api/data/price-index",
+    "GET /api/data/overpricing-index",
+    "GET /api/data/gcc-3-year-depreciation"
+  ],
+  "tags": [
+    "open data",
+    "csv",
+    "car prices",
+    "vehicles",
+    "gcc",
+    "qatar",
+    "uae",
+    "saudi arabia"
+  ]
+}
