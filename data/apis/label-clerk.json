@@ -1,0 +1,32 @@
+{
+  "slug": "label-clerk",
+  "name": "Label Clerk",
+  "provider": "Label Clerk",
+  "category": "food",
+  "description": "Search 18 public FDA food ingredient and food-contact inventories (16,155 substance records, 5,553 linked documents and 742 parsed FDA GRAS response letters) through a REST API, an MCP server or the website. Unofficial and read-only.",
+  "summary": "FDA food ingredient and packaging inventories.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "1,000 calls/month free key; 30/day no key",
+  "terms": "Free access is recurring. Without a key, 30 calls a day and 10 a minute per IP address; a free API key gives 1,000 calls a month and 30 a minute. Each REST request or MCP tool call counts as one call. Free keys are for evaluation and personal projects; commercial use needs a paid plan, Pro at $29 a month or Team at $79 a month. No overage charges: at the limit the API returns HTTP 429. Unofficial; not affiliated with or endorsed by the FDA.",
+  "docs": "https://labelclerk.com/docs/",
+  "source": "https://labelclerk.com/billing/plans/",
+  "reviewed": "2026-12-21",
+  "endpoints": [
+    "GET /v1/substances",
+    "GET /v1/records/{dataset}/{record_id}",
+    "GET /v1/gras/{grn}",
+    "GET /v1/gras/{grn}/letters",
+    "GET /v1/datasets",
+    "GET /v1/changes",
+    "POST /mcp"
+  ],
+  "tags": [
+    "fda",
+    "food ingredients",
+    "gras",
+    "food contact substances",
+    "food additives"
+  ]
+}
