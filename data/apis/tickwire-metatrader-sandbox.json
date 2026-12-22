@@ -1,0 +1,30 @@
+{
+  "slug": "tickwire-metatrader-sandbox",
+  "name": "Tickwire MetaTrader Sandbox",
+  "provider": "Tickwire",
+  "category": "finance",
+  "summary": "Simulated MT4 and MT5 trading API sandbox.",
+  "description": "Test MetaTrader 4 and MetaTrader 5 account reads, simulated forex and gold quotes, and idempotent order workflows over REST, WebSocket or MCP.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free public sandbox; 10 req/s per account",
+  "terms": "Anonymous self-service signup (POST /v1/sandbox/signup) issues a sandbox key and simulated MT4 or MT5 account with no login, credit card, broker account or subscription, and sandbox usage is never billed. Limits are up to 5 accounts per sandbox, 10 requests per second per account (bursts of 20; HTTP 429 with Retry-After), 5 active sandbox keys, and anonymous signup caps of 5 sandboxes per hour and 10 per day per IP address. Anonymous sandboxes persist while active and delete after 7 days without an API call (excluding webhooks, pre-trade hooks, agent keys and risk-rule writes unless issued from a signed-in account). For simulated integration testing only; live MetaTrader accounts require a paid subscription ($12+/account/month after a 7-day trial).",
+  "docs": "https://tickwire.io/docs/",
+  "source": "https://tickwire.io/docs/sandbox/",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "POST /v1/sandbox/signup",
+    "GET /users/current/accounts/{account_id}/account-information",
+    "POST /users/current/accounts/{account_id}/trade",
+    "GET /users/current/accounts/{account_id}/positions"
+  ],
+  "tags": [
+    "metatrader",
+    "mt4",
+    "mt5",
+    "trading",
+    "sandbox",
+    "mcp"
+  ]
+}
