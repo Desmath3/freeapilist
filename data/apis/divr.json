@@ -1,0 +1,29 @@
+{
+  "slug": "divr",
+  "name": "Divr API",
+  "provider": "Divr",
+  "category": "finance",
+  "summary": "Sourced dividends, share prices & earnings data.",
+  "description": "Read dividends, share prices and results calendars for listed companies, with each figure sourced.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "terms": "Free API key created with a free Divr account (no payment card) provides 50 requests per day covering dividends for the last paid year and next 12 months. Free and Pro (€3.99/month, up to 1,000 requests/day for annual accounts, results and ratios) are for your own use; redistributing data or showing it to third parties requires a Business plan.",
+  "docs": "https://api.divr.es/docs",
+  "source": "https://api.divr.es/precios",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /v1/market/quote",
+    "GET /v1/market/dividends",
+    "GET /v1/earnings"
+  ],
+  "tags": [
+    "stocks",
+    "dividends",
+    "earnings calendar",
+    "spain"
+  ]
+}

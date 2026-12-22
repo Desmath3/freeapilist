@@ -1,0 +1,29 @@
+{
+  "slug": "verifieddose",
+  "name": "VerifiedDose",
+  "provider": "VerifiedDose",
+  "category": "health",
+  "summary": "Dated US GLP-1 telehealth prices under CC BY 4.0.",
+  "description": "Read dated US GLP-1 telehealth drug prices, provider listings and expiring offers verified from each provider's own page.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free, no key, reasonable use",
+  "terms": "Read-only public API with open CORS, no API key, no sign-up and no fixed request quota (reasonable use requested). Data is licensed under CC BY 4.0, allowing commercial reuse with attribution and a link to https://verifieddose.com. Price data only, not medical advice.",
+  "docs": "https://verifieddose.com/data/",
+  "source": "https://verifieddose.com/api/v1/openapi.json",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /api/v1/prices/",
+    "GET /api/v1/providers/",
+    "GET /api/v1/offers-ending/"
+  ],
+  "tags": [
+    "glp-1",
+    "telehealth",
+    "drug prices",
+    "semaglutide",
+    "healthcare",
+    "open data"
+  ]
+}
