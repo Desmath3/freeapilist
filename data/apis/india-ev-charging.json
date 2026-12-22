@@ -1,7 +1,7 @@
 {
   "slug": "india-ev-charging",
   "name": "India EV Charging Station API",
-  "provider": "India EV Charging Station API",
+  "provider": "Shrinivas Nemagoudar",
   "category": "transport",
   "description": "Browse electric vehicle charging stations across India by location and station features.",
   "auth": "none",

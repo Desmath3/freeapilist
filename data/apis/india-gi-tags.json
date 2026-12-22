@@ -1,7 +1,7 @@
 {
   "slug": "india-gi-tags",
   "name": "India GI Tags API",
-  "provider": "India GI Tags API",
+  "provider": "Shrinivas Nemagoudar",
   "category": "government",
   "description": "Compare geographical indication totals across Indian states and categories.",
   "auth": "none",

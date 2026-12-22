@@ -1,0 +1,26 @@
+{
+  "slug": "india-isro-missions",
+  "name": "India ISRO Missions API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "science",
+  "description": "Browse ISRO launches, spacecraft and launch vehicles.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the Indian Space Research Organisation (ISRO).",
+  "docs": "https://india-isro-missions-api.vercel.app/docs",
+  "source": "https://india-isro-missions-api.vercel.app/",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /v1/launches",
+    "GET /v1/spacecraft",
+    "GET /v1/vehicles"
+  ],
+  "tags": [
+    "india",
+    "isro",
+    "space",
+    "launches"
+  ]
+}

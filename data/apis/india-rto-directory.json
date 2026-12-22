@@ -1,0 +1,26 @@
+{
+  "slug": "india-rto-directory",
+  "name": "India RTO Directory API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "transport",
+  "description": "Look up Indian Regional Transport Offices and parse vehicle number plates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the Ministry of Road Transport and Highways, Parivahan Analytics.",
+  "docs": "https://rto-directory-api.vercel.app/docs",
+  "source": "https://rto-directory-api.vercel.app/",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /v1/rto/states",
+    "GET /v1/rto/lookup/{code}",
+    "GET /v1/rto/search"
+  ],
+  "tags": [
+    "india",
+    "rto",
+    "vehicle registration",
+    "transport"
+  ]
+}

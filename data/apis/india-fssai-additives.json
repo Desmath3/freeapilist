@@ -1,0 +1,25 @@
+{
+  "slug": "india-fssai-additives",
+  "name": "India FSSAI Food Additives API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "food",
+  "description": "Check which food additives India's food regulator permits in each food category.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the Food Safety and Standards Authority of India (FSSAI).",
+  "docs": "https://india-fssai-additives-api.vercel.app/docs",
+  "source": "https://india-fssai-additives-api.vercel.app/",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /v1/additives",
+    "GET /v1/categories"
+  ],
+  "tags": [
+    "india",
+    "food additives",
+    "fssai",
+    "ins"
+  ]
+}

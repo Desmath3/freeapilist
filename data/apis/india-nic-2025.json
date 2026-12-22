@@ -1,0 +1,26 @@
+{
+  "slug": "india-nic-2025",
+  "name": "India NIC 2025 API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "business",
+  "description": "Look up Indian industry classification codes and map NIC 2008 to NIC 2025.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the Ministry of Statistics and Programme Implementation (MoSPI).",
+  "docs": "https://india-nic-2025-api.vercel.app/docs",
+  "source": "https://india-nic-2025-api.vercel.app/",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /v1/nic2025",
+    "GET /v1/crosswalk",
+    "GET /v1/sections"
+  ],
+  "tags": [
+    "india",
+    "nic",
+    "industry codes",
+    "classification"
+  ]
+}

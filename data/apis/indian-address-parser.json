@@ -1,0 +1,25 @@
+{
+  "slug": "indian-address-parser",
+  "name": "Indian Address Parser API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "data-validation",
+  "description": "Split Indian postal addresses into parts and check PIN codes against India Post data.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the India Post PIN code directory on data.gov.in under GODL-India.",
+  "docs": "https://indian-address-parser-api.vercel.app/docs",
+  "source": "https://indian-address-parser-api.vercel.app/",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /v1/parse",
+    "GET /v1/pincode/{pincode}"
+  ],
+  "tags": [
+    "india",
+    "address",
+    "pin code",
+    "validation"
+  ]
+}

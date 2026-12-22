@@ -1,7 +1,7 @@
 {
   "slug": "indian-msp-benchmarks",
   "name": "Indian MSP Benchmarks",
-  "provider": "India MSP API",
+  "provider": "Shrinivas Nemagoudar",
   "category": "government",
   "description": "Find Indian minimum support prices by crop and agricultural season.",
   "auth": "none",

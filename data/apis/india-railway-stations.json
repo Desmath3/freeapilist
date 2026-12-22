@@ -1,0 +1,26 @@
+{
+  "slug": "india-railway-stations",
+  "name": "India Railway Stations API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "transport",
+  "description": "Look up Indian railway station codes, zones and coordinates.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit DataMeet Railways (CC0), IamYVJ Indian Railway Stations (MIT), Wikidata and Natural Earth.",
+  "docs": "https://india-railway-stations-api.vercel.app/docs",
+  "source": "https://india-railway-stations-api.vercel.app/",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /v1/stations",
+    "GET /v1/stations/{code}",
+    "GET /v1/zones"
+  ],
+  "tags": [
+    "india",
+    "railway",
+    "stations",
+    "transport"
+  ]
+}

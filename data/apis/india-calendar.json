@@ -1,7 +1,7 @@
 {
   "slug": "india-calendar",
   "name": "India Calendar API",
-  "provider": "India Calendar API",
+  "provider": "Shrinivas Nemagoudar",
   "category": "calendar",
   "description": "Find gazetted and restricted holidays for India’s central and state governments.",
   "auth": "none",

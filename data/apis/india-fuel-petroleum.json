@@ -1,0 +1,26 @@
+{
+  "slug": "india-fuel-petroleum",
+  "name": "India Fuel Prices & Petroleum API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "open-data",
+  "description": "Get daily petrol and diesel prices for four Indian metros and monthly petroleum statistics.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the Petroleum Planning and Analysis Cell (PPAC).",
+  "docs": "https://india-petroleum-api.vercel.app/docs",
+  "source": "https://india-petroleum-api.vercel.app/",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /v1/prices/latest",
+    "GET /v1/prices",
+    "GET /v1/consumption"
+  ],
+  "tags": [
+    "india",
+    "petrol",
+    "diesel",
+    "fuel prices"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "india-nsqf-qualifications",
+  "name": "India NSQF Qualifications API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "jobs",
+  "description": "Search Indian skill qualifications by sector, level and awarding body.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the National Qualifications Register, NCVET.",
+  "docs": "https://india-nsqf-api.vercel.app/docs",
+  "source": "https://india-nsqf-api.vercel.app/",
+  "reviewed": "2026-12-22",
+  "endpoints": [
+    "GET /v1/qualifications",
+    "GET /v1/sectors",
+    "GET /v1/levels"
+  ],
+  "tags": [
+    "india",
+    "skills",
+    "qualifications",
+    "nsqf"
+  ]
+}
