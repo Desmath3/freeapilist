@@ -10,10 +10,10 @@
     "limit": 120,
     "period": "minute"
   },
-  "terms": "No account or key is required. The anonymous rate limit has no monthly cap. Calculations are estimates.",
+  "terms": "No account or key is required for the calculation and reference endpoints at 120 requests per minute with no monthly cap. An optional free API key keeps 120 requests per minute with a 100,000 monthly cap, and a paid Pro key raises the limit to 1,200 requests per minute. Calculations are estimates.",
   "docs": "https://www.usmortgagecalc.com/developers/api",
   "source": "https://www.usmortgagecalc.com/developers/api",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-22",
   "endpoints": [
     "GET /api/v1/states",
     "GET /api/v1/assumptions"

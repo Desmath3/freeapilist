@@ -1,19 +1,19 @@
 {
   "category": "cryptocurrency",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-22",
   "auth": "none",
-  "commercial": "restricted",
+  "commercial": "allowed",
   "quota": {
-    "limit": 240,
+    "limit": 1200,
     "period": "minute"
   },
   "slug": "cryptokeyhole",
   "name": "CryptoKeyhole",
   "provider": "CryptoKeyhole",
-  "description": "Read historical crypto charts and sentiment scores in JSON or CSV.",
-  "terms": "Personal use of free charts needs no key. The limit is 240 requests per minute per IP. Credit CryptoKeyhole and link to the source chart. Commercial use of derived series needs a separate plan.",
+  "description": "Read on-chain and market charts for Bitcoin, Ethereum and other coins, plus a Fear & Greed Index, in JSON or CSV.",
+  "terms": "Free charts need no key. The limit is 1,200 requests per minute per IP. Their data is CC BY 4.0, commercial use included: credit CryptoKeyhole and link to the source chart. Raw exchange data and samples of paid charts are not covered, and commercial use of paid-plan data needs the API & Team plan.",
   "docs": "https://cryptokeyhole.com/data-access/",
-  "source": "https://cryptokeyhole.com/data-access/",
+  "source": "https://cryptokeyhole.com/terms/",
   "endpoints": [
     "GET /api/v1/series",
     "GET /api/v1/fear-and-greed"

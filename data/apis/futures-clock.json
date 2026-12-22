@@ -5,14 +5,17 @@
   "category": "finance",
   "description": "Look up futures contract specifications and exchange session schedules.",
   "auth": "none",
-  "commercial": "unknown",
+  "commercial": "allowed",
   "quota": null,
-  "terms": "Public JSON and CSV datasets need no key. Credit Futures Clock when reusing its compilation. Exchange source materials have separate rights. The files exclude price quotes.",
+  "terms": "Public JSON and CSV datasets need no key and have no fixed quota; for production use, include a contact in the User-Agent header. Commercial use is allowed with attribution to futuresclock.com for the compilation; exchange source materials remain with their publishers. The files exclude price quotes.",
   "docs": "https://futuresclock.com/en/data/",
   "source": "https://futuresclock.com/en/data-methodology/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-22",
   "endpoints": [
-    "GET /data/contracts.json"
+    "GET /data/contracts.json",
+    "GET /data/expiries.json",
+    "GET /data/trading-hours.json",
+    "GET /data/china-access.json"
   ],
   "tags": [
     "futures",

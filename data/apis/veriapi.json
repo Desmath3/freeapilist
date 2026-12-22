@@ -2,22 +2,29 @@
   "slug": "veriapi",
   "name": "VeriApi.Pro",
   "provider": "VeriApi.Pro",
-  "category": "finance",
-  "description": "Look up Turkish lira rates for selected currencies and query other Turkish reference datasets.",
+  "category": "open-data",
+  "description": "Query Turkish weather, earthquakes, prayer times, exchange rates, public holidays, provinces, tax/payroll, IBAN validation and fuel prices under one API key.",
   "auth": "key",
-  "commercial": "restricted",
+  "commercial": "allowed",
   "quota": null,
   "allowance": "500 request units / day",
-  "terms": "The free key covers testing, personal projects, students and small sites. It includes 500 weighted units per day and 20 requests per minute. Credit VeriApi.Pro where you show the data. Commercial-scale use requires a paid plan.",
+  "terms": "Free plan includes 500 request units per day, 20 requests per minute and 1 API key (one-click renewal every 90 days; some endpoints are paid-only). Commercial use is allowed within free limits (one free account per person or company, no SLA); visible VeriApi.Pro attribution is requested but not enforced. Paid plans add higher quotas, all endpoints and an SLA.",
   "docs": "https://veriapi.pro/dokumantasyon",
   "source": "https://veriapi.pro/fiyatlar",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-22",
   "endpoints": [
-    "GET /v1/doviz"
+    "GET /v1/doviz",
+    "GET /v1/hava",
+    "GET /v1/deprem/son",
+    "GET /v1/namaz",
+    "GET /v1/takvim/tatiller"
   ],
   "tags": [
     "turkey",
     "turkish lira",
-    "currency rates"
+    "currency rates",
+    "weather",
+    "earthquakes",
+    "open data"
   ]
 }
