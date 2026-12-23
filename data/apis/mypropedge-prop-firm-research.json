@@ -1,0 +1,27 @@
+{
+  "slug": "mypropedge-prop-firm-research",
+  "name": "MyPropEdge Prop Firm Research API",
+  "provider": "MyPropEdge",
+  "category": "finance",
+  "description": "Compare prop trading firm rules, fees, payouts, drawdown models, and trader protection data.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Keyless public research dataset endpoints. No signup, card or API key is required. Abuse-protection rate limits apply. Commercial redistribution terms are not yet stated, so check the provider before reuse.",
+  "docs": "https://edge.mypropguard.io/ai",
+  "source": "https://edge.mypropguard.io/ai",
+  "reviewed": "2026-12-23",
+  "endpoints": [
+    "GET /research/prop-firm-rules-statistics.json",
+    "GET /prop-firm-pass-rates.json",
+    "GET /fast-payout-prop-firms.json",
+    "GET /trailing-drawdown-prop-firms.json"
+  ],
+  "tags": [
+    "prop trading",
+    "trading firms",
+    "risk management",
+    "challenge rules"
+  ],
+  "summary": "Prop-firm rules, payouts and risk data."
+}
