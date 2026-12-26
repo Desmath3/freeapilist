@@ -8,10 +8,10 @@
   "commercial": "allowed",
   "quota": null,
   "allowance": "500 credits per month",
-  "terms": "The free balance renews monthly. Club lists cost one credit and standings cost two. Commercial applications may use derived results without reselling raw data.",
+  "terms": "Club lists cost one credit and standings cost two. The free balance tops back up to 500 credits each month without rolling over unused credits, and free accounts cover the latest two seasons while older seasons require a paid plan or credit top-up. Limit calls to 60 a minute, or ten below 100 credits. Commercial applications may use derived results without reselling raw data.",
   "docs": "https://strikerapi.com/docs",
   "source": "https://strikerapi.com/pricing",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-25",
   "endpoints": [
     "POST /v1/list_teams",
     "POST /v1/get_standings"
