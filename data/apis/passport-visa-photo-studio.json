@@ -1,0 +1,25 @@
+{
+  "slug": "passport-visa-photo-studio",
+  "name": "Passport Visa Photo Studio API",
+  "provider": "Passport Visa Photo Studio",
+  "category": "open-data",
+  "description": "Download passport, visa and ID photo requirements as JSON or CSV, with a source link and review date on each record.",
+  "summary": "Passport, visa and ID photo requirements data",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "An independent compilation covering selected countries, not a government source. The JSON and CSV files need no key or sign-up and are CC BY 4.0: commercial reuse is allowed if you give credit, link the licence and mark your changes. Linked source pages stay under their owners' terms. The API reference states no request count for these files. Check the source linked in each record before submitting a photo. The OpenAPI file also describes a health check and endpoints for the site's own editor, which are not part of this listing.",
+  "docs": "https://passportvisaphotostudio.com/api-docs",
+  "source": "https://passportvisaphotostudio.com/api-docs",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /data/document-photo-requirements.json",
+    "GET /data/document-photo-requirements.csv"
+  ],
+  "tags": [
+    "passport photos",
+    "visa photos",
+    "photo requirements",
+    "open data"
+  ]
+}
