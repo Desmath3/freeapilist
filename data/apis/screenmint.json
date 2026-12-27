@@ -1,0 +1,23 @@
+{
+  "slug": "screenmint",
+  "name": "Screenmint",
+  "provider": "Plexsicity",
+  "category": "development",
+  "description": "Capture public web pages as hosted screenshots or short scrolling videos and render dynamic Open Graph social preview images over a JSON REST API.",
+  "summary": "Web page screenshots, scrolling videos and OG cards",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 render credits / month",
+  "terms": "Free accounts receive 100 render credits each UTC calendar month without a credit card, capped at 10 requests per minute, 1 concurrent render, 1280x1280 resolution and 5-second scrolling videos. Fresh screenshots and Open Graph cards use 1 credit, videos use 1 credit per 2 seconds, and cached hits use 0 credits. Smooth frame-by-frame video requires a paid plan, and reselling raw access requires written consent.",
+  "docs": "https://screenmint.dev/docs",
+  "source": "https://screenmint.dev/pricing",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "POST /v1/screenshot",
+    "POST /v1/video",
+    "POST /v1/og",
+    "GET /v1/usage"
+  ],
+  "tags": ["screenshots", "open graph", "video rendering", "headless browser"]
+}
