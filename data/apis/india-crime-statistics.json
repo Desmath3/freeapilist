@@ -1,0 +1,26 @@
+{
+  "slug": "india-crime-statistics",
+  "name": "India Crime Statistics API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "government",
+  "description": "Look up official Indian crime, cybercrime and missing-person figures by state.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the National Crime Records Bureau (NCRB) via data.gov.in under GODL-India.",
+  "docs": "https://india-crime-statistics-api.vercel.app/docs",
+  "source": "https://india-crime-statistics-api.vercel.app/docs",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /v1/states",
+    "GET /v1/cybercrime",
+    "GET /v1/missing-persons"
+  ],
+  "tags": [
+    "india",
+    "crime",
+    "ncrb",
+    "statistics"
+  ]
+}
