@@ -1,0 +1,23 @@
+{
+  "slug": "shopblips",
+  "name": "Shopblips",
+  "provider": "Shopblips",
+  "category": "business",
+  "description": "Retrieve hourly and daily samples of newly verified Shopify storefronts with configured country, currency, domain and detected integrations over REST or remote MCP.",
+  "summary": "Hourly and daily verified Shopify store samples.",
+  "auth": "oauth",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Free hourly & daily store samples",
+  "terms": "Free Shopblips account with OAuth read scope includes ongoing hourly samples (up to 25 verified stores per published hour) and daily verified storefront samples, with full free lead details retained for 30 days and no fixed numeric request quota stated. Internal business research, prospecting and analysis are permitted; resale and commercial redistribution are prohibited. Paid 24-hour lists and Monthly Leads subscriptions are sold separately.",
+  "docs": "https://shopblips.com/docs/mcp/",
+  "source": "https://shopblips.com/terms/",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /v1/24-hour-list/account/free/hourly",
+    "GET /v1/24-hour-list/account/free/daily",
+    "POST /v1/24-hour-list/account/leads/search",
+    "POST /v1/24-hour-list/account/mcp"
+  ],
+  "tags": ["shopify", "ecommerce", "storefronts", "leads", "mcp"]
+}
