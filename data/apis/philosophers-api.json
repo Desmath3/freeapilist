@@ -1,0 +1,35 @@
+{
+  "slug": "philosophers-api",
+  "name": "Philosophers API",
+  "provider": "Philosophers",
+  "category": "books",
+  "description": "Query Western philosophers, sourced quotes with semantic search, mirrored public-domain ebooks, and synced audiobooks over REST, GraphQL, or remote MCP.",
+  "summary": "Philosophy quotes, ebooks, audiobooks, and MCP.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public access, no key",
+  "terms": "All read endpoints, GraphQL queries, and the remote Streamable HTTP MCP server are free to call with no API key or sign-up. No hard request quota is published; standard fair use applies. Check public-domain status in your jurisdiction when redistributing ebook or audiobook texts.",
+  "docs": "https://philosophersapi.com/",
+  "source": "https://philosophersapi.com/mcp",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /api/philosophers",
+    "GET /api/quotes/random",
+    "GET /api/quotes/semantic",
+    "GET /api/books/search",
+    "GET /api/books/{bookID}/text",
+    "GET /api/audiobooks/search",
+    "POST /graphql",
+    "POST /mcp"
+  ],
+  "tags": [
+    "philosophy",
+    "quotes",
+    "ebooks",
+    "audiobooks",
+    "project gutenberg",
+    "mcp",
+    "graphql"
+  ]
+}
