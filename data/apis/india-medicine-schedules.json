@@ -1,0 +1,26 @@
+{
+  "slug": "india-medicine-schedules",
+  "name": "India Medicine Schedules API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "health",
+  "description": "Check which drug schedule an Indian medicine falls under, such as Schedule H, H1 or X.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the Drugs Rules, 1945 and CDSCO Gazette notifications. For reference only, not medical advice.",
+  "docs": "https://india-medicine-schedules-api.vercel.app/docs",
+  "source": "https://india-medicine-schedules-api.vercel.app/docs",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /v1/medicines/{name}",
+    "GET /v1/medicines",
+    "GET /v1/schedules"
+  ],
+  "tags": [
+    "india",
+    "medicines",
+    "drug schedules",
+    "pharmacy"
+  ]
+}
