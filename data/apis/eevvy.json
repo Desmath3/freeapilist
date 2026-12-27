@@ -1,0 +1,29 @@
+{
+  "slug": "eevvy",
+  "name": "eevvy EV",
+  "provider": "eevvy Cars",
+  "category": "transport",
+  "description": "Search electric vehicle models and trims, range figures, UK government grant eligibility and UK MOT test results, plus sample EV charging and running-cost calculators.",
+  "summary": "EV specs, range figures, and UK test results.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "allowance": "500 requests/month; 60/min",
+  "terms": "Free plan provides 500 requests per month (resets on the 1st of each month, no credit card required), up to 60 successful requests per minute, up to 5 results per page and the first 100 matches per search. Usage checks and three sample vehicles are free. Free access is restricted to non-commercial use and basic vehicle, UK test and grant fields; full specifications, remote MCP access and commercial use require a paid monthly plan.",
+  "docs": "https://api.eevvy.co.uk/docs",
+  "source": "https://api.eevvy.co.uk/pricing",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /v1/models",
+    "GET /v1/vehicles",
+    "GET /v1/vehicles/{id}",
+    "GET /v1/search",
+    "GET /v1/uk-ratings",
+    "GET /v1/uk-grants",
+    "GET /v1/usage"
+  ],
+  "tags": ["electric vehicles", "ev", "charging", "automotive", "uk"]
+}
