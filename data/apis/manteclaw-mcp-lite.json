@@ -1,0 +1,27 @@
+{
+  "allowance": "100 free MCP tools, no key",
+  "auth": "none",
+  "category": "blockchain",
+  "commercial": "unknown",
+  "description": "Call 100 free MCP discovery tools for Base gas, token and DEX previews, DeFi TVL and yields, stablecoins, ENS and market summaries from any MCP client.",
+  "docs": "https://github.com/manteclaw/manteclaw-mcp-lite",
+  "endpoints": [
+    "POST /mcp"
+  ],
+  "name": "Manteclaw MCP Lite",
+  "provider": "manteclaw",
+  "quota": null,
+  "reviewed": "2026-12-27",
+  "slug": "manteclaw-mcp-lite",
+  "source": "https://manteclaw-mcp-lite.fly.dev/",
+  "summary": "100 free MCP crypto discovery tools.",
+  "tags": [
+    "mcp",
+    "ai agents",
+    "crypto",
+    "defi",
+    "base",
+    "discovery"
+  ],
+  "terms": "All 100 tools are free with no account, API key or payment; no documented numeric quota, so quota is null (upstream sources are cached and may rate-limit bursts). Results are coarsened previews (bands, rounded figures, short top-N lists) that never duplicate the paid Manteclaw x402 endpoints; each result links the paid catalog for exact values. Separate product from the Manteclaw x402 API: different host, protocol (MCP streamable HTTP) and wholly free scope. Source code is Apache-2.0; hosted-service commercial terms are not stated, so commercial is unknown."
+}
