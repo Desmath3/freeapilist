@@ -1,0 +1,30 @@
+{
+  "slug": "bdfd",
+  "name": "BdfdAPI",
+  "provider": "BdfdAPI",
+  "category": "development",
+  "description": "Generate Discord bot welcome cards, rank cards, captchas, transcripts, quotes and vote percentages.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Fully free with no paid tier and commercial use allowed. Core endpoints require no API key or signup; stateful endpoints such as reminders, database, reaction roles and transcripts require your own Discord bot token to scope data. Per-IP limits are 120 requests per minute on welcome, rank, leaderboard, quote and stats, 60 per minute on captcha, and 1 per 5 seconds on transcripts.",
+  "docs": "https://www.bdfdapi.xyz/docs",
+  "source": "https://www.bdfdapi.xyz/docs",
+  "reviewed": "2026-12-25",
+  "endpoints": [
+    "GET /api/quote",
+    "POST /api/percentage",
+    "GET /api/stats"
+  ],
+  "tags": [
+    "discord",
+    "bots",
+    "cards",
+    "quotes",
+    "transcripts"
+  ],
+  "summary": "Discord bot utilities, cards, quotes and stats."
+}
