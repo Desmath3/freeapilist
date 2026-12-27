@@ -7,17 +7,17 @@
   "auth": "none",
   "commercial": "allowed",
   "quota": null,
-  "terms": "Display a visible link to Cazimi. The current status is cached for 60 seconds. No account or key is needed and no fixed request quota is stated.",
+  "terms": "No account or key is needed, CORS is open to any origin and no fixed request quota is stated. Data is licensed CC BY 4.0: show a visible link to cazimi.live when you publish it. The current status is cached for 60 seconds; static files under /v1 are rebuilt daily.",
   "docs": "https://cazimi.live/integrations",
-  "source": "https://cazimi.live/methodology",
-  "reviewed": "2026-12-11",
+  "source": "https://cazimi.live/v1/openapi.json",
+  "reviewed": "2026-12-27",
   "endpoints": [
     "GET /api/now",
-    "GET /api/v1/status"
+    "GET /api/v1/status",
+    "GET /api/v1/retrogrades",
+    "GET /api/v1/next",
+    "GET /v1/planets/today.json",
+    "GET /v1/mercury/cycles/{year}.json"
   ],
-  "tags": [
-    "planets",
-    "retrograde motion",
-    "astronomy"
-  ]
+  "tags": ["planets", "retrograde motion", "astronomy", "ephemeris"]
 }
