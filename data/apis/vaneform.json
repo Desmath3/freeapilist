@@ -1,0 +1,23 @@
+{
+  "slug": "vaneform",
+  "name": "Vaneform Website Traffic API",
+  "provider": "Vaneform",
+  "category": "business",
+  "description": "Look up estimated monthly website visits, recent traffic history, WHOIS and RDAP registration dates, site profiles and public popularity ranks across domains.",
+  "summary": "Domain traffic estimates, RDAP age and site ranks",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "100 credits / month",
+  "terms": "Free accounts receive 100 research credits each UTC calendar month (60 requests per minute, 5,000 per day). A standard domain lookup spends 1 credit, repeat lookups within 24 hours cost 0 credits, and side-by-side comparisons cover up to 3 domains on Free with the latest 3 months of history. Keyword rankings and full history require Pro, and reselling raw API access or bulk data redistribution requires separate licensing.",
+  "docs": "https://vaneform.com/docs/api",
+  "source": "https://vaneform.com/pricing",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /api/v1/domains/{domain}",
+    "GET /api/v1/bulk",
+    "GET /api/v1/tld",
+    "GET /api/v1/account"
+  ],
+  "tags": ["website traffic", "domain analytics", "whois", "rdap", "seo"]
+}
