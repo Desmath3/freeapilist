@@ -1,0 +1,26 @@
+{
+  "slug": "india-traffic-penalties",
+  "name": "India Traffic Penalties API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "transport",
+  "description": "Look up fines for road traffic offences under India's Motor Vehicles Act.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Compiled from Acts of Parliament (Gazette of India). States set their own compounding amounts. Not legal advice.",
+  "docs": "https://india-traffic-penalties-api.vercel.app/docs",
+  "source": "https://india-traffic-penalties-api.vercel.app/docs",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /v1/offences",
+    "GET /v1/offences/{section}",
+    "GET /v1/search"
+  ],
+  "tags": [
+    "india",
+    "traffic",
+    "fines",
+    "road safety"
+  ]
+}
