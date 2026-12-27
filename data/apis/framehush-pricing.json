@@ -1,0 +1,17 @@
+{
+  "slug": "framehush-pricing",
+  "name": "FrameHush Video Pricing Feed",
+  "provider": "FrameHush",
+  "category": "ai",
+  "description": "Read published USD per-second and per-video generation rates, supported resolutions, duration limits and reference-video billing rules across AI video models as unauthenticated JSON.",
+  "summary": "Public JSON rate feed for AI video models",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "Unauthenticated read-only JSON feed of published reference USD rates, supported resolutions, duration ranges and billing units for AI video models on FrameHush. No account, API key or billing setup is required to read the public pricing feed, and no numeric request cap or commercial redistribution license is stated. Submitting video generation tasks or account-specific job quotes requires a funded API account.",
+  "docs": "https://framehush.com/docs/framehush-api-guide.md",
+  "source": "https://framehush.com/en/pricing",
+  "reviewed": "2026-12-27",
+  "endpoints": ["GET /pricing.json"],
+  "tags": ["ai video", "model pricing", "rate catalog", "generative video"]
+}
