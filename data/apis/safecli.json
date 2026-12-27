@@ -1,0 +1,27 @@
+{
+  "slug": "safecli",
+  "name": "SafeCLI Website Health API",
+  "provider": "SafeCLI",
+  "category": "security",
+  "description": "Inspect public DNS resolution, TLS certificate trust, website reachability, published sign-in routes and public web or email workflows for authorized hostnames.",
+  "summary": "Public DNS, TLS and website health checks",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 12,
+    "period": "minute"
+  },
+  "allowance": "12 checks / min per client bucket",
+  "terms": "Public v1 diagnostics require no API key or account for authorized hostnames, capped at 12 checks per minute and 2 concurrent checks per client bucket (40 per minute process-wide) with a 4,096-byte JSON body limit. Only check hostnames you own or are authorized to review and respect Retry-After on HTTP 429. Resolve remediation guides and private daily monitoring require DNS verification and a paid subscription; commercial API redistribution terms are not specified.",
+  "docs": "https://safecli.org/docs/api-reference",
+  "source": "https://safecli.org/pricing",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "POST /api/v1/domain-journey",
+    "POST /api/v1/changes",
+    "POST /api/v1/public-sign-in",
+    "GET /api/v1/assessment",
+    "GET /api/v1/provider-incidents"
+  ],
+  "tags": ["website health", "dns", "tls", "domain diagnostics", "security"]
+}
