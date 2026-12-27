@@ -1,0 +1,28 @@
+{
+  "slug": "carddex",
+  "name": "CardDex API",
+  "provider": "CardDex",
+  "category": "games",
+  "description": "Search Pokémon TCG cards, sets, sealed products and daily Cardmarket and TCGplayer prices with price history.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": { "limit": 1000, "period": "day" },
+  "allowance": "1,000/day no key; 10,000/day free key",
+  "terms": "Public read endpoints work without a key at 1,000 requests per day and 30 per minute per IP address. A free API key (no credit card required, up to 2 keys) raises limits to 10,000 requests per day and 100 per minute. Commercial use is allowed on the free plan with visible attribution (\"Data by CardDex\" linking to carddex.dev); storing a full server copy of prices or price history requires a paid plan.",
+  "docs": "https://carddex.dev/docs",
+  "source": "https://carddex.dev/pricing",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /v1/cards",
+    "GET /v1/cards/{id}/prices",
+    "GET /v1/sets"
+  ],
+  "tags": [
+    "pokemon",
+    "tcg",
+    "trading cards",
+    "prices",
+    "cards"
+  ],
+  "summary": "Pokémon TCG cards, sets and daily market prices."
+}
