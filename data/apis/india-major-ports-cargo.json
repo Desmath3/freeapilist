@@ -1,0 +1,28 @@
+{
+  "slug": "india-major-ports-cargo",
+  "name": "India Major Ports Cargo API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "transport",
+  "description": "Query annual cargo traffic, vessel turnaround time, pre-berthing detention and workforce for India's 12 major ports.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Credit the Ministry of Ports, Shipping and Waterways (MoPSW) via data.gov.in under GODL-India.",
+  "docs": "https://india-major-ports-cargo-api.vercel.app/docs",
+  "source": "https://india-major-ports-cargo-api.vercel.app/",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "GET /v1/ports",
+    "GET /v1/ranking",
+    "GET /v1/traffic",
+    "GET /v1/turnaround"
+  ],
+  "tags": [
+    "india",
+    "ports",
+    "maritime",
+    "cargo",
+    "transport"
+  ]
+}
