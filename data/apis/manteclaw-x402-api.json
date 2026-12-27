@@ -1,0 +1,21 @@
+{
+  "slug": "manteclaw-x402-api",
+  "name": "Manteclaw x402 API",
+  "provider": "Manteclaw",
+  "category": "cryptocurrency",
+  "description": "Crypto and DeFi data for AI agents over x402, with no API key required. Free catalog/MCP discovery plus one free daily sample data call per wallet per day; additional data calls are pay-per-call.",
+  "summary": "1 free sample/wallet/day + free discovery",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1,
+    "period": "day"
+  },
+  "allowance": "1 free sample/wallet/day; free discovery",
+  "terms": "Recurring free allowance: 1 free daily sample data call per wallet per day. Catalog and MCP discovery are also free with no API key. This listing's free scope is that daily sample plus catalog/discovery only; additional data calls are pay-per-call at $0.01 via x402 (233 Base, 1143 total endpoints, 5 rails).",
+  "docs": "https://manteclaw-x402.fly.dev/catalog",
+  "source": "https://manteclaw-x402.fly.dev/catalog",
+  "reviewed": "2026-12-27",
+  "endpoints": ["GET /catalog"],
+  "tags": ["x402", "crypto", "defi", "mcp", "ai agents", "base"]
+}
