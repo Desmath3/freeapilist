@@ -3,22 +3,29 @@
   "name": "CheckWaitingTimes",
   "provider": "CheckWaitingTimes",
   "category": "health",
-  "description": "Compare waiting times by hospital and specialty in England.",
+  "description": "Compare NHS England hospital, specialty, A&E, diagnostic test and ambulance waiting times via public JSON feeds and an MCP server.",
+  "summary": "NHS England waiting times via JSON feeds and MCP",
   "auth": "none",
   "commercial": "restricted",
   "quota": null,
   "allowance": "Free public feeds",
-  "terms": "Contact the operator before heavy or commercial use. The NHS data carry Open Government Licence attribution requirements.",
+  "terms": "Free with no API key or sign-up across both the JSON feeds and the keyless Streamable HTTP MCP server on mcp.checkwaitingtimes.co.uk. Contact the operator before heavy or commercial use. The NHS data carry Open Government Licence attribution requirements.",
   "docs": "https://checkwaitingtimes.co.uk/developers",
   "source": "https://checkwaitingtimes.co.uk/api/index.json",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-26",
   "endpoints": [
     "GET /api/index.json",
-    "GET /api/hospital/{slug}.json"
+    "GET /api/hospital/{slug}.json",
+    "GET /api/a-and-e/hospital/{slug}.json",
+    "GET /api/tests/{test}.json",
+    "GET /api/ambulance.json"
   ],
   "tags": [
     "nhs",
     "hospitals",
-    "england"
+    "england",
+    "diagnostics",
+    "ambulance",
+    "mcp"
   ]
 }
