@@ -1,0 +1,18 @@
+{
+  "slug": "gpyou",
+  "name": "GPYou Public GPU Inventory",
+  "provider": "GPYou",
+  "category": "development",
+  "description": "Check live cloud GPU stock, VRAM, regions and hourly machine prices across providers, plus daily historical GPU and LLM token pricing over REST or remote MCP.",
+  "summary": "Live cloud GPU stock and daily GPU/LLM prices.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public read access, no key",
+  "terms": "Public read-only GPU stock, daily GPU and inference price history, and unauthenticated remote MCP discovery tools require no account, API key or prepaid credit. Requests are rate-limited per IP address with no fixed numeric quota published. Renting GPU instances, Linux agent sandboxes and agent mail inboxes requires an approved account with prepaid credit. No separate commercial redistribution license is stated for the public endpoints.",
+  "docs": "https://gpyou.ai/docs",
+  "source": "https://gpyou.ai/mcp",
+  "reviewed": "2026-12-27",
+  "endpoints": ["GET /v1/public/gpus", "GET /v1/public/prices", "POST /mcp"],
+  "tags": ["gpu", "cloud compute", "pricing", "ai infrastructure", "mcp"]
+}
