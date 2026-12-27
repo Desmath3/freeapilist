@@ -1,0 +1,33 @@
+{
+  "slug": "tempmailkey",
+  "name": "Tempmailkey",
+  "provider": "Tempmailkey",
+  "category": "email",
+  "description": "Create receive-only temporary email inboxes, long-poll for incoming mail and extract verification codes or confirmation links as JSON.",
+  "summary": "Receive-only temp inboxes with code extraction.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 50,
+    "period": "day"
+  },
+  "allowance": "50 new inboxes/day; 120 calls/min",
+  "terms": "Free ongoing developer API with no API key, no signup and CORS enabled. Creating an inbox via POST /inbox requires no auth and returns a per-inbox Bearer token for reading and deleting messages. Limits per IP address are 50 new inboxes per day (resets 00:00 UTC) and 10 per minute, plus 120 other calls per minute (live limits at GET /limits). Inboxes are receive-only, last 24 hours (extendable up to 7 days) and delete mail after 24 hours. Restricted to testing your own sign-up/email flows and personal scripts; not for bulk account creation, reselling or running a service on top of the free API. A separate paid API (/paid) is available for AI agents.",
+  "docs": "https://tempmailkey.com/developers",
+  "source": "https://tempmailkey.com/terms",
+  "reviewed": "2026-12-27",
+  "endpoints": [
+    "POST /inbox",
+    "GET /inbox/wait",
+    "GET /messages/{id}",
+    "GET /limits",
+    "DELETE /inbox"
+  ],
+  "tags": [
+    "disposable email",
+    "temp mail",
+    "email testing",
+    "otp",
+    "qa"
+  ]
+}
