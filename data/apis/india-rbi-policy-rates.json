@@ -1,0 +1,26 @@
+{
+  "slug": "india-rbi-policy-rates",
+  "name": "India RBI Policy Rates API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "finance",
+  "description": "Look up RBI's repo rate, CRR, SLR and other policy rates on a date from April 2008 onwards.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Source: Reserve Bank of India publications, reproduced with acknowledgement. Independent project, not run by RBI.",
+  "docs": "https://india-rbi-policy-rates-api.vercel.app/docs",
+  "source": "https://india-rbi-policy-rates-api.vercel.app/docs",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "GET /v1/rates",
+    "GET /v1/changes",
+    "GET /v1/meta"
+  ],
+  "tags": [
+    "india",
+    "rbi",
+    "repo rate",
+    "monetary policy"
+  ]
+}
