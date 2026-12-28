@@ -1,0 +1,37 @@
+{
+  "slug": "opuas",
+  "name": "OpuAs Football Data",
+  "provider": "OpuAs",
+  "category": "sports",
+  "description": "Retrieve minute-by-minute live football win probabilities, shot-level xG and 3D trajectories, pass networks, match event timelines, fixtures, standings and top scorers across 10 competitions.",
+  "summary": "Football live win probabilities, xG and standings.",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "allowance": "1,000 requests/day; 60/min",
+  "terms": "Permanent Free API keys include 1,000 requests per UTC day across all endpoints for live matches and the most recent 30 days without a payment card, capped at 60 requests per minute (20 per minute on live uncached routes), plus a public no-key match sample at /api/sample. Internal analytics, machine learning and compliant app integration are permitted; raw data resale, public dataset mirroring and unlawful gambling use are prohibited without written permission.",
+  "docs": "https://opuas.kaimoweb.cloud/api-docs",
+  "source": "https://opuas.kaimoweb.cloud/free-live-win-probability-api",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "GET /api/sample",
+    "GET /api/v1/matches/live-feed",
+    "GET /api/v1/matches/{match_id}/probabilities",
+    "GET /api/matches/{match_id}/probability-history",
+    "GET /api/matches/{match_id}/xg",
+    "GET /api/matches/{match_id}/pass-network",
+    "GET /api/matches/{match_id}/timeline",
+    "GET /api/v1/fd/leagues/{code}/standings",
+    "GET /api/v1/fd/leagues/{code}/scorers"
+  ],
+  "tags": [
+    "football",
+    "soccer",
+    "sports analytics",
+    "expected goals",
+    "win probability"
+  ]
+}
