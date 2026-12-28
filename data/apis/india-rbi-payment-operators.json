@@ -1,0 +1,27 @@
+{
+  "slug": "india-rbi-payment-operators",
+  "name": "India RBI Payment Operators API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "finance",
+  "description": "Check which companies are on RBI's list of authorised payment systems and where aggregator applications stand.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Source: Reserve Bank of India lists, reproduced with acknowledgement. Independent project, not run by RBI. Not being listed does not prove a company is unauthorised.",
+  "docs": "https://india-rbi-payment-operators-api.vercel.app/docs",
+  "source": "https://india-rbi-payment-operators-api.vercel.app/docs",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "GET /v1/operators",
+    "GET /v1/operators/{slug}",
+    "GET /v1/applications",
+    "GET /v1/types"
+  ],
+  "tags": [
+    "india",
+    "rbi",
+    "payments",
+    "payment aggregator"
+  ]
+}
