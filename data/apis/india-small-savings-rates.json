@@ -1,0 +1,26 @@
+{
+  "slug": "india-small-savings-rates",
+  "name": "India Small Savings Rates API",
+  "provider": "Shrinivas Nemagoudar",
+  "category": "finance",
+  "description": "Get PPF, NSC, Sukanya Samriddhi and post office deposit rates on the 11 dates in RBI's Handbook table, 2016 to 2026.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "100 requests / 15 minutes",
+  "terms": "Free without a key at 100 requests per 15 minutes per IP on each server instance. Source: Reserve Bank of India Handbook of Statistics, reproduced with acknowledgement. Independent project, not run by RBI.",
+  "docs": "https://india-small-savings-rates-api.vercel.app/docs",
+  "source": "https://india-small-savings-rates-api.vercel.app/docs",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "GET /v1/schemes",
+    "GET /v1/rates/{scheme}",
+    "GET /v1/meta"
+  ],
+  "tags": [
+    "india",
+    "ppf",
+    "small savings",
+    "interest rates"
+  ]
+}
