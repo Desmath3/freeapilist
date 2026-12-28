@@ -1,0 +1,33 @@
+{
+  "slug": "aihubinstead",
+  "name": "AIHubInstead REST API",
+  "provider": "AIHubInstead",
+  "category": "ai",
+  "description": "Search AI tools and agents, filter by license, free tier, self-hosting or MCP support, and compare alternatives in JSON.",
+  "summary": "Search and compare AI tools, licenses and MCPs.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 60,
+    "period": "minute"
+  },
+  "terms": "Free, read-only public REST API and MCP server with no API key, no signup, CORS enabled and an OpenAPI 3.1 spec (/openapi.json). Rate-limited to 60 requests per minute per IP address with edge caching. Terms of use do not state explicit commercial API rights.",
+  "docs": "https://aihubinstead.com/developers/api/",
+  "source": "https://aihubinstead.com/developers/api/",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "GET /api/v1/search",
+    "GET /api/v1/products/{slug}",
+    "GET /api/v1/alternatives/{slug}",
+    "GET /api/v1/compare/{a}/{b}",
+    "GET /api/v1/categories",
+    "POST /api/mcp"
+  ],
+  "tags": [
+    "ai tools",
+    "alternatives",
+    "directory",
+    "openapi",
+    "mcp"
+  ]
+}
