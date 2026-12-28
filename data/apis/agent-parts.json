@@ -1,0 +1,28 @@
+{
+  "slug": "agent-parts",
+  "name": "Agent Parts API",
+  "provider": "Agent Parts",
+  "category": "development",
+  "description": "Find AI tools by interface and retrieve a profile with setup notes and links to the publisher’s documentation.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Public read-only access needs no account, API key or billing setup. REST and MCP reads share 120 requests per minute per IP address. An API search returns up to 50 results per page. The listed services may charge for their own APIs.",
+  "docs": "https://agentparts.dev/openapi.json",
+  "source": "https://agentparts.dev/data/",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "GET /api/v1/tools",
+    "GET /api/v1/tools/{slug}"
+  ],
+  "tags": [
+    "AI agents",
+    "MCP",
+    "developer tools",
+    "API directory"
+  ],
+  "summary": "AI tools, interfaces and setup requirements."
+}
