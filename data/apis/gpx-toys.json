@@ -1,0 +1,25 @@
+{
+  "slug": "gpx-toys",
+  "name": "GPX Toys",
+  "provider": "GLOBAL PERSPECTIVE SRL",
+  "category": "geolocation",
+  "description": "Measure distance and elevation gain in GPX tracks, trim or repair recordings and convert GPS routes across GeoJSON, KML, CSV, TCX and FIT formats.",
+  "summary": "Analyze, edit and convert GPX and GPS route files.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Free public access without an account, API key or billing setup at up to 30 POST requests per minute per IP address. Requests accept inline file payloads up to 1 MiB of JSON and 10,000 points total, with responses capped at 4 MiB. Obtain permission before sending location or health data; external provider lookups require allow_external and shareable viewer links or embeds require allow_share.",
+  "docs": "https://gpx.toys/gpx-api",
+  "source": "https://gpx.toys/terms",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "POST /api/v1/analyze",
+    "POST /api/v1/repair",
+    "POST /api/v1/trim",
+    "POST /api/v1/convert"
+  ],
+  "tags": ["gpx", "gps", "routes", "elevation", "geojson"]
+}
