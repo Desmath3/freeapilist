@@ -1,0 +1,26 @@
+{
+  "slug": "feel-cash",
+  "name": "Feel.cash Tokenized Stocks",
+  "provider": "Feel.cash",
+  "category": "finance",
+  "description": "Compare indicative buy and sell quotes for tokenized US stocks across issuers, blockchains and order sizes, or download stored market quotes as CSV over REST or remote MCP.",
+  "summary": "Tokenized US stock quotes by issuer and chain.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public read access, no key",
+  "terms": "Read-only REST and remote MCP endpoints require no account, API key or payment setup, and requests are rate-limited per IP address without a published numeric quota. Indicative quotes exclude network costs and Feel trading fees, and may be republished with a link to the cited Feel.cash page. Third-party company research and news may be cited with credit rather than redistributed as a feed, and no separate commercial license is stated.",
+  "docs": "https://feel.cash/agents",
+  "source": "https://feel.cash/agents#terms",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "GET /v1/stocks",
+    "GET /v1/stocks/{stock}",
+    "GET /v1/stocks/{stock}/quote",
+    "GET /v1/stocks/{stock}/research",
+    "GET /v1/stocks/issuers",
+    "GET /v1/stocks/quotes.csv",
+    "POST /mcp"
+  ],
+  "tags": ["stocks", "tokenized stocks", "quotes", "equities", "mcp"]
+}
