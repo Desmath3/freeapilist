@@ -1,0 +1,33 @@
+{
+  "slug": "counterapi",
+  "name": "CounterAPI",
+  "provider": "CounterAPI",
+  "category": "development",
+  "description": "Store, increment, decrement, reset and inspect counter values and usage statistics over REST with JavaScript and Go libraries.",
+  "summary": "Increment, query and track counters via REST.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 1000,
+    "period": "day"
+  },
+  "allowance": "1,000 counts/day; 5 public counters",
+  "terms": "Free Plan (€0 forever, no credit card required) includes 1,000 counts per day, 5 workspaces, 5 public counters and 3 teams (5 users per team). V2 is the only active API version (V1 deprecated August 2026), requires a free account and Bearer API token, and enforces a sliding-window burst limit of 600 requests per minute per URL path. Commercial terms for the free counter plan are not explicitly stated.",
+  "docs": "https://docs.counterapi.dev/api/endpoints/v2/",
+  "source": "https://counterapi.dev/pricing/",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "GET /v2/{workspace}/{name}/up",
+    "GET /v2/{workspace}/{name}/down",
+    "GET /v2/{workspace}/{name}",
+    "GET /v2/{workspace}/{name}/stats",
+    "GET /v2/{workspace}/{name}/reset"
+  ],
+  "tags": [
+    "counters",
+    "metrics",
+    "analytics",
+    "tracking",
+    "page views"
+  ]
+}
