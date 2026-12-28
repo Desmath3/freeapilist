@@ -1,0 +1,28 @@
+{
+  "slug": "domains-fun",
+  "name": "domains.fun",
+  "provider": "domains.fun",
+  "category": "development",
+  "description": "Compare domain renewal costs, estimate resale ranges in USD and search public listings.",
+  "summary": "Domain renewals, resale estimates and listings.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "20 or 60 requests per minute per IP",
+  "terms": "The public API is free without a key, account or payment method. Each IP can search listings 60 times and fetch the renewal price table 20 times per minute. Appraisals and plans share a further 20 requests per minute. Unversioned paths share these limits. A 429 response includes Retry-After. Plans suggest possible audiences for a domain. They do not include a company search or contact buyers.",
+  "docs": "https://domains.fun/developers",
+  "source": "https://domains.fun/.well-known/apis.json",
+  "reviewed": "2026-12-28",
+  "endpoints": [
+    "GET /api/v1/renewal-prices",
+    "GET /api/v1/listings",
+    "GET /api/v1/value",
+    "POST /api/v1/plan"
+  ],
+  "tags": [
+    "domain names",
+    "renewal prices",
+    "appraisals",
+    "domain marketplace"
+  ]
+}
