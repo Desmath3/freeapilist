@@ -1,0 +1,18 @@
+{
+  "slug": "reset-tracker",
+  "name": "Reset Tracker",
+  "provider": "Reset Tracker",
+  "category": "development",
+  "description": "Read latest public quota-reset timestamps, statistics, and historical announcement records for Codex, Claude Code, and Gemini developer tools.",
+  "summary": "Track public AI tool quota-reset events.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": null,
+  "allowance": "Ongoing public read access",
+  "terms": "Free ongoing read-only HTTPS GET and HEAD access without an account, key, or payment card. No numerical request cap is published; avoid rapid polling and back off on rate limits or timeouts, with no uptime SLA. Free access grants no commercial or redistribution rights over third-party source announcements, and the service is independent of OpenAI, Google, and Anthropic.",
+  "docs": "https://codex-reset.opentunnel.asia/en/guide/reset-api",
+  "source": "https://codex-reset.opentunnel.asia/en/guide/reset-api",
+  "reviewed": "2026-12-29",
+  "endpoints": ["GET /api/v1/status", "GET /api/v1/resets"],
+  "tags": ["developer tools", "status", "ai tools", "quota resets"]
+}
