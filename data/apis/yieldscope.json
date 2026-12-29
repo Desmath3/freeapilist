@@ -1,0 +1,18 @@
+{
+  "slug": "yieldscope",
+  "name": "YieldScope Rates API",
+  "provider": "YieldScope",
+  "category": "cryptocurrency",
+  "description": "Compare annual cryptocurrency earn, staking, and borrowing rates across CeFi and DeFi platforms with explicit APR and APY basis, venue safety grades, lock durations, and verification status.",
+  "summary": "Crypto earn, staking, and borrow rate snapshots",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Open JSON snapshot",
+  "terms": "Public JSON snapshot with CORS enabled and no API key, account, or card required. Commercial use is allowed with attribution and a link to YieldScope. Exclude rows marked is_promotional from base-rate comparisons; abusive traffic may be rate-limited.",
+  "docs": "https://yieldscope.io/en/api/",
+  "source": "https://yieldscope.io/en/api/",
+  "reviewed": "2026-12-29",
+  "endpoints": ["GET /api/rates.json"],
+  "tags": ["cryptocurrency", "staking", "defi", "yield", "interest-rates"]
+}
