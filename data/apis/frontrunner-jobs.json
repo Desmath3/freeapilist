@@ -1,0 +1,27 @@
+{
+  "slug": "frontrunner-jobs",
+  "name": "Frontrunner Jobs API",
+  "provider": "Frontrunner Jobs",
+  "category": "jobs",
+  "description": "Search open jobs worldwide by keyword, place, pay, level, remote status and visa sponsorship.",
+  "summary": "Open jobs worldwide, no key.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 30,
+    "period": "minute"
+  },
+  "terms": "Works without a key or account. Limited to 30 requests a minute from one address. Show \"Jobs from Frontrunner Jobs\" with a link to the job's page, and cache answers. Commercial reuse is not specified.",
+  "docs": "https://jobsfrontrunner.com/developers",
+  "source": "https://jobsfrontrunner.com/developers",
+  "reviewed": "2026-12-29",
+  "endpoints": [
+    "GET /api/v1/jobs"
+  ],
+  "tags": [
+    "jobs",
+    "remote jobs",
+    "careers",
+    "visa sponsorship"
+  ]
+}
