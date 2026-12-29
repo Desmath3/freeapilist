@@ -1,0 +1,26 @@
+{
+  "slug": "skip-the-rest",
+  "name": "Skip The Rest",
+  "provider": "Skip The Rest",
+  "category": "business",
+  "description": "Match online business software to a team size, compare up to four tools side by side, and inspect vendor-sourced pricing and recent plan changes.",
+  "summary": "Compare business software fit and team pricing.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Free public JSON access without an account, API key, or billing, up to 120 read requests per minute (and 40 correction or tool submissions per 24 hours per network). Pass on each cited vendor source URL and last-seen date with pricing facts, and do not copy the entire site. No standalone commercial-use clause is published.",
+  "docs": "https://skiptherest.com/api",
+  "source": "https://skiptherest.com/terms",
+  "reviewed": "2026-12-29",
+  "endpoints": [
+    "GET /api/find",
+    "GET /api/cost",
+    "GET /api/tool",
+    "GET /api/compare",
+    "GET /api/changed"
+  ],
+  "tags": ["saas", "pricing", "software comparison", "business tools"]
+}
