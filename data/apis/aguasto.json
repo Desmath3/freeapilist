@@ -1,0 +1,25 @@
+{
+  "slug": "aguasto",
+  "name": "Aguasto Public Research",
+  "provider": "Aguasto",
+  "category": "development",
+  "description": "Read GPU hardware specifications, public pricing references, research catalog entries, and workload memory or power calculations without signup.",
+  "summary": "GPU hardware specs and workload calculators.",
+  "auth": "none",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 120,
+    "period": "minute"
+  },
+  "terms": "Public research and calculator endpoints require no account, API key, or payment. Catalog, index, and batch page reads share a best-effort limit of 120 requests per minute per warm instance, and calculations allow 30 requests per minute per instance; honor Retry-After on HTTP 429. Supplied for informational use only without republishing complete articles, redistributing brand assets, or claiming endorsement.",
+  "docs": "https://www.aguasto.com/developers/api",
+  "source": "https://www.aguasto.com/developers/rate-limits",
+  "reviewed": "2026-12-29",
+  "endpoints": [
+    "GET /api/v1/gpu-products",
+    "GET /api/v1/gpu-products/{id}",
+    "GET /api/v1/catalog",
+    "POST /api/v1/calculate"
+  ],
+  "tags": ["gpu", "hardware", "ai infrastructure", "calculators"]
+}
