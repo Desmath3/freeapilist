@@ -1,0 +1,20 @@
+{
+  "slug": "ipwho-org",
+  "name": "IPWho.org",
+  "provider": "IPWho",
+  "category": "geolocation",
+  "description": "Look up IPv4 and IPv6 geolocation, ASN and ISP details, time zones, currencies, VPN or Tor indicators and parsed User-Agent metadata across single and bulk endpoints.",
+  "summary": "IPv4 and IPv6 geolocation, ASN and threat lookup",
+  "auth": "key",
+  "commercial": "restricted",
+  "quota": {
+    "limit": 2000,
+    "period": "day"
+  },
+  "terms": "Free tier provides 2,000 lookups per UTC day (resetting at 00:00 UTC) with a 100 requests per second burst cap and no credit card required; each address in a bulk lookup counts as one lookup, and repeatedly exceeding 2,000 daily lookups requires upgrading to a paid plan. Positioned for personal projects, testing and non-profits, while paid tiers target production businesses. Keys must be kept server-side rather than embedded in client-side code, and Lavrox Acceptable Use and Schedule A prohibit reselling output as a standalone data feed, compiling competing IP databases, systematic IP-space enumeration, or using results for regulated credit, insurance, employment or housing decisions.",
+  "docs": "https://www.ipwho.org/docs/gettingstarted/overview",
+  "source": "https://www.ipwho.org/pricing",
+  "reviewed": "2026-12-29",
+  "endpoints": ["GET /ip/{ip}", "GET /me", "GET /bulk/{ips}"],
+  "tags": ["ip geolocation", "ipv6", "asn", "timezone", "vpn detection"]
+}
