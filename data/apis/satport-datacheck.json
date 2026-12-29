@@ -1,0 +1,18 @@
+{
+  "slug": "satport-datacheck",
+  "name": "Satport DataCheck",
+  "provider": "Satport",
+  "category": "data-validation",
+  "description": "Validate small CSV or flat JSON datasets for missing values, duplicate rows, uneven row lengths, and mixed column types without an account or API key.",
+  "summary": "Validate small CSV and flat JSON datasets",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Up to 25 rows per request",
+  "terms": "Free unauthenticated validation for nonsensitive CSV or flat JSON samples up to 25 rows, 32 columns, and 6,000 characters per request, processed in memory without storing input. Larger datasets up to 250 rows require paid DataCheck Pro. No request quota or commercial-use terms are published.",
+  "docs": "https://satport.app/openapi.json",
+  "source": "https://satport.app/tools/data-check",
+  "reviewed": "2026-12-29",
+  "endpoints": ["POST /api/data-check", "GET /api/data-check/example"],
+  "tags": ["csv", "json", "data-validation", "data-quality"]
+}
