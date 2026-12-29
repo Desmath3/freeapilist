@@ -1,0 +1,18 @@
+{
+  "slug": "apify-earnings-call-transcripts",
+  "name": "Earnings Call Transcript API",
+  "provider": "johnvc on Apify",
+  "category": "finance",
+  "description": "Fetch US earnings call transcripts with labeled speakers and separate Q&A, plus SEC 8-K filings split into their numbered items.",
+  "summary": "Earnings call transcripts and SEC 8-K filings.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "$5 of shared Apify credit per month",
+  "terms": "Requires an Apify account and API token. The Apify Free plan includes $5 of usage that renews every month, needs no credit card and has no pay as you go. That credit is shared with everything else the account runs on Apify. On the Free plan this Actor costs about $0.12 per 1,000 records returned, platform costs included. Transcripts cover roughly 1,000 to 1,500 mostly large and mid cap US companies per quarter. Check Apify's terms for commercial use.",
+  "docs": "https://apify.com/johnvc/earnings-call-transcript-api/api",
+  "source": "https://apify.com/pricing",
+  "reviewed": "2026-12-29",
+  "endpoints": ["POST /v2/acts/johnvc~earnings-call-transcript-api/run-sync-get-dataset-items"],
+  "tags": ["earnings calls", "transcripts", "sec filings", "8-k", "stocks"]
+}
