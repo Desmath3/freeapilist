@@ -1,0 +1,29 @@
+{
+  "slug": "dryscout-us-flood-calendar",
+  "name": "DryScout US Flood Calendar",
+  "provider": "DryScout",
+  "category": "weather",
+  "description": "Read ten years (2016–2025) of historical NOAA flood and flash-flood counts, weather episodes, distinct local start dates and event records across 55 US states and territories and 3,133 reporting areas.",
+  "summary": "Historical US NOAA flood and flash-flood counts",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "terms": "Public HTTPS GET endpoints support CORS with no account, API key or published per-request quota. Set a descriptive User-Agent header for scripted requests because Cloudflare may block default HTTP client User-Agents, and download the full ZIP archive once for bulk analysis instead of polling every route. Commercial reuse of DryScout's original compilation is allowed under CC BY 4.0 with attribution to DryScout and citation of NOAA/NCEI Storm Events as the source records. Data cover historical 2016–2025 reported events with no live alerts or uptime guarantee.",
+  "docs": "https://waterdamagerestorationplanotexas.com/data/flood-api/",
+  "source": "https://waterdamagerestorationplanotexas.com/data/flood-api/",
+  "reviewed": "2026-12-29",
+  "endpoints": [
+    "GET /api/v1/states.json",
+    "GET /api/v1/states/{state}.json",
+    "GET /api/v1/areas.json",
+    "GET /api/v1/areas/{area_id}.json",
+    "GET /api/v1/plano.json"
+  ],
+  "tags": [
+    "floods",
+    "flash floods",
+    "noaa",
+    "historical weather",
+    "storm events"
+  ]
+}
