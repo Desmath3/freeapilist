@@ -3,22 +3,25 @@
   "name": "Cubeyay Cube Solver",
   "provider": "Cubeyay",
   "category": "games",
-  "description": "Solve a scrambled 3×3 puzzle cube and get the solution as a sequence of moves.",
+  "description": "Solve a scrambled 3×3 puzzle cube and get the solution as a sequence of moves, via JSON REST API or a remote MCP server for AI agents.",
+  "summary": "Solve 3x3 puzzle cubes via REST API or MCP.",
   "auth": "none",
   "commercial": "unknown",
   "quota": null,
   "allowance": "Free for normal use",
-  "terms": "No account or API key is required. The provider does not specify a request cap for ordinary use. Send a scramble or the 54 facelets in the documented order.",
+  "terms": "No account or API key is required. The provider does not specify a request cap for ordinary use. Send a scramble or the 54 facelets in the documented order. Also offers a free keyless remote MCP server (Streamable HTTP) at https://cubeyay.com/mcp with solve_cube, explain_moves, and beginner_guide tools.",
   "docs": "https://cubeyay.com/cube-solver-api/",
   "source": "https://cubeyay.com/cube-solver-api/",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-29",
   "endpoints": [
     "GET /api/solve",
-    "POST /api/solve"
+    "POST /api/solve",
+    "POST /mcp"
   ],
   "tags": [
     "puzzles",
     "cube solver",
-    "algorithms"
+    "algorithms",
+    "mcp"
   ]
 }
