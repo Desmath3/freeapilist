@@ -1,0 +1,26 @@
+{
+  "slug": "apify-url-to-agent-markdown",
+  "name": "URL to Agent Markdown",
+  "provider": "Apify",
+  "category": "development",
+  "description": "Convert up to ten public web pages into Markdown, metadata, and links for AI and RAG workflows.",
+  "summary": "Convert public pages to Markdown for AI.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "$5 of shared Apify credit per month",
+  "terms": "Requires an Apify account and API token. Apify Free includes $5 in monthly usage shared across Store and platform services, with no credit card required. At current Free plan rates this Actor costs $0.0003 per page plus $0.00005 per run. Free plan calls pause when the shared allowance is exhausted; pay-as-you-go is unavailable on Free. This Actor fetches public HTTP(S) pages without browser-based JavaScript rendering. Check Apify and source-site terms; no standalone commercial license is published.",
+  "docs": "https://apify.com/encouraged_offspring/url-to-agent-markdown/api",
+  "source": "https://apify.com/pricing",
+  "reviewed": "2026-12-29",
+  "endpoints": [
+    "POST /v2/acts/encouraged_offspring~url-to-agent-markdown/run-sync-get-dataset-items",
+    "POST /v2/acts/encouraged_offspring~url-to-agent-markdown/runs"
+  ],
+  "tags": [
+    "markdown",
+    "web content",
+    "RAG",
+    "AI agents"
+  ]
+}
