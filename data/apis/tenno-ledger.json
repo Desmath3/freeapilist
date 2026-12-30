@@ -1,0 +1,31 @@
+{
+  "slug": "tenno-ledger",
+  "name": "Tenno Ledger",
+  "provider": "Tenno Ledger",
+  "category": "games",
+  "description": "Query Warframe trading analytics, item prices, relic and Prime set values, riven statistics, drops, and mission rewards via REST API or MCP.",
+  "summary": "Warframe market prices, relics, rivens & drops.",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 300,
+    "period": "day"
+  },
+  "terms": "Keyless access allows 300 calls per day (20 per minute) covering search, item prices, daily highlights, and data status. A free account key (sent as a Bearer token in the Authorization header) expands access to 5,000 calls per day (60 per minute) across all REST endpoints and the remote MCP server at /mcp (supporter tier raises limits to 50,000 per day). Commercial use is allowed within published limits with a link back to Tenno Ledger; raw data resale and claiming official Digital Extremes affiliation are prohibited.",
+  "docs": "https://tennoledger.com/developers",
+  "source": "https://tennoledger.com/terms",
+  "reviewed": "2026-12-30",
+  "endpoints": [
+    "GET /v1/items/{slug}",
+    "GET /v1/search",
+    "GET /v1/highlights",
+    "GET /v1/relics"
+  ],
+  "tags": [
+    "warframe",
+    "gaming",
+    "market data",
+    "mcp",
+    "prices"
+  ]
+}
