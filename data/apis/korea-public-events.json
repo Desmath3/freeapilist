@@ -1,0 +1,34 @@
+{
+  "slug": "korea-public-events",
+  "name": "Korea Public Events API",
+  "provider": "Korea Public Events (maldives7700-commits)",
+  "category": "open-data",
+  "description": "Read Korean public institution giveaway events, deadlines, quiz answers, guides, and public holidays as free static JSON.",
+  "summary": "Korean public giveaway events and guides",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Unlimited static JSON",
+  "terms": "Free static JSON hosted on GitHub Pages with no signup, API key, or card; CORS is open and no request quota is published. Content is compiled from official Korean public institution announcements, which always take precedence. The operator asks that a source link be kept when quoting its own articles and does not state commercial-use terms. Responses include a clearly labeled sponsored object (advertisement).",
+  "docs": "https://maldives7700-commits.github.io/openapi.json",
+  "source": "https://maldives7700-commits.github.io/about.html",
+  "reviewed": "2026-12-29",
+  "endpoints": [
+    "GET /api/v1/index.json",
+    "GET /api/v1/events.json",
+    "GET /api/v1/events-closing-7d.json",
+    "GET /api/v1/events-login-free.json",
+    "GET /api/v1/events-answers.json",
+    "GET /api/v1/guides.json",
+    "GET /api/v1/guides-en.json",
+    "GET /api/v1/guides-life.json",
+    "GET /api/v1/holidays-2026-2027.json"
+  ],
+  "tags": [
+    "south-korea",
+    "public-data",
+    "events",
+    "giveaways",
+    "holidays"
+  ]
+}
