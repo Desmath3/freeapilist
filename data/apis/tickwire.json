@@ -1,0 +1,25 @@
+{
+  "slug": "tickwire",
+  "name": "Tickwire MetaTrader API",
+  "provider": "Tickwire Labs",
+  "category": "finance",
+  "description": "Read account state, positions and market data from hosted MetaTrader 4 and 5 terminals over REST, WebSocket and MCP.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "terms": "A free sandbox tier provides an API key for a simulated MetaTrader terminal with the full REST, WebSocket and MCP surface. Connecting a live broker account requires a paid plan after a 7-day trial.",
+  "docs": "https://tickwire.io/docs/",
+  "source": "https://tickwire.io/pricing/",
+  "reviewed": "2026-12-30",
+  "endpoints": [
+    "GET /users/current/accounts",
+    "GET /users/current/accounts/{id}/positions"
+  ],
+  "tags": [
+    "metatrader",
+    "trading",
+    "forex",
+    "mt4",
+    "mt5"
+  ]
+}
