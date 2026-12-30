@@ -1,0 +1,18 @@
+{
+  "slug": "gradually-ai-benchmarks",
+  "name": "Gradually AI Benchmarks",
+  "provider": "Gradually AI",
+  "category": "ai",
+  "description": "Query and compare language, image, decision, speech-to-text, and text-to-speech model benchmark scores and leaderboards from Gradually AI over Streamable HTTP MCP.",
+  "summary": "Compare AI model benchmarks and leaderboards.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free public read access, no key",
+  "terms": "Read-only Streamable HTTP MCP tools (list_benchmarks, get_meta_score_leaderboard, get_benchmark_results, and get_model_results for up to five models) require no account, API key, or fee. Requests are subject to provider rate limits without a published numeric cap on the public terms page. Individual results may be quoted with a link to gradually.ai as the source; bulk extraction to rebuild the index or leaderboards is prohibited, and commercial licensing is not explicitly stated.",
+  "docs": "https://mcp.gradually.ai/",
+  "source": "https://mcp.gradually.ai/terms",
+  "reviewed": "2026-12-30",
+  "endpoints": ["POST /mcp"],
+  "tags": ["ai benchmarks", "llm leaderboard", "model evaluation", "mcp"]
+}
