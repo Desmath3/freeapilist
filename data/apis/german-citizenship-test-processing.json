@@ -1,0 +1,23 @@
+{
+  "slug": "german-citizenship-test-processing",
+  "name": "German Citizenship Test Processing Dates",
+  "provider": "Appollo B.V.",
+  "category": "open-data",
+  "summary": "BAMF citizenship exam processing lag series.",
+  "description": "Read historical and latest BAMF evaluation cutoff dates and calendar-day processing lags for German citizenship and Life in Germany exams in JSON or CSV.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Public static JSON & CSV feeds",
+  "terms": "Public GET requests require no account, API key or payment; no numeric request quota is published. Calculated dataset series may be used and redistributed free of charge with source attribution to Einbürgerungstest Prüfung (Appollo B.V.) and clear indication of any changes; separate publisher terms apply to linked original BAMF and archive source documents, and explicit commercial usage terms are not specified.",
+  "docs": "https://einbuergerungstest-pruefung.de/einbuergerungstest/ergebnis/#api",
+  "source": "https://einbuergerungstest-pruefung.de/einbuergerungstest/ergebnis/#data-terms",
+  "reviewed": "2026-12-31",
+  "endpoints": [
+    "GET /open-data/v1/series/latest.json",
+    "GET /open-data/v1/series/{key}.json",
+    "GET /open-data/v1/records.json",
+    "GET /open-data/v1/summary.json"
+  ],
+  "tags": ["germany", "citizenship", "open-data", "statistics"]
+}

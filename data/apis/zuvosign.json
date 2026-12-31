@@ -1,0 +1,28 @@
+{
+  "slug": "zuvosign",
+  "name": "ZuvoSign",
+  "provider": "ZuvoSign",
+  "category": "business",
+  "description": "Send PDF documents for electronic signature, track signing status, and download or verify sealed signed files.",
+  "summary": "Send PDFs for e-signature and verify signed files.",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free test mode; 10 free live docs/mo (PAYG)",
+  "terms": "Test mode (zs_test_ key) is free with any account with no payment required, allowing 200 test documents per month at 60 requests per minute (4 concurrent; test PDFs carry a TEST watermark and expire after 30 days). Pay-as-you-go live access has no monthly subscription fee and includes 10 free live documents per month ($0.35 per extra document), though unlocking a live key requires an initial balance top-up (from $20).",
+  "docs": "https://zuvosign.com/developers/docs",
+  "source": "https://zuvosign.com/developers",
+  "reviewed": "2026-12-30",
+  "endpoints": [
+    "POST /v1/envelopes",
+    "GET /v1/envelopes/{id}",
+    "POST /v1/envelopes/{id}/send"
+  ],
+  "tags": [
+    "e-signature",
+    "pdf",
+    "documents",
+    "signing",
+    "webhooks"
+  ]
+}

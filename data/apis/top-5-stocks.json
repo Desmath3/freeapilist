@@ -3,23 +3,28 @@
   "name": "Top 5 Stocks",
   "provider": "Top 5 Stocks",
   "category": "finance",
-  "description": "Read the provider’s historical model performance and benchmark comparisons.",
-  "auth": "none",
-  "commercial": "unknown",
+  "description": "Read plain-English financial facts, scorecards, and daily stock lists derived from official SEC filings for about 1,000 US companies.",
+  "summary": "US company financials and lists from SEC filings.",
+  "auth": "key",
+  "commercial": "restricted",
   "quota": {
-    "limit": 100,
+    "limit": 250,
     "period": "day"
   },
-  "terms": "The public performance feed requires no key and allows 10 calls a minute, up to 100 per day. Full research datasets have separate paid terms. The public figures describe historical model results.",
+  "terms": "Free API keys are issued by email via POST /api/v1/filings/key with no payment required and include 250 calls per day covering the Top 25 list, scorecards for the top 25 names, company lookups, and short previews of other lists (a free keyless MCP endpoint is also available at https://top5stocks-api.top5stocks.workers.dev/mcp/free). Keys are restricted to personal research, scripts, and your own AI assistant; showing data in a public app, website, or service requires prior permission, raw files may not be republished, and shared results must cite 'Source: SEC filings, Top 5 Stocks'.",
   "docs": "https://top5stocks.netlify.app/developers",
   "source": "https://top5stocks.netlify.app/developers",
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-30",
   "endpoints": [
-    "GET /api/v1/performance/cumulative.json"
+    "POST /api/v1/filings/key",
+    "GET /api/v1/filings/company/{ticker}.json",
+    "GET /api/v1/filings/top25.json",
+    "GET /api/v1/filings/today-five.json"
   ],
   "tags": [
-    "historical performance",
-    "benchmarks",
-    "market research"
+    "sec filings",
+    "stocks",
+    "us companies",
+    "financial data"
   ]
 }

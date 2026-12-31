@@ -1,0 +1,26 @@
+{
+  "slug": "catcasa",
+  "name": "CatCasa",
+  "provider": "CatCasa",
+  "category": "open-data",
+  "description": "Search long-term and short-stay rental listings across Europe and Japan by city, budget, dates, and estimated commute travel time over JSON and Streamable HTTP MCP.",
+  "summary": "Europe and Japan rental search and commute API",
+  "auth": "key",
+  "commercial": "unknown",
+  "quota": null,
+  "allowance": "Free daily allowance (resets 00:00 UTC)",
+  "terms": "Listing supported city slugs via GET /api/agent/v1/markets requires no token. Search, availability, comparison, and destination tools use a free personal access token from a CatCasa account (or OAuth over Streamable HTTP MCP at /api/agent/v1/mcp) with no payment card or paid plan. Accounts receive a free daily allowance for personal rental searches that resets at 00:00 UTC (with shared route and inventory limits; excess calls return HTTP 429 without overage charges). Server-side calls are required because CORS is disabled, and commercial usage rights are not specified.",
+  "docs": "https://catcasa.io/api/agent/v1?lang=en",
+  "source": "https://catcasa.io/api/agent/v1?lang=en#allowance",
+  "reviewed": "2026-12-30",
+  "endpoints": [
+    "GET /api/agent/v1/markets",
+    "POST /api/agent/v1/resolve_place",
+    "POST /api/agent/v1/search_listings",
+    "POST /api/agent/v1/get_listing",
+    "POST /api/agent/v1/check_availability",
+    "POST /api/agent/v1/compare_listings",
+    "POST /api/agent/v1/find_best_stays"
+  ],
+  "tags": ["rentals", "housing", "europe", "japan", "commute", "mcp"]
+}
