@@ -1,0 +1,25 @@
+{
+  "slug": "zeep",
+  "name": "Zeep Public API",
+  "provider": "Zeep",
+  "category": "shopping",
+  "summary": "Telegram Stars and Premium RUB price quotes.",
+  "description": "Look up retail RUB prices, tier discounts, payment methods and guest price quotes for Telegram Stars and Telegram Premium packages without creating an order.",
+  "auth": "none",
+  "commercial": "unknown",
+  "quota": {
+    "limit": 5,
+    "period": "second"
+  },
+  "terms": "Public read-only GET endpoints require no API key, account or billing setup and never place an order. Rate limited to 5 requests per second per IP address (HTTP 429 when exceeded), with responses cached for up to 30 seconds and amounts reported in RUB and kopeks. Commercial API reuse terms are not specified in the public documentation.",
+  "docs": "https://zeep.gg/api/public/openapi.json",
+  "source": "https://zeep.gg/facts#api",
+  "reviewed": "2026-12-31",
+  "endpoints": [
+    "GET /api/public/quote",
+    "GET /api/public/prices",
+    "GET /api/public/products",
+    "GET /api/public/info"
+  ],
+  "tags": ["telegram", "pricing", "quotes", "ecommerce"]
+}
