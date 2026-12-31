@@ -1,0 +1,26 @@
+{
+  "slug": "little-flag",
+  "name": "Little Flag",
+  "provider": "Little Flag",
+  "category": "geolocation",
+  "summary": "Browser geofence check-ins with signed receipts.",
+  "description": "Create circular geofences and hosted or embedded browser check-in sessions, then verify JWS-signed inside, outside or inconclusive location receipts on your server.",
+  "auth": "key",
+  "commercial": "allowed",
+  "quota": {
+    "limit": 500,
+    "period": "month"
+  },
+  "terms": "Free accounts include 500 live checks per calendar month (resetting 00:00 UTC on the first of the month) across up to 3 active fences and up to 10 projects, with no credit card and no automatic overage charges (HTTP 429 at the limit). Each project also gets 1,000 test checks per month; unclaimed CLI or API test projects expire after 7 days unless claimed by signing in. Free checks show Little Flag branding (custom branding requires a paid plan), and apps must disclose location collection and follow the acceptable use policy.",
+  "docs": "https://littleflag.app/docs/api",
+  "source": "https://littleflag.app/pricing",
+  "reviewed": "2026-12-31",
+  "endpoints": [
+    "GET /v1/project",
+    "POST /v1/fences",
+    "POST /v1/sessions",
+    "POST /v1/receipts/verify",
+    "GET /.well-known/jwks.json"
+  ],
+  "tags": ["geofencing", "location", "browser", "jws"]
+}
