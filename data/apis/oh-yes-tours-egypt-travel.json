@@ -1,0 +1,24 @@
+{
+  "slug": "oh-yes-tours-egypt-travel",
+  "name": "Egypt Travel API",
+  "provider": "Oh Yes Tours",
+  "category": "transport",
+  "description": "Look up 2027 solar daylight schedules across 16 Egyptian destinations along with historical monument admission ticket prices and visitor pass baskets in Egyptian pounds.",
+  "summary": "Egypt destination daylight times and ticket prices",
+  "auth": "none",
+  "commercial": "allowed",
+  "quota": null,
+  "allowance": "Free public GET access (CC BY 4.0)",
+  "terms": "All five read-only HTTPS GET endpoints are free with open CORS and require no account, API key, or payment card, with no published numeric request quota or uptime SLA (cache responses for one hour and use the bulk CSV or JSON downloads for large workloads). Data is licensed under CC BY 4.0 and allows commercial reuse when attributing Nesra Vomigarbi and Oh Yes Tours, linking the dataset and licence, and noting any modifications; monument ticket figures are dated historical observations in EGP.",
+  "docs": "https://ohyestours.com/en/egypt/travel-api/",
+  "source": "https://ohyestours.com/en/egypt/travel-api/#examples",
+  "reviewed": "2026-12-30",
+  "endpoints": [
+    "GET /api/v1/places",
+    "GET /api/v1/daylight",
+    "GET /api/v1/month",
+    "GET /api/v1/tickets",
+    "GET /api/v1/baskets"
+  ],
+  "tags": ["egypt", "travel", "daylight", "tourism", "heritage", "open-data"]
+}
